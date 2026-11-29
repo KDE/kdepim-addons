@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:10+0000\n"
-"PO-Revision-Date: 2026-11-24 22:12+0100\n"
+"PO-Revision-Date: 2026-11-28 10:06+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -37,12 +37,12 @@ msgstr "URL адрес, на който сървърът слуша."
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
-msgstr ""
+msgstr "Извеждане на списък с поддържаните инструменти на MCP и изход."
 
 #: akonadimcpcommandlineparser.cpp:51
 #, kde-format
 msgid "List of Tools:"
-msgstr ""
+msgstr "Списък с инструменти:"
 
 #: akonadimcpprotocolmanager.cpp:58
 #, kde-format
