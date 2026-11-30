@@ -48,10 +48,24 @@ SearchDuplicateResultWidget::SearchDuplicateResultWidget(QWidget *parent)
     mSearchInResultLineEdit->searchLine()->setClearButtonEnabled(true);
     mSearchInResultLineEdit->searchLine()->setPlaceholderText(i18nc("@info:placeholder", "Search in result…"));
 
+    auto buttonWidget = new QWidget(this);
+    auto buttonWidgetLayout = new QHBoxLayout(buttonWidget);
+    buttonWidgetLayout->setObjectName("buttonWidgetLayout"_L1);
+    buttonWidgetLayout->setContentsMargins({});
+
+    auto selectAllButton = new QPushButton(i18n("Select All"), this);
+    buttonWidgetLayout->addWidget(selectAllButton);
+    connect(selectAllButton, &QPushButton::clicked, this, &SearchDuplicateResultWidget::slotSelectAll);
+
+    auto deSelectAllButton = new QPushButton(i18n("Deselect All"), this);
+    buttonWidgetLayout->addWidget(deSelectAllButton);
+    connect(deSelectAllButton, &QPushButton::clicked, this, &SearchDuplicateResultWidget::slotDeselectAll);
+
     auto resultWidget = new QWidget(this);
     auto resultWidgetLayout = new QVBoxLayout(resultWidget);
     resultWidgetLayout->setContentsMargins({});
     resultWidgetLayout->addWidget(mSearchInResultLineEdit);
+    resultWidgetLayout->addWidget(buttonWidget);
     resultWidgetLayout->addWidget(mResultTreeWidget);
     splitter->addWidget(resultWidget);
     splitter->addWidget(mContactViewer);
