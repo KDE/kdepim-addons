@@ -3,13 +3,13 @@
 #
 # Krasimir Aranudov <krasi.arnaudov@gmail.com>, 2007.
 # Yasen Pramatarov <yasen@lindeas.com>, 2010, 2011, 2013.
-# SPDX-FileCopyrightText: 2022, 2024 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2022, 2024, 2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: messageviewer_text_vcard_plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-10 07:29+0000\n"
-"PO-Revision-Date: 2024-11-09 20:04+0100\n"
+"PO-Revision-Date: 2026-11-29 11:52+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: text_vcard.cpp:94
 #, kde-format
@@ -49,7 +49,7 @@ msgstr "Преглед на визитка"
 #: text_vcard.cpp:230
 #, kde-format
 msgid "Save Business Card As…"
-msgstr "Запис на визитката като…"
+msgstr "Запазване на визитката като…"
 
 #: text_vcard.cpp:247
 #, kde-format

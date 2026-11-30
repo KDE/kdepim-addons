@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:10+0000\n"
-"PO-Revision-Date: 2026-11-10 18:18+0100\n"
+"PO-Revision-Date: 2026-11-27 11:57+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -37,12 +37,12 @@ msgstr "URL su cui il server è in ascolto."
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
-msgstr ""
+msgstr "Elenca gli strumenti MCP supportati ed esci."
 
 #: akonadimcpcommandlineparser.cpp:51
 #, kde-format
 msgid "List of Tools:"
-msgstr ""
+msgstr "Elenco degli strumenti:"
 
 #: akonadimcpprotocolmanager.cpp:58
 #, kde-format
@@ -87,26 +87,22 @@ msgid "Creation failed: %1"
 msgstr "Creazione non riuscita: %1"
 
 #: calendarcommon/createincidencetooljob.cpp:98
-#, fuzzy, kde-format
-#| msgid "Event \"%1\" created in calendar \"%2\" (item id: %3)"
+#, kde-format
 msgid "Event “%1” created in calendar “%2” (item id: %3)"
 msgstr "Evento «%1» creato nel calendario «%2» (ID elemento: %3)"
 
 #: calendarcommon/createincidencetooljob.cpp:101
-#, fuzzy, kde-format
-#| msgid "To-do \"%1\" created in calendar \"%2\" (item id: %3)"
+#, kde-format
 msgid "To-do “%1” created in calendar “%2” (item id: %3)"
 msgstr "Cosa da fare «%1» creata nel calendario «%2» (ID elemento: %3)"
 
 #: calendarcommon/createincidencetooljob.cpp:104
-#, fuzzy, kde-format
-#| msgid "Journal entry \"%1\" created in calendar \"%2\" (item id: %3)"
+#, kde-format
 msgid "Journal entry “%1” created in calendar “%2” (item id: %3)"
 msgstr "Voce di diario «%1» creata nel calendario «%2» (ID elemento: %3)"
 
 #: calendarcommon/createincidencetooljob.cpp:107
-#, fuzzy, kde-format
-#| msgid "\"%1\" created in calendar \"%2\" (item id: %3)"
+#, kde-format
 msgid "“%1” created in calendar “%2” (item id: %3)"
 msgstr "«%1» creato nel calendario «%2» (ID elemento: %3)"
 
@@ -139,11 +135,10 @@ msgstr "L'argomento «fine» deve essere successivo all'inizio"
 
 #: calendareventstool/calendareventstool.cpp:72
 #: freebusytool/freebusytool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Period must not exceed %1 days"
+#, kde-format
 msgid "Period must not exceed %1 day"
 msgid_plural "Period must not exceed %1 days"
-msgstr[0] "Il periodo non deve superare %1 giorni"
+msgstr[0] "Il periodo non deve superare %1 giorno"
 msgstr[1] "Il periodo non deve superare %1 giorni"
 
 #: calendareventstool/calendareventstooljob.cpp:49
@@ -167,10 +162,7 @@ msgid "MCP tool asks confirmation"
 msgstr "Lo strumento MCP richiede una conferma"
 
 #: common/toolbase.cpp:103
-#, fuzzy, kde-format
-#| msgid ""
-#| "Run \"%1\"?\n"
-#| "%2"
+#, kde-format
 msgid ""
 "Run “%1”?\n"
 "%2"
@@ -242,8 +234,7 @@ msgid "Contact group search failed: %1"
 msgstr "Ricerca del gruppo di contatti non riuscita: %1"
 
 #: contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
-#, fuzzy, kde-format
-#| msgid "No contact group found for \"%1\""
+#, kde-format
 msgid "No contact group found for “%1”"
 msgstr "Nessun gruppo di contatti trovato per «%1»"
 
@@ -274,8 +265,7 @@ msgstr "Ricerca contatti non riuscita: %1"
 
 #: contactsearchtool/contactsearchtooljob.cpp:56
 #: contactsearchtool/contactsearchtooljob.cpp:101
-#, fuzzy, kde-format
-#| msgid "No contact found for \"%1\""
+#, kde-format
 msgid "No contact found for “%1”"
 msgstr "Nessun contatto trovato per «%1»"
 
@@ -316,8 +306,7 @@ msgstr "Il nome del gruppo di contatti è vuoto"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:60
 #: createidentitytool/createidentitytool.cpp:59
-#, fuzzy, kde-format
-#| msgid "Invalid email address \"%1\""
+#, kde-format
 msgid "Invalid email address “%1”"
 msgstr "Indirizzo di posta non valido «%1»"
 
@@ -367,13 +356,7 @@ msgid "Contact group creation failed: %1"
 msgstr "Creazione del gruppo di contatti non riuscita: %1"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:159
-#, fuzzy, kde-format
-#| msgid ""
-#| "Contact group \"%2\" with %1 member created in address book \"%3\" (item "
-#| "id: %4)"
-#| msgid_plural ""
-#| "Contact group \"%2\" with %1 members created in address book \"%3\" (item "
-#| "id: %4)"
+#, kde-format
 msgid ""
 "Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
 msgid_plural ""
@@ -398,8 +381,7 @@ msgstr "L'argomento «phone_numbers» deve essere un array di stringhe"
 
 #: createcontacttool/createcontacttool.cpp:85
 #: updatecontacttool/updatecontacttool.cpp:115
-#, fuzzy, kde-format
-#| msgid "Invalid birthday \"%1\", expected format is YYYY-MM-DD"
+#, kde-format
 msgid "Invalid birthday “%1”, expected format is YYYY-MM-DD"
 msgstr "Data di nascita non valida «%1»; il formato previsto è AAAA-MM-GG"
 
@@ -424,8 +406,7 @@ msgid "Contact creation failed: %1"
 msgstr "Creazione del contatto non riuscita: %1"
 
 #: createcontacttool/createcontacttooljob.cpp:96
-#, fuzzy, kde-format
-#| msgid "Contact \"%1\" created in address book \"%2\" (item id: %3)"
+#, kde-format
 msgid "Contact “%1” created in address book “%2” (item id: %3)"
 msgstr "Contatto «%1» creato nella rubrica «%2» (ID elemento: %3)"
 
@@ -484,8 +465,7 @@ msgid "Argument email_aliases must be an array of strings"
 msgstr "L'argomento «email_aliases» deve essere un array di stringhe"
 
 #: createidentitytool/createidentitytool.cpp:70
-#, fuzzy, kde-format
-#| msgid "Invalid email alias \"%1\""
+#, kde-format
 msgid "Invalid email alias “%1”"
 msgstr "Alias ​​di posta non valido «%1»"
 
@@ -506,8 +486,7 @@ msgid "Argument set_as_default must be a boolean"
 msgstr "L'argomento «set_as_default» deve essere un valore booleano"
 
 #: createidentitytool/createidentitytool.cpp:136
-#, fuzzy, kde-format
-#| msgid "Identity \"%1\" created (uoid %2)"
+#, kde-format
 msgid "Identity “%1” created (uoid %2)"
 msgstr "Identità «%1» creata (uoid %2)"
 
@@ -583,10 +562,7 @@ msgid "Mail creation failed: %1"
 msgstr "Creazione del messaggio non riuscita: %1"
 
 #: createmailtool/createmailtooljob.cpp:148
-#, fuzzy, kde-format
-#| msgid ""
-#| "Identity %1 not found, the default identity was used. Mail \"%2\" created "
-#| "in folder \"%3\" (item id: %4). It can be edited in KMail with mail_edit"
+#, kde-format
 msgid ""
 "Identity %1 not found, the default identity was used. Mail “%2” created in "
 "folder “%3” (item id: %4). It can be edited in KMail with mail_edit"
@@ -596,10 +572,7 @@ msgstr ""
 "modificarlo in KMail tramite mail_edit."
 
 #: createmailtool/createmailtooljob.cpp:155
-#, fuzzy, kde-format
-#| msgid ""
-#| "Mail \"%1\" created in folder \"%2\" (item id: %3). It can be edited in "
-#| "KMail with mail_edit"
+#, kde-format
 msgid ""
 "Mail “%1” created in folder “%2” (item id: %3). It can be edited in KMail "
 "with mail_edit"
@@ -643,11 +616,9 @@ msgid "Argument host must be a non-empty string"
 msgstr "L'argomento «host» deve essere una stringa non vuota"
 
 #: createtransporttool/createtransporttool.cpp:95
-#, fuzzy, kde-format
-#| msgid "Invalid encryption \"%1\", expected none, ssl or starttls"
+#, kde-format
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
-msgstr ""
-"Cifratura non valida «%1»; i valori previsti sono «none», «ssl» o «starttls»"
+msgstr "Cifratura non valida «%1»; i valori previsti sono none, ssl o starttls"
 
 #: createtransporttool/createtransporttool.cpp:108
 #, kde-format
@@ -660,14 +631,12 @@ msgid "Argument port must be an integer"
 msgstr "L'argomento «porta» deve essere un intero"
 
 #: createtransporttool/createtransporttool.cpp:124
-#, fuzzy, kde-format
-#| msgid "Invalid authentication_type \"%1\", expected one of: %2"
+#, kde-format
 msgid "Invalid authentication_type “%1”, expected one of: %2"
-msgstr "authentication_type «%1» non valido; è richiesto uno dei seguenti: %2"
+msgstr "authentication_type «%1» non valido; è atteso uno di: %2"
 
 #: createtransporttool/createtransporttool.cpp:170
-#, fuzzy, kde-format
-#| msgid "Transport \"%1\" created (id %2)"
+#, kde-format
 msgid "Transport “%1” created (id %2)"
 msgstr "Trasporto «%1» creato (id %2)"
 
@@ -710,8 +679,7 @@ msgid "Contact deletion failed: %1"
 msgstr "Eliminazione del contatto non riuscita: %1"
 
 #: deletecontacttool/deletecontacttooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact \"%1\" deleted (item id: %2)"
+#, kde-format
 msgid "Contact “%1” deleted (item id: %2)"
 msgstr "Contatto «%1» eliminato (ID elemento: %2)"
 
@@ -750,26 +718,22 @@ msgid "Incidence deletion failed: %1"
 msgstr "Eliminazione dell'occorrenza non riuscita: %1"
 
 #: deleteincidencetool/deleteincidencetooljob.cpp:79
-#, fuzzy, kde-format
-#| msgid "Event \"%1\" deleted (item id: %2)"
+#, kde-format
 msgid "Event “%1” deleted (item id: %2)"
 msgstr "Evento «%1» eliminato (ID elemento: %2)"
 
 #: deleteincidencetool/deleteincidencetooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "To-do \"%1\" deleted (item id: %2)"
+#, kde-format
 msgid "To-do “%1” deleted (item id: %2)"
 msgstr "Cosa da fare «%1» eliminata (ID elemento: %2)"
 
 #: deleteincidencetool/deleteincidencetooljob.cpp:85
-#, fuzzy, kde-format
-#| msgid "Journal entry \"%1\" deleted (item id: %2)"
+#, kde-format
 msgid "Journal entry “%1” deleted (item id: %2)"
 msgstr "Voce di diario «%1» eliminata (ID elemento: %2)"
 
 #: deleteincidencetool/deleteincidencetooljob.cpp:88
-#, fuzzy, kde-format
-#| msgid "\"%1\" deleted (item id: %2)"
+#, kde-format
 msgid "“%1” deleted (item id: %2)"
 msgstr "«%1» eliminato (ID elemento: %2)"
 
@@ -940,8 +904,7 @@ msgid "(No subject)"
 msgstr "(Senza oggetto)"
 
 #: mailsearch/searchmailtooljob.cpp:136
-#, fuzzy, kde-format
-#| msgid "No mail found for \"%1\""
+#, kde-format
 msgid "No mail found for “%1”"
 msgstr "Nessun messaggio trovato per «%1»"
 
@@ -1037,16 +1000,12 @@ msgid "Mail folder %1 not found"
 msgstr "Cartella di posta %1 non trovata"
 
 #: movemailtool/movemailtooljob.cpp:147
-#, fuzzy, kde-format
-#| msgid "Mail folder %1 not found"
+#, kde-format
 msgid "Mail folder “%1” not found"
-msgstr "Cartella di posta %1 non trovata"
+msgstr "Cartella di posta «%1» non trovata"
 
 #: movemailtool/movemailtooljob.cpp:156
-#, fuzzy, kde-format
-#| msgid ""
-#| "Several mail folders match \"%1\", use the full path or folder_id:\n"
-#| "%2"
+#, kde-format
 msgid ""
 "Several mail folders match “%1”, use the full path or folder_id:\n"
 "%2"
@@ -1056,14 +1015,12 @@ msgstr ""
 "%2"
 
 #: movemailtool/movemailtooljob.cpp:165
-#, fuzzy, kde-format
-#| msgid "Mail %1 is already in folder \"%2\""
+#, kde-format
 msgid "Mail %1 is already in folder “%2”"
 msgstr "Il messaggio %1 è già nella cartella «%2»"
 
 #: movemailtool/movemailtooljob.cpp:169
-#, fuzzy, kde-format
-#| msgid "Mail folder \"%1\" is read-only"
+#, kde-format
 msgid "Mail folder “%1” is read-only"
 msgstr "La cartella di posta «%1» è in sola lettura"
 
@@ -1073,8 +1030,7 @@ msgid "Mail move failed: %1"
 msgstr "Spostamento dei messaggi non riuscito: %1"
 
 #: movemailtool/movemailtooljob.cpp:183
-#, fuzzy, kde-format
-#| msgid "Mail %1 moved to folder \"%2\""
+#, kde-format
 msgid "Mail %1 moved to folder “%2”"
 msgstr "Messaggio %1 spostato nella cartella «%2»"
 
@@ -1229,8 +1185,7 @@ msgid "Contact modification failed: %1"
 msgstr "Modifica del contatto non riuscita: %1"
 
 #: updatecontacttool/updatecontacttooljob.cpp:87
-#, fuzzy, kde-format
-#| msgid "Contact \"%1\" updated (item id: %2)"
+#, kde-format
 msgid "Contact “%1” updated (item id: %2)"
 msgstr "Contatto «%1» aggiornato (ID elemento: %2)"
 
@@ -1271,26 +1226,22 @@ msgid "Incidence modification failed: %1"
 msgstr "Modifica dell'occorrenza non riuscita: %1"
 
 #: updateincidencetool/updateincidencetooljob.cpp:102
-#, fuzzy, kde-format
-#| msgid "Event \"%1\" updated (item id: %2)"
+#, kde-format
 msgid "Event “%1” updated (item id: %2)"
 msgstr "Evento «%1» aggiornato (ID elemento: %2)"
 
 #: updateincidencetool/updateincidencetooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "To-do \"%1\" updated (item id: %2)"
+#, kde-format
 msgid "To-do “%1” updated (item id: %2)"
 msgstr "Cosa da fare «%1» aggiornata (ID elemento: %2)"
 
 #: updateincidencetool/updateincidencetooljob.cpp:108
-#, fuzzy, kde-format
-#| msgid "Journal entry \"%1\" updated (item id: %2)"
+#, kde-format
 msgid "Journal entry “%1” updated (item id: %2)"
 msgstr "Voce di diario «%1» aggiornata (ID elemento: %2)"
 
 #: updateincidencetool/updateincidencetooljob.cpp:111
-#, fuzzy, kde-format
-#| msgid "\"%1\" updated (item id: %2)"
+#, kde-format
 msgid "“%1” updated (item id: %2)"
 msgstr "«%1» aggiornata (ID elemento: %2)"
 
