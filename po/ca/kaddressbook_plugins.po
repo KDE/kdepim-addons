@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-11-30 07:02+0000\n"
 "PO-Revision-Date: 2024-07-04 13:56+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -119,13 +119,15 @@ msgstr ""
 "Seleccioneu la llibreta d'adreces a on emmagatzemar els contactes fusionats:"
 
 #: mergelib/manualmerge/mergecontactwidgetlist.cpp:38
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:102
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:56
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:116
 #, kde-format
 msgid "Select All"
 msgstr "Selecciona-ho tot"
 
 #: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:103
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:60
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
 #, kde-format
 msgid "Deselect All"
 msgstr "Desselecciona-ho tot"
@@ -157,25 +159,25 @@ msgctxt "@info:placeholder"
 msgid "Search in result…"
 msgstr "Cerca en el resultat…"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:73
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:87
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select AddressBook:"
 msgstr "Selecciona la llibreta d'adreces:"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:86
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
 #: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge"
 msgstr "Fusiona"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:99
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:113
 #, kde-format
 msgid "Expand All"
 msgstr "Expandeix-ho tot"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
 #, kde-format
 msgid "Collapse All"
 msgstr "Redueix-ho tot"

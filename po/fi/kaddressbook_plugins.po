@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-11-30 07:02+0000\n"
 "PO-Revision-Date: 2024-10-20 16:53+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -114,13 +114,15 @@ msgid "Select the addressbook in which to store merged contacts:"
 msgstr "Valitse osoitekirja, jonne yhdistetyt yhteystiedot talletetaan:"
 
 #: mergelib/manualmerge/mergecontactwidgetlist.cpp:38
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:102
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:56
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:116
 #, kde-format
 msgid "Select All"
 msgstr "Valitse kaikki"
 
 #: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:103
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:60
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
 #, kde-format
 msgid "Deselect All"
 msgstr "Poista kaikki valinnat"
@@ -152,25 +154,25 @@ msgctxt "@info:placeholder"
 msgid "Search in result…"
 msgstr "Etsi tuloksista…"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:73
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:87
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select AddressBook:"
 msgstr "Valitse osoitekirja:"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:86
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
 #: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge"
 msgstr "Yhdistä"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:99
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:113
 #, kde-format
 msgid "Expand All"
 msgstr "Laajenna kaikki"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
 #, kde-format
 msgid "Collapse All"
 msgstr "Supista kaikki"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-11-30 07:02+0000\n"
 "PO-Revision-Date: 2022-10-18 12:24+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -122,13 +122,15 @@ msgid "Select the addressbook in which to store merged contacts:"
 msgstr "Birləşdirilmiş əlqələr saxlanılacaq ünvan kitabçasını seçin:"
 
 #: mergelib/manualmerge/mergecontactwidgetlist.cpp:38
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:102
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:56
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:116
 #, kde-format
 msgid "Select All"
 msgstr "Hamısını seç"
 
 #: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:103
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:60
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
 #, kde-format
 msgid "Deselect All"
 msgstr "Seçimləri ləğv et"
@@ -161,14 +163,14 @@ msgctxt "@info:placeholder"
 msgid "Search in result…"
 msgstr "Nəticələrdə axtar..."
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:73
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:87
 #, fuzzy, kde-format
 #| msgid "Select AddressBook:"
 msgctxt "@label:textbox"
 msgid "Select AddressBook:"
 msgstr "Ünvan kitabçasını seçin:"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:86
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
 #: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:45
 #, fuzzy, kde-format
 #| msgid "Merge"
@@ -176,12 +178,12 @@ msgctxt "@action:button"
 msgid "Merge"
 msgstr "Birləşdirin"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:99
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:113
 #, kde-format
 msgid "Expand All"
 msgstr "Hamısını aç"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
 #, kde-format
 msgid "Collapse All"
 msgstr "Hamısını yığ"
