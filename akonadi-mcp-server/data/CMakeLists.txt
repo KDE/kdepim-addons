@@ -5,3 +5,5 @@ install(FILES org.kde.akonadimcpprotocol.desktop DESTINATION ${KDE_INSTALL_AUTOS
 if(AKONADI_MCP_INSTALL_NOTIFYRC)
     install(FILES akonadimcpprotocol.notifyrc DESTINATION ${KDE_INSTALL_KNOTIFYRCDIR})
 endif()
+
+install(FILES org.kde.akonadimcpprotocol.mcpserver.desktop DESTINATION ${KDE_INSTALL_DATAROOTDIR}/mcp-servers)
