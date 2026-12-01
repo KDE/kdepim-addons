@@ -7,6 +7,7 @@
 #include <QCoreApplication>
 
 #include "akonadimcpcommandlineparser.h"
+#include "akonadimcpprotocol_debug.h"
 #include "akonadimcpprotocolmanager.h"
 #include "config-kdepim-addons.h"
 #include <KAboutData>
@@ -15,6 +16,8 @@
 #include <KLocalizedString>
 #include <QCommandLineParser>
 #include <QDBusConnection>
+#include <QDBusConnectionInterface>
+#include <cstdio>
 
 #if HAVE_MCP_TOOL_LIST
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerUtils>
@@ -55,7 +58,15 @@ int main(int argc, char **argv)
         return 0;
     }
 
+    if (QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.akonadimcpprotocol"_s)) {
+        fprintf(stderr, "%s\n", qPrintable(i18n("Akonadi MCP Server is already running.")));
+        return 1;
+    }
+
     const KDBusService service(KDBusService::Unique);
+    QObject::connect(&service, &KDBusService::activateRequested, &app, [](const QStringList &arguments, const QString &workingDirectory) {
+        qCInfo(AKONADI_MCP_PROTOCOL_LOG) << "Another instance tried to start, arguments:" << arguments << "working directory:" << workingDirectory;
+    });
 
     AkonadiMcpProtocolManager manager;
     if (!manager.start(parser.value(AkonadiMcpCommandLineParser::optionParserFromEnum(AkonadiMcpCommandLineParser::OptionParser::Url)))) {
