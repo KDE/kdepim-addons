@@ -27,6 +27,7 @@ void AkonadiMcpCommandLineParser::initializeCommandLine(QCommandLineParser *pars
         QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::Url), i18nc("@info:shell", "Url where server listens."), u"url"_s));
     parser->addOption(
         QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::ListTools), i18nc("@info:shell", "List supported MCP tools and exit.")));
+    parser->addOption(QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::Replace), i18nc("@info:shell", "Replace an existing instance.")));
 }
 
 QString AkonadiMcpCommandLineParser::optionParserFromEnum(OptionParser e)
@@ -36,6 +37,8 @@ QString AkonadiMcpCommandLineParser::optionParserFromEnum(OptionParser e)
         return u"list-tools"_s;
     case OptionParser::Url:
         return u"url"_s;
+    case OptionParser::Replace:
+        return u"replace"_s;
     }
     return {};
 }

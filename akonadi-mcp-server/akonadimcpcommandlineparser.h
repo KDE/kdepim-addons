@@ -21,6 +21,7 @@ public:
     enum class OptionParser : uint8_t {
         ListTools = 0,
         Url,
+        Replace,
     };
 
     explicit AkonadiMcpCommandLineParser(QCommandLineParser *parser);

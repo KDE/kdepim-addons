@@ -57,13 +57,14 @@ int main(int argc, char **argv)
 #endif
         return 0;
     }
+    const bool replace = parser.isSet(AkonadiMcpCommandLineParser::optionParserFromEnum(AkonadiMcpCommandLineParser::OptionParser::Replace));
 
-    if (QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.akonadimcpprotocol"_s)) {
+    if (!replace && QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.akonadimcpprotocol"_s)) {
         fprintf(stderr, "%s\n", qPrintable(i18n("Akonadi MCP Server is already running.")));
         return 1;
     }
 
-    const KDBusService service(KDBusService::Unique);
+    const KDBusService service(KDBusService::Unique | (replace ? KDBusService::Replace : KDBusService::StartupOptions{}));
     QObject::connect(&service, &KDBusService::activateRequested, &app, [](const QStringList &arguments, const QString &workingDirectory) {
         qCInfo(AKONADI_MCP_PROTOCOL_LOG) << "Another instance tried to start, arguments:" << arguments << "working directory:" << workingDirectory;
     });
