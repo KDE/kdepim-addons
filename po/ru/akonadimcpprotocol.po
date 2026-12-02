@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadimcpprotocol\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:10+0000\n"
+"POT-Creation-Date: 2026-12-02 01:08+0000\n"
 "PO-Revision-Date: 2026-11-27 07:57+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -911,26 +911,32 @@ msgstr "(Без темы)"
 msgid "No mail found for “%1”"
 msgstr "Не найдено писем по запросу «%1»"
 
-#: main.cpp:32 main.cpp:34
+#: main.cpp:35 main.cpp:37
 #, kde-format
 msgid "Akonadi MCP Server"
 msgstr "Сервер MCP Akonadi"
 
-#: main.cpp:36
+#: main.cpp:39
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
 msgstr "© Laurent Montel, 2026"
 
-#: main.cpp:37
+#: main.cpp:40
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: main.cpp:37
+#: main.cpp:40
 #, kde-format
 msgid "Maintainer"
 msgstr "Сопровождающий"
+
+#: main.cpp:62
+#, fuzzy, kde-format
+#| msgid "Akonadi MCP Server"
+msgid "Akonadi MCP Server is already running."
+msgstr "Сервер MCP Akonadi"
 
 #: markmailtool/markmailtool.cpp:39
 #, kde-format

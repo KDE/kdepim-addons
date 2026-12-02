@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:10+0000\n"
+"POT-Creation-Date: 2026-12-02 01:08+0000\n"
 "PO-Revision-Date: 2026-11-26 09:15+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -908,26 +908,32 @@ msgstr "(Sense assumpte)"
 msgid "No mail found for “%1”"
 msgstr "No s'ha trobat cap correu per a «%1»"
 
-#: main.cpp:32 main.cpp:34
+#: main.cpp:35 main.cpp:37
 #, kde-format
 msgid "Akonadi MCP Server"
 msgstr " Servidor MCP d'Akonadi"
 
-#: main.cpp:36
+#: main.cpp:39
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
 msgstr "Copyright © 2026 Laurent Montel"
 
-#: main.cpp:37
+#: main.cpp:40
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: main.cpp:37
+#: main.cpp:40
 #, kde-format
 msgid "Maintainer"
 msgstr "Mantenidor"
+
+#: main.cpp:62
+#, fuzzy, kde-format
+#| msgid "Akonadi MCP Server"
+msgid "Akonadi MCP Server is already running."
+msgstr " Servidor MCP d'Akonadi"
 
 #: markmailtool/markmailtool.cpp:39
 #, kde-format
