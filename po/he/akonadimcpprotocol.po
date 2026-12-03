@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:08+0000\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
 "PO-Revision-Date: 2026-11-27 13:16+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -40,7 +40,13 @@ msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr "להציג את כלי ה־MCP הנתמכים ולצאת."
 
-#: akonadimcpcommandlineparser.cpp:51
+#: akonadimcpcommandlineparser.cpp:30
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr ""
+
+#: akonadimcpcommandlineparser.cpp:54
 #, kde-format
 msgid "List of Tools:"
 msgstr "רשימת כלים:"
@@ -933,7 +939,7 @@ msgstr "לורנט מונטל"
 msgid "Maintainer"
 msgstr "מתחזק"
 
-#: main.cpp:62
+#: main.cpp:63
 #, fuzzy, kde-format
 #| msgid "Akonadi MCP Server"
 msgid "Akonadi MCP Server is already running."

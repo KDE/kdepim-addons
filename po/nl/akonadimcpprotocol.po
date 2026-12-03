@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:08+0000\n"
-"PO-Revision-Date: 2026-11-26 14:28+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"PO-Revision-Date: 2026-12-02 12:33+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -39,7 +39,13 @@ msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr "Maak een lijst met ondersteunde MCP-hulpmiddelen en exit-types."
 
-#: akonadimcpcommandlineparser.cpp:51
+#: akonadimcpcommandlineparser.cpp:30
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr ""
+
+#: akonadimcpcommandlineparser.cpp:54
 #, kde-format
 msgid "List of Tools:"
 msgstr "Lijst met hulpmiddelen:"
@@ -919,11 +925,10 @@ msgstr "Laurent Montel"
 msgid "Maintainer"
 msgstr "Onderhouder"
 
-#: main.cpp:62
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server"
+#: main.cpp:63
+#, kde-format
 msgid "Akonadi MCP Server is already running."
-msgstr "Akonadi MCP-server"
+msgstr "Akonadi MCP-server is al actief."
 
 #: markmailtool/markmailtool.cpp:39
 #, kde-format

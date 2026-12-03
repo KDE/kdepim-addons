@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:08+0000\n"
-"PO-Revision-Date: 2026-11-27 11:57+0100\n"
+"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"PO-Revision-Date: 2026-12-02 15:16+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -39,7 +39,13 @@ msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr "Elenca gli strumenti MCP supportati ed esci."
 
-#: akonadimcpcommandlineparser.cpp:51
+#: akonadimcpcommandlineparser.cpp:30
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr ""
+
+#: akonadimcpcommandlineparser.cpp:54
 #, kde-format
 msgid "List of Tools:"
 msgstr "Elenco degli strumenti:"
@@ -929,11 +935,10 @@ msgstr "Laurent Montel"
 msgid "Maintainer"
 msgstr "Responsabile"
 
-#: main.cpp:62
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server"
+#: main.cpp:63
+#, kde-format
 msgid "Akonadi MCP Server is already running."
-msgstr "Server MCP di Akonadi"
+msgstr "Il server MCP di Akonadi è già in esecuzione."
 
 #: markmailtool/markmailtool.cpp:39
 #, kde-format
