@@ -4,9 +4,11 @@
 [Desktop Entry]
 Type=Service
 Name=Akonadi MCP
+Name[ar]=أكونادي MCP
 Name[ca]=MCP d'Akonadi
 Name[cs]=Akonadi MCP
 Name[es]=Akonadi MCP
+Name[it]=MCP di Akonadi
 Name[ka]=Akonadi-ის MCP
 Name[nl]=Akonadi MCP
 Name[pt_BR]=MCP do Akonadi
@@ -15,9 +17,11 @@ Name[sl]=Akonadi MCP
 Name[tr]=Akonadi MCP
 Name[uk]=MCP Akonadi
 Comment=Control the Akonadi Data
+Comment[ar]=تحكّم في بيانات أكونادي
 Comment[ca]=Controla les dades de l'Akonadi
 Comment[cs]=Správa dat Akonadi
 Comment[es]=Controlar los datos de Akonadi
+Comment[it]=Controlla i dati di Akonadi
 Comment[ka]=აკონტროლეთ Akonadi მონაცემები
 Comment[nl]=Controleer de Akonadi-gegevens
 Comment[pt_BR]=Controla os dados do Akonadi
