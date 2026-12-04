@@ -29,6 +29,7 @@
 #include "markmailtool/markmailtool.h"
 #include "movemailtool/movemailtool.h"
 #include "openmailtool/openmailtool.h"
+#include "readmailtool/readmailtool.h"
 #include "replymailtool/replymailtool.h"
 #include "todolisttool/todolisttool.h"
 #include "upcomingbirthdaystool/upcomingbirthdaystool.h"
@@ -70,6 +71,7 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<SearchMailTool>());
     addTool(std::make_unique<CreateMailTool>());
     addTool(std::make_unique<OpenMailTool>());
+    addTool(std::make_unique<ReadMailTool>());
     addTool(std::make_unique<ReplyMailTool>());
     addTool(std::make_unique<ForwardMailTool>());
     addTool(std::make_unique<EditMailTool>());
