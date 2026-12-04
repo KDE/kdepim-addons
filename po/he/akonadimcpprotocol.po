@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 03:12+0000\n"
-"PO-Revision-Date: 2026-11-27 13:16+0200\n"
+"PO-Revision-Date: 2026-12-03 10:10+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -669,10 +669,9 @@ msgstr "מחיקת מופע"
 
 #: deleteincidencetool/deleteincidencetooljob.cpp:34
 #: updateincidencetool/updateincidencetooljob.cpp:51
-#, fuzzy, kde-format
-#| msgid "Argument days must be an integer"
+#, kde-format
 msgid "Incidence id must be a positive integer"
-msgstr "הארגומנט days (ימים) חייב להיות מספר שלם"
+msgstr "מזהה מופע (Instance id) חייב להיות מספר שלם וחיובי"
 
 #: deleteincidencetool/deleteincidencetooljob.cpp:48
 #: updateincidencetool/updateincidencetooljob.cpp:66
@@ -726,10 +725,9 @@ msgstr "עריכת דוא״ל"
 #: forwardmailtool/forwardmailtooljob.cpp:37
 #: markmailtool/markmailtooljob.cpp:43 movemailtool/movemailtooljob.cpp:69
 #: openmailtool/openmailtooljob.cpp:32
-#, fuzzy, kde-format
-#| msgid "Argument days must be an integer"
+#, kde-format
 msgid "Mail id must be a positive integer"
-msgstr "הארגומנט days (ימים) חייב להיות מספר שלם"
+msgstr "מזהה הודעת דוא״ל (Mail id) חייב להיות מספר שלם וחיובי"
 
 #: editmailtool/editmailtooljob.cpp:53 markmailtool/markmailtooljob.cpp:56
 #: movemailtool/movemailtooljob.cpp:84
@@ -968,7 +966,7 @@ msgstr ""
 #: movemailtool/movemailtooljob.cpp:94
 #, kde-format
 msgid "Item %1 is not a mail"
-msgstr ""
+msgstr "הפריט %1 אינו הודעת דוא״ל"
 
 #: movemailtool/movemailtooljob.cpp:107
 #, kde-format

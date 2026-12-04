@@ -4,25 +4,26 @@
 # SPDX-FileCopyrightText: 2020 Burkhard Lück <lueck@hube-lueck.de>
 # SPDX-FileCopyrightText: 2024 Alois Spitzbart <spitz234@hotmail.com>
 # SPDX-FileCopyrightText: 2024 Johannes Obermayr <johannesobermayr@gmx.de>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-31 00:44+0000\n"
-"PO-Revision-Date: 2024-08-31 16:16+0200\n"
-"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
+"PO-Revision-Date: 2026-11-23 11:38+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: checkgravatar/checkgravatarplugininterface.cpp:37
 #, kde-format
 msgid "Check Gravatar…"
-msgstr "Gravatar überprüfen …"
+msgstr "Gravatar überprüfen …"
 
 #: checkgravatar/checkgravatarplugininterface.cpp:61
 #: sendmail/sendmailplugininterface.cpp:60
@@ -88,7 +89,7 @@ msgstr "Es wurde kein Gravatar gefunden."
 #: mergecontacts/mergecontactsplugininterface.cpp:26
 #, kde-format
 msgid "Merge Contacts…"
-msgstr "Kontakte zusammenführen …"
+msgstr "Kontakte zusammenführen …"
 
 #: mergelib/manualmerge/mergecontactsdialog.cpp:41
 #, kde-format
@@ -153,7 +154,7 @@ msgstr "Doppelte Kontakte zum Zusammenführen suchen und auswählen"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search in result…"
-msgstr "In Ergebnissen suchen …"
+msgstr "In Ergebnissen suchen …"
 
 #: mergelib/searchduplicate/searchduplicateresultwidget.cpp:73
 #, kde-format
@@ -273,7 +274,7 @@ msgstr "(Nicht definiert)"
 #: searchduplicates/searchduplicatesplugininterface.cpp:25
 #, kde-format
 msgid "Search Duplicate Contacts…"
-msgstr "Doppelte Kontakte suchen …"
+msgstr "Doppelte Kontakte suchen …"
 
 #: sendmail/mailsenderjob.cpp:127
 #, kde-format
@@ -283,7 +284,7 @@ msgstr "Es wurden keine E-Mails in den ausgewählten Kontakten gefunden."
 #: sendmail/sendmailplugininterface.cpp:27
 #, kde-format
 msgid "Send an email…"
-msgstr "Eine E-Mail senden …"
+msgstr "Eine E-Mail senden …"
 
 #: sendvcards/sendvcardsjob.cpp:121
 #, kde-format
@@ -298,7 +299,7 @@ msgstr "Die temporäre Datei '%1 kann nicht erstellt werden"
 #: sendvcards/sendvcardsplugininterface.cpp:35
 #, kde-format
 msgid "Send vCards…"
-msgstr "vCard versenden …"
+msgstr "vCards senden …"
 
 #~ msgid "Use Libravatar"
 #~ msgstr "Libravatar verwenden"
