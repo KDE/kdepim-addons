@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
-"PO-Revision-Date: 2026-12-02 21:16+0200\n"
+"PO-Revision-Date: 2026-12-03 09:22+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -44,7 +44,7 @@ msgstr "Вивести список підтримуваних інструме�
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Замінити поточний екземпляр."
 
 #: akonadimcpcommandlineparser.cpp:54
 #, kde-format

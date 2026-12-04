@@ -2,19 +2,21 @@
 # German translation for kdepim-addons.
 # Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the kdepim-addons package.
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
-"PO-Revision-Date: 2026-10-13 07:16+0200\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-11-23 11:25+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -52,44 +54,44 @@ msgstr ""
 #: akonadimcpprotocolmanager.cpp:58
 #, kde-format
 msgid "Manage information from Akonadi"
-msgstr ""
+msgstr "Informationen von Akonadi verwalten"
 
 #: akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
 msgid "Akonadi Resources Status"
-msgstr ""
+msgstr "Status von Akonadi-Ressourcen"
 
 #: akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
 #, kde-format
 msgid "No Akonadi resource found"
-msgstr ""
+msgstr "Keine Akonadi-Ressource gefunden"
 
 #: calendarcommon/calendartooljobbase.cpp:34
 #: calendarcommon/createincidencetooljob.cpp:57
 #: listcalendars/listcalendarstooljob.cpp:60
 #, kde-format
 msgid "Calendar fetch failed: %1"
-msgstr ""
+msgstr "Abrufen der Kalender fehlgeschlagen: %1"
 
 #: calendarcommon/createincidencetooljob.cpp:38
 #, kde-format
 msgid "Summary must be a non-empty string"
-msgstr ""
+msgstr "Die Zusammenfassung muss eine nicht-leere Zeichenfolge sein"
 
 #: calendarcommon/createincidencetooljob.cpp:70
 #, kde-format
 msgid "Calendar %1 does not exist or does not accept new items"
-msgstr ""
+msgstr "Der Kalender %1 existiert nicht oder akzeptiert keine neuen Elemente"
 
 #: calendarcommon/createincidencetooljob.cpp:72
 #, kde-format
 msgid "No writable calendar found"
-msgstr ""
+msgstr "Kein beschreibbarer Kalender gefunden"
 
 #: calendarcommon/createincidencetooljob.cpp:90
 #, kde-format
 msgid "Creation failed: %1"
-msgstr ""
+msgstr "Erstellen fehlgeschlagen: %1"
 
 #: calendarcommon/createincidencetooljob.cpp:98
 #, kde-format
@@ -114,7 +116,7 @@ msgstr ""
 #: calendareventstool/calendareventstool.cpp:29
 #, kde-format
 msgid "Calendar Events"
-msgstr ""
+msgstr "Termine im Kalender"
 
 #: calendareventstool/calendareventstool.cpp:52
 #: createeventtool/createeventtool.cpp:63 freebusytool/freebusytool.cpp:49
@@ -147,17 +149,17 @@ msgstr[1] ""
 #: calendareventstool/calendareventstooljob.cpp:49
 #, kde-format
 msgid "No event between %1 and %2"
-msgstr ""
+msgstr "Kein Termin im Zeitraum von %1 bis %2"
 
 #: common/kmaildbustooljobbase.cpp:51
 #, kde-format
 msgid "Unable to start KMail: %1"
-msgstr ""
+msgstr "KMail kann nicht gestartet werden: %1"
 
 #: common/toolbase.cpp:96
 #, kde-format
 msgid "Another confirmation is pending"
-msgstr ""
+msgstr "Eine andere Bestätigung ist ausstehend"
 
 #: common/toolbase.cpp:102
 #, kde-format
@@ -174,47 +176,47 @@ msgstr ""
 #: common/toolbase.cpp:117
 #, kde-format
 msgid "Action refused by user"
-msgstr ""
+msgstr "Aktion durch Benutzer abgelehnt"
 
 #: common/toolbase.cpp:120
 #, kde-format
 msgid "Accept"
-msgstr ""
+msgstr "Annehmen"
 
 #: common/toolbase.cpp:128
 #, kde-format
 msgid "Reject"
-msgstr ""
+msgstr "Ablehnen"
 
 #: common/tooljobbase.cpp:37
 #, kde-format
 msgid "Invalid arguments"
-msgstr ""
+msgstr "Ungültige Argumente"
 
 #: common/toolutils.cpp:16
 #, kde-format
 msgid "Mail"
-msgstr ""
+msgstr "E-Mail"
 
 #: common/toolutils.cpp:18
 #, kde-format
 msgid "Contact"
-msgstr ""
+msgstr "Kontakt"
 
 #: common/toolutils.cpp:20
 #, kde-format
 msgid "Calendar"
-msgstr ""
+msgstr "Kalender"
 
 #: common/toolutils.cpp:22
 #, kde-format
 msgid "Akonadi"
-msgstr ""
+msgstr "Akonadi"
 
 #: contactgroupexpandtool/contactgroupexpandtool.cpp:22
 #, kde-format
 msgid "Search Contact Group"
-msgstr ""
+msgstr "Kontaktgruppe suchen"
 
 #: contactgroupexpandtool/contactgroupexpandtool.cpp:36
 #: contactsearchtool/contactsearchtool.cpp:41 mailsearch/searchmailtool.cpp:48
@@ -227,12 +229,12 @@ msgstr ""
 #: mailsearch/searchmailtooljob.cpp:57
 #, kde-format
 msgid "Search string must be a non-empty string"
-msgstr ""
+msgstr "Der Suchbegriff darf keine leere Zeichenfolge sein"
 
 #: contactgroupexpandtool/contactgroupexpandtooljob.cpp:47
 #, kde-format
 msgid "Contact group search failed: %1"
-msgstr ""
+msgstr "Suche nach Kontaktgruppen fehlgeschlagen: %1"
 
 #: contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
 #, kde-format
@@ -247,12 +249,12 @@ msgstr ""
 #: contactsearchtool/contactsearchtool.cpp:24
 #, kde-format
 msgid "Search Contacts"
-msgstr ""
+msgstr "Kontakte suchen"
 
 #: contactsearchtool/contactsearchtool.cpp:60
 #, kde-format
 msgid "Unknown contact field: %1"
-msgstr ""
+msgstr "Unbekanntes Kontaktfeld: %1"
 
 #: contactsearchtool/contactsearchtool.cpp:65
 #, kde-format
@@ -262,7 +264,7 @@ msgstr ""
 #: contactsearchtool/contactsearchtooljob.cpp:51
 #, kde-format
 msgid "Contact search failed: %1"
-msgstr ""
+msgstr "Suche nach Kontakten fehlgeschlagen: %1"
 
 #: contactsearchtool/contactsearchtooljob.cpp:56
 #: contactsearchtool/contactsearchtooljob.cpp:101
@@ -273,7 +275,7 @@ msgstr ""
 #: createcontactgrouptool/createcontactgrouptool.cpp:48
 #, kde-format
 msgid "Create Contact Group"
-msgstr ""
+msgstr "Kontaktgruppe erstellen"
 
 #: createcontactgrouptool/createcontactgrouptool.cpp:73
 #: createcontacttool/createcontacttool.cpp:52
@@ -303,7 +305,7 @@ msgstr ""
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:49
 #, kde-format
 msgid "Contact group name is empty"
-msgstr ""
+msgstr "Name der Kontaktgruppe ist leer"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:60
 #: createidentitytool/createidentitytool.cpp:59
@@ -317,44 +319,45 @@ msgstr ""
 #: updatecontacttool/updatecontacttooljob.cpp:59
 #, kde-format
 msgid "Contact fetch failed: %1"
-msgstr ""
+msgstr "Abrufen der Kontakte fehlgeschlagen: %1"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:93
 #: deletecontacttool/deletecontacttooljob.cpp:52
 #: updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
-msgstr ""
+msgstr "Kontakt %1 nicht gefunden"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:97
 #: deletecontacttool/deletecontacttooljob.cpp:57
 #: updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
-msgstr ""
+msgstr "Element %1 ist kein Kontakt"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:122
 #: createcontacttool/createcontacttooljob.cpp:59
 #: listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
-msgstr ""
+msgstr "Abrufen des Adressbuchs fehlgeschlagen: %1"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:135
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr ""
+"Das Adressbuch %1 existiert nicht oder akzeptiert keine neuen Kontaktgruppen"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:137
 #: createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
-msgstr ""
+msgstr "Kein beschreibbares Adressbuch gefunden"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:155
 #, kde-format
 msgid "Contact group creation failed: %1"
-msgstr ""
+msgstr "Erstellen der Kontaktgruppe fehlgeschlagen: %1"
 
 #: createcontactgrouptool/createcontactgrouptooljob.cpp:159
 #, kde-format
@@ -368,7 +371,7 @@ msgstr[1] ""
 #: createcontacttool/createcontacttool.cpp:26
 #, kde-format
 msgid "Create Contact"
-msgstr ""
+msgstr "Kontakt erstellen"
 
 #: createcontacttool/createcontacttool.cpp:69
 #: updatecontacttool/updatecontacttool.cpp:90
@@ -390,17 +393,17 @@ msgstr ""
 #: createcontacttool/createcontacttooljob.cpp:40
 #, kde-format
 msgid "Contact is empty"
-msgstr ""
+msgstr "Kontakt ist leer"
 
 #: createcontacttool/createcontacttooljob.cpp:72
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contacts"
-msgstr ""
+msgstr "Das Adressbuch %1 existiert nicht oder akzeptiert keine neuen Kontakte"
 
 #: createcontacttool/createcontacttooljob.cpp:92
 #, kde-format
 msgid "Contact creation failed: %1"
-msgstr ""
+msgstr "Estellen des Kontakts fehlgeschlagen: %1"
 
 #: createcontacttool/createcontacttooljob.cpp:96
 #, kde-format
@@ -410,7 +413,7 @@ msgstr ""
 #: createeventtool/createeventtool.cpp:29
 #, kde-format
 msgid "Create Event"
-msgstr ""
+msgstr "Termin erstellen"
 
 #: createeventtool/createeventtool.cpp:57
 #: createjournaltool/createjournaltool.cpp:50
@@ -449,7 +452,7 @@ msgstr ""
 #: createidentitytool/createidentitytool.cpp:28
 #, kde-format
 msgid "Create Identity"
-msgstr ""
+msgstr "Identität erstellen"
 
 #: createidentitytool/createidentitytool.cpp:55
 #, kde-format
@@ -490,7 +493,7 @@ msgstr ""
 #: createjournaltool/createjournaltool.cpp:27
 #, kde-format
 msgid "Create Journal Entry"
-msgstr ""
+msgstr "Journaleintrag erstellen"
 
 #: createjournaltool/createjournaltool.cpp:58
 #, kde-format
@@ -550,7 +553,7 @@ msgstr ""
 #: createmailtool/createmailtooljob.cpp:84
 #, kde-format
 msgid "No Drafts folder found"
-msgstr ""
+msgstr "Kein Entwürfe-Ordner gefunden"
 
 #: createmailtool/createmailtooljob.cpp:142
 #, kde-format
@@ -574,7 +577,7 @@ msgstr ""
 #: createtodotool/createtodotool.cpp:30
 #, kde-format
 msgid "Create To-do"
-msgstr ""
+msgstr "Aufgabe erstellen"
 
 #: createtodotool/createtodotool.cpp:63
 #: updateincidencetool/updateincidencetool.cpp:129
@@ -631,7 +634,7 @@ msgstr ""
 #: deletecontacttool/deletecontacttool.cpp:25
 #, kde-format
 msgid "Delete Contact"
-msgstr ""
+msgstr "Kontakt löschen"
 
 #: deletecontacttool/deletecontacttool.cpp:42
 #: deleteincidencetool/deleteincidencetool.cpp:43
@@ -674,7 +677,7 @@ msgstr ""
 #: deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
 msgid "Delete Incidence"
-msgstr ""
+msgstr "Ereignis löschen"
 
 #: deleteincidencetool/deleteincidencetooljob.cpp:34
 #: updateincidencetool/updateincidencetooljob.cpp:51
@@ -728,7 +731,7 @@ msgstr ""
 #: editmailtool/editmailtool.cpp:24
 #, kde-format
 msgid "Edit Mail"
-msgstr ""
+msgstr "E-Mail bearbeiten"
 
 #: editmailtool/editmailtooljob.cpp:39
 #: forwardmailtool/forwardmailtooljob.cpp:37
@@ -775,7 +778,7 @@ msgstr ""
 #: forwardmailtool/forwardmailtool.cpp:30
 #, kde-format
 msgid "Forward Mail"
-msgstr ""
+msgstr "E-Mail weiterleiten"
 
 #: forwardmailtool/forwardmailtool.cpp:64
 #, kde-format
@@ -810,7 +813,7 @@ msgstr ""
 #: kcm/kcm_akonadimcpserver.cpp:73
 #, kde-format
 msgid "Enabled"
-msgstr ""
+msgstr "Aktiviert"
 
 #: kcm/kcm_akonadimcpserver.cpp:74
 #, kde-format
@@ -881,7 +884,7 @@ msgstr ""
 #: mailsearch/searchmailtooljob.cpp:113
 #, kde-format
 msgid "(No subject)"
-msgstr ""
+msgstr "(Kein Betreff)"
 
 #: mailsearch/searchmailtooljob.cpp:136
 #, kde-format
@@ -896,18 +899,18 @@ msgstr ""
 #: main.cpp:39
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
-msgstr ""
+msgstr "© 2026 Laurent Montel"
 
 #: main.cpp:40
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
-msgstr ""
+msgstr "Laurent Montel"
 
 #: main.cpp:40
 #, kde-format
 msgid "Maintainer"
-msgstr ""
+msgstr "Betreuer"
 
 #: main.cpp:63
 #, kde-format
@@ -1072,7 +1075,7 @@ msgstr ""
 #: todolisttool/todolisttool.cpp:27
 #, kde-format
 msgid "To-do List"
-msgstr ""
+msgstr "Aufgabenliste"
 
 #: todolisttool/todolisttool.cpp:48
 #, kde-format
@@ -1124,7 +1127,7 @@ msgstr[1] ""
 #: updatecontacttool/updatecontacttool.cpp:26
 #, kde-format
 msgid "Update Contact"
-msgstr ""
+msgstr "Kontakt aktualisieren"
 
 #: updatecontacttool/updatecontacttool.cpp:97
 #, kde-format
@@ -1162,7 +1165,7 @@ msgstr ""
 #: updateincidencetool/updateincidencetool.cpp:31
 #, kde-format
 msgid "Update Incidence"
-msgstr ""
+msgstr "Ereignis aktualisieren"
 
 #: updateincidencetool/updateincidencetool.cpp:87
 #, kde-format

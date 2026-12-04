@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: akonadimcpprotocol\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
-"PO-Revision-Date: 2026-12-02 11:23+0100\n"
+"PO-Revision-Date: 2026-12-04 00:01+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -45,7 +45,7 @@ msgstr "Listar las herramientas MCP compatibles y salir."
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Sustituir una instancia existente."
 
 #: akonadimcpcommandlineparser.cpp:54
 #, kde-format

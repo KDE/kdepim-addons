@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:02+0000\n"
-"PO-Revision-Date: 2026-12-02 07:40+0100\n"
+"PO-Revision-Date: 2026-12-03 05:45+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -44,7 +44,7 @@ msgstr "მხარდაჭერილი MCP-ის ხელსაწყო
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "არსებული გაშვებული ასლის ჩანაცვლება."
 
 #: akonadimcpcommandlineparser.cpp:54
 #, kde-format
