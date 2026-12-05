@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 03:12+0000\n"
-"PO-Revision-Date: 2026-10-27 16:13+0100\n"
+"PO-Revision-Date: 2026-12-04 16:04+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -20,17 +20,17 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr ""
+msgstr "Giovanni Sora"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr ""
+msgstr "g.sora@tiscali.it"
 
 #: akonadimcpprotocolmanager.cpp:58
 #, kde-format
 msgid "Manage information from Akonadi"
-msgstr ""
+msgstr "Gere information ex Akonadi"
 
 #: akonadiresourcesstatus/akonadiresourcesstatustool.cpp:38
 #, kde-format
@@ -155,12 +155,12 @@ msgstr ""
 #: common/toolbase.cpp:106
 #, kde-format
 msgid "Accept"
-msgstr ""
+msgstr "Accepta"
 
 #: common/toolbase.cpp:114
 #, kde-format
 msgid "Reject"
-msgstr ""
+msgstr "Rejecta"
 
 #: common/tooljobbase.cpp:37
 #, kde-format
@@ -425,10 +425,9 @@ msgid "Argument calendar_id must be an integer"
 msgstr ""
 
 #: createidentitytool/createidentitytool.cpp:28
-#, fuzzy, kde-format
-#| msgid "Create Event"
+#, kde-format
 msgid "Create Identity"
-msgstr "Crea  evento"
+msgstr "Crea  identitate"
 
 #: createidentitytool/createidentitytool.cpp:55
 #, kde-format
@@ -441,10 +440,9 @@ msgid "Argument email_aliases must be an array of strings"
 msgstr ""
 
 #: createidentitytool/createidentitytool.cpp:70
-#, fuzzy, kde-format
-#| msgid "Invalid email address \"%1\""
+#, kde-format
 msgid "Invalid email alias \"%1\""
-msgstr "Adresse de e-posta invalide \"%1\""
+msgstr "Alias de E-Posta invalide \"%1\""
 
 #: createidentitytool/createidentitytool.cpp:79
 #, kde-format
@@ -783,7 +781,7 @@ msgstr ""
 #: kcm/kcm_akonadimcpserver.cpp:26
 #, kde-format
 msgid "Enabled"
-msgstr ""
+msgstr "Habilitate"
 
 #: kcm/kcm_akonadimcpserver.cpp:27
 #, kde-format
@@ -864,23 +862,23 @@ msgstr ""
 #: main.cpp:26 main.cpp:28
 #, kde-format
 msgid "Akonadi MCP Server"
-msgstr ""
+msgstr "Servitor de Akonadi MCP"
 
 #: main.cpp:30
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
-msgstr ""
+msgstr "Copyright © 2026 Laurent Montel"
 
 #: main.cpp:31
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
-msgstr ""
+msgstr "Laurent Montel"
 
 #: main.cpp:31
 #, kde-format
 msgid "Maintainer"
-msgstr ""
+msgstr "Mantenitor"
 
 #: main.cpp:38
 #, kde-format
