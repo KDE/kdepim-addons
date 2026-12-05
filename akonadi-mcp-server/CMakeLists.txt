@@ -137,6 +137,10 @@ target_sources(
         deleteincidencetool/deleteincidencetooljob.cpp
         listmailtransporttool/listmailtransporttool.h
         listmailtransporttool/listmailtransporttool.cpp
+        listmailfolders/listmailfolderstool.h
+        listmailfolders/listmailfolderstool.cpp
+        listmailfolders/listmailfolderstooljob.h
+        listmailfolders/listmailfolderstooljob.cpp
 )
 target_link_libraries(
     akonadimcpprotocol

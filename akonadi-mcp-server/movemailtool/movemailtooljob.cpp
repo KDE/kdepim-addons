@@ -5,6 +5,7 @@
 */
 
 #include "movemailtooljob.h"
+#include "common/toolutils.h"
 #include <Akonadi/CollectionFetchJob>
 #include <Akonadi/CollectionFetchScope>
 #include <Akonadi/ItemFetchJob>
@@ -15,26 +16,6 @@
 #include <QHash>
 
 using namespace Qt::Literals::StringLiterals;
-
-namespace
-{
-// Path of the collection from its top-level (resource) collection, separated by '/'
-[[nodiscard]] QString collectionPath(const Akonadi::Collection &collection, const QHash<Akonadi::Collection::Id, Akonadi::Collection> &collections)
-{
-    QStringList names{collection.displayName()};
-    Akonadi::Collection::Id parentId = collection.parentCollection().id();
-    // Bound the walk in case of an inconsistent tree
-    for (int depth = 0; depth < collections.size(); ++depth) {
-        const auto it = collections.constFind(parentId);
-        if (it == collections.cend()) {
-            break;
-        }
-        names.prepend(it->displayName());
-        parentId = it->parentCollection().id();
-    }
-    return names.join(u'/');
-}
-}
 
 MoveMailToolJob::MoveMailToolJob(QObject *parent)
     : ToolJobBase{parent}
@@ -124,7 +105,7 @@ void MoveMailToolJob::slotCollectionFetchResult(KJob *job)
             finish(i18n("Mail folder %1 not found", mFolderId), true);
             return;
         }
-        moveItem(*it, collectionPath(*it, collectionById));
+        moveItem(*it, ToolUtils::collectionPath(*it, collectionById));
         return;
     }
 
@@ -135,7 +116,7 @@ void MoveMailToolJob::slotCollectionFetchResult(KJob *job)
         if (!isMailFolder(collection)) {
             continue;
         }
-        const QString path = collectionPath(collection, collectionById);
+        const QString path = ToolUtils::collectionPath(collection, collectionById);
         if (path.compare(mFolder, Qt::CaseInsensitive) == 0) {
             pathMatches.append({collection, path});
         } else if (collection.displayName().compare(mFolder, Qt::CaseInsensitive) == 0) {

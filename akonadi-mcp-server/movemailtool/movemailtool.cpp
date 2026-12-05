@@ -31,7 +31,7 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool MoveMailTool::definition() 
              McpProtocolServerTool::schemaProperty(
                  u"string"_s,
                  u"Name of the destination folder (Archives) or its path from the account, separated by '/' (Local Folders/Archives). Case insensitive"_s)},
-            {u"folder_id"_s, McpProtocolServerTool::schemaProperty(u"integer"_s, u"Identifier of the destination folder (see mail_search)"_s)}},
+            {u"folder_id"_s, McpProtocolServerTool::schemaProperty(u"integer"_s, u"Identifier of the destination folder (see mail_list_folders)"_s)}},
         {u"id"_s});
     TextAutoGenerateTextMcpProtocolCore::McpProtocolToolAnnotations annotation = tool.annotations().value();
     annotation.setIdempotentHint(true);

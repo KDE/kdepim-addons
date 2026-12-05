@@ -50,3 +50,19 @@ void ToolUtils::addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolTool
 {
     TextAutoGenerateTextMcpProtocolCore::McpProtocolCommonUtils::addToolMeta(tool, groupFromType(type), groupTitleFromType(type));
 }
+
+QString ToolUtils::collectionPath(const Akonadi::Collection &collection, const QHash<Akonadi::Collection::Id, Akonadi::Collection> &collections)
+{
+    QStringList names{collection.displayName()};
+    Akonadi::Collection::Id parentId = collection.parentCollection().id();
+    // Bound the walk in case of an inconsistent tree
+    for (int depth = 0; depth < collections.size(); ++depth) {
+        const auto it = collections.constFind(parentId);
+        if (it == collections.cend()) {
+            break;
+        }
+        names.prepend(it->displayName());
+        parentId = it->parentCollection().id();
+    }
+    return names.join(u'/');
+}

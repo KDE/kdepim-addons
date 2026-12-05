@@ -5,6 +5,8 @@
 */
 #pragma once
 
+#include <Akonadi/Collection>
+#include <QHash>
 #include <QString>
 #include <cstdint>
 namespace TextAutoGenerateTextMcpProtocolCore
@@ -26,4 +28,6 @@ void addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolMeta &meta, Tit
 void addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolTool &tool, TitleType type);
 [[nodiscard]] QString groupFromType(TitleType type);
 [[nodiscard]] QString groupTitleFromType(TitleType type);
+// Path of the collection from its top-level (resource) collection, separated by '/'
+[[nodiscard]] QString collectionPath(const Akonadi::Collection &collection, const QHash<Akonadi::Collection::Id, Akonadi::Collection> &collections);
 }
