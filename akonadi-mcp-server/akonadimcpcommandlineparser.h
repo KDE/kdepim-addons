@@ -22,6 +22,7 @@ public:
         ListTools = 0,
         Url,
         Replace,
+        ListToolsWithArguments,
     };
 
     explicit AkonadiMcpCommandLineParser(QCommandLineParser *parser);
