@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-05 01:05+0000\n"
 "PO-Revision-Date: 2026-12-03 09:30-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -50,7 +50,7 @@ msgstr "Substituir uma instância existente."
 msgid "List of Tools:"
 msgstr "Lista de ferramentas:"
 
-#: akonadimcpprotocolmanager.cpp:58
+#: akonadimcpprotocolmanager.cpp:59
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Gerenciar informações do Akonadi"
@@ -651,7 +651,8 @@ msgstr "Excluir contato"
 #: deleteincidencetool/deleteincidencetool.cpp:43
 #: editmailtool/editmailtool.cpp:41 forwardmailtool/forwardmailtool.cpp:49
 #: markmailtool/markmailtool.cpp:59 movemailtool/movemailtool.cpp:49
-#: openmailtool/openmailtool.cpp:40 replymailtool/replymailtool.cpp:64
+#: openmailtool/openmailtool.cpp:40 readmailtool/readmailtool.cpp:51
+#: replymailtool/replymailtool.cpp:64
 #: updatecontacttool/updatecontacttool.cpp:56
 #: updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -662,7 +663,8 @@ msgstr "O argumento “id“ deve ser um número inteiro"
 #: deleteincidencetool/deleteincidencetool.cpp:48
 #: editmailtool/editmailtool.cpp:46 forwardmailtool/forwardmailtool.cpp:54
 #: markmailtool/markmailtool.cpp:64 movemailtool/movemailtool.cpp:54
-#: openmailtool/openmailtool.cpp:45 replymailtool/replymailtool.cpp:69
+#: openmailtool/openmailtool.cpp:45 readmailtool/readmailtool.cpp:56
+#: replymailtool/replymailtool.cpp:69
 #: updatecontacttool/updatecontacttool.cpp:61
 #: updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -747,19 +749,19 @@ msgstr "Editar e-mail"
 #: editmailtool/editmailtooljob.cpp:39
 #: forwardmailtool/forwardmailtooljob.cpp:37
 #: markmailtool/markmailtooljob.cpp:43 movemailtool/movemailtooljob.cpp:69
-#: openmailtool/openmailtooljob.cpp:32
+#: openmailtool/openmailtooljob.cpp:32 readmailtool/readmailtooljob.cpp:107
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "O “id“ do e-mail deve ser um número inteiro positivo"
 
 #: editmailtool/editmailtooljob.cpp:53 markmailtool/markmailtooljob.cpp:56
-#: movemailtool/movemailtooljob.cpp:84
+#: movemailtool/movemailtooljob.cpp:84 readmailtool/readmailtooljob.cpp:151
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "Falha ao buscar e-mails: %1"
 
 #: editmailtool/editmailtooljob.cpp:58 markmailtool/markmailtooljob.cpp:61
-#: movemailtool/movemailtooljob.cpp:89
+#: movemailtool/movemailtooljob.cpp:89 readmailtool/readmailtooljob.cpp:156
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "E-mail %1 não encontrado"
@@ -899,7 +901,7 @@ msgstr "O argumento “limit“ deve ser um número inteiro"
 msgid "Mail search failed: %1"
 msgstr "Falha ao pesquisar e-mail: %1"
 
-#: mailsearch/searchmailtooljob.cpp:113
+#: mailsearch/searchmailtooljob.cpp:113 readmailtool/readmailtooljob.cpp:193
 #, kde-format
 msgid "(No subject)"
 msgstr "(Sem assunto)"
@@ -1063,6 +1065,33 @@ msgid ""
 msgstr ""
 "E-mail %1 exibido em um visualizador do KMail somente para leitura; ele não "
 "pode ser modificado nele"
+
+#: readmailtool/readmailtool.cpp:31
+#, fuzzy, kde-format
+#| msgid "Create Mail"
+msgid "Read Mail"
+msgstr "Criar e-mail"
+
+#: readmailtool/readmailtool.cpp:64
+#, fuzzy, kde-format
+#| msgid "Argument limit must be an integer between 1 and %1"
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr "O argumento “limit“ deve ser um número inteiro entre 1 e %1"
+
+#: readmailtool/readmailtooljob.cpp:79
+#, kde-format
+msgid "(Unnamed)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:239
+#, kde-format
+msgid "(No text body)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:242
+#, kde-format
+msgid "[Body truncated, %1 of %2 characters shown]"
+msgstr ""
 
 #: replymailtool/replymailtool.cpp:44
 #, kde-format

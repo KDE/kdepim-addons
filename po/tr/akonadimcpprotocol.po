@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-05 01:05+0000\n"
 "PO-Revision-Date: 2026-12-03 20:14+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -50,7 +50,7 @@ msgstr "Var olan bir örneği başkasıyla değiştir."
 msgid "List of Tools:"
 msgstr "Araçlar listesi:"
 
-#: akonadimcpprotocolmanager.cpp:58
+#: akonadimcpprotocolmanager.cpp:59
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Akonadi’den gelen bilgiyi yönetin"
@@ -649,7 +649,8 @@ msgstr "Kişiyi Sil"
 #: deleteincidencetool/deleteincidencetool.cpp:43
 #: editmailtool/editmailtool.cpp:41 forwardmailtool/forwardmailtool.cpp:49
 #: markmailtool/markmailtool.cpp:59 movemailtool/movemailtool.cpp:49
-#: openmailtool/openmailtool.cpp:40 replymailtool/replymailtool.cpp:64
+#: openmailtool/openmailtool.cpp:40 readmailtool/readmailtool.cpp:51
+#: replymailtool/replymailtool.cpp:64
 #: updatecontacttool/updatecontacttool.cpp:56
 #: updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -660,7 +661,8 @@ msgstr "id argümanı, bir tam sayı olmalıdır"
 #: deleteincidencetool/deleteincidencetool.cpp:48
 #: editmailtool/editmailtool.cpp:46 forwardmailtool/forwardmailtool.cpp:54
 #: markmailtool/markmailtool.cpp:64 movemailtool/movemailtool.cpp:54
-#: openmailtool/openmailtool.cpp:45 replymailtool/replymailtool.cpp:69
+#: openmailtool/openmailtool.cpp:45 readmailtool/readmailtool.cpp:56
+#: replymailtool/replymailtool.cpp:69
 #: updatecontacttool/updatecontacttool.cpp:61
 #: updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -745,19 +747,19 @@ msgstr "Postayı Düzenle"
 #: editmailtool/editmailtooljob.cpp:39
 #: forwardmailtool/forwardmailtooljob.cpp:37
 #: markmailtool/markmailtooljob.cpp:43 movemailtool/movemailtooljob.cpp:69
-#: openmailtool/openmailtooljob.cpp:32
+#: openmailtool/openmailtooljob.cpp:32 readmailtool/readmailtooljob.cpp:107
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "Posta kimliği, pozitif bir tam sayı olmalıdır"
 
 #: editmailtool/editmailtooljob.cpp:53 markmailtool/markmailtooljob.cpp:56
-#: movemailtool/movemailtooljob.cpp:84
+#: movemailtool/movemailtooljob.cpp:84 readmailtool/readmailtooljob.cpp:151
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "Posta getirilemedi: %1"
 
 #: editmailtool/editmailtooljob.cpp:58 markmailtool/markmailtooljob.cpp:61
-#: movemailtool/movemailtooljob.cpp:89
+#: movemailtool/movemailtooljob.cpp:89 readmailtool/readmailtooljob.cpp:156
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "%1 postası bulunamadı"
@@ -893,7 +895,7 @@ msgstr "limit argümanı, bir tam sayı olmalıdır"
 msgid "Mail search failed: %1"
 msgstr "Posta araması yapılamadı: %1"
 
-#: mailsearch/searchmailtooljob.cpp:113
+#: mailsearch/searchmailtooljob.cpp:113 readmailtool/readmailtooljob.cpp:193
 #, kde-format
 msgid "(No subject)"
 msgstr "(Konu yok)"
@@ -1056,6 +1058,33 @@ msgid ""
 msgstr ""
 "%1 postası, saltokunur bir KMail görüntüleyicisinde görüntüleniyor, orada "
 "düzenlenemez"
+
+#: readmailtool/readmailtool.cpp:31
+#, fuzzy, kde-format
+#| msgid "Create Mail"
+msgid "Read Mail"
+msgstr "Posta Oluştur"
+
+#: readmailtool/readmailtool.cpp:64
+#, fuzzy, kde-format
+#| msgid "Argument limit must be an integer between 1 and %1"
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr "limit argümanı, 1 ile %1 arasında bir tam sayı olmalıdır"
+
+#: readmailtool/readmailtooljob.cpp:79
+#, kde-format
+msgid "(Unnamed)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:239
+#, kde-format
+msgid "(No text body)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:242
+#, kde-format
+msgid "[Body truncated, %1 of %2 characters shown]"
+msgstr ""
 
 #: replymailtool/replymailtool.cpp:44
 #, kde-format

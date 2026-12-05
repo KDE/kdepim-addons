@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-05 01:05+0000\n"
 "PO-Revision-Date: 2026-12-03 09:22+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -51,7 +51,7 @@ msgstr "Замінити поточний екземпляр."
 msgid "List of Tools:"
 msgstr "Список інструментів:"
 
-#: akonadimcpprotocolmanager.cpp:58
+#: akonadimcpprotocolmanager.cpp:59
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Керування даними від Akonadi"
@@ -670,7 +670,8 @@ msgstr "Вилучити контакт"
 #: deleteincidencetool/deleteincidencetool.cpp:43
 #: editmailtool/editmailtool.cpp:41 forwardmailtool/forwardmailtool.cpp:49
 #: markmailtool/markmailtool.cpp:59 movemailtool/movemailtool.cpp:49
-#: openmailtool/openmailtool.cpp:40 replymailtool/replymailtool.cpp:64
+#: openmailtool/openmailtool.cpp:40 readmailtool/readmailtool.cpp:51
+#: replymailtool/replymailtool.cpp:64
 #: updatecontacttool/updatecontacttool.cpp:56
 #: updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -681,7 +682,8 @@ msgstr "Аргумент ідентифікатора має бути цілим
 #: deleteincidencetool/deleteincidencetool.cpp:48
 #: editmailtool/editmailtool.cpp:46 forwardmailtool/forwardmailtool.cpp:54
 #: markmailtool/markmailtool.cpp:64 movemailtool/movemailtool.cpp:54
-#: openmailtool/openmailtool.cpp:45 replymailtool/replymailtool.cpp:69
+#: openmailtool/openmailtool.cpp:45 readmailtool/readmailtool.cpp:56
+#: replymailtool/replymailtool.cpp:69
 #: updatecontacttool/updatecontacttool.cpp:61
 #: updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -766,19 +768,19 @@ msgstr "Редагувати повідомлення"
 #: editmailtool/editmailtooljob.cpp:39
 #: forwardmailtool/forwardmailtooljob.cpp:37
 #: markmailtool/markmailtooljob.cpp:43 movemailtool/movemailtooljob.cpp:69
-#: openmailtool/openmailtooljob.cpp:32
+#: openmailtool/openmailtooljob.cpp:32 readmailtool/readmailtooljob.cpp:107
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "Ідентифікатор повідомлення має бути додатним цілим числом"
 
 #: editmailtool/editmailtooljob.cpp:53 markmailtool/markmailtooljob.cpp:56
-#: movemailtool/movemailtooljob.cpp:84
+#: movemailtool/movemailtooljob.cpp:84 readmailtool/readmailtooljob.cpp:151
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "Не вдалося отримати пошту: %1"
 
 #: editmailtool/editmailtooljob.cpp:58 markmailtool/markmailtooljob.cpp:61
-#: movemailtool/movemailtooljob.cpp:89
+#: movemailtool/movemailtooljob.cpp:89 readmailtool/readmailtooljob.cpp:156
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "Поштового повідомлення %1 не знайдено"
@@ -918,7 +920,7 @@ msgstr "Аргумент обмеження має бути цілим числ�
 msgid "Mail search failed: %1"
 msgstr "Не вдалося виконати пошук у пошті: %1"
 
-#: mailsearch/searchmailtooljob.cpp:113
+#: mailsearch/searchmailtooljob.cpp:113 readmailtool/readmailtooljob.cpp:193
 #, kde-format
 msgid "(No subject)"
 msgstr "(Без теми)"
@@ -1081,6 +1083,33 @@ msgid ""
 msgstr ""
 "Повідомлення %1 показано переглядачі KMail у режимі читання — його не можна "
 "там змінювати"
+
+#: readmailtool/readmailtool.cpp:31
+#, fuzzy, kde-format
+#| msgid "Create Mail"
+msgid "Read Mail"
+msgstr "Створити поштове повідомлення"
+
+#: readmailtool/readmailtool.cpp:64
+#, fuzzy, kde-format
+#| msgid "Argument limit must be an integer between 1 and %1"
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr "Аргумент обмеження має бути цілим числом від 1 до %1"
+
+#: readmailtool/readmailtooljob.cpp:79
+#, kde-format
+msgid "(Unnamed)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:239
+#, kde-format
+msgid "(No text body)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:242
+#, kde-format
+msgid "[Body truncated, %1 of %2 characters shown]"
+msgstr ""
 
 #: replymailtool/replymailtool.cpp:44
 #, kde-format

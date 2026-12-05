@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
-"PO-Revision-Date: 2026-12-03 15:35+0400\n"
+"POT-Creation-Date: 2026-12-05 01:05+0000\n"
+"PO-Revision-Date: 2026-12-04 14:39+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -44,14 +44,14 @@ msgstr "اسرد أدوات MCP المدعومة واخرج."
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "استبدل نسخة موجودة."
 
 #: akonadimcpcommandlineparser.cpp:54
 #, kde-format
 msgid "List of Tools:"
 msgstr "قائمة الأدوات:"
 
-#: akonadimcpprotocolmanager.cpp:58
+#: akonadimcpprotocolmanager.cpp:59
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "أدر المعلومات من أكونادي"
@@ -665,7 +665,8 @@ msgstr "احذف المتراسل"
 #: deleteincidencetool/deleteincidencetool.cpp:43
 #: editmailtool/editmailtool.cpp:41 forwardmailtool/forwardmailtool.cpp:49
 #: markmailtool/markmailtool.cpp:59 movemailtool/movemailtool.cpp:49
-#: openmailtool/openmailtool.cpp:40 replymailtool/replymailtool.cpp:64
+#: openmailtool/openmailtool.cpp:40 readmailtool/readmailtool.cpp:51
+#: replymailtool/replymailtool.cpp:64
 #: updatecontacttool/updatecontacttool.cpp:56
 #: updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -676,7 +677,8 @@ msgstr "يجب أن تكون الوسيطة id عددًا صحيحًا"
 #: deleteincidencetool/deleteincidencetool.cpp:48
 #: editmailtool/editmailtool.cpp:46 forwardmailtool/forwardmailtool.cpp:54
 #: markmailtool/markmailtool.cpp:64 movemailtool/movemailtool.cpp:54
-#: openmailtool/openmailtool.cpp:45 replymailtool/replymailtool.cpp:69
+#: openmailtool/openmailtool.cpp:45 readmailtool/readmailtool.cpp:56
+#: replymailtool/replymailtool.cpp:69
 #: updatecontacttool/updatecontacttool.cpp:61
 #: updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -761,19 +763,19 @@ msgstr "حرّر البريد"
 #: editmailtool/editmailtooljob.cpp:39
 #: forwardmailtool/forwardmailtooljob.cpp:37
 #: markmailtool/markmailtooljob.cpp:43 movemailtool/movemailtooljob.cpp:69
-#: openmailtool/openmailtooljob.cpp:32
+#: openmailtool/openmailtooljob.cpp:32 readmailtool/readmailtooljob.cpp:107
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "يجب أن يكون معرّف البريد عددًا صحيحًا موجبًا"
 
 #: editmailtool/editmailtooljob.cpp:53 markmailtool/markmailtooljob.cpp:56
-#: movemailtool/movemailtooljob.cpp:84
+#: movemailtool/movemailtooljob.cpp:84 readmailtool/readmailtooljob.cpp:151
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "فشل جلب البريد: %1"
 
 #: editmailtool/editmailtooljob.cpp:58 markmailtool/markmailtooljob.cpp:61
-#: movemailtool/movemailtooljob.cpp:89
+#: movemailtool/movemailtooljob.cpp:89 readmailtool/readmailtooljob.cpp:156
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "لم يُعثر على البريد %1"
@@ -908,7 +910,7 @@ msgstr "يجب أن تكون وسيطة الحد عددًا صحيحًا"
 msgid "Mail search failed: %1"
 msgstr "فشل البحث في البريد: %1"
 
-#: mailsearch/searchmailtooljob.cpp:113
+#: mailsearch/searchmailtooljob.cpp:113 readmailtool/readmailtooljob.cpp:193
 #, kde-format
 msgid "(No subject)"
 msgstr "(بلا موضوع)"
@@ -1068,6 +1070,33 @@ msgstr "لم يُعثر على البريد %1 أو أن النافذة الرئ
 msgid ""
 "Mail %1 displayed in a read-only KMail viewer, it can't be modified there"
 msgstr "البريد %1 معروض في عارض بريدك للقراءة فقط، ولا يمكن تعديله هناك"
+
+#: readmailtool/readmailtool.cpp:31
+#, fuzzy, kde-format
+#| msgid "Create Mail"
+msgid "Read Mail"
+msgstr "أنشئ بريد"
+
+#: readmailtool/readmailtool.cpp:64
+#, fuzzy, kde-format
+#| msgid "Argument limit must be an integer between 1 and %1"
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr "يجب أن تكون وسيطة الحد عددًا صحيحًا بين 1 و%1"
+
+#: readmailtool/readmailtooljob.cpp:79
+#, kde-format
+msgid "(Unnamed)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:239
+#, kde-format
+msgid "(No text body)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:242
+#, kde-format
+msgid "[Body truncated, %1 of %2 characters shown]"
+msgstr ""
 
 #: replymailtool/replymailtool.cpp:44
 #, kde-format

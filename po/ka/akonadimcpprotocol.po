@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:02+0000\n"
+"POT-Creation-Date: 2026-12-05 01:05+0000\n"
 "PO-Revision-Date: 2026-12-03 05:45+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -51,7 +51,7 @@ msgstr "არსებული გაშვებული ასლის ჩ
 msgid "List of Tools:"
 msgstr "ხელსაწყოების ჩამონათვალი:"
 
-#: akonadimcpprotocolmanager.cpp:58
+#: akonadimcpprotocolmanager.cpp:59
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Akonadi-დან მიღებული ინფორმაციის მართვა"
@@ -651,7 +651,8 @@ msgstr "კონტაქტის წაშლა"
 #: deleteincidencetool/deleteincidencetool.cpp:43
 #: editmailtool/editmailtool.cpp:41 forwardmailtool/forwardmailtool.cpp:49
 #: markmailtool/markmailtool.cpp:59 movemailtool/movemailtool.cpp:49
-#: openmailtool/openmailtool.cpp:40 replymailtool/replymailtool.cpp:64
+#: openmailtool/openmailtool.cpp:40 readmailtool/readmailtool.cpp:51
+#: replymailtool/replymailtool.cpp:64
 #: updatecontacttool/updatecontacttool.cpp:56
 #: updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -662,7 +663,8 @@ msgstr "არგუმენტი id მთელი რიცხვი უნ
 #: deleteincidencetool/deleteincidencetool.cpp:48
 #: editmailtool/editmailtool.cpp:46 forwardmailtool/forwardmailtool.cpp:54
 #: markmailtool/markmailtool.cpp:64 movemailtool/movemailtool.cpp:54
-#: openmailtool/openmailtool.cpp:45 replymailtool/replymailtool.cpp:69
+#: openmailtool/openmailtool.cpp:45 readmailtool/readmailtool.cpp:56
+#: replymailtool/replymailtool.cpp:69
 #: updatecontacttool/updatecontacttool.cpp:61
 #: updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -748,19 +750,19 @@ msgstr "ელფოსტის ჩასწორება"
 #: editmailtool/editmailtooljob.cpp:39
 #: forwardmailtool/forwardmailtooljob.cpp:37
 #: markmailtool/markmailtooljob.cpp:43 movemailtool/movemailtooljob.cpp:69
-#: openmailtool/openmailtooljob.cpp:32
+#: openmailtool/openmailtooljob.cpp:32 readmailtool/readmailtooljob.cpp:107
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "ფოსტის id მთელი დადებითი რიცხვი უნდა იყოს"
 
 #: editmailtool/editmailtooljob.cpp:53 markmailtool/markmailtooljob.cpp:56
-#: movemailtool/movemailtooljob.cpp:84
+#: movemailtool/movemailtooljob.cpp:84 readmailtool/readmailtooljob.cpp:151
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "ელფოსტის გამოთხოვა ჩავარდა: %1"
 
 #: editmailtool/editmailtooljob.cpp:58 markmailtool/markmailtooljob.cpp:61
-#: movemailtool/movemailtooljob.cpp:89
+#: movemailtool/movemailtooljob.cpp:89 readmailtool/readmailtooljob.cpp:156
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "ელფოსტა %1 აღმოჩენილი არაა"
@@ -900,7 +902,7 @@ msgstr "არგუმენტი limit მთელი რიცხვი უ
 msgid "Mail search failed: %1"
 msgstr "ელფოსტის ძებნა ჩავარდა: %1"
 
-#: mailsearch/searchmailtooljob.cpp:113
+#: mailsearch/searchmailtooljob.cpp:113 readmailtool/readmailtooljob.cpp:193
 #, kde-format
 msgid "(No subject)"
 msgstr "(სათაურის გარეშე)"
@@ -1064,6 +1066,33 @@ msgid ""
 msgstr ""
 "ელფოსტა %1 ნაჩვენებია მხოლოდ-წაკითხვად რეჟიმში KMail-ის დამთვალიერებელში. "
 "მას იქ ვერ შეცვლით"
+
+#: readmailtool/readmailtool.cpp:31
+#, fuzzy, kde-format
+#| msgid "Create Mail"
+msgid "Read Mail"
+msgstr "ელფოსტის შექმნა"
+
+#: readmailtool/readmailtool.cpp:64
+#, fuzzy, kde-format
+#| msgid "Argument limit must be an integer between 1 and %1"
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr "არგუმენტი limit უნდა იყოს მთელი რიცხვი შუალედიდან 1 - %1"
+
+#: readmailtool/readmailtooljob.cpp:79
+#, kde-format
+msgid "(Unnamed)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:239
+#, kde-format
+msgid "(No text body)"
+msgstr ""
+
+#: readmailtool/readmailtooljob.cpp:242
+#, kde-format
+msgid "[Body truncated, %1 of %2 characters shown]"
+msgstr ""
 
 #: replymailtool/replymailtool.cpp:44
 #, kde-format
