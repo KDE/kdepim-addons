@@ -25,6 +25,7 @@
 #include "listaddressbooks/listaddressbookstool.h"
 #include "listcalendars/listcalendarstool.h"
 #include "listidentities/listidentitiestool.h"
+#include "listmailtransporttool/listmailtransporttool.h"
 #include "mailsearch/searchmailtool.h"
 #include "markmailtool/markmailtool.h"
 #include "movemailtool/movemailtool.h"
@@ -89,6 +90,7 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<CreateContactGroupTool>());
     addTool(std::make_unique<CreateTransportTool>());
     addTool(std::make_unique<CreateIdentityTool>());
+    addTool(std::make_unique<ListMailTransportTool>());
 }
 
 AkonadiMcpProtocolManager::~AkonadiMcpProtocolManager() = default;

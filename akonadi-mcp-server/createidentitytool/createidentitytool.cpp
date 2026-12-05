@@ -40,7 +40,7 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool CreateIdentityTool::definit
             {u"bcc"_s, McpProtocolServerTool::schemaProperty(u"string"_s, u"Address always added as Bcc"_s)},
             {u"signature"_s, McpProtocolServerTool::schemaProperty(u"string"_s, u"Plain text signature"_s)},
             {u"transport_id"_s,
-             McpProtocolServerTool::schemaProperty(u"integer"_s, u"Identifier of the mail transport used to send mails (see mail_create_transport)"_s)},
+             McpProtocolServerTool::schemaProperty(u"integer"_s, u"Identifier of the mail transport used to send mails (see mail_list_transports)"_s)},
             {u"set_as_default"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Make this identity the default one (default false)"_s)}},
         {u"email"_s});
     ToolUtils::addToolMeta(tool, ToolUtils::Mail);
