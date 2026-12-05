@@ -111,6 +111,8 @@ target_sources(
         createtransporttool/createtransporttool.cpp
         createidentitytool/createidentitytool.h
         createidentitytool/createidentitytool.cpp
+        modifyidentitytool/modifyidentitytool.h
+        modifyidentitytool/modifyidentitytool.cpp
         markmailtool/markmailtool.h
         markmailtool/markmailtool.cpp
         markmailtool/markmailtooljob.h

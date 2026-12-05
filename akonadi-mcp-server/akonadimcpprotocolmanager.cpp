@@ -29,6 +29,7 @@
 #include "listmailtransporttool/listmailtransporttool.h"
 #include "mailsearch/searchmailtool.h"
 #include "markmailtool/markmailtool.h"
+#include "modifyidentitytool/modifyidentitytool.h"
 #include "movemailtool/movemailtool.h"
 #include "openmailtool/openmailtool.h"
 #include "readmailtool/readmailtool.h"
@@ -91,6 +92,7 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<CreateContactGroupTool>());
     addTool(std::make_unique<CreateTransportTool>());
     addTool(std::make_unique<CreateIdentityTool>());
+    addTool(std::make_unique<ModifyIdentityTool>());
     addTool(std::make_unique<ListMailTransportTool>());
     addTool(std::make_unique<ListMailFoldersTool>());
 }
