@@ -416,6 +416,9 @@ if(OPTION_ADD_MPCPROTOCOL AND TARGET KF6::TextAutoGenerateTextMcpProtocolWidgets
     if(KF6TextAutoGenerateTextMcpProtocolCore_VERSION VERSION_GREATER_EQUAL "2.3.47")
         set(HAVE_MCP_TOOL_LIST TRUE)
     endif()
+    if(KF6TextAutoGenerateTextMcpProtocolCore_VERSION VERSION_GREATER_EQUAL "2.3.51")
+        set(HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS TRUE)
+    endif()
     add_subdirectory(akonadi-mcp-server)
 endif()
 
