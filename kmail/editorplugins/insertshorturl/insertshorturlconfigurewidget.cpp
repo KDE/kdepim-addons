@@ -14,6 +14,7 @@
 #include <QComboBox>
 #include <QLabel>
 #include <QVBoxLayout>
+#include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
@@ -66,7 +67,11 @@ void InsertShorturlConfigureWidget::writeConfig()
     if (mChanged) {
         KConfigGroup grp(KSharedConfig::openConfig(), QLatin1StringView(myConfigGroupName));
         grp.writeEntry("EngineName", mShortUrlServer->itemData(mShortUrlServer->currentIndex()).toString());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        grp.syncNow();
+#else
         grp.sync();
+#endif
     }
 }
 

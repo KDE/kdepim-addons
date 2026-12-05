@@ -7,6 +7,7 @@
 #include "kcm_akonadimcpserver.h"
 #include <KPluginFactory>
 #include <QVBoxLayout>
+#include <kconfig_version.h>
 #if TEXTADDONSWIDGETS_VERSION >= QT_VERSION_CHECK(2, 3, 45)
 #include <TextAutoGenerateTextMcpProtocolWidgets/MCPServerConfigurationModuleWidget>
 #else
@@ -114,7 +115,11 @@ void AkonadiMCPServerConfigurationModule::save()
     group.writeEntry("AskModify", mConfirmModify->isChecked());
 
     TextAutoGenerateTextMcpProtocolCore::McpProtocolServerUtils::saveSettings(config, mMcpProtocolServerConfigureWidget->settings());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
     reloadServer();
     KCModule::save();
 }

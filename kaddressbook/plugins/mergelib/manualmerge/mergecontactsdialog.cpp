@@ -13,6 +13,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 
 #include <KWindowConfig>
 #include <QDialogButtonBox>
@@ -104,7 +105,11 @@ void MergeContactsDialog::writeConfig()
 {
     KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), grp);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
 }
 
 void MergeContactsDialog::slotContactMerged(const Akonadi::Item &item)

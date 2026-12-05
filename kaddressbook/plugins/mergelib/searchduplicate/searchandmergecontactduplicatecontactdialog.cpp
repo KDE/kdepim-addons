@@ -15,6 +15,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 
 #include <KWindowConfig>
 #include <QDialogButtonBox>
@@ -104,7 +105,11 @@ void SearchAndMergeContactDuplicateContactDialog::writeConfig()
 {
     KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(mySearchAndMergeContactDuplicateContactDialogGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), grp);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
 }
 
 void SearchAndMergeContactDuplicateContactDialog::slotDuplicateFound(const QList<Akonadi::Item::List> &duplicate)

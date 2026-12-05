@@ -16,6 +16,7 @@
 #include <QVBoxLayout>
 #include <QWindow>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+#include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 
 namespace
@@ -58,7 +59,11 @@ void ConfirmAddressDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigConfirmAddressDialog));
     KWindowConfig::saveWindowSize(windowHandle(), group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 void ConfirmAddressDialog::readConfig()

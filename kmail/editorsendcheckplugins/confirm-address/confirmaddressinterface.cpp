@@ -13,6 +13,7 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 #include <QPointer>
+#include <kconfig_version.h>
 
 #include <KIdentityManagementCore/Identity>
 #include <KIdentityManagementCore/IdentityManager>
@@ -96,7 +97,11 @@ void ConfirmAddressInterface::slotAddWhiteListEmails(const QStringList &lst, uin
         }
     }
     identityGroup.writeEntry("Emails", oldWhiteList);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    identityGroup.syncNow();
+#else
     identityGroup.sync();
+#endif
     Q_EMIT forceReloadConfig();
 }
 

@@ -20,6 +20,7 @@
 #include <QPushButton>
 #include <QStandardPaths>
 #include <QVBoxLayout>
+#include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 
 class ViewerPluginExternalScriptItem : public QListWidgetItem
@@ -189,7 +190,11 @@ void ViewerPluginExternalConfigureWidget::save()
         grp.writeEntry(u"Executable"_s, scriptInfo.executable());
         grp.writeEntry(u"CommandLine"_s, scriptInfo.commandLine());
         grp.writeEntry(u"Icon"_s, scriptInfo.icon());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        grp.syncNow();
+#else
         grp.sync();
+#endif
     }
 }
 

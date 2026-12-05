@@ -14,6 +14,7 @@
 #include <QVBoxLayout>
 #include <QWindow>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+#include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
@@ -62,7 +63,11 @@ void ScamConfigureSettingsDialog::writeConfig()
 {
     KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myScamConfigureSettingsDialogConfigGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), grp);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
 }
 
 #include "moc_scamconfiguresettingsdialog.cpp"

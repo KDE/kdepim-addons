@@ -8,6 +8,7 @@
 #include "adblockviewfilterwidget.h"
 
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <KSharedConfig>
@@ -61,6 +62,10 @@ void AdblockViewFilterDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myAdblockViewFilterDialogGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 #include "moc_adblockviewfilterdialog.cpp"

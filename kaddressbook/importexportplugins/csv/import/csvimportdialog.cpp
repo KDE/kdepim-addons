@@ -20,6 +20,7 @@
 #include <QInputDialog>
 #include <QLineEdit>
 #include <QProgressDialog>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <QApplication>
@@ -678,7 +679,11 @@ void CSVImportDialog::saveTemplate()
         columnMapGroup.writeEntry(QString::number(column), mModel->data(mModel->index(0, column), Qt::DisplayRole).toUInt());
     }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 void CSVImportDialog::setUrl(const QUrl &fileName)

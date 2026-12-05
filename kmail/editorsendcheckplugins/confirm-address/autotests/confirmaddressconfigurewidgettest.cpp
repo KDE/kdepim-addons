@@ -15,6 +15,7 @@
 #include <QStandardPaths>
 #include <QTest>
 #include <QVBoxLayout>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 ConfirmAddressConfigureWidgetTest::ConfirmAddressConfigureWidgetTest(QObject *parent)
@@ -52,7 +53,11 @@ void ConfirmAddressConfigureWidgetTest::shouldRemoveSettingsFromUnknownIdentity(
     KConfigGroup grp(config, u"Confirm Address"_s);
     KConfigGroup staleGroup = grp.group(staleGroupName);
     staleGroup.writeEntry("Domains", QStringList() << u"foo.com"_s);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    staleGroup.syncNow();
+#else
     staleGroup.sync();
+#endif
     QVERIFY(grp.groupList().contains(staleGroupName));
 
     ConfirmAddressConfigureWidget w;

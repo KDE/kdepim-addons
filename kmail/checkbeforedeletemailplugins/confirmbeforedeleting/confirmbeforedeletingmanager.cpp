@@ -8,6 +8,7 @@
 
 #include <KConfigGroup>
 #include <QRegularExpression>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 
@@ -82,7 +83,11 @@ void ConfirmBeforeDeletingManager::saveRules() const
         const ConfirmBeforeDeletingRule &rule = mRules.at(i);
         rule.save(group);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
 }
 
 bool ConfirmBeforeDeletingManager::deletingNeedToConfirm(const Akonadi::Item &item, QString &checkFound, ConfirmBeforeDeletingRule &rule) const

@@ -17,6 +17,7 @@
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 #include <TextCustomEditor/PlainTextEditor>
 #include <TextCustomEditor/PlainTextEditorWidget>
+#include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
@@ -73,7 +74,11 @@ void ReactionToInvitationDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigReactionToInvitationDialog));
     KWindowConfig::saveWindowSize(windowHandle(), group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_reactiontoinvitationdialog.cpp"
