@@ -119,7 +119,6 @@ void MergeContactSelectListWidget::addItem(const QString &str, const QIcon &icon
         auto item = new QListWidgetItem(mSelectListWidget);
         item->setFlags(Qt::NoItemFlags);
         item->setText(i18n("(Undefined)"));
-        mSelectListWidget->addItem(item);
     } else {
         if (!icon.isNull()) {
             auto item = new QListWidgetItem(mSelectListWidget);
