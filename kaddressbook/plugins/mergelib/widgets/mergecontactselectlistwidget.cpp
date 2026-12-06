@@ -73,7 +73,7 @@ void MergeContactSelectListWidget::updateTitle()
         title = i18n("Blog Feed");
         break;
     case MergeContacts::HomePage:
-        title = u"HomePage"_s;
+        title = i18n("HomePage");
         break;
     case MergeContacts::Organization:
         title = Addressee::organizationLabel();
@@ -97,7 +97,7 @@ void MergeContactSelectListWidget::updateTitle()
         title = i18n("Assistant");
         break;
     case MergeContacts::FreeBusy:
-        title = u"FreeBusy"_s;
+        title = i18n("FreeBusy");
         break;
     case MergeContacts::FamilyName:
         title = Addressee::familyNameLabel();
@@ -106,7 +106,7 @@ void MergeContactSelectListWidget::updateTitle()
         title = i18n("Spouse");
         break;
     case MergeContacts::Keys:
-        title = u"Keys"_s;
+        title = i18n("Keys");
         break;
     }
 
