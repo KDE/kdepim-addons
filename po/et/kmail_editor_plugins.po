@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2019-12-18 19:26+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -129,13 +129,13 @@ msgctxt "@action"
 msgid "Insert Email…"
 msgstr "E-kirja lisamine..."
 
-#: insertemail/selectmaildialog.cpp:29
+#: insertemail/selectmaildialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Email Address"
 msgstr ""
 
-#: insertshorturl/insertshorturlconfigurewidget.cpp:30
+#: insertshorturl/insertshorturlconfigurewidget.cpp:31
 #, fuzzy, kde-format
 #| msgid "Select Short URL server:"
 msgctxt "@label:textbox"

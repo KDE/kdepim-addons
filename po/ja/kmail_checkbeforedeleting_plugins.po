@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2021-06-29 22:46-0700\n"
 "Last-Translator: Japanese KDE translation team <kde-jp@kde.org>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -69,7 +69,7 @@ msgstr ""
 msgid "Important"
 msgstr ""
 
-#: confirmbeforedeleting/confirmbeforedeletingdialog.cpp:27
+#: confirmbeforedeleting/confirmbeforedeletingdialog.cpp:28
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Before Deleting Mail"

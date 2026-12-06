@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 12:24+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2026-10-04 23:08+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -68,31 +68,31 @@ msgstr "<qt>파일 <b>%1</b>을(를) 열 수 없습니다</qt>"
 msgid "<qt>Unable to open file <b>%1</b>.</qt>"
 msgstr "<qt>파일 <b>%1</b>을(를) 열 수 없습니다.</qt>"
 
-#: csv/import/csvimportdialog.cpp:166
+#: csv/import/csvimportdialog.cpp:167
 #, kde-format
 msgctxt "@title:window"
 msgid "CSV Import Dialog"
 msgstr "CSV 가져오기 대화 상자"
 
-#: csv/import/csvimportdialog.cpp:221
+#: csv/import/csvimportdialog.cpp:222
 #, kde-format
 msgctxt "@label"
 msgid "Importing contacts"
 msgstr "연락처 가져오기"
 
-#: csv/import/csvimportdialog.cpp:292
+#: csv/import/csvimportdialog.cpp:293
 #, kde-format
 msgctxt "@label"
 msgid "File to import:"
 msgstr "가져올 파일:"
 
-#: csv/import/csvimportdialog.cpp:300
+#: csv/import/csvimportdialog.cpp:301
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select a csv file to import"
 msgstr "가져올 CSV 파일 선택"
 
-#: csv/import/csvimportdialog.cpp:302
+#: csv/import/csvimportdialog.cpp:303
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -102,63 +102,63 @@ msgstr ""
 "이 단추를 클릭하면 가져올 CSV 파일을 선택할 수 있는 파일 선택 대화 상자를 엽"
 "니다."
 
-#: csv/import/csvimportdialog.cpp:309
+#: csv/import/csvimportdialog.cpp:310
 #, kde-format
 msgctxt "@title:group"
 msgid "Delimiter"
 msgstr "구분자"
 
-#: csv/import/csvimportdialog.cpp:319
+#: csv/import/csvimportdialog.cpp:320
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Comma"
 msgstr "쉼표"
 
-#: csv/import/csvimportdialog.cpp:320
+#: csv/import/csvimportdialog.cpp:321
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a comma"
 msgstr "필드 구분자를 쉼표로 설정"
 
-#: csv/import/csvimportdialog.cpp:321
+#: csv/import/csvimportdialog.cpp:322
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the comma as a field separator."
 msgstr "CSV 파일에서 쉼표를 필드 구분자로 사용한다면 이 옵션을 선택하십시오."
 
-#: csv/import/csvimportdialog.cpp:326
+#: csv/import/csvimportdialog.cpp:327
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Semicolon"
 msgstr "쌍반점"
 
-#: csv/import/csvimportdialog.cpp:327
+#: csv/import/csvimportdialog.cpp:328
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a semicolon"
 msgstr "필드 구분자를 쌍반점으로 설정"
 
-#: csv/import/csvimportdialog.cpp:328
+#: csv/import/csvimportdialog.cpp:329
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the semicolon as a field separator."
 msgstr "CSV 파일에서 쌍반점을 필드 구분자로 사용한다면 이 옵션을 선택하십시오."
 
-#: csv/import/csvimportdialog.cpp:332
+#: csv/import/csvimportdialog.cpp:333
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Tabulator"
 msgstr "탭 문자"
 
-#: csv/import/csvimportdialog.cpp:333
+#: csv/import/csvimportdialog.cpp:334
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a tab character"
 msgstr "필드 구분자를 탭 문자로 설정"
 
-#: csv/import/csvimportdialog.cpp:334
+#: csv/import/csvimportdialog.cpp:335
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -167,19 +167,19 @@ msgid ""
 msgstr ""
 "CSV 파일에서 탭 문자를 필드 구분자로 사용한다면 이 옵션을 선택하십시오."
 
-#: csv/import/csvimportdialog.cpp:338
+#: csv/import/csvimportdialog.cpp:339
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Space"
 msgstr "공백"
 
-#: csv/import/csvimportdialog.cpp:339
+#: csv/import/csvimportdialog.cpp:340
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a space character"
 msgstr "필드 구분자를 공백 문자로 설정"
 
-#: csv/import/csvimportdialog.cpp:340
+#: csv/import/csvimportdialog.cpp:341
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -188,19 +188,19 @@ msgid ""
 msgstr ""
 "CSV 파일에서 공백 문자를 필드 구분자로 사용한다면 이 옵션을 선택하십시오."
 
-#: csv/import/csvimportdialog.cpp:344
+#: csv/import/csvimportdialog.cpp:345
 #, kde-format
 msgctxt "@option:radio Custom field separator"
 msgid "Other"
 msgstr "기타"
 
-#: csv/import/csvimportdialog.cpp:345
+#: csv/import/csvimportdialog.cpp:346
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a custom character"
 msgstr "필드 구분자를 사용자 정의 문자로 설정"
 
-#: csv/import/csvimportdialog.cpp:347
+#: csv/import/csvimportdialog.cpp:348
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -210,13 +210,13 @@ msgstr ""
 "CSV 파일에서 사용자 정의 문자를 필드 구분자로 사용한다면 이 옵션을 선택하십시"
 "오."
 
-#: csv/import/csvimportdialog.cpp:353
+#: csv/import/csvimportdialog.cpp:354
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the custom delimiter character"
 msgstr "사용자 정의 구분자 선택"
 
-#: csv/import/csvimportdialog.cpp:355
+#: csv/import/csvimportdialog.cpp:356
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -227,19 +227,19 @@ msgstr ""
 "구분자로 사용할 사용자 정의 문자를 입력하십시오. 1글자 이상을 입력하면 첫 글"
 "자만 구분자로 취급합니다."
 
-#: csv/import/csvimportdialog.cpp:361
+#: csv/import/csvimportdialog.cpp:362
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text quote:"
 msgstr "따옴표:"
 
-#: csv/import/csvimportdialog.cpp:367
+#: csv/import/csvimportdialog.cpp:368
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the quote character"
 msgstr "따옴표 문자 선택"
 
-#: csv/import/csvimportdialog.cpp:369
+#: csv/import/csvimportdialog.cpp:370
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -252,31 +252,31 @@ msgstr ""
 "표\" 문자를 선택하십시오. 예를 들어서 쉼표를 필드 구분자로 사용한다면 데이터"
 "에 쉼표가 들어 있는 경우에 여기에 지정한 \"따옴표\" 문자로 둘러쌉니다."
 
-#: csv/import/csvimportdialog.cpp:374
+#: csv/import/csvimportdialog.cpp:375
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "\""
 msgstr "\""
 
-#: csv/import/csvimportdialog.cpp:375
+#: csv/import/csvimportdialog.cpp:376
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "'"
 msgstr "'"
 
-#: csv/import/csvimportdialog.cpp:376
+#: csv/import/csvimportdialog.cpp:377
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "None"
 msgstr "없음"
 
-#: csv/import/csvimportdialog.cpp:380
+#: csv/import/csvimportdialog.cpp:381
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "날짜 형식:"
 
-#: csv/import/csvimportdialog.cpp:388
+#: csv/import/csvimportdialog.cpp:389
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -291,7 +291,7 @@ msgstr ""
 "item><item>D: 2자리 짜</item> <item>H: 2자리 시간</item><item>I: 2자리 분</"
 "item> <item>S: 2자리 초</item></list></para>"
 
-#: csv/import/csvimportdialog.cpp:399
+#: csv/import/csvimportdialog.cpp:400
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -313,37 +313,37 @@ msgstr ""
 "para><para>예: \"Y-M-D\"를 지정하면 \"2012-01-04\"와 같은 날짜에 해당합니다."
 "</para>"
 
-#: csv/import/csvimportdialog.cpp:415
+#: csv/import/csvimportdialog.cpp:416
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text codec:"
 msgstr "문자열 인코딩:"
 
-#: csv/import/csvimportdialog.cpp:421
+#: csv/import/csvimportdialog.cpp:422
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the text codec"
 msgstr "문자열 인코딩 선택"
 
-#: csv/import/csvimportdialog.cpp:422
+#: csv/import/csvimportdialog.cpp:423
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose the character encoding of the data in your csv file."
 msgstr "CSV 파일의 문자 인코딩을 선택하십시오."
 
-#: csv/import/csvimportdialog.cpp:426
+#: csv/import/csvimportdialog.cpp:427
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip first row of file"
 msgstr "파일의 첫 줄 건너뛰기"
 
-#: csv/import/csvimportdialog.cpp:428
+#: csv/import/csvimportdialog.cpp:429
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Skip first row of csv file when importing"
 msgstr "가져올 때 CSV 파일의 첫 줄 건너뛰기"
 
-#: csv/import/csvimportdialog.cpp:430
+#: csv/import/csvimportdialog.cpp:431
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -354,73 +354,73 @@ msgstr ""
 "이 옵션을 선택하면 CSV 데이터를 가져올 때 첫 줄을 건너뜁니다. 대개 CSV 파일"
 "의 첫 줄은 파일의 데이터 필드를 나타내는 주석 항목입니다."
 
-#: csv/import/csvimportdialog.cpp:446
+#: csv/import/csvimportdialog.cpp:447
 #, kde-format
 msgctxt "@action:button"
 msgid "Apply Template…"
 msgstr "템플릿 적용…"
 
-#: csv/import/csvimportdialog.cpp:447
+#: csv/import/csvimportdialog.cpp:448
 #, kde-format
 msgctxt "@action:button"
 msgid "Save Template…"
 msgstr "템플릿 저장…"
 
-#: csv/import/csvimportdialog.cpp:468
+#: csv/import/csvimportdialog.cpp:469
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Local (%1)"
 msgstr "지역(%1)"
 
-#: csv/import/csvimportdialog.cpp:469
+#: csv/import/csvimportdialog.cpp:470
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Latin1"
 msgstr "Latin1"
 
-#: csv/import/csvimportdialog.cpp:470
+#: csv/import/csvimportdialog.cpp:471
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Unicode"
 msgstr "유니코드"
 
-#: csv/import/csvimportdialog.cpp:471
+#: csv/import/csvimportdialog.cpp:472
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Microsoft Unicode"
 msgstr "마이크로소프트 유니코드"
 
-#: csv/import/csvimportdialog.cpp:572
+#: csv/import/csvimportdialog.cpp:573
 #, kde-format
 msgctxt "@info:status"
 msgid "You must assign at least one column."
 msgstr "최소한 하나의 열을 지정해야 합니다."
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, kde-format
 msgctxt "@label"
 msgid "There are no templates available yet."
 msgstr "사용할 수 있는 템플릿이 없습니다."
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, kde-format
 msgctxt "@title:window"
 msgid "No templates available"
 msgstr "템플릿 없음"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, kde-format
 msgctxt "@title:window"
 msgid "Template Name"
 msgstr "템플릿 이름"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, kde-format
 msgctxt "@info"
 msgid "Please enter a name for the template:"
 msgstr "템플릿 이름을 입력하십시오:"
 
-#: csv/import/csvimportdialog.cpp:697
+#: csv/import/csvimportdialog.cpp:702
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot open input file."
@@ -662,19 +662,19 @@ msgstr ""
 "GMail이나 Android 등에서 이름을 올바르게 표시하려면 선택해야 할 수도 있습니"
 "다."
 
-#: vcards/engine/vcardviewerdialog.cpp:30
+#: vcards/engine/vcardviewerdialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "vCard 가져오기"
 
-#: vcards/engine/vcardviewerdialog.cpp:53
+#: vcards/engine/vcardviewerdialog.cpp:54
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr "이 연락처를 주소록으로 가져오시겠습니까?"
 
-#: vcards/engine/vcardviewerdialog.cpp:63
+#: vcards/engine/vcardviewerdialog.cpp:64
 #, kde-format
 msgctxt "@action:button"
 msgid "Import All…"

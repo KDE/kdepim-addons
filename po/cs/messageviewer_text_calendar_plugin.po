@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_text_calendar_plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-09-27 11:31+0200\n"
 "Last-Translator: Libor Filipek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -649,7 +649,7 @@ msgstr "Přiřazení:"
 msgid "Participants:"
 msgstr "Účastníci:"
 
-#: reactiontoinvitationdialog.cpp:32
+#: reactiontoinvitationdialog.cpp:33
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Comment:"

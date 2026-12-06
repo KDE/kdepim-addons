@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcontactmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 12:24+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2026-08-26 13:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -74,31 +74,31 @@ msgstr "<qt><b>%1</b> dosyası açılamadı.</qt>"
 msgid "<qt>Unable to open file <b>%1</b>.</qt>"
 msgstr "<qt><b>%1</b> dosyası açılamadı.</qt>"
 
-#: csv/import/csvimportdialog.cpp:166
+#: csv/import/csvimportdialog.cpp:167
 #, kde-format
 msgctxt "@title:window"
 msgid "CSV Import Dialog"
 msgstr "CSV İçe Aktarma Penceresi"
 
-#: csv/import/csvimportdialog.cpp:221
+#: csv/import/csvimportdialog.cpp:222
 #, kde-format
 msgctxt "@label"
 msgid "Importing contacts"
 msgstr "Kişiler içe aktarılıyor"
 
-#: csv/import/csvimportdialog.cpp:292
+#: csv/import/csvimportdialog.cpp:293
 #, kde-format
 msgctxt "@label"
 msgid "File to import:"
 msgstr "İçe aktarılacak dosya:"
 
-#: csv/import/csvimportdialog.cpp:300
+#: csv/import/csvimportdialog.cpp:301
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select a csv file to import"
 msgstr "İçe aktarmak için bir CSV dosyası seç"
 
-#: csv/import/csvimportdialog.cpp:302
+#: csv/import/csvimportdialog.cpp:303
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -108,25 +108,25 @@ msgstr ""
 "Bu düğmeye tıklayarak içe aktaracağınız CSV dosyasını seçeceğiniz dosya "
 "seçicisini açın."
 
-#: csv/import/csvimportdialog.cpp:309
+#: csv/import/csvimportdialog.cpp:310
 #, kde-format
 msgctxt "@title:group"
 msgid "Delimiter"
 msgstr "Sınırlandırıcı"
 
-#: csv/import/csvimportdialog.cpp:319
+#: csv/import/csvimportdialog.cpp:320
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Comma"
 msgstr "Virgül"
 
-#: csv/import/csvimportdialog.cpp:320
+#: csv/import/csvimportdialog.cpp:321
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a comma"
 msgstr "Alan ayırıcısını virgül olarak belirle"
 
-#: csv/import/csvimportdialog.cpp:321
+#: csv/import/csvimportdialog.cpp:322
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -134,19 +134,19 @@ msgid ""
 msgstr ""
 "Bu seçeneği, CSV dosyasında alan ayırıcısı olarak virgül kullanılmışsa seçin."
 
-#: csv/import/csvimportdialog.cpp:326
+#: csv/import/csvimportdialog.cpp:327
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Semicolon"
 msgstr "Noktalı virgül"
 
-#: csv/import/csvimportdialog.cpp:327
+#: csv/import/csvimportdialog.cpp:328
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a semicolon"
 msgstr "Alan ayırıcısını noktalı virgül olarak belirle"
 
-#: csv/import/csvimportdialog.cpp:328
+#: csv/import/csvimportdialog.cpp:329
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -155,19 +155,19 @@ msgstr ""
 "Bu seçeneği, CSV dosyasında alan ayırıcısı olarak noktalı virgül "
 "kullanılmışsa seçin."
 
-#: csv/import/csvimportdialog.cpp:332
+#: csv/import/csvimportdialog.cpp:333
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Tabulator"
 msgstr "Sekme"
 
-#: csv/import/csvimportdialog.cpp:333
+#: csv/import/csvimportdialog.cpp:334
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a tab character"
 msgstr "Alan ayırıcısını sekme olarak belirle"
 
-#: csv/import/csvimportdialog.cpp:334
+#: csv/import/csvimportdialog.cpp:335
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -176,19 +176,19 @@ msgid ""
 msgstr ""
 "Bu seçeneği, CSV dosyasında alan ayırıcısı olarak sekme kullanılmışsa seçin."
 
-#: csv/import/csvimportdialog.cpp:338
+#: csv/import/csvimportdialog.cpp:339
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Space"
 msgstr "Boşluk"
 
-#: csv/import/csvimportdialog.cpp:339
+#: csv/import/csvimportdialog.cpp:340
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a space character"
 msgstr "Alan ayırıcısını boşluk olarak belirle"
 
-#: csv/import/csvimportdialog.cpp:340
+#: csv/import/csvimportdialog.cpp:341
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -197,19 +197,19 @@ msgid ""
 msgstr ""
 "Bu seçeneği, CSV dosyasında alan ayırıcısı olarak boşluk kullanılmışsa seçin."
 
-#: csv/import/csvimportdialog.cpp:344
+#: csv/import/csvimportdialog.cpp:345
 #, kde-format
 msgctxt "@option:radio Custom field separator"
 msgid "Other"
 msgstr "Diğer"
 
-#: csv/import/csvimportdialog.cpp:345
+#: csv/import/csvimportdialog.cpp:346
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a custom character"
 msgstr "Alan ayırıcısını özel bir karakter olarak belirle"
 
-#: csv/import/csvimportdialog.cpp:347
+#: csv/import/csvimportdialog.cpp:348
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -219,13 +219,13 @@ msgstr ""
 "Bu seçeneği, CSV dosyasında alan ayırıcısı olarak özel bir karakter "
 "kullanmak istiyorsanız seçin."
 
-#: csv/import/csvimportdialog.cpp:353
+#: csv/import/csvimportdialog.cpp:354
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the custom delimiter character"
 msgstr "Özel ayırıcı karakteri seçin"
 
-#: csv/import/csvimportdialog.cpp:355
+#: csv/import/csvimportdialog.cpp:356
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -237,19 +237,19 @@ msgstr ""
 "karakter girerseniz ayırıcı olarak yalnızca girilen ilk karakter "
 "kullanılacak, diğer karakterler yok sayılacaktır."
 
-#: csv/import/csvimportdialog.cpp:361
+#: csv/import/csvimportdialog.cpp:362
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text quote:"
 msgstr "Metin alıntı:"
 
-#: csv/import/csvimportdialog.cpp:367
+#: csv/import/csvimportdialog.cpp:368
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the quote character"
 msgstr "Alıntı karakterini seçin"
 
-#: csv/import/csvimportdialog.cpp:369
+#: csv/import/csvimportdialog.cpp:370
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -263,31 +263,31 @@ msgstr ""
 "ayırıcısı ise veri içerisinde görülen her virgül için burada belirtilen "
 "karakter “alıntılanacaktır”."
 
-#: csv/import/csvimportdialog.cpp:374
+#: csv/import/csvimportdialog.cpp:375
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "\""
 msgstr "\""
 
-#: csv/import/csvimportdialog.cpp:375
+#: csv/import/csvimportdialog.cpp:376
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "'"
 msgstr "'"
 
-#: csv/import/csvimportdialog.cpp:376
+#: csv/import/csvimportdialog.cpp:377
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "None"
 msgstr "Hiçbiri"
 
-#: csv/import/csvimportdialog.cpp:380
+#: csv/import/csvimportdialog.cpp:381
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "Tarih biçimi:"
 
-#: csv/import/csvimportdialog.cpp:388
+#: csv/import/csvimportdialog.cpp:389
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -302,7 +302,7 @@ msgstr ""
 "gün</item><item>D: 2 haneli gün</item><item>H: 2 haneli saat</item><item>I: "
 "2 haneli dakika</item><item>S: 2 haneli saniye</item></list></para>"
 
-#: csv/import/csvimportdialog.cpp:399
+#: csv/import/csvimportdialog.cpp:400
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -325,37 +325,37 @@ msgstr ""
 "iki haneli saniye</item></list></para><para>Örnek: “Y-M-D” tarih biçimi, "
 "“2012-11-04” gibi bir tarih yazımına karşılık gelecektir.</para>"
 
-#: csv/import/csvimportdialog.cpp:415
+#: csv/import/csvimportdialog.cpp:416
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text codec:"
 msgstr "Metin kodlaması:"
 
-#: csv/import/csvimportdialog.cpp:421
+#: csv/import/csvimportdialog.cpp:422
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the text codec"
 msgstr "Metin kodlamasını seçin"
 
-#: csv/import/csvimportdialog.cpp:422
+#: csv/import/csvimportdialog.cpp:423
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose the character encoding of the data in your csv file."
 msgstr "CSV dosyası verisinin karakter kodlamasını seçin."
 
-#: csv/import/csvimportdialog.cpp:426
+#: csv/import/csvimportdialog.cpp:427
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip first row of file"
 msgstr "Dosyanın ilk satırını atla"
 
-#: csv/import/csvimportdialog.cpp:428
+#: csv/import/csvimportdialog.cpp:429
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Skip first row of csv file when importing"
 msgstr "İçe aktarım sırasında CSV dosyasının ilk satırını atla"
 
-#: csv/import/csvimportdialog.cpp:430
+#: csv/import/csvimportdialog.cpp:431
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -367,73 +367,73 @@ msgstr ""
 "seçin. Çoğunlukla CSV dosyasının ilk satırı, veri alanlarının sıralamasını "
 "tanımlayan bir yorum içerir."
 
-#: csv/import/csvimportdialog.cpp:446
+#: csv/import/csvimportdialog.cpp:447
 #, kde-format
 msgctxt "@action:button"
 msgid "Apply Template…"
 msgstr "Şablon Uygula…"
 
-#: csv/import/csvimportdialog.cpp:447
+#: csv/import/csvimportdialog.cpp:448
 #, kde-format
 msgctxt "@action:button"
 msgid "Save Template…"
 msgstr "Şablonu Kaydet…"
 
-#: csv/import/csvimportdialog.cpp:468
+#: csv/import/csvimportdialog.cpp:469
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Local (%1)"
 msgstr "Yerel (%1)"
 
-#: csv/import/csvimportdialog.cpp:469
+#: csv/import/csvimportdialog.cpp:470
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Latin1"
 msgstr "Latin1"
 
-#: csv/import/csvimportdialog.cpp:470
+#: csv/import/csvimportdialog.cpp:471
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Unicode"
 msgstr "Unicode"
 
-#: csv/import/csvimportdialog.cpp:471
+#: csv/import/csvimportdialog.cpp:472
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Microsoft Unicode"
 msgstr "Microsoft Unicode"
 
-#: csv/import/csvimportdialog.cpp:572
+#: csv/import/csvimportdialog.cpp:573
 #, kde-format
 msgctxt "@info:status"
 msgid "You must assign at least one column."
 msgstr "En az bir sütun seçilmelidir."
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, kde-format
 msgctxt "@label"
 msgid "There are no templates available yet."
 msgstr "Kullanıma hazır şablon yok"
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, kde-format
 msgctxt "@title:window"
 msgid "No templates available"
 msgstr "Herhangi bir şablon yok"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, kde-format
 msgctxt "@title:window"
 msgid "Template Name"
 msgstr "Şablon Adı"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, kde-format
 msgctxt "@info"
 msgid "Please enter a name for the template:"
 msgstr "Lütfen şablonu adlandırın:"
 
-#: csv/import/csvimportdialog.cpp:697
+#: csv/import/csvimportdialog.cpp:702
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot open input file."
@@ -685,19 +685,19 @@ msgstr ""
 "aktarılmasını sağlamak istiyorsanız işaretleyin. Bu işlem, adların GMail "
 "veya Android uygulamalarında doğru gösterilebilmesi için gerekli olabilir."
 
-#: vcards/engine/vcardviewerdialog.cpp:30
+#: vcards/engine/vcardviewerdialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "vCard İçe Aktar"
 
-#: vcards/engine/vcardviewerdialog.cpp:53
+#: vcards/engine/vcardviewerdialog.cpp:54
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr "Bu kişiyi adres defterinize aktarmak istiyor musunuz?"
 
-#: vcards/engine/vcardviewerdialog.cpp:63
+#: vcards/engine/vcardviewerdialog.cpp:64
 #, kde-format
 msgctxt "@action:button"
 msgid "Import All…"

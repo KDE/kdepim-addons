@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2026-10-17 00:54+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -67,7 +67,7 @@ msgstr "Nastavit"
 msgid "Authentication Server verified:"
 msgstr "Autentizační server ověřen:"
 
-#: dkim-verify/dkimauthenticationverifiedserverdialog.cpp:27
+#: dkim-verify/dkimauthenticationverifiedserverdialog.cpp:28
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Authentication Verified Server"
@@ -98,7 +98,7 @@ msgstr "Server:"
 msgid "Do you want to delete selected server(s) name?"
 msgstr "Přejete si odstranit vybraný název serveru?"
 
-#: dkim-verify/dkimconfiguredialog.cpp:28
+#: dkim-verify/dkimconfiguredialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure DKIM"
@@ -201,13 +201,13 @@ msgctxt "@action:button"
 msgid "Show Rules"
 msgstr "Zobrazit pravítka"
 
-#: expireaccounttrashfolder/expireaccounttrashfolderconfigdialog.cpp:29
+#: expireaccounttrashfolder/expireaccounttrashfolderconfigdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Expiry Account Trash Folder"
 msgstr "Nastavit složku koše pro vypršené účty"
 
-#: foldersettings/folderconfiguresettingsdialog.cpp:29
+#: foldersettings/folderconfiguresettingsdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Folder Settings"
@@ -319,7 +319,7 @@ msgstr "Příkazový řádek:"
 msgid "Executable:"
 msgstr "Program:"
 
-#: openurlwith/openurlwithconfiguredialog.cpp:27
+#: openurlwith/openurlwithconfiguredialog.cpp:28
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Open Url With Plugin"
@@ -397,7 +397,7 @@ msgstr[0] "Odstranit pravidlo"
 msgstr[1] "Odstranit pravidla"
 msgstr[2] "Odstranit pravidla"
 
-#: scamsettings/scamconfiguresettingsdialog.cpp:28
+#: scamsettings/scamconfiguresettingsdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Scam Settings"

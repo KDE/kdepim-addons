@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 12:24+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2013-04-15 10:09+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -71,31 +71,31 @@ msgstr "<qt>फाईल उघडू शकत नाही <b>%1</b></qt>"
 msgid "<qt>Unable to open file <b>%1</b>.</qt>"
 msgstr "<qt>फाईल उघडू शकत नाही <b>%1</b>.</qt>"
 
-#: csv/import/csvimportdialog.cpp:166
+#: csv/import/csvimportdialog.cpp:167
 #, kde-format
 msgctxt "@title:window"
 msgid "CSV Import Dialog"
 msgstr "CSV संवाद आयात करा"
 
-#: csv/import/csvimportdialog.cpp:221
+#: csv/import/csvimportdialog.cpp:222
 #, kde-format
 msgctxt "@label"
 msgid "Importing contacts"
 msgstr "संपर्क आयात करत आहे"
 
-#: csv/import/csvimportdialog.cpp:292
+#: csv/import/csvimportdialog.cpp:293
 #, kde-format
 msgctxt "@label"
 msgid "File to import:"
 msgstr "आयात करण्यासाठी फाईल"
 
-#: csv/import/csvimportdialog.cpp:300
+#: csv/import/csvimportdialog.cpp:301
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select a csv file to import"
 msgstr "aayaआयात karanyasatकरण्यासाठी csv faफाईल निवडा"
 
-#: csv/import/csvimportdialog.cpp:302
+#: csv/import/csvimportdialog.cpp:303
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -105,25 +105,25 @@ msgstr ""
 "तुम्ही आयात करण्यासाठी csv फाईल निवडू शकाल यासाठी हे बटण दाबून फाईल निवडण्याचा "
 "अनुप्रयोग सुरु करा. "
 
-#: csv/import/csvimportdialog.cpp:309
+#: csv/import/csvimportdialog.cpp:310
 #, kde-format
 msgctxt "@title:group"
 msgid "Delimiter"
 msgstr "सीमांकन"
 
-#: csv/import/csvimportdialog.cpp:319
+#: csv/import/csvimportdialog.cpp:320
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Comma"
 msgstr "स्वल्पविराम"
 
-#: csv/import/csvimportdialog.cpp:320
+#: csv/import/csvimportdialog.cpp:321
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a comma"
 msgstr "स्वल्पविरामाला प्रक्षेत्र विभाजक जोडा "
 
-#: csv/import/csvimportdialog.cpp:321
+#: csv/import/csvimportdialog.cpp:322
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -132,19 +132,19 @@ msgstr ""
 "तुमची csv फाईल स्वल्पविरामाचा उपयोग प्रक्षेत्र विभाजक म्हणून करत असेल तर हा पर्याय "
 "निवडा.  "
 
-#: csv/import/csvimportdialog.cpp:326
+#: csv/import/csvimportdialog.cpp:327
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Semicolon"
 msgstr "अर्धविराम"
 
-#: csv/import/csvimportdialog.cpp:327
+#: csv/import/csvimportdialog.cpp:328
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a semicolon"
 msgstr "अर्धविरामाला प्रक्षेत्र विभाजक जोडा"
 
-#: csv/import/csvimportdialog.cpp:328
+#: csv/import/csvimportdialog.cpp:329
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -152,19 +152,19 @@ msgid ""
 msgstr ""
 "तुमची csv फाईल अर्धविरामाचा उपयोग प्रक्षेत्र विभाजक म्हणून करत असेल तर हा पर्याय निवडा."
 
-#: csv/import/csvimportdialog.cpp:332
+#: csv/import/csvimportdialog.cpp:333
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Tabulator"
 msgstr "तक्ता तयार करणारा"
 
-#: csv/import/csvimportdialog.cpp:333
+#: csv/import/csvimportdialog.cpp:334
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a tab character"
 msgstr "प्रक्षेत्र विभाजक मुद्रित चिन्हाला जोडा  "
 
-#: csv/import/csvimportdialog.cpp:334
+#: csv/import/csvimportdialog.cpp:335
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -174,19 +174,19 @@ msgstr ""
 "तुमची csv फाईल मुद्रित चिन्हाचा उपयोग प्रक्षेत्र विभाजक म्हणून करत असेल तर हा पर्याय "
 "निवडा."
 
-#: csv/import/csvimportdialog.cpp:338
+#: csv/import/csvimportdialog.cpp:339
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Space"
 msgstr "जागा"
 
-#: csv/import/csvimportdialog.cpp:339
+#: csv/import/csvimportdialog.cpp:340
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a space character"
 msgstr "प्रक्षेत्र विभाजक मोकळ्या जागेच्या चीनला जोडा"
 
-#: csv/import/csvimportdialog.cpp:340
+#: csv/import/csvimportdialog.cpp:341
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -196,7 +196,7 @@ msgstr ""
 "तुमची csv फाईल मोकळ्या जागेच्या चिन्हाचा उपयोग प्रक्षेत्र विभाजक म्हणून करत असेल तर हा "
 "पर्याय निवडा."
 
-#: csv/import/csvimportdialog.cpp:344
+#: csv/import/csvimportdialog.cpp:345
 #, fuzzy, kde-format
 #| msgctxt "@option:radio Custum field separator"
 #| msgid "Other"
@@ -204,13 +204,13 @@ msgctxt "@option:radio Custom field separator"
 msgid "Other"
 msgstr "इतर"
 
-#: csv/import/csvimportdialog.cpp:345
+#: csv/import/csvimportdialog.cpp:346
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a custom character"
 msgstr "प्रक्षेत्र विभाजक नेहमीच्या वापरातल्या चिन्हांना जोडा"
 
-#: csv/import/csvimportdialog.cpp:347
+#: csv/import/csvimportdialog.cpp:348
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -220,13 +220,13 @@ msgstr ""
 "तुमच्या csv फाईलमधील संग्रहित माहिती साठ्यासाठी अन्य कोणतेही मुद्रित चिन्ह प्रक्षेत्र "
 "विभाजक म्हणून वापरायचे असेल तर हा पर्याय निवडा."
 
-#: csv/import/csvimportdialog.cpp:353
+#: csv/import/csvimportdialog.cpp:354
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the custom delimiter character"
 msgstr "नेहमीचे मुद्रित चिन्ह नियंत्रक म्हून जोडा"
 
-#: csv/import/csvimportdialog.cpp:355
+#: csv/import/csvimportdialog.cpp:356
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -238,19 +238,19 @@ msgstr ""
 "चिन्हांची नोंद केलीत तर तर फक्त पहिलेच चिन्ह वापरले जाईल आणि बाकीच्या चिन्हांकडे दुर्लक्ष "
 "केले जाईल."
 
-#: csv/import/csvimportdialog.cpp:361
+#: csv/import/csvimportdialog.cpp:362
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text quote:"
 msgstr "संहितेचे अवतरण चिन्ह"
 
-#: csv/import/csvimportdialog.cpp:367
+#: csv/import/csvimportdialog.cpp:368
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the quote character"
 msgstr "संहितेचे अवतरण चिन्ह निवडा"
 
-#: csv/import/csvimportdialog.cpp:369
+#: csv/import/csvimportdialog.cpp:370
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -265,7 +265,7 @@ msgstr ""
 "स्वल्पविराम \"quote\" म्हणून येथे निश्चीत केलेल्या खुणेकडून उल्लेख केला जाईल. (प्रक्षेत्र विभाजक "
 "समजला जाईल)."
 
-#: csv/import/csvimportdialog.cpp:374
+#: csv/import/csvimportdialog.cpp:375
 #, fuzzy, kde-format
 #| msgctxt "@item:inlistbox Qoute character option"
 #| msgid "\""
@@ -273,25 +273,25 @@ msgctxt "@item:inlistbox Quote character option"
 msgid "\""
 msgstr "\""
 
-#: csv/import/csvimportdialog.cpp:375
+#: csv/import/csvimportdialog.cpp:376
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "'"
 msgstr "'"
 
-#: csv/import/csvimportdialog.cpp:376
+#: csv/import/csvimportdialog.cpp:377
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "None"
 msgstr "काही नाही"
 
-#: csv/import/csvimportdialog.cpp:380
+#: csv/import/csvimportdialog.cpp:381
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "दिनांक स्वरूप :"
 
-#: csv/import/csvimportdialog.cpp:388
+#: csv/import/csvimportdialog.cpp:389
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -307,7 +307,7 @@ msgstr ""
 "item><item>H: २ एकक असलेला तास</item><item>I: २ एकक असलेली मिनिटे</"
 "item><item>S: २ एकक असलेले सेकंद </item></list></para>"
 
-#: csv/import/csvimportdialog.cpp:399
+#: csv/import/csvimportdialog.cpp:400
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -330,37 +330,37 @@ msgstr ""
 "२ एकक असलेले सेकंद</item></list></para><para>उदाहरण: \"वर्ष.महीना.दिवस.\" "
 "\"२०१२-०१-०४\"</para>"
 
-#: csv/import/csvimportdialog.cpp:415
+#: csv/import/csvimportdialog.cpp:416
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text codec:"
 msgstr "मजकुरेल संकेतव्यवस्था"
 
-#: csv/import/csvimportdialog.cpp:421
+#: csv/import/csvimportdialog.cpp:422
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the text codec"
 msgstr "मजकुराची संकेतव्यवस्था निवडा"
 
-#: csv/import/csvimportdialog.cpp:422
+#: csv/import/csvimportdialog.cpp:423
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose the character encoding of the data in your csv file."
 msgstr "तुमच्या csv फाइलमधील महती साठ्यासाठी मुद्रित चिन्हांची संकेतव्यवस्था निवडा."
 
-#: csv/import/csvimportdialog.cpp:426
+#: csv/import/csvimportdialog.cpp:427
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip first row of file"
 msgstr "फाईलची पहिली ओळ वगळा/गाळा"
 
-#: csv/import/csvimportdialog.cpp:428
+#: csv/import/csvimportdialog.cpp:429
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Skip first row of csv file when importing"
 msgstr "csv फाईल उघडताना तिची पहिली ओळ वगळा/गाळा"
 
-#: csv/import/csvimportdialog.cpp:430
+#: csv/import/csvimportdialog.cpp:431
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -372,7 +372,7 @@ msgstr ""
 "बऱ्याच प्रकरणात csv फाईलचि पहिली ओळ ही फाईलमधील माहितीसाठ्याच्या क्रमवारीवर भाष्य/"
 "टीकाटिप्पणी करणारी ओळ असते."
 
-#: csv/import/csvimportdialog.cpp:446
+#: csv/import/csvimportdialog.cpp:447
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Apply Template..."
@@ -380,7 +380,7 @@ msgctxt "@action:button"
 msgid "Apply Template…"
 msgstr "विशेष तपशील दिलेला प्रमाणित मजकूर वापरा/मजकुराचे उपयोजन करा"
 
-#: csv/import/csvimportdialog.cpp:447
+#: csv/import/csvimportdialog.cpp:448
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Save Template..."
@@ -388,61 +388,61 @@ msgctxt "@action:button"
 msgid "Save Template…"
 msgstr "प्रमाणित मजकूर संग्रहित करा"
 
-#: csv/import/csvimportdialog.cpp:468
+#: csv/import/csvimportdialog.cpp:469
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Local (%1)"
 msgstr "स्थानिक (%1)"
 
-#: csv/import/csvimportdialog.cpp:469
+#: csv/import/csvimportdialog.cpp:470
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Latin1"
 msgstr "लॅटिन1"
 
-#: csv/import/csvimportdialog.cpp:470
+#: csv/import/csvimportdialog.cpp:471
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Unicode"
 msgstr "युनिकोड"
 
-#: csv/import/csvimportdialog.cpp:471
+#: csv/import/csvimportdialog.cpp:472
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Microsoft Unicode"
 msgstr "मायक्रोसॉंफ्ट युनिकोड"
 
-#: csv/import/csvimportdialog.cpp:572
+#: csv/import/csvimportdialog.cpp:573
 #, kde-format
 msgctxt "@info:status"
 msgid "You must assign at least one column."
 msgstr "तुम्ही कमीतकमी एक तरी स्तंभ/रकाना निश्चीत केला पाहिजे."
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, kde-format
 msgctxt "@label"
 msgid "There are no templates available yet."
 msgstr "अजून तरी मजकूरचे प्रारूप उपलब्ध नाही."
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, kde-format
 msgctxt "@title:window"
 msgid "No templates available"
 msgstr "मजकूरचे प्रारूप उपलब्ध नाही"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, kde-format
 msgctxt "@title:window"
 msgid "Template Name"
 msgstr " मजकुराच्या प्रारूपाचे नाव/संज्ञा"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, kde-format
 msgctxt "@info"
 msgid "Please enter a name for the template:"
 msgstr "मजकुराच्या प्रारुपासाठी नाव समाविष्ट करा:"
 
-#: csv/import/csvimportdialog.cpp:697
+#: csv/import/csvimportdialog.cpp:702
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot open input file."
@@ -698,19 +698,19 @@ msgstr ""
 "संपर्काचे प्रदर्शित केलेले पूर्ण नाव vCard च्या पूर्ण नावांच्या प्रक्षेत्राकडे पाठवायचे असल्यास ही "
 "पेटी तपासा. यासाठी Gmail वा Android मध्ये नाव तंतीतांत/बिनचूक दाखविलेले असले पाहिजे"
 
-#: vcards/engine/vcardviewerdialog.cpp:30
+#: vcards/engine/vcardviewerdialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "vcard आयात करा"
 
-#: vcards/engine/vcardviewerdialog.cpp:53
+#: vcards/engine/vcardviewerdialog.cpp:54
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr "तुम्हाला हा संपर्क तुमच्या पत्ते नोंदवहीत आयात करावयाचा आहे का?"
 
-#: vcards/engine/vcardviewerdialog.cpp:63
+#: vcards/engine/vcardviewerdialog.cpp:64
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Import All..."

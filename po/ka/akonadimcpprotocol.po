@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:05+0000\n"
-"PO-Revision-Date: 2026-12-03 05:45+0100\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"PO-Revision-Date: 2026-12-05 06:31+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -28,145 +28,193 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "temuri.doghonadze@gmail.com"
 
-#: akonadimcpcommandlineparser.cpp:27
+#: kcm/kcm_akonadimcpserver.cpp:74
+#, kde-format
+msgid "Enabled"
+msgstr "ჩართულია"
+
+#: kcm/kcm_akonadimcpserver.cpp:75
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask confirmation before running tools which modify data"
+msgstr ""
+"დადასტურების მოთხოვნა იმ ხელსაწყოების გაშვებამდე, რომლებიც მონაცემებს ცვლიან"
+
+#: src/apps/akonadimcpcommandlineparser.cpp:27
 #, kde-format
 msgctxt "@info:shell"
 msgid "Url where server listens."
 msgstr "Url, სადაც სერვერი უსმენს."
 
-#: akonadimcpcommandlineparser.cpp:29
+#: src/apps/akonadimcpcommandlineparser.cpp:29
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr "მხარდაჭერილი MCP-ის ხელსაწყოების ჩამოთვალ და გასვლა."
 
-#: akonadimcpcommandlineparser.cpp:30
+#: src/apps/akonadimcpcommandlineparser.cpp:32
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "List supported MCP tools and exit."
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr "მხარდაჭერილი MCP-ის ხელსაწყოების ჩამოთვალ და გასვლა."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:34
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
 msgstr "არსებული გაშვებული ასლის ჩანაცვლება."
 
-#: akonadimcpcommandlineparser.cpp:54
+#: src/apps/akonadimcpcommandlineparser.cpp:62
 #, kde-format
 msgid "List of Tools:"
 msgstr "ხელსაწყოების ჩამონათვალი:"
 
-#: akonadimcpprotocolmanager.cpp:59
+#: src/apps/akonadimcpprotocolmanager.cpp:62
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Akonadi-დან მიღებული ინფორმაციის მართვა"
 
-#: akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
+#: src/apps/main.cpp:35 src/apps/main.cpp:37
+#, kde-format
+msgid "Akonadi MCP Server"
+msgstr "Akonadi-ის MCP სერვერი"
+
+#: src/apps/main.cpp:39
+#, kde-format
+msgid "Copyright © 2026 Laurent Montel"
+msgstr "© 2026 Laurent Montel, ყველა უფლება დაცულია"
+
+#: src/apps/main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "ლორან მონტელი"
+
+#: src/apps/main.cpp:40
+#, kde-format
+msgid "Maintainer"
+msgstr "წამყვანი პროგრამისტი"
+
+#: src/apps/main.cpp:70
+#, kde-format
+msgid "Akonadi MCP Server is already running."
+msgstr "Akonadi-ის MCP სერვერი უკვე გაშვებულია."
+
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
 msgid "Akonadi Resources Status"
 msgstr "Akonadi-ის რესურსების სტატუსი"
 
-#: akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
 #, kde-format
 msgid "No Akonadi resource found"
 msgstr "Akonadi-ის რესურსი აღმოჩენილი არაა"
 
-#: calendarcommon/calendartooljobbase.cpp:34
-#: calendarcommon/createincidencetooljob.cpp:57
-#: listcalendars/listcalendarstooljob.cpp:60
+#: src/tools/calendarcommon/calendartooljobbase.cpp:34
+#: src/tools/calendarcommon/createincidencetooljob.cpp:57
+#: src/tools/listcalendars/listcalendarstooljob.cpp:60
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "კალენდრის მოთხოვნა ჩავარდა: %1"
 
-#: calendarcommon/createincidencetooljob.cpp:38
+#: src/tools/calendarcommon/createincidencetooljob.cpp:38
 #, kde-format
 msgid "Summary must be a non-empty string"
 msgstr "შეჯამება არაცარიელი სტრიქონი უნდა იყოს"
 
-#: calendarcommon/createincidencetooljob.cpp:70
+#: src/tools/calendarcommon/createincidencetooljob.cpp:70
 #, kde-format
 msgid "Calendar %1 does not exist or does not accept new items"
 msgstr "კალენდარი %1 არ არსებობს, ან ახალ ელემენტებს არ იღებს"
 
-#: calendarcommon/createincidencetooljob.cpp:72
+#: src/tools/calendarcommon/createincidencetooljob.cpp:72
 #, kde-format
 msgid "No writable calendar found"
 msgstr "ჩაწერადი კალენდარი აღმოჩენილი არაა"
 
-#: calendarcommon/createincidencetooljob.cpp:90
+#: src/tools/calendarcommon/createincidencetooljob.cpp:90
 #, kde-format
 msgid "Creation failed: %1"
 msgstr "შექმნა ჩავარდა: %1"
 
-#: calendarcommon/createincidencetooljob.cpp:98
+#: src/tools/calendarcommon/createincidencetooljob.cpp:98
 #, kde-format
 msgid "Event “%1” created in calendar “%2” (item id: %3)"
 msgstr "მოვლენა \"%1\" შეიქმნა კალენდარში \"%2\" (ელემენტის id: %3)"
 
-#: calendarcommon/createincidencetooljob.cpp:101
+#: src/tools/calendarcommon/createincidencetooljob.cpp:101
 #, kde-format
 msgid "To-do “%1” created in calendar “%2” (item id: %3)"
 msgstr "გასაკეთებელი \"%1\" შეიქმნა კალენდარში \"%2\" (ელემენტის id: %3)"
 
-#: calendarcommon/createincidencetooljob.cpp:104
+#: src/tools/calendarcommon/createincidencetooljob.cpp:104
 #, kde-format
 msgid "Journal entry “%1” created in calendar “%2” (item id: %3)"
 msgstr "ჟურნალის ჩანაწერი \"%1\" შეიქმნა კალენდარში \"%2\" (ელემენტის id: %3)"
 
-#: calendarcommon/createincidencetooljob.cpp:107
+#: src/tools/calendarcommon/createincidencetooljob.cpp:107
 #, kde-format
 msgid "“%1” created in calendar “%2” (item id: %3)"
 msgstr "\"%1\" შეიქმნა კალენდარში \"%2\" (ელემენტის id: %3)"
 
-#: calendareventstool/calendareventstool.cpp:29
+#: src/tools/calendareventstool/calendareventstool.cpp:29
 #, kde-format
 msgid "Calendar Events"
 msgstr "კალენდრის მოვლენები"
 
-#: calendareventstool/calendareventstool.cpp:52
-#: createeventtool/createeventtool.cpp:63 freebusytool/freebusytool.cpp:49
-#: updateincidencetool/updateincidencetool.cpp:100
+#: src/tools/calendareventstool/calendareventstool.cpp:52
+#: src/tools/createeventtool/createeventtool.cpp:63
+#: src/tools/freebusytool/freebusytool.cpp:49
+#: src/tools/updateincidencetool/updateincidencetool.cpp:100
 #, kde-format
 msgid "Argument start must be an ISO 8601 date or date-time"
 msgstr "არგუმენტი start უნდა იყოს თარიღი, ან თარიღი-დრო ISO 8601 სტანდარტში"
 
-#: calendareventstool/calendareventstool.cpp:62
-#: createeventtool/createeventtool.cpp:71 freebusytool/freebusytool.cpp:54
-#: updateincidencetool/updateincidencetool.cpp:108
+#: src/tools/calendareventstool/calendareventstool.cpp:62
+#: src/tools/createeventtool/createeventtool.cpp:71
+#: src/tools/freebusytool/freebusytool.cpp:54
+#: src/tools/updateincidencetool/updateincidencetool.cpp:108
 #, kde-format
 msgid "Argument end must be an ISO 8601 date or date-time"
 msgstr "არგუმენტი end უნდა იყოს თარიღი, ან თარიღი-დრო ISO 8601 სტანდარტში"
 
-#: calendareventstool/calendareventstool.cpp:68
-#: freebusytool/freebusytool.cpp:58
+#: src/tools/calendareventstool/calendareventstool.cpp:68
+#: src/tools/freebusytool/freebusytool.cpp:58
 #, kde-format
 msgid "Argument end must be after start"
 msgstr "არგუმენტი end მისი დაწყების შემდეგ უნდა იყოს"
 
-#: calendareventstool/calendareventstool.cpp:72
-#: freebusytool/freebusytool.cpp:62
+#: src/tools/calendareventstool/calendareventstool.cpp:72
+#: src/tools/freebusytool/freebusytool.cpp:62
 #, kde-format
 msgid "Period must not exceed %1 day"
 msgid_plural "Period must not exceed %1 days"
 msgstr[0] "პერიოდი არ უნდა აჭარბებდეს %1 დღეს"
 msgstr[1] "პერიოდი არ უნდა აჭარბებდეს %1 დღეს"
 
-#: calendareventstool/calendareventstooljob.cpp:49
+#: src/tools/calendareventstool/calendareventstooljob.cpp:49
 #, kde-format
 msgid "No event between %1 and %2"
 msgstr "%1-სა და %2-ს შორის მოვლენები არაა"
 
-#: common/kmaildbustooljobbase.cpp:51
+#: src/tools/common/kmaildbustooljobbase.cpp:51
 #, kde-format
 msgid "Unable to start KMail: %1"
 msgstr "KMail-ის გაშვება შეუძლებელია: %1"
 
-#: common/toolbase.cpp:96
+#: src/tools/common/toolbase.cpp:96
 #, kde-format
 msgid "Another confirmation is pending"
 msgstr "რიგშია კიდევ ერთი დადასტურების მოთხოვნა"
 
-#: common/toolbase.cpp:102
+#: src/tools/common/toolbase.cpp:102
 #, kde-format
 msgid "MCP tool asks confirmation"
 msgstr "MCP-ის ხელსაწყო დადასტურებას მოითხოვს"
 
-#: common/toolbase.cpp:103
+#: src/tools/common/toolbase.cpp:103
 #, kde-format
 msgid ""
 "Run “%1”?\n"
@@ -175,192 +223,194 @@ msgstr ""
 "გაეშვას \"%1\"?\n"
 "%2"
 
-#: common/toolbase.cpp:117
+#: src/tools/common/toolbase.cpp:117
 #, kde-format
 msgid "Action refused by user"
 msgstr "ქმედება უარყოფილია მომხმარებლის მიერ"
 
-#: common/toolbase.cpp:120
+#: src/tools/common/toolbase.cpp:120
 #, kde-format
 msgid "Accept"
 msgstr "მიღება"
 
-#: common/toolbase.cpp:128
+#: src/tools/common/toolbase.cpp:128
 #, kde-format
 msgid "Reject"
 msgstr "უარყოფა"
 
-#: common/tooljobbase.cpp:37
+#: src/tools/common/tooljobbase.cpp:37
 #, kde-format
 msgid "Invalid arguments"
 msgstr "არასწორი არგუმენტები"
 
-#: common/toolutils.cpp:16
+#: src/tools/common/toolutils.cpp:16
 #, kde-format
 msgid "Mail"
 msgstr "ელფოსტა"
 
-#: common/toolutils.cpp:18
+#: src/tools/common/toolutils.cpp:18
 #, kde-format
 msgid "Contact"
 msgstr "კონტაქტი"
 
-#: common/toolutils.cpp:20
+#: src/tools/common/toolutils.cpp:20
 #, kde-format
 msgid "Calendar"
 msgstr "კალენდარი"
 
-#: common/toolutils.cpp:22
+#: src/tools/common/toolutils.cpp:22
 #, kde-format
 msgid "Akonadi"
 msgstr "Akonadi"
 
-#: contactgroupexpandtool/contactgroupexpandtool.cpp:22
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
 #, kde-format
 msgid "Search Contact Group"
 msgstr "კონტაქტების ჯგუფის ძებნა"
 
-#: contactgroupexpandtool/contactgroupexpandtool.cpp:36
-#: contactsearchtool/contactsearchtool.cpp:41 mailsearch/searchmailtool.cpp:48
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
+#: src/tools/contactsearchtool/contactsearchtool.cpp:41
+#: src/tools/mailsearch/searchmailtool.cpp:48
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "არგუმენტი query არაცარიელი სტრიქონი უნდა იყოს"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
-#: contactsearchtool/contactsearchtooljob.cpp:38
-#: mailsearch/searchmailtooljob.cpp:57
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:38
+#: src/tools/mailsearch/searchmailtooljob.cpp:57
 #, kde-format
 msgid "Search string must be a non-empty string"
 msgstr "საძებნი სტრიქონი არაცარიელი სტრიქონი უნდა იყოს"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:47
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:47
 #, kde-format
 msgid "Contact group search failed: %1"
 msgstr "კონტაქტების ჯგუფის ძებნა ჩავარდა: %1"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
 #, kde-format
 msgid "No contact group found for “%1”"
 msgstr "\"%1\"-ისთვის კონტაქტების ჯგუფი აღმოჩენილი არაა"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:80
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:80
 #, kde-format
 msgid "%1: expand failed: %2"
 msgstr "%1: გაფართოება ჩავარდა: %2"
 
-#: contactsearchtool/contactsearchtool.cpp:24
+#: src/tools/contactsearchtool/contactsearchtool.cpp:24
 #, kde-format
 msgid "Search Contacts"
 msgstr "კონტაქტების ძებნა"
 
-#: contactsearchtool/contactsearchtool.cpp:60
+#: src/tools/contactsearchtool/contactsearchtool.cpp:60
 #, kde-format
 msgid "Unknown contact field: %1"
 msgstr "უცნობი კონტაქტის ველი: %1"
 
-#: contactsearchtool/contactsearchtool.cpp:65
+#: src/tools/contactsearchtool/contactsearchtool.cpp:65
 #, kde-format
 msgid "Argument fields must be an array"
 msgstr "არგუმენტი fields მასივი უნდა იყოს"
 
-#: contactsearchtool/contactsearchtooljob.cpp:51
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:51
 #, kde-format
 msgid "Contact search failed: %1"
 msgstr "კონტაქტის ძებნა ჩავარდა: %1"
 
-#: contactsearchtool/contactsearchtooljob.cpp:56
-#: contactsearchtool/contactsearchtooljob.cpp:101
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:56
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:101
 #, kde-format
 msgid "No contact found for “%1”"
 msgstr "\"%1\"-ისთვის კონტაქტი აღმოჩენილი არაა"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:48
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
 #, kde-format
 msgid "Create Contact Group"
 msgstr "კონტაქტების ჯგუფის შექმნა"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:73
-#: createcontacttool/createcontacttool.cpp:52
-#: updatecontacttool/updatecontacttool.cpp:70
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
+#: src/tools/createcontacttool/createcontacttool.cpp:52
+#: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
 msgstr "არგუმენტი name არაცარიელი სტრიქონი უნდა იყოს"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:79
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:79
 #, kde-format
 msgid "Argument contact_ids must be an array of positive integers"
 msgstr "არგუმენტი contact_ids დადებითი მთელი რიცხვების მასივი უნდა იყოს"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:85
-#: createcontacttool/createcontacttool.cpp:62
-#: updatecontacttool/updatecontacttool.cpp:80
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:85
+#: src/tools/createcontacttool/createcontacttool.cpp:62
+#: src/tools/updatecontacttool/updatecontacttool.cpp:80
 #, kde-format
 msgid "Argument emails must be an array of strings"
 msgstr "არგუმენტი emails სტრიქონების მასივი უნდა იყოს"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:94
-#: createcontacttool/createcontacttool.cpp:96
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:94
+#: src/tools/createcontacttool/createcontacttool.cpp:96
 #, kde-format
 msgid "Argument address_book_id must be a positive integer"
 msgstr "არგუმენტი address_book_id დადებითი მთელი რიცხვი უნდა იყოს"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:49
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:49
 #, kde-format
 msgid "Contact group name is empty"
 msgstr "საკონტაქტო ჯგუფის სახელი ცარიელია"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:60
-#: createidentitytool/createidentitytool.cpp:59
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:60
+#: src/tools/createidentitytool/createidentitytool.cpp:59
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "არასწორი ელფოსტის მისამართი \"%1\"."
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:84
-#: deletecontacttool/deletecontacttooljob.cpp:47
-#: upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
-#: updatecontacttool/updatecontacttooljob.cpp:59
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:84
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
 #, kde-format
 msgid "Contact fetch failed: %1"
 msgstr "კონტაქტის გამოთხოვა ჩავარდა: %1"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:93
-#: deletecontacttool/deletecontacttooljob.cpp:52
-#: updatecontacttool/updatecontacttooljob.cpp:64
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:93
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
 msgstr "კონტაქტი %1 აღმოჩენილი არაა"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:97
-#: deletecontacttool/deletecontacttooljob.cpp:57
-#: updatecontacttool/updatecontacttooljob.cpp:69
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:97
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
 msgstr "ელემენტი %1 კონტაქტი არაა"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:122
-#: createcontacttool/createcontacttooljob.cpp:59
-#: listaddressbooks/listaddressbookstooljob.cpp:33
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:122
+#: src/tools/createcontacttool/createcontacttooljob.cpp:59
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
 msgstr "მისამართების წიგნის გამოთხოვა ჩავარდა: %1"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:135
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:135
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr "მისამართების წიგნი %1 არ არსებობს, ან ახალ კონტაქტის ჯგუფებს არ იღებს"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:137
-#: createcontacttool/createcontacttooljob.cpp:74
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:137
+#: src/tools/createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
 msgstr "ჩაწერადი მისამართის წიგნები აღმოჩენილი არაა"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:155
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:155
 #, kde-format
 msgid "Contact group creation failed: %1"
 msgstr "კონტაქტების ჯგუფის შექმნა ჩავარდა: %1"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:159
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:159
 #, kde-format
 msgid ""
 "Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
@@ -373,199 +423,204 @@ msgstr[1] ""
 "კონტაქტების ჯგუფი \"%2\" %1 წევრით შეიქმნა მისამართების წიგნში "
 "\"%3\" (ელემენტის id: %4)"
 
-#: createcontacttool/createcontacttool.cpp:26
+#: src/tools/createcontacttool/createcontacttool.cpp:26
 #, kde-format
 msgid "Create Contact"
 msgstr "კონტაქტის შექმნა"
 
-#: createcontacttool/createcontacttool.cpp:69
-#: updatecontacttool/updatecontacttool.cpp:90
+#: src/tools/createcontacttool/createcontacttool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:90
 #, kde-format
 msgid "Argument phone_numbers must be an array of strings"
 msgstr "არგუმენტი phone_numbers სტრიქონების მასივი უნდა იყოს"
 
-#: createcontacttool/createcontacttool.cpp:85
-#: updatecontacttool/updatecontacttool.cpp:115
+#: src/tools/createcontacttool/createcontacttool.cpp:85
+#: src/tools/updatecontacttool/updatecontacttool.cpp:115
 #, kde-format
 msgid "Invalid birthday “%1”, expected format is YYYY-MM-DD"
 msgstr "არასწორი დაბადების დღე \"%1\". მოველოდი ფორმატს წწწწ-თთ-დდ"
 
-#: createcontacttool/createcontacttool.cpp:100
+#: src/tools/createcontacttool/createcontacttool.cpp:100
 #, kde-format
 msgid "Argument address_book_id must be an integer"
 msgstr "არგუმენტი address_book_id მთელი რიცხვი უნდა იყოს"
 
-#: createcontacttool/createcontacttooljob.cpp:40
+#: src/tools/createcontacttool/createcontacttooljob.cpp:40
 #, kde-format
 msgid "Contact is empty"
 msgstr "კონტაქტი ცარიელია"
 
-#: createcontacttool/createcontacttooljob.cpp:72
+#: src/tools/createcontacttool/createcontacttooljob.cpp:72
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contacts"
 msgstr "მისამართების წიგნი %1 არ არსებობს, ან ახალ კონტაქტებს არ იღებს"
 
-#: createcontacttool/createcontacttooljob.cpp:92
+#: src/tools/createcontacttool/createcontacttooljob.cpp:92
 #, kde-format
 msgid "Contact creation failed: %1"
 msgstr "კონტაქტის შექმნა ჩავარდა: %1"
 
-#: createcontacttool/createcontacttooljob.cpp:96
+#: src/tools/createcontacttool/createcontacttooljob.cpp:96
 #, kde-format
 msgid "Contact “%1” created in address book “%2” (item id: %3)"
 msgstr "კონტაქტი \"%1\" შეიქმნა მისამართების წიგნში \"%2\" (ელემენტის id: %3)"
 
-#: createeventtool/createeventtool.cpp:29
+#: src/tools/createeventtool/createeventtool.cpp:29
 #, kde-format
 msgid "Create Event"
 msgstr "მოვლენის შექმნა"
 
-#: createeventtool/createeventtool.cpp:57
-#: createjournaltool/createjournaltool.cpp:50
-#: createtodotool/createtodotool.cpp:53
-#: updateincidencetool/updateincidencetool.cpp:80
+#: src/tools/createeventtool/createeventtool.cpp:57
+#: src/tools/createjournaltool/createjournaltool.cpp:50
+#: src/tools/createtodotool/createtodotool.cpp:53
+#: src/tools/updateincidencetool/updateincidencetool.cpp:80
 #, kde-format
 msgid "Argument summary must be a non-empty string"
 msgstr "არგუმენტი summary არაცარიელი სტრიქონი უნდა იყოს"
 
-#: createeventtool/createeventtool.cpp:75
-#: updateincidencetool/updateincidencetool.cpp:112
+#: src/tools/createeventtool/createeventtool.cpp:75
+#: src/tools/updateincidencetool/updateincidencetool.cpp:112
 #, kde-format
 msgid "Arguments start and end must both be dates or both be date-times"
 msgstr "არგუმენტები start და end, ორივე, ან თარიღი უნდა იყოს, ან თარიღი-დრო"
 
-#: createeventtool/createeventtool.cpp:81
-#: updateincidencetool/updateincidencetooljob.cpp:173
+#: src/tools/createeventtool/createeventtool.cpp:81
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:173
 #, kde-format
 msgid "Argument end must not be before start"
 msgstr "არგუმენტი end მისი დაწყებამდე არ უნდა იყოს"
 
-#: createeventtool/createeventtool.cpp:102
-#: createjournaltool/createjournaltool.cpp:76
-#: createtodotool/createtodotool.cpp:91
+#: src/tools/createeventtool/createeventtool.cpp:102
+#: src/tools/createjournaltool/createjournaltool.cpp:76
+#: src/tools/createtodotool/createtodotool.cpp:91
 #, kde-format
 msgid "Argument calendar_id must be a positive integer"
 msgstr "არგუმენტი calendar_id დადებითი მთელი რიცხვი უნდა იყოს"
 
-#: createeventtool/createeventtool.cpp:106
-#: createjournaltool/createjournaltool.cpp:80
-#: createtodotool/createtodotool.cpp:95
+#: src/tools/createeventtool/createeventtool.cpp:106
+#: src/tools/createjournaltool/createjournaltool.cpp:80
+#: src/tools/createtodotool/createtodotool.cpp:95
 #, kde-format
 msgid "Argument calendar_id must be an integer"
 msgstr "არგუმენტი calendar_id მთელი რიცხვი უნდა იყოს"
 
-#: createidentitytool/createidentitytool.cpp:28
+#: src/tools/createidentitytool/createidentitytool.cpp:28
 #, kde-format
 msgid "Create Identity"
 msgstr "იდენტიფიკატორის შექმნა"
 
-#: createidentitytool/createidentitytool.cpp:55
+#: src/tools/createidentitytool/createidentitytool.cpp:55
 #, kde-format
 msgid "Argument email must be a non-empty string"
 msgstr "არგუმენტი email არაცარიელი სტრიქონი უნდა იყოს"
 
-#: createidentitytool/createidentitytool.cpp:65
+#: src/tools/createidentitytool/createidentitytool.cpp:65
 #, kde-format
 msgid "Argument email_aliases must be an array of strings"
 msgstr "არგუმენტი email_aliases სტრიქონების მასივი უნდა იყოს"
 
-#: createidentitytool/createidentitytool.cpp:70
+#: src/tools/createidentitytool/createidentitytool.cpp:70
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:78
 #, kde-format
 msgid "Invalid email alias “%1”"
 msgstr "არასწორი ელფოსტის ფსევდონიმი \"%1\"."
 
-#: createidentitytool/createidentitytool.cpp:79
+#: src/tools/createidentitytool/createidentitytool.cpp:79
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:159
 #, kde-format
 msgid "No mail transport found with id %1"
 msgstr "id-ით %1 ელფოსტის ტრანსპორტი აღმოჩენილი არაა"
 
-#: createidentitytool/createidentitytool.cpp:84
+#: src/tools/createidentitytool/createidentitytool.cpp:84
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:164
 #, kde-format
 msgid "Argument transport_id must be an integer"
 msgstr "არგუმენტი transport_id მთელი რიცხვი უნდა იყოს"
 
-#: createidentitytool/createidentitytool.cpp:93
-#: createtransporttool/createtransporttool.cpp:136
+#: src/tools/createidentitytool/createidentitytool.cpp:93
+#: src/tools/createtransporttool/createtransporttool.cpp:136
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
 msgstr "არგუმენტი set_as_default ლოგიკური მნიშვნელობა უნდა იყოს"
 
-#: createidentitytool/createidentitytool.cpp:136
+#: src/tools/createidentitytool/createidentitytool.cpp:136
 #, kde-format
 msgid "Identity “%1” created (uoid %2)"
 msgstr "იდენტიფიკატორი \"%1\" შეიქმნა (uoid %2)"
 
-#: createjournaltool/createjournaltool.cpp:27
+#: src/tools/createjournaltool/createjournaltool.cpp:27
 #, kde-format
 msgid "Create Journal Entry"
 msgstr "ჟურნალის ჩანაწერის შექმნა"
 
-#: createjournaltool/createjournaltool.cpp:58
+#: src/tools/createjournaltool/createjournaltool.cpp:58
 #, kde-format
 msgid "Argument date must be an ISO 8601 date or date-time"
 msgstr "არგუმენტი date უნდა იყოს თარიღი, ან თარიღი-დრო ISO 8601 სტანდარტში"
 
-#: createmailtool/createmailtool.cpp:24
+#: src/tools/createmailtool/createmailtool.cpp:24
 #, kde-format
 msgid "Create Mail"
 msgstr "ელფოსტის შექმნა"
 
-#: createmailtool/createmailtool.cpp:46
+#: src/tools/createmailtool/createmailtool.cpp:46
 #, kde-format
 msgid "Argument subject must be a non-empty string"
 msgstr "არგუმენტი subject არაცარიელი სტრიქონი უნდა იყოს"
 
-#: createmailtool/createmailtool.cpp:52
+#: src/tools/createmailtool/createmailtool.cpp:52
 #, kde-format
 msgid "Argument to must be an array of strings"
 msgstr "არგუმენტი to სტრიქონების მასივი უნდა იყოს"
 
-#: createmailtool/createmailtool.cpp:57
+#: src/tools/createmailtool/createmailtool.cpp:57
 #, kde-format
 msgid "Argument cc must be an array of strings"
 msgstr "არგუმენტი cc სტრიქონების მასივი უნდა იყოს"
 
-#: createmailtool/createmailtool.cpp:62
+#: src/tools/createmailtool/createmailtool.cpp:62
 #, kde-format
 msgid "Argument bcc must be an array of strings"
 msgstr "არგუმენტი bcc სტრიქონების მასივი უნდა იყოს"
 
-#: createmailtool/createmailtool.cpp:68
+#: src/tools/createmailtool/createmailtool.cpp:68
 #, kde-format
 msgid "Argument body must be a string"
 msgstr "არგუმენტი body მთელი რიცხვი უნდა იყოს"
 
-#: createmailtool/createmailtool.cpp:77
+#: src/tools/createmailtool/createmailtool.cpp:77
 #, kde-format
 msgid "Argument identity must be a positive integer"
 msgstr "არგუმენტი identity დადებითი მთელი რიცხვი უნდა იყოს"
 
-#: createmailtool/createmailtool.cpp:82
+#: src/tools/createmailtool/createmailtool.cpp:82
 #, kde-format
 msgid "Argument identity must be an integer"
 msgstr "არგუმენტი identity მთელი რიცხვი უნდა იყოს"
 
-#: createmailtool/createmailtooljob.cpp:66
+#: src/tools/createmailtool/createmailtooljob.cpp:66
 #, kde-format
 msgid "Subject must be a non-empty string"
 msgstr "თემა არაცარიელი სტრიქონი უნდა იყოს"
 
-#: createmailtool/createmailtooljob.cpp:79 editmailtool/editmailtooljob.cpp:81
+#: src/tools/createmailtool/createmailtooljob.cpp:79
+#: src/tools/editmailtool/editmailtooljob.cpp:81
 #, kde-format
 msgid "Drafts folder fetch failed: %1"
 msgstr "მონახაზების საქაღალდის გამოთხოვა ჩავარდა: %1"
 
-#: createmailtool/createmailtooljob.cpp:84
+#: src/tools/createmailtool/createmailtooljob.cpp:84
 #, kde-format
 msgid "No Drafts folder found"
 msgstr "მონახაზების საქაღალდე აღმოჩენილი არაა"
 
-#: createmailtool/createmailtooljob.cpp:142
+#: src/tools/createmailtool/createmailtooljob.cpp:142
 #, kde-format
 msgid "Mail creation failed: %1"
 msgstr "ელფოსტის შექმნა ჩავარდა: %1"
 
-#: createmailtool/createmailtooljob.cpp:148
+#: src/tools/createmailtool/createmailtooljob.cpp:148
 #, kde-format
 msgid ""
 "Identity %1 not found, the default identity was used. Mail “%2” created in "
@@ -575,7 +630,7 @@ msgstr ""
 "იდენტიფიკატორი. ფოსტა \"%2\" შეიქმნა საქაღალდეში \"%3\" (ელემენტის id: %4). "
 "მისი ჩასწორება KMail-სი, mail_edit-ით შეგიძლიათ"
 
-#: createmailtool/createmailtooljob.cpp:155
+#: src/tools/createmailtool/createmailtooljob.cpp:155
 #, kde-format
 msgid ""
 "Mail “%1” created in folder “%2” (item id: %3). It can be edited in KMail "
@@ -584,190 +639,202 @@ msgstr ""
 "ელფოსტა \"%1\" შეიქმნა საქაღალდეში \"%2\" (ელემენტის id: %3). მისი ჩასწორება "
 "KMail-ში, mail_edit-ით შეგიძლიათ"
 
-#: createtodotool/createtodotool.cpp:30
+#: src/tools/createtodotool/createtodotool.cpp:30
 #, kde-format
 msgid "Create To-do"
 msgstr "გასაკეთებლის შექმნა"
 
-#: createtodotool/createtodotool.cpp:63
-#: updateincidencetool/updateincidencetool.cpp:129
+#: src/tools/createtodotool/createtodotool.cpp:63
+#: src/tools/updateincidencetool/updateincidencetool.cpp:129
 #, kde-format
 msgid "Argument due must be an ISO 8601 date or date-time"
 msgstr "არგუმენტი due უნდა იყოს თარიღი, ან თარიღი-დრო ISO 8601 სტანდარტში"
 
-#: createtodotool/createtodotool.cpp:73
-#: updateincidencetool/updateincidencetool.cpp:143
+#: src/tools/createtodotool/createtodotool.cpp:73
+#: src/tools/updateincidencetool/updateincidencetool.cpp:143
 #, kde-format
 msgid "Argument priority must be an integer between %1 and %2"
 msgstr "არგუმენტი priority უნდა იყოს მთელი რიცხვი შუალედიდან %1 - %2"
 
-#: createtodotool/createtodotool.cpp:78
+#: src/tools/createtodotool/createtodotool.cpp:78
 #, kde-format
 msgid "Argument priority must be an integer"
 msgstr "არგუმენტი priority მთელი რიცხვი უნდა იყოს"
 
-#: createtransporttool/createtransporttool.cpp:59
+#: src/tools/createtransporttool/createtransporttool.cpp:59
 #, kde-format
 msgid "Create Mail Transport"
 msgstr "ელფოსტის ტრანსპორტის შექმნა"
 
-#: createtransporttool/createtransporttool.cpp:84
+#: src/tools/createtransporttool/createtransporttool.cpp:84
 #, kde-format
 msgid "Argument host must be a non-empty string"
 msgstr "არგუმენტი host არაცარიელი სტრიქონი უნდა იყოს"
 
-#: createtransporttool/createtransporttool.cpp:95
+#: src/tools/createtransporttool/createtransporttool.cpp:95
 #, kde-format
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
 msgstr ""
 "არასწორი დაშიფვრა \"%1\". მოველოდი ერთერთს: 'none', 'ssl', ან 'starttls'"
 
-#: createtransporttool/createtransporttool.cpp:108
+#: src/tools/createtransporttool/createtransporttool.cpp:108
 #, kde-format
 msgid "Argument port must be between 1 and 65535"
 msgstr "არგუმენტი port უნდა იყოს შუალედიდან 1-65535"
 
-#: createtransporttool/createtransporttool.cpp:113
+#: src/tools/createtransporttool/createtransporttool.cpp:113
 #, kde-format
 msgid "Argument port must be an integer"
 msgstr "არგუმენტი port მთელი რიცხვი უნდა იყოს"
 
-#: createtransporttool/createtransporttool.cpp:124
+#: src/tools/createtransporttool/createtransporttool.cpp:124
 #, kde-format
 msgid "Invalid authentication_type “%1”, expected one of: %2"
 msgstr "არასწორი authentication_type '%1'. მოველოდი ერთერთს; %2"
 
-#: createtransporttool/createtransporttool.cpp:170
+#: src/tools/createtransporttool/createtransporttool.cpp:170
 #, kde-format
 msgid "Transport “%1” created (id %2)"
 msgstr "ტრანსპორტი \"%1\" შეიქმნა (id %2)"
 
-#: deletecontacttool/deletecontacttool.cpp:25
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format
 msgid "Delete Contact"
 msgstr "კონტაქტის წაშლა"
 
-#: deletecontacttool/deletecontacttool.cpp:42
-#: deleteincidencetool/deleteincidencetool.cpp:43
-#: editmailtool/editmailtool.cpp:41 forwardmailtool/forwardmailtool.cpp:49
-#: markmailtool/markmailtool.cpp:59 movemailtool/movemailtool.cpp:49
-#: openmailtool/openmailtool.cpp:40 readmailtool/readmailtool.cpp:51
-#: replymailtool/replymailtool.cpp:64
-#: updatecontacttool/updatecontacttool.cpp:56
-#: updateincidencetool/updateincidencetool.cpp:65
+#: src/tools/deletecontacttool/deletecontacttool.cpp:42
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
+#: src/tools/editmailtool/editmailtool.cpp:41
+#: src/tools/forwardmailtool/forwardmailtool.cpp:49
+#: src/tools/markmailtool/markmailtool.cpp:59
+#: src/tools/movemailtool/movemailtool.cpp:49
+#: src/tools/openmailtool/openmailtool.cpp:40
+#: src/tools/readmailtool/readmailtool.cpp:51
+#: src/tools/replymailtool/replymailtool.cpp:64
+#: src/tools/updatecontacttool/updatecontacttool.cpp:56
+#: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "არგუმენტი id მთელი რიცხვი უნდა იყოს"
 
-#: deletecontacttool/deletecontacttool.cpp:47
-#: deleteincidencetool/deleteincidencetool.cpp:48
-#: editmailtool/editmailtool.cpp:46 forwardmailtool/forwardmailtool.cpp:54
-#: markmailtool/markmailtool.cpp:64 movemailtool/movemailtool.cpp:54
-#: openmailtool/openmailtool.cpp:45 readmailtool/readmailtool.cpp:56
-#: replymailtool/replymailtool.cpp:69
-#: updatecontacttool/updatecontacttool.cpp:61
-#: updateincidencetool/updateincidencetool.cpp:70
+#: src/tools/deletecontacttool/deletecontacttool.cpp:47
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
+#: src/tools/editmailtool/editmailtool.cpp:46
+#: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/markmailtool/markmailtool.cpp:64
+#: src/tools/movemailtool/movemailtool.cpp:54
+#: src/tools/openmailtool/openmailtool.cpp:45
+#: src/tools/readmailtool/readmailtool.cpp:56
+#: src/tools/replymailtool/replymailtool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:61
+#: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "არგუმენტი id დადებითი მთელი რიცხვი უნდა იყოს"
 
-#: deletecontacttool/deletecontacttooljob.cpp:33
-#: updatecontacttool/updatecontacttooljob.cpp:44
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
 #, kde-format
 msgid "Contact id must be a positive integer"
 msgstr "კონტაქტის id მთელი დადებითი რიცხვი უნდა იყოს"
 
-#: deletecontacttool/deletecontacttooljob.cpp:69
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:69
 #, kde-format
 msgid "Contact deletion failed: %1"
 msgstr "კონტაქტის წაშლა ჩავარდა: %1"
 
-#: deletecontacttool/deletecontacttooljob.cpp:72
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:72
 #, kde-format
 msgid "Contact “%1” deleted (item id: %2)"
 msgstr "კონტაქტი \"%1\" წაიშალა (ელემენტის id: %2)"
 
-#: deleteincidencetool/deleteincidencetool.cpp:25
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
 msgid "Delete Incidence"
 msgstr "შემთხვევის წაშლა"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:34
-#: updateincidencetool/updateincidencetooljob.cpp:51
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:34
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:51
 #, kde-format
 msgid "Incidence id must be a positive integer"
 msgstr "შემთხვევის id მთელი დადებითი რიცხვი უნდა იყოს"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:48
-#: updateincidencetool/updateincidencetooljob.cpp:66
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:48
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:66
 #, kde-format
 msgid "Incidence fetch failed: %1"
 msgstr "შემთხვევის გამოთხოვა ჩავარდა: %1"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:53
-#: updateincidencetool/updateincidencetooljob.cpp:71
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:53
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:71
 #, kde-format
 msgid "Incidence %1 not found"
 msgstr "შემთხვევა %1 აღმოჩენილი არაა"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:59
-#: updateincidencetool/updateincidencetooljob.cpp:77
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:59
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:77
 #, kde-format
 msgid "Item %1 is not an event, a to-do or a journal entry"
 msgstr ""
 "ელემენტი %1 არ წარმოადგენს მოვლენას, გასაკეთებელს, ან ჟურნალის ჩანაწერს"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:72
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:72
 #, kde-format
 msgid "Incidence deletion failed: %1"
 msgstr "შემთხვევის წაშლა ჩავარდა: %1"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:79
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:79
 #, kde-format
 msgid "Event “%1” deleted (item id: %2)"
 msgstr "მოვლენა \"%1\" წაიშალა (ელემენტის id: %2)"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:82
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:82
 #, kde-format
 msgid "To-do “%1” deleted (item id: %2)"
 msgstr "გასაკეთებელი \"%1\" წაიშალა (ელემენტის id: %2)"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:85
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:85
 #, kde-format
 msgid "Journal entry “%1” deleted (item id: %2)"
 msgstr "ჟურნალის ჩანაწერი \"%1\" წაიშალა (ელემენტის id: %2)"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:88
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:88
 #, kde-format
 msgid "“%1” deleted (item id: %2)"
 msgstr "\"%1\" წაიშალა (ელემენტის id: %2)"
 
-#: editmailtool/editmailtool.cpp:24
+#: src/tools/editmailtool/editmailtool.cpp:24
 #, kde-format
 msgid "Edit Mail"
 msgstr "ელფოსტის ჩასწორება"
 
-#: editmailtool/editmailtooljob.cpp:39
-#: forwardmailtool/forwardmailtooljob.cpp:37
-#: markmailtool/markmailtooljob.cpp:43 movemailtool/movemailtooljob.cpp:69
-#: openmailtool/openmailtooljob.cpp:32 readmailtool/readmailtooljob.cpp:107
+#: src/tools/editmailtool/editmailtooljob.cpp:39
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
+#: src/tools/markmailtool/markmailtooljob.cpp:43
+#: src/tools/movemailtool/movemailtooljob.cpp:50
+#: src/tools/openmailtool/openmailtooljob.cpp:32
+#: src/tools/readmailtool/readmailtooljob.cpp:107
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "ფოსტის id მთელი დადებითი რიცხვი უნდა იყოს"
 
-#: editmailtool/editmailtooljob.cpp:53 markmailtool/markmailtooljob.cpp:56
-#: movemailtool/movemailtooljob.cpp:84 readmailtool/readmailtooljob.cpp:151
+#: src/tools/editmailtool/editmailtooljob.cpp:53
+#: src/tools/markmailtool/markmailtooljob.cpp:56
+#: src/tools/movemailtool/movemailtooljob.cpp:65
+#: src/tools/readmailtool/readmailtooljob.cpp:151
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "ელფოსტის გამოთხოვა ჩავარდა: %1"
 
-#: editmailtool/editmailtooljob.cpp:58 markmailtool/markmailtooljob.cpp:61
-#: movemailtool/movemailtooljob.cpp:89 readmailtool/readmailtooljob.cpp:156
+#: src/tools/editmailtool/editmailtooljob.cpp:58
+#: src/tools/markmailtool/markmailtooljob.cpp:61
+#: src/tools/movemailtool/movemailtooljob.cpp:70
+#: src/tools/readmailtool/readmailtooljob.cpp:156
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "ელფოსტა %1 აღმოჩენილი არაა"
 
-#: editmailtool/editmailtooljob.cpp:86
+#: src/tools/editmailtool/editmailtooljob.cpp:86
 #, kde-format
 msgid ""
 "Mail %1 is not stored in a Drafts folder, it can't be edited. Use mail_open "
@@ -776,244 +843,288 @@ msgstr ""
 "ფოსტა %1 მონახაზების საქაღალდეში არაა დამახსოვრებული. მისი ჩასწორება "
 "შეუძლებელია. გამოიყენეთ ამის ნაცვლად mail_open, ან mail_reply"
 
-#: editmailtool/editmailtooljob.cpp:101
+#: src/tools/editmailtool/editmailtooljob.cpp:101
 #, kde-format
 msgid "Unable to edit mail %1: %2"
 msgstr "ელფოსტის %1 ჩასწორება შეუძლებელია: %2"
 
-#: editmailtool/editmailtooljob.cpp:108
+#: src/tools/editmailtool/editmailtooljob.cpp:108
 #, kde-format
 msgid "Unable to edit mail %1: KMail main window is not available"
 msgstr ""
 "ელფოსტის %1 ჩასწორება შეუძლებელია: KMail-ის მთავარი ფანჯარა ხელმისაწვდომი "
 "არაა"
 
-#: editmailtool/editmailtooljob.cpp:111
+#: src/tools/editmailtool/editmailtooljob.cpp:111
 #, kde-format
 msgid "Draft mail %1 opened in a KMail composer"
 msgstr "ელფოსტის მონახაზი %1 ღიაა KMail-ის კომპოზიტორში"
 
-#: forwardmailtool/forwardmailtool.cpp:30
+#: src/tools/forwardmailtool/forwardmailtool.cpp:30
 #, kde-format
 msgid "Forward Mail"
 msgstr "ელფოსტის გადაგზავნა"
 
-#: forwardmailtool/forwardmailtool.cpp:64
+#: src/tools/forwardmailtool/forwardmailtool.cpp:64
 #, kde-format
 msgid "Argument mode must be one of: inline, attachment"
 msgstr "არგუმენტი mode უნდა იყოს ერთერთი სიიდან: 'inline', 'attachment'"
 
-#: forwardmailtool/forwardmailtooljob.cpp:49
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:49
 #, kde-format
 msgid "Unable to forward mail %1: %2"
 msgstr "ელფოსტის %1 გადაგზავნა შეუძლებელია: %2"
 
-#: forwardmailtool/forwardmailtooljob.cpp:56
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:56
 #, kde-format
 msgid "Unable to forward mail %1: KMail main window is not available"
 msgstr ""
 "ელფოსტის %1 გადაგზავნა შეუძლებელია: KMail-ის მთავარი ფანჯარა ხელმისაწვდომი "
 "არაა"
 
-#: forwardmailtool/forwardmailtooljob.cpp:59
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:59
 #, kde-format
 msgid "Forward composer opened in KMail for mail %1"
 msgstr "გადაგზავნის კომპოზიტორი გაიხსნა KMail-ში ელფოსტისთვის %1"
 
-#: freebusytool/freebusytool.cpp:27
+#: src/tools/freebusytool/freebusytool.cpp:27
 #, kde-format
 msgid "Free/Busy"
 msgstr "თავისუფალი/დაკავებული"
 
-#: freebusytool/freebusytooljob.cpp:72
+#: src/tools/freebusytool/freebusytooljob.cpp:72
 #, kde-format
 msgid "Free for the whole period from %1 to %2"
 msgstr "თავისუფალი მთელი პერიოდისთვის შუალედიდან %1 - %2"
 
-#: kcm/kcm_akonadimcpserver.cpp:73
-#, kde-format
-msgid "Enabled"
-msgstr "ჩართულია"
-
-#: kcm/kcm_akonadimcpserver.cpp:74
-#, kde-format
-msgctxt "@option:check"
-msgid "Ask confirmation before running tools which modify data"
-msgstr ""
-"დადასტურების მოთხოვნა იმ ხელსაწყოების გაშვებამდე, რომლებიც მონაცემებს ცვლიან"
-
-#: listaddressbooks/listaddressbookstool.cpp:21
+#: src/tools/listaddressbooks/listaddressbookstool.cpp:21
 #, kde-format
 msgid "List Address Books"
 msgstr "მისამართების წიგნების ჩამონათვალი"
 
-#: listaddressbooks/listaddressbookstooljob.cpp:54
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:54
 #, kde-format
 msgid "No address book found"
 msgstr "მისამართის წიგნები აღმოჩენილი არაა"
 
-#: listcalendars/listcalendarstool.cpp:21
+#: src/tools/listcalendars/listcalendarstool.cpp:21
 #, kde-format
 msgid "List Calendars"
 msgstr "კალენდრების ჩამონათვალი"
 
-#: listcalendars/listcalendarstooljob.cpp:83
+#: src/tools/listcalendars/listcalendarstooljob.cpp:83
 #, kde-format
 msgid "No calendar found"
 msgstr "კალენდარი აღმოჩენილი არაა"
 
-#: listidentities/listidentitiestool.cpp:22
+#: src/tools/listidentities/listidentitiestool.cpp:22
 #, kde-format
 msgid "List Identities"
 msgstr "იდენტიფიკატორების ჩამოთვლა"
 
-#: listidentities/listidentitiestool.cpp:42
+#: src/tools/listidentities/listidentitiestool.cpp:42
 #, kde-format
 msgid "No Identity found"
 msgstr "იდენტიფიკატორი აღმოჩენილი არაა"
 
-#: mailsearch/searchmailtool.cpp:27
-#, kde-format
-msgid "Search Mail"
-msgstr "ელფოსტაში ძებნა"
+#: src/tools/listmailfolders/listmailfolderstool.cpp:21
+#, fuzzy, kde-format
+#| msgid "List Calendars"
+msgid "List Mail Folders"
+msgstr "კალენდრების ჩამონათვალი"
 
-#: mailsearch/searchmailtool.cpp:67
-#, kde-format
-msgid "Unknown mail field: %1"
-msgstr "უცნობი ელფოსტის ველი: %1"
-
-#: mailsearch/searchmailtool.cpp:71
-#, kde-format
-msgid "Argument field must be a string"
-msgstr "არგუმენტი field სტრიქონი უნდა იყოს"
-
-#: mailsearch/searchmailtool.cpp:79
-#, kde-format
-msgid "Argument limit must be an integer between 1 and %1"
-msgstr "არგუმენტი limit უნდა იყოს მთელი რიცხვი შუალედიდან 1 - %1"
-
-#: mailsearch/searchmailtool.cpp:84
-#, kde-format
-msgid "Argument limit must be an integer"
-msgstr "არგუმენტი limit მთელი რიცხვი უნდა იყოს"
-
-#: mailsearch/searchmailtooljob.cpp:97
-#, kde-format
-msgid "Mail search failed: %1"
-msgstr "ელფოსტის ძებნა ჩავარდა: %1"
-
-#: mailsearch/searchmailtooljob.cpp:113 readmailtool/readmailtooljob.cpp:193
-#, kde-format
-msgid "(No subject)"
-msgstr "(სათაურის გარეშე)"
-
-#: mailsearch/searchmailtooljob.cpp:136
-#, kde-format
-msgid "No mail found for “%1”"
-msgstr "\"%1\"-ისთვის ელფოსტა აღმოჩენილი არაა"
-
-#: main.cpp:35 main.cpp:37
-#, kde-format
-msgid "Akonadi MCP Server"
-msgstr "Akonadi-ის MCP სერვერი"
-
-#: main.cpp:39
-#, kde-format
-msgid "Copyright © 2026 Laurent Montel"
-msgstr "© 2026 Laurent Montel, ყველა უფლება დაცულია"
-
-#: main.cpp:40
-#, kde-format
-msgctxt "@info:credit"
-msgid "Laurent Montel"
-msgstr "ლორან მონტელი"
-
-#: main.cpp:40
-#, kde-format
-msgid "Maintainer"
-msgstr "წამყვანი პროგრამისტი"
-
-#: main.cpp:63
-#, kde-format
-msgid "Akonadi MCP Server is already running."
-msgstr "Akonadi-ის MCP სერვერი უკვე გაშვებულია."
-
-#: markmailtool/markmailtool.cpp:39
-#, kde-format
-msgid "Mark Mail"
-msgstr "ელფოსტის მარკირება"
-
-#: markmailtool/markmailtool.cpp:70
-#, kde-format
-msgid "Argument read must be a boolean"
-msgstr "არგუმენტი read ლოგიკური მნიშვნელობა უნდა იყოს"
-
-#: markmailtool/markmailtool.cpp:76
-#, kde-format
-msgid "Argument important must be a boolean"
-msgstr "არგუმენტი important ლოგიკური მნიშვნელობა უნდა იყოს"
-
-#: markmailtool/markmailtool.cpp:80
-#, kde-format
-msgid "At least one of read or important must be given"
-msgstr "საჭიროა, სულ ცოტა, ერთი წაკითხულის, ან მნიშვნელოვნის გადაცემა"
-
-#: markmailtool/markmailtooljob.cpp:75
-#, kde-format
-msgid "Mail modification failed: %1"
-msgstr "ელფოსტის შეცვლა ჩავარდა: %1"
-
-#: markmailtool/markmailtooljob.cpp:78
-#, kde-format
-msgid "Mail %1 modified"
-msgstr "ელფოსტა %1 შეიცვალა"
-
-#: movemailtool/movemailtool.cpp:25
-#, kde-format
-msgid "Move Mail"
-msgstr "ელფოსტის გადატანა"
-
-#: movemailtool/movemailtool.cpp:60
-#, kde-format
-msgid "Argument folder must be a string"
-msgstr "არგუმენტი folder სტრიქონი უნდა იყოს"
-
-#: movemailtool/movemailtool.cpp:64
-#, kde-format
-msgid "Argument folder must not be empty"
-msgstr "არგუმენტი folder ცარიელი არ უნდა იყოს"
-
-#: movemailtool/movemailtool.cpp:73
-#, kde-format
-msgid "Argument folder_id must be a positive integer"
-msgstr "არგუმენტი folder_id დადებითი მთელი რიცხვი უნდა იყოს"
-
-#: movemailtool/movemailtool.cpp:80 movemailtool/movemailtooljob.cpp:71
-#, kde-format
-msgid "Exactly one of folder or folder_id must be given"
-msgstr "საჭიროა ზუსტად ერთი საქაღალდე, ან folder_id"
-
-#: movemailtool/movemailtooljob.cpp:94
-#, kde-format
-msgid "Item %1 is not a mail"
-msgstr "ელემენტი %1 ელფოსტა არაა"
-
-#: movemailtool/movemailtooljob.cpp:107
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
+#: src/tools/movemailtool/movemailtooljob.cpp:88
 #, kde-format
 msgid "Mail folder fetch failed: %1"
 msgstr "ელფოსტის საქაღალდის გამოთხოვა ჩავარდა: %1"
 
-#: movemailtool/movemailtooljob.cpp:124
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:64
+#, fuzzy, kde-format
+#| msgid "No Drafts folder found"
+msgid "No mail folder found"
+msgstr "მონახაზების საქაღალდე აღმოჩენილი არაა"
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Create Mail Transport"
+msgid "List Mail Transports"
+msgstr "ელფოსტის ტრანსპორტის შექმნა"
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:44
+#, fuzzy, kde-format
+#| msgid "No mail transport found with id %1"
+msgid "No Mail Transport found"
+msgstr "id-ით %1 ელფოსტის ტრანსპორტი აღმოჩენილი არაა"
+
+#: src/tools/mailsearch/searchmailtool.cpp:27
+#, kde-format
+msgid "Search Mail"
+msgstr "ელფოსტაში ძებნა"
+
+#: src/tools/mailsearch/searchmailtool.cpp:67
+#, kde-format
+msgid "Unknown mail field: %1"
+msgstr "უცნობი ელფოსტის ველი: %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:71
+#, kde-format
+msgid "Argument field must be a string"
+msgstr "არგუმენტი field სტრიქონი უნდა იყოს"
+
+#: src/tools/mailsearch/searchmailtool.cpp:79
+#, kde-format
+msgid "Argument limit must be an integer between 1 and %1"
+msgstr "არგუმენტი limit უნდა იყოს მთელი რიცხვი შუალედიდან 1 - %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:84
+#, kde-format
+msgid "Argument limit must be an integer"
+msgstr "არგუმენტი limit მთელი რიცხვი უნდა იყოს"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:97
+#, kde-format
+msgid "Mail search failed: %1"
+msgstr "ელფოსტის ძებნა ჩავარდა: %1"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:113
+#: src/tools/readmailtool/readmailtooljob.cpp:193
+#, kde-format
+msgid "(No subject)"
+msgstr "(სათაურის გარეშე)"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:136
+#, kde-format
+msgid "No mail found for “%1”"
+msgstr "\"%1\"-ისთვის ელფოსტა აღმოჩენილი არაა"
+
+#: src/tools/markmailtool/markmailtool.cpp:39
+#, kde-format
+msgid "Mark Mail"
+msgstr "ელფოსტის მარკირება"
+
+#: src/tools/markmailtool/markmailtool.cpp:70
+#, kde-format
+msgid "Argument read must be a boolean"
+msgstr "არგუმენტი read ლოგიკური მნიშვნელობა უნდა იყოს"
+
+#: src/tools/markmailtool/markmailtool.cpp:76
+#, kde-format
+msgid "Argument important must be a boolean"
+msgstr "არგუმენტი important ლოგიკური მნიშვნელობა უნდა იყოს"
+
+#: src/tools/markmailtool/markmailtool.cpp:80
+#, kde-format
+msgid "At least one of read or important must be given"
+msgstr "საჭიროა, სულ ცოტა, ერთი წაკითხულის, ან მნიშვნელოვნის გადაცემა"
+
+#: src/tools/markmailtool/markmailtooljob.cpp:75
+#, kde-format
+msgid "Mail modification failed: %1"
+msgstr "ელფოსტის შეცვლა ჩავარდა: %1"
+
+#: src/tools/markmailtool/markmailtooljob.cpp:78
+#, kde-format
+msgid "Mail %1 modified"
+msgstr "ელფოსტა %1 შეიცვალა"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
+#, fuzzy, kde-format
+#| msgid "No Identity found"
+msgid "Modify Identity"
+msgstr "იდენტიფიკატორი აღმოჩენილი არაა"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:72
+#, fuzzy, kde-format
+#| msgid "Argument to must be an array of strings"
+msgid "Argument %1 must be an array of strings"
+msgstr "არგუმენტი to სტრიქონების მასივი უნდა იყოს"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
+#, fuzzy, kde-format
+#| msgid "Argument identity must be a positive integer"
+msgid "Argument identity_id must be a non-negative integer"
+msgstr "არგუმენტი identity დადებითი მთელი რიცხვი უნდა იყოს"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
+#, fuzzy, kde-format
+#| msgid "No mail transport found with id %1"
+msgid "No identity found with id %1"
+msgstr "id-ით %1 ელფოსტის ტრანსპორტი აღმოჩენილი არაა"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
+#, fuzzy, kde-format
+#| msgid "Argument due must be a string"
+msgid "Argument %1 must be a string"
+msgstr "არგუმენტი due სტრიქონი უნდა იყოს"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:130
+#, fuzzy, kde-format
+#| msgid "Argument name must be a non-empty string"
+msgid "Argument identity_name must be a non-empty string"
+msgstr "არგუმენტი name არაცარიელი სტრიქონი უნდა იყოს"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:134
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "An identity named “%1” already exists"
+msgstr "იდენტიფიკატორი \"%1\" შეიქმნა (uoid %2)"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:151
+#, kde-format
+msgid ""
+"Argument email_aliases cannot be combined with add_email_aliases or "
+"remove_email_aliases"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:229
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "Identity “%1” modified (uoid %2)"
+msgstr "იდენტიფიკატორი \"%1\" შეიქმნა (uoid %2)"
+
+#: src/tools/movemailtool/movemailtool.cpp:25
+#, kde-format
+msgid "Move Mail"
+msgstr "ელფოსტის გადატანა"
+
+#: src/tools/movemailtool/movemailtool.cpp:60
+#, kde-format
+msgid "Argument folder must be a string"
+msgstr "არგუმენტი folder სტრიქონი უნდა იყოს"
+
+#: src/tools/movemailtool/movemailtool.cpp:64
+#, kde-format
+msgid "Argument folder must not be empty"
+msgstr "არგუმენტი folder ცარიელი არ უნდა იყოს"
+
+#: src/tools/movemailtool/movemailtool.cpp:73
+#, kde-format
+msgid "Argument folder_id must be a positive integer"
+msgstr "არგუმენტი folder_id დადებითი მთელი რიცხვი უნდა იყოს"
+
+#: src/tools/movemailtool/movemailtool.cpp:80
+#: src/tools/movemailtool/movemailtooljob.cpp:52
+#, kde-format
+msgid "Exactly one of folder or folder_id must be given"
+msgstr "საჭიროა ზუსტად ერთი საქაღალდე, ან folder_id"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:75
+#, kde-format
+msgid "Item %1 is not a mail"
+msgstr "ელემენტი %1 ელფოსტა არაა"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:105
 #, kde-format
 msgid "Mail folder %1 not found"
 msgstr "ელფოსტის საქაღალდე %1 აღმოჩენილი არაა"
 
-#: movemailtool/movemailtooljob.cpp:147
+#: src/tools/movemailtool/movemailtooljob.cpp:128
 #, kde-format
 msgid "Mail folder “%1” not found"
 msgstr "ელფოსტის საქაღალდე %1 აღმოჩენილი არაა"
 
-#: movemailtool/movemailtooljob.cpp:156
+#: src/tools/movemailtool/movemailtooljob.cpp:137
 #, kde-format
 msgid ""
 "Several mail folders match “%1”, use the full path or folder_id:\n"
@@ -1023,43 +1134,43 @@ msgstr ""
 "folder_id:\n"
 "%2"
 
-#: movemailtool/movemailtooljob.cpp:165
+#: src/tools/movemailtool/movemailtooljob.cpp:146
 #, kde-format
 msgid "Mail %1 is already in folder “%2”"
 msgstr "ელფოსტა %1 უკვე \"%2\" საქაღალდეშია"
 
-#: movemailtool/movemailtooljob.cpp:169
+#: src/tools/movemailtool/movemailtooljob.cpp:150
 #, kde-format
 msgid "Mail folder “%1” is read-only"
 msgstr "ელფოსტის საქაღალდე \"%1\" მხოლოდ-წაკითხვადია"
 
-#: movemailtool/movemailtooljob.cpp:180
+#: src/tools/movemailtool/movemailtooljob.cpp:161
 #, kde-format
 msgid "Mail move failed: %1"
 msgstr "ელფოსტის გადატანა ჩავარდა: %1"
 
-#: movemailtool/movemailtooljob.cpp:183
+#: src/tools/movemailtool/movemailtooljob.cpp:164
 #, kde-format
 msgid "Mail %1 moved to folder “%2”"
 msgstr "ელფოსტა %1 გადატანილია საქაღალდეში \"%2\""
 
-#: openmailtool/openmailtool.cpp:24
+#: src/tools/openmailtool/openmailtool.cpp:24
 #, kde-format
 msgid "Open Mail"
 msgstr "ელფოსტის გახსნა"
 
-#: openmailtool/openmailtooljob.cpp:44
+#: src/tools/openmailtool/openmailtooljob.cpp:44
 #, kde-format
 msgid "Unable to open mail %1: %2"
 msgstr "ელფოსტის %1 გახსნა შეუძლებელია: %2"
 
-#: openmailtool/openmailtooljob.cpp:51
+#: src/tools/openmailtool/openmailtooljob.cpp:51
 #, kde-format
 msgid "Mail %1 not found or KMail main window is not available"
 msgstr ""
 "ელფოსტა %1 აღმოჩენილი არაა, ან KMail-ის მთავარი ფანჯარა ხელმიუწვდომელია"
 
-#: openmailtool/openmailtooljob.cpp:54
+#: src/tools/openmailtool/openmailtooljob.cpp:54
 #, kde-format
 msgid ""
 "Mail %1 displayed in a read-only KMail viewer, it can't be modified there"
@@ -1067,44 +1178,42 @@ msgstr ""
 "ელფოსტა %1 ნაჩვენებია მხოლოდ-წაკითხვად რეჟიმში KMail-ის დამთვალიერებელში. "
 "მას იქ ვერ შეცვლით"
 
-#: readmailtool/readmailtool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Create Mail"
+#: src/tools/readmailtool/readmailtool.cpp:31
+#, kde-format
 msgid "Read Mail"
-msgstr "ელფოსტის შექმნა"
+msgstr "ელფოსტის წაკითხვა"
 
-#: readmailtool/readmailtool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Argument limit must be an integer between 1 and %1"
+#: src/tools/readmailtool/readmailtool.cpp:64
+#, kde-format
 msgid "Argument max_length must be an integer between %1 and %2"
-msgstr "არგუმენტი limit უნდა იყოს მთელი რიცხვი შუალედიდან 1 - %1"
+msgstr "არგუმენტი max_length უნდა იყოს მთელი რიცხვი შუალედიდან %1 - %2"
 
-#: readmailtool/readmailtooljob.cpp:79
+#: src/tools/readmailtool/readmailtooljob.cpp:79
 #, kde-format
 msgid "(Unnamed)"
-msgstr ""
+msgstr "(უსახელო)"
 
-#: readmailtool/readmailtooljob.cpp:239
+#: src/tools/readmailtool/readmailtooljob.cpp:239
 #, kde-format
 msgid "(No text body)"
-msgstr ""
+msgstr "(ტექსტის სხეულის გარეშე)"
 
-#: readmailtool/readmailtooljob.cpp:242
+#: src/tools/readmailtool/readmailtooljob.cpp:242
 #, kde-format
 msgid "[Body truncated, %1 of %2 characters shown]"
-msgstr ""
+msgstr "[სხეული წაკვეთილია. ნაჩვენებია %1 სიმბოლო %2-დან]"
 
-#: replymailtool/replymailtool.cpp:44
+#: src/tools/replymailtool/replymailtool.cpp:44
 #, kde-format
 msgid "Reply to Mail"
 msgstr "პასუხი ელფოსტაზე"
 
-#: replymailtool/replymailtool.cpp:81
+#: src/tools/replymailtool/replymailtool.cpp:81
 #, kde-format
 msgid "Argument strategy must be one of: smart, author, list, all"
 msgstr "არგუმენტის სტრატეგია უნდა იყოს ერთერთი: smart, author, list, all"
 
-#: replymailtool/replymailtooljob.cpp:38
+#: src/tools/replymailtool/replymailtooljob.cpp:38
 #, kde-format
 msgid ""
 "Mail id must be a positive integer and reply strategy must be smart, author, "
@@ -1113,195 +1222,195 @@ msgstr ""
 "ფოსტის id უნდა იყოს დადებითი მთელი რიცხვი და პასუხის სტრატეგია უნდა იყოს "
 "ერთერთი სიიდან: smart, author, list or all"
 
-#: replymailtool/replymailtooljob.cpp:50
+#: src/tools/replymailtool/replymailtooljob.cpp:50
 #, kde-format
 msgid "Unable to reply to mail %1: %2"
 msgstr "ვერ ვუპასუხე ფოსტას %1: %2"
 
-#: replymailtool/replymailtooljob.cpp:57
+#: src/tools/replymailtool/replymailtooljob.cpp:57
 #, kde-format
 msgid "Unable to reply to mail %1: KMail main window is not available"
 msgstr ""
 "ელფოსტაზე %1 პასუხი შეუძლებელია: KMail-ის მთავარი ფანჯარა ხელმისაწვდომი არაა"
 
-#: replymailtool/replymailtooljob.cpp:60
+#: src/tools/replymailtool/replymailtooljob.cpp:60
 #, kde-format
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "ელფოსტის კომპოზიტორი გაიხსნა KMail-ში ელფოსტისთვის %1"
 
-#: todolisttool/todolisttool.cpp:27
+#: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
 msgid "To-do List"
 msgstr "განრიგის სია"
 
-#: todolisttool/todolisttool.cpp:48
+#: src/tools/todolisttool/todolisttool.cpp:48
 #, kde-format
 msgid "Argument include_completed must be a boolean"
 msgstr "არგუმენტი include_completed ლოგიკური მნიშვნელობა უნდა იყოს"
 
-#: todolisttool/todolisttool.cpp:56
+#: src/tools/todolisttool/todolisttool.cpp:56
 #, kde-format
 msgid "Argument due_within_days must be an integer between 1 and %1"
 msgstr "არგუმენტი due_within_days უნდა იყოს მთელი რიცხვი შუალედიდან 1 - %1"
 
-#: todolisttool/todolisttool.cpp:61
+#: src/tools/todolisttool/todolisttool.cpp:61
 #, kde-format
 msgid "Argument due_within_days must be an integer"
 msgstr "არგუმენტი due_within_days მთელი რიცხვი უნდა იყოს"
 
-#: todolisttool/todolisttooljob.cpp:96
+#: src/tools/todolisttool/todolisttooljob.cpp:96
 #, kde-format
 msgid "No to-do found"
 msgstr "გასაკეთებლები აღმოჩენილი არაა"
 
-#: upcomingbirthdaystool/upcomingbirthdaystool.cpp:28
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:28
 #, kde-format
 msgid "Upcoming Birthdays"
 msgstr "მოახლოებული დაბადების დღეები"
 
-#: upcomingbirthdaystool/upcomingbirthdaystool.cpp:45
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:45
 #, kde-format
 msgid "Argument days must be an integer between 1 and %1"
 msgstr "არგუმენტი days უნდა იყოს მთელი რიცხვი შუალედიდან 1 - %1"
 
-#: upcomingbirthdaystool/upcomingbirthdaystool.cpp:50
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:50
 #, kde-format
 msgid "Argument days must be an integer"
 msgstr "არგუმენტი days მთელი რიცხვი უნდა იყოს"
 
-#: upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:54
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:54
 #, kde-format
 msgid "Number of days must be a positive integer"
 msgstr "დღეების რაოდენობა მთელი დადებითი რიცხვი უნდა იყოს"
 
-#: upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
 #, kde-format
 msgid "No birthday in the next day"
 msgid_plural "No birthday in the next %1 days"
 msgstr[0] "ხვალ დაბადების დღეები არაა"
 msgstr[1] "შემდეგ %1 დღეში დაბადების დღეები არაა"
 
-#: updatecontacttool/updatecontacttool.cpp:26
+#: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format
 msgid "Update Contact"
 msgstr "კონტაქტის განახლება"
 
-#: updatecontacttool/updatecontacttool.cpp:97
+#: src/tools/updatecontacttool/updatecontacttool.cpp:97
 #, kde-format
 msgid "Argument organization must be a string"
 msgstr "არგუმენტი organization სტრიქონი უნდა იყოს"
 
-#: updatecontacttool/updatecontacttool.cpp:102
+#: src/tools/updatecontacttool/updatecontacttool.cpp:102
 #, kde-format
 msgid "Argument note must be a string"
 msgstr "არგუმენტი note სტრიქონი უნდა იყოს"
 
-#: updatecontacttool/updatecontacttool.cpp:108
+#: src/tools/updatecontacttool/updatecontacttool.cpp:108
 #, kde-format
 msgid "Argument birthday must be a string"
 msgstr "არგუმენტი birthday სტრიქონი უნდა იყოს"
 
-#: updatecontacttool/updatecontacttool.cpp:122
-#: updatecontacttool/updatecontacttooljob.cpp:46
-#: updateincidencetool/updateincidencetool.cpp:160
-#: updateincidencetool/updateincidencetooljob.cpp:53
+#: src/tools/updatecontacttool/updatecontacttool.cpp:122
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
+#: src/tools/updateincidencetool/updateincidencetool.cpp:160
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
 #, kde-format
 msgid "No field to update"
 msgstr "გასაახლებელი ველის გარეშე"
 
-#: updatecontacttool/updatecontacttooljob.cpp:84
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:84
 #, kde-format
 msgid "Contact modification failed: %1"
 msgstr "კონტაქტის შეცვლა ჩავარდა: %1"
 
-#: updatecontacttool/updatecontacttooljob.cpp:87
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:87
 #, kde-format
 msgid "Contact “%1” updated (item id: %2)"
 msgstr "კონტაქტი \"%1\" განახლდა (ელემენტის id: %2)"
 
-#: updateincidencetool/updateincidencetool.cpp:31
+#: src/tools/updateincidencetool/updateincidencetool.cpp:31
 #, kde-format
 msgid "Update Incidence"
 msgstr "შემთხვევის განახლება"
 
-#: updateincidencetool/updateincidencetool.cpp:87
+#: src/tools/updateincidencetool/updateincidencetool.cpp:87
 #, kde-format
 msgid "Argument description must be a string"
 msgstr "არგუმენტი description სტრიქონი უნდა იყოს"
 
-#: updateincidencetool/updateincidencetool.cpp:92
+#: src/tools/updateincidencetool/updateincidencetool.cpp:92
 #, kde-format
 msgid "Argument location must be a string"
 msgstr "არგუმენტი location სტრიქონი უნდა იყოს"
 
-#: updateincidencetool/updateincidencetool.cpp:119
+#: src/tools/updateincidencetool/updateincidencetool.cpp:119
 #, kde-format
 msgid "Argument due must be a string"
 msgstr "არგუმენტი due სტრიქონი უნდა იყოს"
 
-#: updateincidencetool/updateincidencetool.cpp:133
+#: src/tools/updateincidencetool/updateincidencetool.cpp:133
 #, kde-format
 msgid "Arguments start and due must both be dates or both be date-times"
 msgstr "არგუმენტები start და due, ორივე, ან თარიღი უნდა იყოს, ან თარიღი-დრო"
 
-#: updateincidencetool/updateincidencetool.cpp:153
+#: src/tools/updateincidencetool/updateincidencetool.cpp:153
 #, kde-format
 msgid "Argument completed must be a boolean"
 msgstr "არგუმენტი completed ლოგიკური მნიშვნელობა უნდა იყოს"
 
-#: updateincidencetool/updateincidencetooljob.cpp:95
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:95
 #, kde-format
 msgid "Incidence modification failed: %1"
 msgstr "შემთხვევის შეცვლა ჩავარდა: %1"
 
-#: updateincidencetool/updateincidencetooljob.cpp:102
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:102
 #, kde-format
 msgid "Event “%1” updated (item id: %2)"
 msgstr "მოვლენა \"%1\" განახლდა (ელემენტის id: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:105
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:105
 #, kde-format
 msgid "To-do “%1” updated (item id: %2)"
 msgstr "გასაკეთებელი \"%1\" განახლდა (ელემენტის id: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:108
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:108
 #, kde-format
 msgid "Journal entry “%1” updated (item id: %2)"
 msgstr "ჟურნალის ჩანაწერი \"%1\" განახლდა (ელემენტის id: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:111
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:111
 #, kde-format
 msgid "“%1” updated (item id: %2)"
 msgstr "\"%1\" განახლდა (ელემენტის id: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:120
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:120
 #, kde-format
 msgid "Argument end is only valid for events"
 msgstr "არგუმენტი end, მხოლოდ, მოვლენებისთვისაა სწორი"
 
-#: updateincidencetool/updateincidencetooljob.cpp:123
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:123
 #, kde-format
 msgid "Arguments due, priority and completed are only valid for to-dos"
 msgstr ""
 "არგუმენტების დრო, პრიორიტეტი და დასრულებულობა, მხოლოდ, გასაკეთებლებისთვისაა"
 
-#: updateincidencetool/updateincidencetooljob.cpp:159
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
 #, kde-format
 msgid "Argument end must be a date for an all-day event"
 msgstr "არგუმენტი end მთელდღიანი მოვლენისთვის თარიღი უნდა იყოს"
 
-#: updateincidencetool/updateincidencetooljob.cpp:159
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
 #, kde-format
 msgid "Argument end must be a date-time for a timed event"
 msgstr "არგუმენტი end ზუსტი დროის თარიღისთვის თარიღი-დრო ფორმატში უნდა იყოს"
 
-#: updateincidencetool/updateincidencetooljob.cpp:201
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:201
 #, kde-format
 msgid "Start and due dates of a to-do must both be dates or both be date-times"
 msgstr ""
 "გასაკეთებლის start და due თარიღები, ორივე, ან თარიღი უნდა იყოს, ან თარიღი-დრო"
 
-#: updateincidencetool/updateincidencetooljob.cpp:204
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:204
 #, kde-format
 msgid "Due date must not be before start"
 msgstr "მოხდენის თარიღი დასაწყისამდე არ უნდა იყოს"

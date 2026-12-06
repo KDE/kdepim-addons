@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook_importexportplugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 12:24+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2017-09-29 18:09+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -72,31 +72,31 @@ msgstr "<qt>Не могу да отворим фајл <b>%1</b>.</qt>"
 msgid "<qt>Unable to open file <b>%1</b>.</qt>"
 msgstr "<qt>Не могу да отворим фајл <b>%1</b>.</qt>"
 
-#: csv/import/csvimportdialog.cpp:166
+#: csv/import/csvimportdialog.cpp:167
 #, kde-format
 msgctxt "@title:window"
 msgid "CSV Import Dialog"
 msgstr "Дијалог увоза из ЦСВ‑а"
 
-#: csv/import/csvimportdialog.cpp:221
+#: csv/import/csvimportdialog.cpp:222
 #, kde-format
 msgctxt "@label"
 msgid "Importing contacts"
 msgstr "Увоз контаката"
 
-#: csv/import/csvimportdialog.cpp:292
+#: csv/import/csvimportdialog.cpp:293
 #, kde-format
 msgctxt "@label"
 msgid "File to import:"
 msgstr "Фајл за увоз:"
 
-#: csv/import/csvimportdialog.cpp:300
+#: csv/import/csvimportdialog.cpp:301
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select a csv file to import"
 msgstr "Изаберите ЦСВ фајл за увоз."
 
-#: csv/import/csvimportdialog.cpp:302
+#: csv/import/csvimportdialog.cpp:303
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -106,63 +106,63 @@ msgstr ""
 "Кликом на ово дугме позивате бирач фајлова у којем можете изабрати ЦСВ фајл "
 "за увоз."
 
-#: csv/import/csvimportdialog.cpp:309
+#: csv/import/csvimportdialog.cpp:310
 #, kde-format
 msgctxt "@title:group"
 msgid "Delimiter"
 msgstr "Раздвајач"
 
-#: csv/import/csvimportdialog.cpp:319
+#: csv/import/csvimportdialog.cpp:320
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Comma"
 msgstr "запета"
 
-#: csv/import/csvimportdialog.cpp:320
+#: csv/import/csvimportdialog.cpp:321
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a comma"
 msgstr "Поставите запету као раздвајач поља."
 
-#: csv/import/csvimportdialog.cpp:321
+#: csv/import/csvimportdialog.cpp:322
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the comma as a field separator."
 msgstr "Изаберите ову опцију ако запета служи као раздвајач у ЦСВ фајлу."
 
-#: csv/import/csvimportdialog.cpp:326
+#: csv/import/csvimportdialog.cpp:327
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Semicolon"
 msgstr "тачка-запета"
 
-#: csv/import/csvimportdialog.cpp:327
+#: csv/import/csvimportdialog.cpp:328
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a semicolon"
 msgstr "Поставите тачку-запету као раздвајач поља."
 
-#: csv/import/csvimportdialog.cpp:328
+#: csv/import/csvimportdialog.cpp:329
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the semicolon as a field separator."
 msgstr "Изаберите ову опцију ако тачка-запета служи као раздвајач у ЦСВ фајлу."
 
-#: csv/import/csvimportdialog.cpp:332
+#: csv/import/csvimportdialog.cpp:333
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Tabulator"
 msgstr "табулатор"
 
-#: csv/import/csvimportdialog.cpp:333
+#: csv/import/csvimportdialog.cpp:334
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a tab character"
 msgstr "Поставите знак табулатора као раздвајач поља."
 
-#: csv/import/csvimportdialog.cpp:334
+#: csv/import/csvimportdialog.cpp:335
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -171,19 +171,19 @@ msgid ""
 msgstr ""
 "Изаберите ову опцију ако знак табулатора служи као раздвајач у ЦСВ фајлу."
 
-#: csv/import/csvimportdialog.cpp:338
+#: csv/import/csvimportdialog.cpp:339
 #, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Space"
 msgstr "размак"
 
-#: csv/import/csvimportdialog.cpp:339
+#: csv/import/csvimportdialog.cpp:340
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a space character"
 msgstr "Поставите знак размака као раздвајач поља."
 
-#: csv/import/csvimportdialog.cpp:340
+#: csv/import/csvimportdialog.cpp:341
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -191,7 +191,7 @@ msgid ""
 "separator."
 msgstr "Изаберите ову опцију ако знак размака служи као раздвајач у ЦСВ фајлу."
 
-#: csv/import/csvimportdialog.cpp:344
+#: csv/import/csvimportdialog.cpp:345
 #, fuzzy, kde-format
 #| msgctxt "@option:radio Custum field separator"
 #| msgid "Other"
@@ -199,14 +199,14 @@ msgctxt "@option:radio Custom field separator"
 msgid "Other"
 msgstr "други..."
 
-#: csv/import/csvimportdialog.cpp:345
+#: csv/import/csvimportdialog.cpp:346
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a custom character"
 msgstr "Поставите посебан знак као раздвајач поља."
 
 # rewrite-msgid: /delimiter/separator/
-#: csv/import/csvimportdialog.cpp:347
+#: csv/import/csvimportdialog.cpp:348
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -217,14 +217,14 @@ msgstr ""
 "ЦСВ фајлу."
 
 # rewrite-msgid: /delimiter/separator/
-#: csv/import/csvimportdialog.cpp:353
+#: csv/import/csvimportdialog.cpp:354
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the custom delimiter character"
 msgstr "Поставите посебан знак раздвајача."
 
 # rewrite-msgid: /delimiter/separator/
-#: csv/import/csvimportdialog.cpp:355
+#: csv/import/csvimportdialog.cpp:356
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -235,20 +235,20 @@ msgstr ""
 "Унесите посебан знак који ће се користити као раздвајач. Ако унесете више од "
 "једног знака, узеће се само први а остали ће бити занемарени."
 
-#: csv/import/csvimportdialog.cpp:361
+#: csv/import/csvimportdialog.cpp:362
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text quote:"
 msgstr "Наводник за текст:"
 
-#: csv/import/csvimportdialog.cpp:367
+#: csv/import/csvimportdialog.cpp:368
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the quote character"
 msgstr "Изаберите знак наводника."
 
 # rewrite-msgid: /delimiter/separator/
-#: csv/import/csvimportdialog.cpp:369
+#: csv/import/csvimportdialog.cpp:370
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -262,7 +262,7 @@ msgstr ""
 "раздвајач поља, онда ће свака запета која је део податка бити „цитирана“ "
 "овде задатим знаком."
 
-#: csv/import/csvimportdialog.cpp:374
+#: csv/import/csvimportdialog.cpp:375
 #, fuzzy, kde-format
 #| msgctxt "@item:inlistbox Qoute character option"
 #| msgid "\""
@@ -270,25 +270,25 @@ msgctxt "@item:inlistbox Quote character option"
 msgid "\""
 msgstr "\""
 
-#: csv/import/csvimportdialog.cpp:375
+#: csv/import/csvimportdialog.cpp:376
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "'"
 msgstr "'"
 
-#: csv/import/csvimportdialog.cpp:376
+#: csv/import/csvimportdialog.cpp:377
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "None"
 msgstr "никакав"
 
-#: csv/import/csvimportdialog.cpp:380
+#: csv/import/csvimportdialog.cpp:381
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "Формат датума:"
 
-#: csv/import/csvimportdialog.cpp:388
+#: csv/import/csvimportdialog.cpp:389
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -304,7 +304,7 @@ msgstr ""
 "две цифре</item><item>H: сати са две цифре</item><item>I: минути са две "
 "цифре</item><item>S: секунде са две цифре</item></list></para>"
 
-#: csv/import/csvimportdialog.cpp:399
+#: csv/import/csvimportdialog.cpp:400
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -328,37 +328,37 @@ msgstr ""
 "задаје формат типа „2012-01-04“.</para>"
 
 # rewrite-msgid: /Text codec/Encoding/
-#: csv/import/csvimportdialog.cpp:415
+#: csv/import/csvimportdialog.cpp:416
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Text codec:"
 msgstr "Кодирање:"
 
-#: csv/import/csvimportdialog.cpp:421
+#: csv/import/csvimportdialog.cpp:422
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the text codec"
 msgstr "Изаберите кодирање текста."
 
-#: csv/import/csvimportdialog.cpp:422
+#: csv/import/csvimportdialog.cpp:423
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose the character encoding of the data in your csv file."
 msgstr "Изаберите кодирање текстуалних података у ЦСВ фајлу."
 
-#: csv/import/csvimportdialog.cpp:426
+#: csv/import/csvimportdialog.cpp:427
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip first row of file"
 msgstr "Прескочи прву врсту у фајлу"
 
-#: csv/import/csvimportdialog.cpp:428
+#: csv/import/csvimportdialog.cpp:429
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Skip first row of csv file when importing"
 msgstr "Прескаче прву врсту ЦСВ фајла при увозу."
 
-#: csv/import/csvimportdialog.cpp:430
+#: csv/import/csvimportdialog.cpp:431
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -370,7 +370,7 @@ msgstr ""
 "података. У многим случајевима је први ред ЦСВ фајла коментар који описује "
 "редослед поља садржаних у фајлу."
 
-#: csv/import/csvimportdialog.cpp:446
+#: csv/import/csvimportdialog.cpp:447
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Apply Template..."
@@ -378,7 +378,7 @@ msgctxt "@action:button"
 msgid "Apply Template…"
 msgstr "Примени шаблон..."
 
-#: csv/import/csvimportdialog.cpp:447
+#: csv/import/csvimportdialog.cpp:448
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Save Template..."
@@ -386,61 +386,61 @@ msgctxt "@action:button"
 msgid "Save Template…"
 msgstr "Сачувај шаблон..."
 
-#: csv/import/csvimportdialog.cpp:468
+#: csv/import/csvimportdialog.cpp:469
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Local (%1)"
 msgstr "локални (%1)"
 
-#: csv/import/csvimportdialog.cpp:469
+#: csv/import/csvimportdialog.cpp:470
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Latin1"
 msgstr "латиница‑1"
 
-#: csv/import/csvimportdialog.cpp:470
+#: csv/import/csvimportdialog.cpp:471
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Unicode"
 msgstr "уникод"
 
-#: csv/import/csvimportdialog.cpp:471
+#: csv/import/csvimportdialog.cpp:472
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Microsoft Unicode"
 msgstr "Мајкрософтов уникод"
 
-#: csv/import/csvimportdialog.cpp:572
+#: csv/import/csvimportdialog.cpp:573
 #, kde-format
 msgctxt "@info:status"
 msgid "You must assign at least one column."
 msgstr "Морате да доделите бар једну колону."
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, kde-format
 msgctxt "@label"
 msgid "There are no templates available yet."
 msgstr "Још нема ниједног шаблона."
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, kde-format
 msgctxt "@title:window"
 msgid "No templates available"
 msgstr "Нема шаблона"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, kde-format
 msgctxt "@title:window"
 msgid "Template Name"
 msgstr "Име шаблона"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, kde-format
 msgctxt "@info"
 msgid "Please enter a name for the template:"
 msgstr "Унесите име за шаблон:"
 
-#: csv/import/csvimportdialog.cpp:697
+#: csv/import/csvimportdialog.cpp:702
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot open input file."
@@ -703,19 +703,19 @@ msgstr ""
 "поље пуног имена. Ово може бити неопходно да би се име исправно приказало на "
 "Г‑мејлу или Андроиду."
 
-#: vcards/engine/vcardviewerdialog.cpp:30
+#: vcards/engine/vcardviewerdialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "Увоз в‑карда"
 
-#: vcards/engine/vcardviewerdialog.cpp:53
+#: vcards/engine/vcardviewerdialog.cpp:54
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr "Желите ли да увезете овај контакт у свој адресар?"
 
-#: vcards/engine/vcardviewerdialog.cpp:63
+#: vcards/engine/vcardviewerdialog.cpp:64
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Import All..."

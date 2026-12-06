@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2026-10-16 09:08-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -72,7 +72,7 @@ msgstr "Configurar"
 msgid "Authentication Server verified:"
 msgstr "Servidor de autenticação verificado:"
 
-#: dkim-verify/dkimauthenticationverifiedserverdialog.cpp:27
+#: dkim-verify/dkimauthenticationverifiedserverdialog.cpp:28
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Authentication Verified Server"
@@ -103,7 +103,7 @@ msgstr "Servidor:"
 msgid "Do you want to delete selected server(s) name?"
 msgstr "Deseja excluir o nome do servidor selecionado?"
 
-#: dkim-verify/dkimconfiguredialog.cpp:28
+#: dkim-verify/dkimconfiguredialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure DKIM"
@@ -209,13 +209,13 @@ msgctxt "@action:button"
 msgid "Show Rules"
 msgstr "Mostrar regras"
 
-#: expireaccounttrashfolder/expireaccounttrashfolderconfigdialog.cpp:29
+#: expireaccounttrashfolder/expireaccounttrashfolderconfigdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Expiry Account Trash Folder"
 msgstr "Configurar expiração da pasta da Lixeira da conta"
 
-#: foldersettings/folderconfiguresettingsdialog.cpp:29
+#: foldersettings/folderconfiguresettingsdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Folder Settings"
@@ -329,7 +329,7 @@ msgstr "Linha de comando:"
 msgid "Executable:"
 msgstr "Executável:"
 
-#: openurlwith/openurlwithconfiguredialog.cpp:27
+#: openurlwith/openurlwithconfiguredialog.cpp:28
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Open Url With Plugin"
@@ -405,7 +405,7 @@ msgid_plural "Remove Rules"
 msgstr[0] "Remover regra"
 msgstr[1] "Remover regras"
 
-#: scamsettings/scamconfiguresettingsdialog.cpp:28
+#: scamsettings/scamconfiguresettingsdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Scam Settings"

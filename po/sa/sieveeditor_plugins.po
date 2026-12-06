@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 12:17+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2024-12-25 19:45+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -55,13 +55,13 @@ msgstr "Folder रचयन्तु"
 msgid "Error during creating folder: %1"
 msgstr "पुटस्य निर्माणकाले त्रुटिः: %1"
 
-#: imapfoldercompletion/selectimapfolderdialog.cpp:29
+#: imapfoldercompletion/selectimapfolderdialog.cpp:30
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Folder…"
 msgstr "समुच्चय रचयन्तु…"
 
-#: imapfoldercompletion/selectimapfolderdialog.cpp:31
+#: imapfoldercompletion/selectimapfolderdialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Select IMAP folder"

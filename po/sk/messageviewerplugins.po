@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messageviewerplugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 12:17+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2017-08-02 21:42+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -206,42 +206,42 @@ msgctxt "@title:window"
 msgid "Configure \"External Script\" Plugin"
 msgstr "Nastaviť plugin \"Externý skript\""
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:61
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:62
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Script…"
 msgstr "Pridať skript..."
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:62
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:63
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove Script"
 msgstr "Odstrániť skript"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:63
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:64
 #, kde-format
 msgctxt "@action:button"
 msgid "Modify Script…"
 msgstr "Zmeniť skript..."
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:69
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:70
 #, kde-format
 msgctxt "@label:textbox"
 msgid "External Script:"
 msgstr "Externý skript:"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:108
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:109
 #, kde-format
 msgid "Do you want to remove this script \"%1\"?"
 msgstr "Chcete odstrániť tento skript? \"%1\"?"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:109
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:110
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove External Script"
 msgstr "Odstrániť externý skript"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternaleditdialog.cpp:28
+#: externalscriptplugin/configuredialog/viewerpluginexternaleditdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Add or Modify External Script"

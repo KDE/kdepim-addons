@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_text_calendar_plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-09-20 13:56+0200\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -661,7 +661,7 @@ msgstr ""
 msgid "Participants:"
 msgstr ""
 
-#: reactiontoinvitationdialog.cpp:32
+#: reactiontoinvitationdialog.cpp:33
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Comment:"

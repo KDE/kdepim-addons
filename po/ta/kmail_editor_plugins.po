@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2025-08-10 19:12+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -124,13 +124,13 @@ msgctxt "@action"
 msgid "Insert Email…"
 msgstr "மின்னஞ்சலை நுழை…"
 
-#: insertemail/selectmaildialog.cpp:29
+#: insertemail/selectmaildialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Email Address"
 msgstr ""
 
-#: insertshorturl/insertshorturlconfigurewidget.cpp:30
+#: insertshorturl/insertshorturlconfigurewidget.cpp:31
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select Short URL server:"

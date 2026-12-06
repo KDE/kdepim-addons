@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2024-10-20 17:31+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 23.08.5\n"
 
-#: adblock/adblockfilterdialog.cpp:28
+#: adblock/adblockfilterdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Adblock List"
@@ -94,13 +94,13 @@ msgstr "Nimi:"
 msgid "Url:"
 msgstr "Verkko-osoite:"
 
-#: adblock/adblockpluginurlinterceptorconfiguredialog.cpp:25
+#: adblock/adblockpluginurlinterceptorconfiguredialog.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure AdBlock Plugin"
 msgstr "Mainosestoliitännäisen asetukset"
 
-#: adblock/adblockviewfilterdialog.cpp:29
+#: adblock/adblockviewfilterdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Adblock List"

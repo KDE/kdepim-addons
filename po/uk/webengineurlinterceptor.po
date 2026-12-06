@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: webengineurlinterceptor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2024-07-04 22:10+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian\n"
@@ -20,7 +20,7 @@ msgstr ""
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Lokalize 23.04.3\n"
 
-#: adblock/adblockfilterdialog.cpp:28
+#: adblock/adblockfilterdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Adblock List"
@@ -96,13 +96,13 @@ msgstr "Назва:"
 msgid "Url:"
 msgstr "Адреса:"
 
-#: adblock/adblockpluginurlinterceptorconfiguredialog.cpp:25
+#: adblock/adblockpluginurlinterceptorconfiguredialog.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure AdBlock Plugin"
 msgstr "Налаштовування додатка блокування реклами"
 
-#: adblock/adblockviewfilterdialog.cpp:29
+#: adblock/adblockviewfilterdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Adblock List"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Irish Gaelic <kde-i18n-doc@kde.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=5; plural=n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n < 11 ? "
 "3 : 4\n"
 
-#: adblock/adblockfilterdialog.cpp:28
+#: adblock/adblockfilterdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Adblock List"
@@ -94,13 +94,13 @@ msgstr ""
 msgid "Url:"
 msgstr ""
 
-#: adblock/adblockpluginurlinterceptorconfiguredialog.cpp:25
+#: adblock/adblockpluginurlinterceptorconfiguredialog.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure AdBlock Plugin"
 msgstr ""
 
-#: adblock/adblockviewfilterdialog.cpp:29
+#: adblock/adblockviewfilterdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Adblock List"

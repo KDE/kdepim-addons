@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 12:24+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2007-09-03 13:23+0330\n"
 "Last-Translator: Nazanin Kazemi <kazemi@itland.ir>\n"
 "Language-Team: Persian <kde-i18n-fa@kde.org>\n"
@@ -74,35 +74,35 @@ msgstr "<qt>قادر به باز کردن پرونده <b>%1</b> نیست.</qt>"
 msgid "<qt>Unable to open file <b>%1</b>.</qt>"
 msgstr "<qt>قادر به باز کردن پرونده <b>%1</b> نیست.</qt>"
 
-#: csv/import/csvimportdialog.cpp:166
+#: csv/import/csvimportdialog.cpp:167
 #, fuzzy, kde-format
 #| msgid "CSV Import Dialog"
 msgctxt "@title:window"
 msgid "CSV Import Dialog"
 msgstr "محاوره واردات CSV"
 
-#: csv/import/csvimportdialog.cpp:221
+#: csv/import/csvimportdialog.cpp:222
 #, fuzzy, kde-format
 #| msgid "Importing contacts"
 msgctxt "@label"
 msgid "Importing contacts"
 msgstr "واردات تماسها"
 
-#: csv/import/csvimportdialog.cpp:292
+#: csv/import/csvimportdialog.cpp:293
 #, fuzzy, kde-format
 #| msgid "File to import:"
 msgctxt "@label"
 msgid "File to import:"
 msgstr "پرونده برای واردات:"
 
-#: csv/import/csvimportdialog.cpp:300
+#: csv/import/csvimportdialog.cpp:301
 #, fuzzy, kde-format
 #| msgid "Select vCard to Import"
 msgctxt "@info:tooltip"
 msgid "Select a csv file to import"
 msgstr "برگزیدن vCard جهت واردات"
 
-#: csv/import/csvimportdialog.cpp:302
+#: csv/import/csvimportdialog.cpp:303
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -110,70 +110,70 @@ msgid ""
 "csv file to import."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:309
+#: csv/import/csvimportdialog.cpp:310
 #, fuzzy, kde-format
 #| msgid "Delimiter"
 msgctxt "@title:group"
 msgid "Delimiter"
 msgstr "جداساز"
 
-#: csv/import/csvimportdialog.cpp:319
+#: csv/import/csvimportdialog.cpp:320
 #, fuzzy, kde-format
 #| msgid "Comma"
 msgctxt "@option:radio Field separator"
 msgid "Comma"
 msgstr "کاما"
 
-#: csv/import/csvimportdialog.cpp:320
+#: csv/import/csvimportdialog.cpp:321
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a comma"
 msgstr "حوزه‌ای که می‌خواهید حذف کنید را برگزینید:"
 
-#: csv/import/csvimportdialog.cpp:321
+#: csv/import/csvimportdialog.cpp:322
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the comma as a field separator."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:326
+#: csv/import/csvimportdialog.cpp:327
 #, fuzzy, kde-format
 #| msgid "Semicolon"
 msgctxt "@option:radio Field separator"
 msgid "Semicolon"
 msgstr "نقطه ویرگول"
 
-#: csv/import/csvimportdialog.cpp:327
+#: csv/import/csvimportdialog.cpp:328
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a semicolon"
 msgstr "حوزه‌ای که می‌خواهید حذف کنید را برگزینید:"
 
-#: csv/import/csvimportdialog.cpp:328
+#: csv/import/csvimportdialog.cpp:329
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the semicolon as a field separator."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:332
+#: csv/import/csvimportdialog.cpp:333
 #, fuzzy, kde-format
 #| msgid "Tabulator"
 msgctxt "@option:radio Field separator"
 msgid "Tabulator"
 msgstr "جدول‌بند"
 
-#: csv/import/csvimportdialog.cpp:333
+#: csv/import/csvimportdialog.cpp:334
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a tab character"
 msgstr "حوزه‌ای که می‌خواهید حذف کنید را برگزینید:"
 
-#: csv/import/csvimportdialog.cpp:334
+#: csv/import/csvimportdialog.cpp:335
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -181,21 +181,21 @@ msgid ""
 "separator."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:338
+#: csv/import/csvimportdialog.cpp:339
 #, fuzzy, kde-format
 #| msgid "Space"
 msgctxt "@option:radio Field separator"
 msgid "Space"
 msgstr "فاصله"
 
-#: csv/import/csvimportdialog.cpp:339
+#: csv/import/csvimportdialog.cpp:340
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a space character"
 msgstr "حوزه‌ای که می‌خواهید حذف کنید را برگزینید:"
 
-#: csv/import/csvimportdialog.cpp:340
+#: csv/import/csvimportdialog.cpp:341
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -203,21 +203,21 @@ msgid ""
 "separator."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:344
+#: csv/import/csvimportdialog.cpp:345
 #, fuzzy, kde-format
 #| msgid "Other"
 msgctxt "@option:radio Custom field separator"
 msgid "Other"
 msgstr "غیره"
 
-#: csv/import/csvimportdialog.cpp:345
+#: csv/import/csvimportdialog.cpp:346
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a custom character"
 msgstr "حوزه‌ای که می‌خواهید حذف کنید را برگزینید:"
 
-#: csv/import/csvimportdialog.cpp:347
+#: csv/import/csvimportdialog.cpp:348
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -225,14 +225,14 @@ msgid ""
 "the data in your csv file."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:353
+#: csv/import/csvimportdialog.cpp:354
 #, fuzzy, kde-format
 #| msgid "Select the key type:"
 msgctxt "@info:tooltip"
 msgid "Set the custom delimiter character"
 msgstr "برگزیدن نوع کلید:"
 
-#: csv/import/csvimportdialog.cpp:355
+#: csv/import/csvimportdialog.cpp:356
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -241,21 +241,21 @@ msgid ""
 "characters will be ignored."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:361
+#: csv/import/csvimportdialog.cpp:362
 #, fuzzy, kde-format
 #| msgid "&Text font:"
 msgctxt "@label:listbox"
 msgid "Text quote:"
 msgstr "قلم &متن:‌"
 
-#: csv/import/csvimportdialog.cpp:367
+#: csv/import/csvimportdialog.cpp:368
 #, fuzzy, kde-format
 #| msgid "Select the key type:"
 msgctxt "@info:tooltip"
 msgid "Select the quote character"
 msgstr "برگزیدن نوع کلید:"
 
-#: csv/import/csvimportdialog.cpp:369
+#: csv/import/csvimportdialog.cpp:370
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -265,33 +265,33 @@ msgid ""
 "will be \"quoted\" by the character specified here."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:374
+#: csv/import/csvimportdialog.cpp:375
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "\""
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:375
+#: csv/import/csvimportdialog.cpp:376
 #, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "'"
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:376
+#: csv/import/csvimportdialog.cpp:377
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "@item:inlistbox Quote character option"
 msgid "None"
 msgstr "هیچ‌کدام"
 
-#: csv/import/csvimportdialog.cpp:380
+#: csv/import/csvimportdialog.cpp:381
 #, fuzzy, kde-format
 #| msgid "Date format:"
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "قالب تاریخ:"
 
-#: csv/import/csvimportdialog.cpp:388
+#: csv/import/csvimportdialog.cpp:389
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<ul><li>y: year with 2 digits</li><li>Y: year with 4 digits</li><li>m: "
@@ -309,7 +309,7 @@ msgstr ""
 "رقم</li><li>M: ماه با ۲ رقم</li><li>d: روز با ۱ یا ۲ رقم</li><li>D: روز با ۲ "
 "رقم</li></ul>"
 
-#: csv/import/csvimportdialog.cpp:399
+#: csv/import/csvimportdialog.cpp:400
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<ul><li>y: year with 2 digits</li><li>Y: year with 4 digits</li><li>m: "
@@ -331,39 +331,39 @@ msgstr ""
 "رقم</li><li>M: ماه با ۲ رقم</li><li>d: روز با ۱ یا ۲ رقم</li><li>D: روز با ۲ "
 "رقم</li></ul>"
 
-#: csv/import/csvimportdialog.cpp:415
+#: csv/import/csvimportdialog.cpp:416
 #, fuzzy, kde-format
 #| msgid "&Text font:"
 msgctxt "@label:listbox"
 msgid "Text codec:"
 msgstr "قلم &متن:‌"
 
-#: csv/import/csvimportdialog.cpp:421
+#: csv/import/csvimportdialog.cpp:422
 #, fuzzy, kde-format
 #| msgid "Select the key type:"
 msgctxt "@info:tooltip"
 msgid "Select the text codec"
 msgstr "برگزیدن نوع کلید:"
 
-#: csv/import/csvimportdialog.cpp:422
+#: csv/import/csvimportdialog.cpp:423
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose the character encoding of the data in your csv file."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:426
+#: csv/import/csvimportdialog.cpp:427
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip first row of file"
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:428
+#: csv/import/csvimportdialog.cpp:429
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Skip first row of csv file when importing"
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:430
+#: csv/import/csvimportdialog.cpp:431
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -372,84 +372,84 @@ msgid ""
 "describing the order of the data fields included in the file."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:446
+#: csv/import/csvimportdialog.cpp:447
 #, fuzzy, kde-format
 #| msgid "Apply Template..."
 msgctxt "@action:button"
 msgid "Apply Template…"
 msgstr "اعمال قالب..."
 
-#: csv/import/csvimportdialog.cpp:447
+#: csv/import/csvimportdialog.cpp:448
 #, fuzzy, kde-format
 #| msgid "Save Template..."
 msgctxt "@action:button"
 msgid "Save Template…"
 msgstr "ذخیره قالب..."
 
-#: csv/import/csvimportdialog.cpp:468
+#: csv/import/csvimportdialog.cpp:469
 #, fuzzy, kde-format
 #| msgid "Local (%1)"
 msgctxt "@item:inlistbox Codec setting"
 msgid "Local (%1)"
 msgstr "محلی )%1("
 
-#: csv/import/csvimportdialog.cpp:469
+#: csv/import/csvimportdialog.cpp:470
 #, fuzzy, kde-format
 #| msgid "Latin1"
 msgctxt "@item:inlistbox Codec setting"
 msgid "Latin1"
 msgstr "لاتین۱"
 
-#: csv/import/csvimportdialog.cpp:470
+#: csv/import/csvimportdialog.cpp:471
 #, fuzzy, kde-format
 #| msgid "Unicode"
 msgctxt "@item:inlistbox Codec setting"
 msgid "Unicode"
 msgstr "یونی‌کد"
 
-#: csv/import/csvimportdialog.cpp:471
+#: csv/import/csvimportdialog.cpp:472
 #, fuzzy, kde-format
 #| msgid "Microsoft Unicode"
 msgctxt "@item:inlistbox Codec setting"
 msgid "Microsoft Unicode"
 msgstr "یونی‌کد میکروسافت"
 
-#: csv/import/csvimportdialog.cpp:572
+#: csv/import/csvimportdialog.cpp:573
 #, fuzzy, kde-format
 #| msgid "You have to assign at least one column."
 msgctxt "@info:status"
 msgid "You must assign at least one column."
 msgstr "حداقل باید یک ستون انتخاب کنید."
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, fuzzy, kde-format
 #| msgid "(No preview available.)"
 msgctxt "@label"
 msgid "There are no templates available yet."
 msgstr ")پیش‌نمایشی وجود ندارد.("
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, fuzzy, kde-format
 #| msgid "(No preview available.)"
 msgctxt "@title:window"
 msgid "No templates available"
 msgstr ")پیش‌نمایشی وجود ندارد.("
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, fuzzy, kde-format
 #| msgid "Template Name"
 msgctxt "@title:window"
 msgid "Template Name"
 msgstr "نام قالب"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, fuzzy, kde-format
 #| msgid "Please enter a name for the template:"
 msgctxt "@info"
 msgid "Please enter a name for the template:"
 msgstr "لطفاً، برای قالب نامی را وارد کنید:"
 
-#: csv/import/csvimportdialog.cpp:697
+#: csv/import/csvimportdialog.cpp:702
 #, fuzzy, kde-format
 #| msgid "Cannot open input file."
 msgctxt "@info:status"
@@ -715,21 +715,21 @@ msgid ""
 "correctly in GMail or Android."
 msgstr ""
 
-#: vcards/engine/vcardviewerdialog.cpp:30
+#: vcards/engine/vcardviewerdialog.cpp:31
 #, fuzzy, kde-format
 #| msgid "Import vCard"
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "واردات vCard"
 
-#: vcards/engine/vcardviewerdialog.cpp:53
+#: vcards/engine/vcardviewerdialog.cpp:54
 #, fuzzy, kde-format
 #| msgid "Do you want to import this contact in your address book?"
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr "می‌خواهید این تماس را در کتاب نشانی خود وارد کنید؟"
 
-#: vcards/engine/vcardviewerdialog.cpp:63
+#: vcards/engine/vcardviewerdialog.cpp:64
 #, fuzzy, kde-format
 #| msgid "Import All..."
 msgctxt "@action:button"

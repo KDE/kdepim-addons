@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_editor_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2026-08-17 06:58-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -124,13 +124,13 @@ msgctxt "@action"
 msgid "Insert Email…"
 msgstr "Inserir e-mail…"
 
-#: insertemail/selectmaildialog.cpp:29
+#: insertemail/selectmaildialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Email Address"
 msgstr "Selecionar endereço de e-mail"
 
-#: insertshorturl/insertshorturlconfigurewidget.cpp:30
+#: insertshorturl/insertshorturlconfigurewidget.cpp:31
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select Short URL server:"

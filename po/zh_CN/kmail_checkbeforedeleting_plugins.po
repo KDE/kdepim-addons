@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -73,7 +73,7 @@ msgstr "未读"
 msgid "Important"
 msgstr "重要"
 
-#: confirmbeforedeleting/confirmbeforedeletingdialog.cpp:27
+#: confirmbeforedeleting/confirmbeforedeletingdialog.cpp:28
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Before Deleting Mail"

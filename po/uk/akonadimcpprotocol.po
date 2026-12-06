@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:05+0000\n"
-"PO-Revision-Date: 2026-12-03 09:22+0200\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"PO-Revision-Date: 2026-12-05 12:28+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -28,123 +28,171 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "yurchor@ukr.net"
 
-#: akonadimcpcommandlineparser.cpp:27
+#: kcm/kcm_akonadimcpserver.cpp:74
+#, kde-format
+msgid "Enabled"
+msgstr "Увімкнено"
+
+#: kcm/kcm_akonadimcpserver.cpp:75
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask confirmation before running tools which modify data"
+msgstr ""
+"Питати про підтвердження до запуску інструментів, які вносять зміни у дані"
+
+#: src/apps/akonadimcpcommandlineparser.cpp:27
 #, kde-format
 msgctxt "@info:shell"
 msgid "Url where server listens."
 msgstr "Адреса, на якій очікує на запити сервер."
 
-#: akonadimcpcommandlineparser.cpp:29
+#: src/apps/akonadimcpcommandlineparser.cpp:29
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr "Вивести список підтримуваних інструментів MCP і завершити роботу."
 
-#: akonadimcpcommandlineparser.cpp:30
+#: src/apps/akonadimcpcommandlineparser.cpp:32
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "List supported MCP tools and exit."
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr "Вивести список підтримуваних інструментів MCP і завершити роботу."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:34
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
 msgstr "Замінити поточний екземпляр."
 
-#: akonadimcpcommandlineparser.cpp:54
+#: src/apps/akonadimcpcommandlineparser.cpp:62
 #, kde-format
 msgid "List of Tools:"
 msgstr "Список інструментів:"
 
-#: akonadimcpprotocolmanager.cpp:59
+#: src/apps/akonadimcpprotocolmanager.cpp:62
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Керування даними від Akonadi"
 
-#: akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
+#: src/apps/main.cpp:35 src/apps/main.cpp:37
+#, kde-format
+msgid "Akonadi MCP Server"
+msgstr "Сервер MCP Akonadi"
+
+#: src/apps/main.cpp:39
+#, kde-format
+msgid "Copyright © 2026 Laurent Montel"
+msgstr "© Laurent Montel <montel@kde.org>, 2026"
+
+#: src/apps/main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: src/apps/main.cpp:40
+#, kde-format
+msgid "Maintainer"
+msgstr "Супровідник"
+
+#: src/apps/main.cpp:70
+#, kde-format
+msgid "Akonadi MCP Server is already running."
+msgstr "Сервер MCP Akonadi вже запущено."
+
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
 msgid "Akonadi Resources Status"
 msgstr "Стан ресурсів Akonadi"
 
-#: akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
 #, kde-format
 msgid "No Akonadi resource found"
 msgstr "Не знайдено ресурсів Akonadi"
 
-#: calendarcommon/calendartooljobbase.cpp:34
-#: calendarcommon/createincidencetooljob.cpp:57
-#: listcalendars/listcalendarstooljob.cpp:60
+#: src/tools/calendarcommon/calendartooljobbase.cpp:34
+#: src/tools/calendarcommon/createincidencetooljob.cpp:57
+#: src/tools/listcalendars/listcalendarstooljob.cpp:60
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "Не вдалося отримати календар: %1"
 
-#: calendarcommon/createincidencetooljob.cpp:38
+#: src/tools/calendarcommon/createincidencetooljob.cpp:38
 #, kde-format
 msgid "Summary must be a non-empty string"
 msgstr "Резюме має бути непорожнім рядком"
 
-#: calendarcommon/createincidencetooljob.cpp:70
+#: src/tools/calendarcommon/createincidencetooljob.cpp:70
 #, kde-format
 msgid "Calendar %1 does not exist or does not accept new items"
 msgstr "Календаря %1 не існує або він не приймає нових записів"
 
-#: calendarcommon/createincidencetooljob.cpp:72
+#: src/tools/calendarcommon/createincidencetooljob.cpp:72
 #, kde-format
 msgid "No writable calendar found"
 msgstr "Не знайдено придатного до запису календаря"
 
-#: calendarcommon/createincidencetooljob.cpp:90
+#: src/tools/calendarcommon/createincidencetooljob.cpp:90
 #, kde-format
 msgid "Creation failed: %1"
 msgstr "Не вдалося створити: %1"
 
-#: calendarcommon/createincidencetooljob.cpp:98
+#: src/tools/calendarcommon/createincidencetooljob.cpp:98
 #, kde-format
 msgid "Event “%1” created in calendar “%2” (item id: %3)"
 msgstr "Запис події «%1» створено у календарі «%2» (ідентифікатор запису: %3)"
 
-#: calendarcommon/createincidencetooljob.cpp:101
+#: src/tools/calendarcommon/createincidencetooljob.cpp:101
 #, kde-format
 msgid "To-do “%1” created in calendar “%2” (item id: %3)"
 msgstr ""
 "Запис завдання «%1» створено у календарі «%2» (ідентифікатор запису: %3)"
 
-#: calendarcommon/createincidencetooljob.cpp:104
+#: src/tools/calendarcommon/createincidencetooljob.cpp:104
 #, kde-format
 msgid "Journal entry “%1” created in calendar “%2” (item id: %3)"
 msgstr ""
 "Запис журналу «%1» створено у календарі «%2» (ідентифікатор запису: %3)"
 
-#: calendarcommon/createincidencetooljob.cpp:107
+#: src/tools/calendarcommon/createincidencetooljob.cpp:107
 #, kde-format
 msgid "“%1” created in calendar “%2” (item id: %3)"
 msgstr "«%1» створено у календарі «%2» (ідентифікатор запису: %3)"
 
-#: calendareventstool/calendareventstool.cpp:29
+#: src/tools/calendareventstool/calendareventstool.cpp:29
 #, kde-format
 msgid "Calendar Events"
 msgstr "Календарні події"
 
-#: calendareventstool/calendareventstool.cpp:52
-#: createeventtool/createeventtool.cpp:63 freebusytool/freebusytool.cpp:49
-#: updateincidencetool/updateincidencetool.cpp:100
+#: src/tools/calendareventstool/calendareventstool.cpp:52
+#: src/tools/createeventtool/createeventtool.cpp:63
+#: src/tools/freebusytool/freebusytool.cpp:49
+#: src/tools/updateincidencetool/updateincidencetool.cpp:100
 #, kde-format
 msgid "Argument start must be an ISO 8601 date or date-time"
 msgstr ""
 "Аргумент початку має бути записом дати або дати і часу у форматі ISO 8601"
 
-#: calendareventstool/calendareventstool.cpp:62
-#: createeventtool/createeventtool.cpp:71 freebusytool/freebusytool.cpp:54
-#: updateincidencetool/updateincidencetool.cpp:108
+#: src/tools/calendareventstool/calendareventstool.cpp:62
+#: src/tools/createeventtool/createeventtool.cpp:71
+#: src/tools/freebusytool/freebusytool.cpp:54
+#: src/tools/updateincidencetool/updateincidencetool.cpp:108
 #, kde-format
 msgid "Argument end must be an ISO 8601 date or date-time"
 msgstr ""
 "Аргумент завершення має бути записом дати або дати і часу у форматі ISO 8601"
 
-#: calendareventstool/calendareventstool.cpp:68
-#: freebusytool/freebusytool.cpp:58
+#: src/tools/calendareventstool/calendareventstool.cpp:68
+#: src/tools/freebusytool/freebusytool.cpp:58
 #, kde-format
 msgid "Argument end must be after start"
 msgstr ""
 "Значення аргументу завершення має передувати значенню аргументу початку"
 
-#: calendareventstool/calendareventstool.cpp:72
-#: freebusytool/freebusytool.cpp:62
+#: src/tools/calendareventstool/calendareventstool.cpp:72
+#: src/tools/freebusytool/freebusytool.cpp:62
 #, kde-format
 msgid "Period must not exceed %1 day"
 msgid_plural "Period must not exceed %1 days"
@@ -153,27 +201,27 @@ msgstr[1] "Період не повинен перевищувати %1 днів
 msgstr[2] "Період не повинен перевищувати %1 днів"
 msgstr[3] "Період не повинен перевищувати %1 днів"
 
-#: calendareventstool/calendareventstooljob.cpp:49
+#: src/tools/calendareventstool/calendareventstooljob.cpp:49
 #, kde-format
 msgid "No event between %1 and %2"
 msgstr "Немає подій від %1 до %2"
 
-#: common/kmaildbustooljobbase.cpp:51
+#: src/tools/common/kmaildbustooljobbase.cpp:51
 #, kde-format
 msgid "Unable to start KMail: %1"
 msgstr "Не вдалося запустити KMail: %1"
 
-#: common/toolbase.cpp:96
+#: src/tools/common/toolbase.cpp:96
 #, kde-format
 msgid "Another confirmation is pending"
 msgstr "У черзі перебуває інше підтвердження"
 
-#: common/toolbase.cpp:102
+#: src/tools/common/toolbase.cpp:102
 #, kde-format
 msgid "MCP tool asks confirmation"
 msgstr "Інструмент MCP просить підтвердження"
 
-#: common/toolbase.cpp:103
+#: src/tools/common/toolbase.cpp:103
 #, kde-format
 msgid ""
 "Run “%1”?\n"
@@ -182,192 +230,194 @@ msgstr ""
 "Виконати «%1»?\n"
 "%2"
 
-#: common/toolbase.cpp:117
+#: src/tools/common/toolbase.cpp:117
 #, kde-format
 msgid "Action refused by user"
 msgstr "У дії відмовлено користувачем"
 
-#: common/toolbase.cpp:120
+#: src/tools/common/toolbase.cpp:120
 #, kde-format
 msgid "Accept"
 msgstr "Прийняти"
 
-#: common/toolbase.cpp:128
+#: src/tools/common/toolbase.cpp:128
 #, kde-format
 msgid "Reject"
 msgstr "Відмовити"
 
-#: common/tooljobbase.cpp:37
+#: src/tools/common/tooljobbase.cpp:37
 #, kde-format
 msgid "Invalid arguments"
 msgstr "Некоректні параметри"
 
-#: common/toolutils.cpp:16
+#: src/tools/common/toolutils.cpp:16
 #, kde-format
 msgid "Mail"
 msgstr "Пошта"
 
-#: common/toolutils.cpp:18
+#: src/tools/common/toolutils.cpp:18
 #, kde-format
 msgid "Contact"
 msgstr "Контакт"
 
-#: common/toolutils.cpp:20
+#: src/tools/common/toolutils.cpp:20
 #, kde-format
 msgid "Calendar"
 msgstr "Календар"
 
-#: common/toolutils.cpp:22
+#: src/tools/common/toolutils.cpp:22
 #, kde-format
 msgid "Akonadi"
 msgstr "Akonadi"
 
-#: contactgroupexpandtool/contactgroupexpandtool.cpp:22
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
 #, kde-format
 msgid "Search Contact Group"
 msgstr "Шукати групу контактів"
 
-#: contactgroupexpandtool/contactgroupexpandtool.cpp:36
-#: contactsearchtool/contactsearchtool.cpp:41 mailsearch/searchmailtool.cpp:48
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
+#: src/tools/contactsearchtool/contactsearchtool.cpp:41
+#: src/tools/mailsearch/searchmailtool.cpp:48
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "Аргумент запиту має бути непорожнім рядком"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
-#: contactsearchtool/contactsearchtooljob.cpp:38
-#: mailsearch/searchmailtooljob.cpp:57
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:38
+#: src/tools/mailsearch/searchmailtooljob.cpp:57
 #, kde-format
 msgid "Search string must be a non-empty string"
 msgstr "Рядок пошуку має бути непорожнім рядком"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:47
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:47
 #, kde-format
 msgid "Contact group search failed: %1"
 msgstr "Не вдалося виконати пошук групи контактів: %1"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
 #, kde-format
 msgid "No contact group found for “%1”"
 msgstr "Не знайдено групи контактів для запиту «%1»"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:80
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:80
 #, kde-format
 msgid "%1: expand failed: %2"
 msgstr "%1: не вдалося розгорнути: %2"
 
-#: contactsearchtool/contactsearchtool.cpp:24
+#: src/tools/contactsearchtool/contactsearchtool.cpp:24
 #, kde-format
 msgid "Search Contacts"
 msgstr "Шукати у контактах"
 
-#: contactsearchtool/contactsearchtool.cpp:60
+#: src/tools/contactsearchtool/contactsearchtool.cpp:60
 #, kde-format
 msgid "Unknown contact field: %1"
 msgstr "Невідоме поле запису контакту: %1"
 
-#: contactsearchtool/contactsearchtool.cpp:65
+#: src/tools/contactsearchtool/contactsearchtool.cpp:65
 #, kde-format
 msgid "Argument fields must be an array"
 msgstr "Аргумент полів має бути масивом"
 
-#: contactsearchtool/contactsearchtooljob.cpp:51
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:51
 #, kde-format
 msgid "Contact search failed: %1"
 msgstr "Не вдалося виконати пошук контакту: %1"
 
-#: contactsearchtool/contactsearchtooljob.cpp:56
-#: contactsearchtool/contactsearchtooljob.cpp:101
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:56
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:101
 #, kde-format
 msgid "No contact found for “%1”"
 msgstr "Не знайдено контакту для запиту «%1»"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:48
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
 #, kde-format
 msgid "Create Contact Group"
 msgstr "Створити групу контактів"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:73
-#: createcontacttool/createcontacttool.cpp:52
-#: updatecontacttool/updatecontacttool.cpp:70
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
+#: src/tools/createcontacttool/createcontacttool.cpp:52
+#: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
 msgstr "Аргумент назви має бути непорожнім рядком"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:79
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:79
 #, kde-format
 msgid "Argument contact_ids must be an array of positive integers"
 msgstr "Аргумент calendar_ids має бути масивом додатних цілих чисел"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:85
-#: createcontacttool/createcontacttool.cpp:62
-#: updatecontacttool/updatecontacttool.cpp:80
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:85
+#: src/tools/createcontacttool/createcontacttool.cpp:62
+#: src/tools/updatecontacttool/updatecontacttool.cpp:80
 #, kde-format
 msgid "Argument emails must be an array of strings"
 msgstr "Аргумент адрес електронної пошти має бути масивом рядків"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:94
-#: createcontacttool/createcontacttool.cpp:96
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:94
+#: src/tools/createcontacttool/createcontacttool.cpp:96
 #, kde-format
 msgid "Argument address_book_id must be a positive integer"
 msgstr "Аргумент address_book_id має бути додатним цілим числом"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:49
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:49
 #, kde-format
 msgid "Contact group name is empty"
 msgstr "Назва групи контактів порожня"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:60
-#: createidentitytool/createidentitytool.cpp:59
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:60
+#: src/tools/createidentitytool/createidentitytool.cpp:59
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "Некоректна адреса електронної пошти «%1»"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:84
-#: deletecontacttool/deletecontacttooljob.cpp:47
-#: upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
-#: updatecontacttool/updatecontacttooljob.cpp:59
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:84
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
 #, kde-format
 msgid "Contact fetch failed: %1"
 msgstr "Не вдалося отримати контакти: %1"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:93
-#: deletecontacttool/deletecontacttooljob.cpp:52
-#: updatecontacttool/updatecontacttooljob.cpp:64
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:93
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
 msgstr "Контакту %1 не знайдено"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:97
-#: deletecontacttool/deletecontacttooljob.cpp:57
-#: updatecontacttool/updatecontacttooljob.cpp:69
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:97
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
 msgstr "Запис %1 не є записом контакту"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:122
-#: createcontacttool/createcontacttooljob.cpp:59
-#: listaddressbooks/listaddressbookstooljob.cpp:33
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:122
+#: src/tools/createcontacttool/createcontacttooljob.cpp:59
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
 msgstr "Не вдалося отримати адресну книгу: %1"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:135
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:135
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr "Адресної книги %1 не існує або вона не приймає нових груп контактів"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:137
-#: createcontacttool/createcontacttooljob.cpp:74
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:137
+#: src/tools/createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
 msgstr "Не знайдено придатної до запису адресної книги"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:155
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:155
 #, kde-format
 msgid "Contact group creation failed: %1"
 msgstr "Не вдалося створити запис групи контактів: %1"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:159
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:159
 #, kde-format
 msgid ""
 "Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
@@ -386,202 +436,207 @@ msgstr[3] ""
 "Групу контактів «%2» з %1 учасником створено в адресній книзі "
 "«%3» (ідентифікатор запису: %4)"
 
-#: createcontacttool/createcontacttool.cpp:26
+#: src/tools/createcontacttool/createcontacttool.cpp:26
 #, kde-format
 msgid "Create Contact"
 msgstr "Створити запис контакту"
 
-#: createcontacttool/createcontacttool.cpp:69
-#: updatecontacttool/updatecontacttool.cpp:90
+#: src/tools/createcontacttool/createcontacttool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:90
 #, kde-format
 msgid "Argument phone_numbers must be an array of strings"
 msgstr "Аргумент phone_numbers має бути масивом рядків"
 
-#: createcontacttool/createcontacttool.cpp:85
-#: updatecontacttool/updatecontacttool.cpp:115
+#: src/tools/createcontacttool/createcontacttool.cpp:85
+#: src/tools/updatecontacttool/updatecontacttool.cpp:115
 #, kde-format
 msgid "Invalid birthday “%1”, expected format is YYYY-MM-DD"
 msgstr "Некоректний день народження «%1», очікуваним форматом є РРРР-ММ-ДД"
 
-#: createcontacttool/createcontacttool.cpp:100
+#: src/tools/createcontacttool/createcontacttool.cpp:100
 #, kde-format
 msgid "Argument address_book_id must be an integer"
 msgstr "Аргумент address_book_id має бути цілим числом"
 
-#: createcontacttool/createcontacttooljob.cpp:40
+#: src/tools/createcontacttool/createcontacttooljob.cpp:40
 #, kde-format
 msgid "Contact is empty"
 msgstr "Запис контакту порожній"
 
-#: createcontacttool/createcontacttooljob.cpp:72
+#: src/tools/createcontacttool/createcontacttooljob.cpp:72
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contacts"
 msgstr "Адресної книги %1 не існує або вона не приймає нових контактів"
 
-#: createcontacttool/createcontacttooljob.cpp:92
+#: src/tools/createcontacttool/createcontacttooljob.cpp:92
 #, kde-format
 msgid "Contact creation failed: %1"
 msgstr "Не вдалося створити запис контакту: %1"
 
-#: createcontacttool/createcontacttooljob.cpp:96
+#: src/tools/createcontacttool/createcontacttooljob.cpp:96
 #, kde-format
 msgid "Contact “%1” created in address book “%2” (item id: %3)"
 msgstr "Контакт «%1» створено в адресній книзі «%2» (ідентифікатор запису: %3)"
 
-#: createeventtool/createeventtool.cpp:29
+#: src/tools/createeventtool/createeventtool.cpp:29
 #, kde-format
 msgid "Create Event"
 msgstr "Створити запис події"
 
-#: createeventtool/createeventtool.cpp:57
-#: createjournaltool/createjournaltool.cpp:50
-#: createtodotool/createtodotool.cpp:53
-#: updateincidencetool/updateincidencetool.cpp:80
+#: src/tools/createeventtool/createeventtool.cpp:57
+#: src/tools/createjournaltool/createjournaltool.cpp:50
+#: src/tools/createtodotool/createtodotool.cpp:53
+#: src/tools/updateincidencetool/updateincidencetool.cpp:80
 #, kde-format
 msgid "Argument summary must be a non-empty string"
 msgstr "Аргумент резюме має бути непорожнім рядком"
 
-#: createeventtool/createeventtool.cpp:75
-#: updateincidencetool/updateincidencetool.cpp:112
+#: src/tools/createeventtool/createeventtool.cpp:75
+#: src/tools/updateincidencetool/updateincidencetool.cpp:112
 #, kde-format
 msgid "Arguments start and end must both be dates or both be date-times"
 msgstr ""
 "Аргументи початку і завершення мають бути або обидва датами, або обидва "
 "записами дати і часу"
 
-#: createeventtool/createeventtool.cpp:81
-#: updateincidencetool/updateincidencetooljob.cpp:173
+#: src/tools/createeventtool/createeventtool.cpp:81
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:173
 #, kde-format
 msgid "Argument end must not be before start"
 msgstr ""
 "Значення аргументу завершення не має передувати значенню аргументу початку"
 
-#: createeventtool/createeventtool.cpp:102
-#: createjournaltool/createjournaltool.cpp:76
-#: createtodotool/createtodotool.cpp:91
+#: src/tools/createeventtool/createeventtool.cpp:102
+#: src/tools/createjournaltool/createjournaltool.cpp:76
+#: src/tools/createtodotool/createtodotool.cpp:91
 #, kde-format
 msgid "Argument calendar_id must be a positive integer"
 msgstr "Аргумент calendar_id має бути додатним цілим числом"
 
-#: createeventtool/createeventtool.cpp:106
-#: createjournaltool/createjournaltool.cpp:80
-#: createtodotool/createtodotool.cpp:95
+#: src/tools/createeventtool/createeventtool.cpp:106
+#: src/tools/createjournaltool/createjournaltool.cpp:80
+#: src/tools/createtodotool/createtodotool.cpp:95
 #, kde-format
 msgid "Argument calendar_id must be an integer"
 msgstr "Аргумент calendar_id має бути цілим числом"
 
-#: createidentitytool/createidentitytool.cpp:28
+#: src/tools/createidentitytool/createidentitytool.cpp:28
 #, kde-format
 msgid "Create Identity"
 msgstr "Створити профіль"
 
-#: createidentitytool/createidentitytool.cpp:55
+#: src/tools/createidentitytool/createidentitytool.cpp:55
 #, kde-format
 msgid "Argument email must be a non-empty string"
 msgstr "Аргумент адреси електронної пошти має бути непорожнім рядком"
 
-#: createidentitytool/createidentitytool.cpp:65
+#: src/tools/createidentitytool/createidentitytool.cpp:65
 #, kde-format
 msgid "Argument email_aliases must be an array of strings"
 msgstr "Аргумент email_aliases має бути масивом рядків"
 
-#: createidentitytool/createidentitytool.cpp:70
+#: src/tools/createidentitytool/createidentitytool.cpp:70
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:78
 #, kde-format
 msgid "Invalid email alias “%1”"
 msgstr "Помилкова альтернативна адреса «%1»"
 
-#: createidentitytool/createidentitytool.cpp:79
+#: src/tools/createidentitytool/createidentitytool.cpp:79
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:159
 #, kde-format
 msgid "No mail transport found with id %1"
 msgstr "Не знайдено шляху надсилання пошти з ідентифікатором «%1»"
 
-#: createidentitytool/createidentitytool.cpp:84
+#: src/tools/createidentitytool/createidentitytool.cpp:84
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:164
 #, kde-format
 msgid "Argument transport_id must be an integer"
 msgstr "Аргумент transport_id має бути цілим числом"
 
-#: createidentitytool/createidentitytool.cpp:93
-#: createtransporttool/createtransporttool.cpp:136
+#: src/tools/createidentitytool/createidentitytool.cpp:93
+#: src/tools/createtransporttool/createtransporttool.cpp:136
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
 msgstr "Аргумент set_as_default має бути булевим значенням"
 
-#: createidentitytool/createidentitytool.cpp:136
+#: src/tools/createidentitytool/createidentitytool.cpp:136
 #, kde-format
 msgid "Identity “%1” created (uoid %2)"
 msgstr "Створено профіль «%1» (uoid %2)"
 
-#: createjournaltool/createjournaltool.cpp:27
+#: src/tools/createjournaltool/createjournaltool.cpp:27
 #, kde-format
 msgid "Create Journal Entry"
 msgstr "Створити запис журналу"
 
-#: createjournaltool/createjournaltool.cpp:58
+#: src/tools/createjournaltool/createjournaltool.cpp:58
 #, kde-format
 msgid "Argument date must be an ISO 8601 date or date-time"
 msgstr "Аргумент дати має бути записом дати або дати і часу у форматі ISO 8601"
 
-#: createmailtool/createmailtool.cpp:24
+#: src/tools/createmailtool/createmailtool.cpp:24
 #, kde-format
 msgid "Create Mail"
 msgstr "Створити поштове повідомлення"
 
-#: createmailtool/createmailtool.cpp:46
+#: src/tools/createmailtool/createmailtool.cpp:46
 #, kde-format
 msgid "Argument subject must be a non-empty string"
 msgstr "Аргумент теми має бути непорожнім рядком"
 
-#: createmailtool/createmailtool.cpp:52
+#: src/tools/createmailtool/createmailtool.cpp:52
 #, kde-format
 msgid "Argument to must be an array of strings"
 msgstr "Аргумент «кому» має бути масивом рядків"
 
-#: createmailtool/createmailtool.cpp:57
+#: src/tools/createmailtool/createmailtool.cpp:57
 #, kde-format
 msgid "Argument cc must be an array of strings"
 msgstr "Аргумент «копія» має бути масивом рядків"
 
-#: createmailtool/createmailtool.cpp:62
+#: src/tools/createmailtool/createmailtool.cpp:62
 #, kde-format
 msgid "Argument bcc must be an array of strings"
 msgstr "Аргумент «потайна копій» має бути масивом рядків"
 
-#: createmailtool/createmailtool.cpp:68
+#: src/tools/createmailtool/createmailtool.cpp:68
 #, kde-format
 msgid "Argument body must be a string"
 msgstr "Аргумент вмісту повідомлення має бути рядком"
 
-#: createmailtool/createmailtool.cpp:77
+#: src/tools/createmailtool/createmailtool.cpp:77
 #, kde-format
 msgid "Argument identity must be a positive integer"
 msgstr "Аргумент профілю має бути додатним цілим числом"
 
-#: createmailtool/createmailtool.cpp:82
+#: src/tools/createmailtool/createmailtool.cpp:82
 #, kde-format
 msgid "Argument identity must be an integer"
 msgstr "Аргумент профілю має бути цілим числом"
 
-#: createmailtool/createmailtooljob.cpp:66
+#: src/tools/createmailtool/createmailtooljob.cpp:66
 #, kde-format
 msgid "Subject must be a non-empty string"
 msgstr "Тема має бути непорожнім рядком"
 
-#: createmailtool/createmailtooljob.cpp:79 editmailtool/editmailtooljob.cpp:81
+#: src/tools/createmailtool/createmailtooljob.cpp:79
+#: src/tools/editmailtool/editmailtooljob.cpp:81
 #, kde-format
 msgid "Drafts folder fetch failed: %1"
 msgstr "Не вдалося отримати вміст теки чернеток: %1"
 
-#: createmailtool/createmailtooljob.cpp:84
+#: src/tools/createmailtool/createmailtooljob.cpp:84
 #, kde-format
 msgid "No Drafts folder found"
 msgstr "Не знайдено теки чернеток"
 
-#: createmailtool/createmailtooljob.cpp:142
+#: src/tools/createmailtool/createmailtooljob.cpp:142
 #, kde-format
 msgid "Mail creation failed: %1"
 msgstr "Не вдалося створити поштове повідомлення: %1"
 
-#: createmailtool/createmailtooljob.cpp:148
+#: src/tools/createmailtool/createmailtooljob.cpp:148
 #, kde-format
 msgid ""
 "Identity %1 not found, the default identity was used. Mail “%2” created in "
@@ -591,7 +646,7 @@ msgstr ""
 "«%2» створено у теці «%3» (ідентифікатор запису: %4). Його можна змінити у "
 "KMail за допомогою mail_edit"
 
-#: createmailtool/createmailtooljob.cpp:155
+#: src/tools/createmailtool/createmailtooljob.cpp:155
 #, kde-format
 msgid ""
 "Mail “%1” created in folder “%2” (item id: %3). It can be edited in KMail "
@@ -600,192 +655,204 @@ msgstr ""
 "Поштове повідомлення «%1» створено у теці «%2» (ідентифікатор запису: %3). "
 "Його можна змінити у KMail за допомогою mail_edit"
 
-#: createtodotool/createtodotool.cpp:30
+#: src/tools/createtodotool/createtodotool.cpp:30
 #, kde-format
 msgid "Create To-do"
 msgstr "Створити запис завдання"
 
-#: createtodotool/createtodotool.cpp:63
-#: updateincidencetool/updateincidencetool.cpp:129
+#: src/tools/createtodotool/createtodotool.cpp:63
+#: src/tools/updateincidencetool/updateincidencetool.cpp:129
 #, kde-format
 msgid "Argument due must be an ISO 8601 date or date-time"
 msgstr ""
 "Аргумент часу призначення має бути записом дати або дати і часу у форматі "
 "ISO 8601"
 
-#: createtodotool/createtodotool.cpp:73
-#: updateincidencetool/updateincidencetool.cpp:143
+#: src/tools/createtodotool/createtodotool.cpp:73
+#: src/tools/updateincidencetool/updateincidencetool.cpp:143
 #, kde-format
 msgid "Argument priority must be an integer between %1 and %2"
 msgstr "Аргумент пріоритетності має бути цілим числом від %1 до %2"
 
-#: createtodotool/createtodotool.cpp:78
+#: src/tools/createtodotool/createtodotool.cpp:78
 #, kde-format
 msgid "Argument priority must be an integer"
 msgstr "Аргумент пріоритетності має бути цілим числом"
 
-#: createtransporttool/createtransporttool.cpp:59
+#: src/tools/createtransporttool/createtransporttool.cpp:59
 #, kde-format
 msgid "Create Mail Transport"
 msgstr "Створити надсилання пошти"
 
-#: createtransporttool/createtransporttool.cpp:84
+#: src/tools/createtransporttool/createtransporttool.cpp:84
 #, kde-format
 msgid "Argument host must be a non-empty string"
 msgstr "Аргумент вузла має бути непорожнім рядком"
 
-#: createtransporttool/createtransporttool.cpp:95
+#: src/tools/createtransporttool/createtransporttool.cpp:95
 #, kde-format
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
 msgstr "Некоректне шифрування «%1», мало бути none, ssl or starttls"
 
-#: createtransporttool/createtransporttool.cpp:108
+#: src/tools/createtransporttool/createtransporttool.cpp:108
 #, kde-format
 msgid "Argument port must be between 1 and 65535"
 msgstr "Аргумент порту має бути цілим числом від 1 до 65535"
 
-#: createtransporttool/createtransporttool.cpp:113
+#: src/tools/createtransporttool/createtransporttool.cpp:113
 #, kde-format
 msgid "Argument port must be an integer"
 msgstr "Аргумент порту має бути цілим числом"
 
-#: createtransporttool/createtransporttool.cpp:124
+#: src/tools/createtransporttool/createtransporttool.cpp:124
 #, kde-format
 msgid "Invalid authentication_type “%1”, expected one of: %2"
 msgstr ""
 "Некоректне значення authentication_type «%1», мало бути одне з таких "
 "значень: %2"
 
-#: createtransporttool/createtransporttool.cpp:170
+#: src/tools/createtransporttool/createtransporttool.cpp:170
 #, kde-format
 msgid "Transport “%1” created (id %2)"
 msgstr "Створено шлях передавання «%1» (ідентифікатор %2)"
 
-#: deletecontacttool/deletecontacttool.cpp:25
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format
 msgid "Delete Contact"
 msgstr "Вилучити контакт"
 
-#: deletecontacttool/deletecontacttool.cpp:42
-#: deleteincidencetool/deleteincidencetool.cpp:43
-#: editmailtool/editmailtool.cpp:41 forwardmailtool/forwardmailtool.cpp:49
-#: markmailtool/markmailtool.cpp:59 movemailtool/movemailtool.cpp:49
-#: openmailtool/openmailtool.cpp:40 readmailtool/readmailtool.cpp:51
-#: replymailtool/replymailtool.cpp:64
-#: updatecontacttool/updatecontacttool.cpp:56
-#: updateincidencetool/updateincidencetool.cpp:65
+#: src/tools/deletecontacttool/deletecontacttool.cpp:42
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
+#: src/tools/editmailtool/editmailtool.cpp:41
+#: src/tools/forwardmailtool/forwardmailtool.cpp:49
+#: src/tools/markmailtool/markmailtool.cpp:59
+#: src/tools/movemailtool/movemailtool.cpp:49
+#: src/tools/openmailtool/openmailtool.cpp:40
+#: src/tools/readmailtool/readmailtool.cpp:51
+#: src/tools/replymailtool/replymailtool.cpp:64
+#: src/tools/updatecontacttool/updatecontacttool.cpp:56
+#: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "Аргумент ідентифікатора має бути цілим числом"
 
-#: deletecontacttool/deletecontacttool.cpp:47
-#: deleteincidencetool/deleteincidencetool.cpp:48
-#: editmailtool/editmailtool.cpp:46 forwardmailtool/forwardmailtool.cpp:54
-#: markmailtool/markmailtool.cpp:64 movemailtool/movemailtool.cpp:54
-#: openmailtool/openmailtool.cpp:45 readmailtool/readmailtool.cpp:56
-#: replymailtool/replymailtool.cpp:69
-#: updatecontacttool/updatecontacttool.cpp:61
-#: updateincidencetool/updateincidencetool.cpp:70
+#: src/tools/deletecontacttool/deletecontacttool.cpp:47
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
+#: src/tools/editmailtool/editmailtool.cpp:46
+#: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/markmailtool/markmailtool.cpp:64
+#: src/tools/movemailtool/movemailtool.cpp:54
+#: src/tools/openmailtool/openmailtool.cpp:45
+#: src/tools/readmailtool/readmailtool.cpp:56
+#: src/tools/replymailtool/replymailtool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:61
+#: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "Аргумент ідентифікатора має бути додатним цілим числом"
 
-#: deletecontacttool/deletecontacttooljob.cpp:33
-#: updatecontacttool/updatecontacttooljob.cpp:44
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
 #, kde-format
 msgid "Contact id must be a positive integer"
 msgstr "Ідентифікатор контакту має бути додатним цілим числом"
 
-#: deletecontacttool/deletecontacttooljob.cpp:69
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:69
 #, kde-format
 msgid "Contact deletion failed: %1"
 msgstr "Не вдалося вилучити запис контакту: %1"
 
-#: deletecontacttool/deletecontacttooljob.cpp:72
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:72
 #, kde-format
 msgid "Contact “%1” deleted (item id: %2)"
 msgstr "Запис контакту «%1» вилучено (ідентифікатор запису: %2)"
 
-#: deleteincidencetool/deleteincidencetool.cpp:25
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
 msgid "Delete Incidence"
 msgstr "Вилучити запис"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:34
-#: updateincidencetool/updateincidencetooljob.cpp:51
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:34
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:51
 #, kde-format
 msgid "Incidence id must be a positive integer"
 msgstr "Ідентифікатор зустрічі має бути додатним цілим числом"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:48
-#: updateincidencetool/updateincidencetooljob.cpp:66
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:48
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:66
 #, kde-format
 msgid "Incidence fetch failed: %1"
 msgstr "Не вдалося отримати дані зустрічі: %1"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:53
-#: updateincidencetool/updateincidencetooljob.cpp:71
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:53
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:71
 #, kde-format
 msgid "Incidence %1 not found"
 msgstr "Запису зустрічі %1 не знайдено"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:59
-#: updateincidencetool/updateincidencetooljob.cpp:77
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:59
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:77
 #, kde-format
 msgid "Item %1 is not an event, a to-do or a journal entry"
 msgstr "Запис %1 не є записом події, завдання або записом журналу"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:72
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:72
 #, kde-format
 msgid "Incidence deletion failed: %1"
 msgstr "Не вдалося вилучити запис зустрічі: %1"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:79
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:79
 #, kde-format
 msgid "Event “%1” deleted (item id: %2)"
 msgstr "Запис події «%1» вилучено (ідентифікатор запису: %2)"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:82
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:82
 #, kde-format
 msgid "To-do “%1” deleted (item id: %2)"
 msgstr "Запис завдання «%1» вилучено (ідентифікатор запису: %2)"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:85
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:85
 #, kde-format
 msgid "Journal entry “%1” deleted (item id: %2)"
 msgstr "Запис журналу «%1» вилучено (ідентифікатор запису: %2)"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:88
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:88
 #, kde-format
 msgid "“%1” deleted (item id: %2)"
 msgstr "«%1» вилучено (ідентифікатор запису: %2)"
 
-#: editmailtool/editmailtool.cpp:24
+#: src/tools/editmailtool/editmailtool.cpp:24
 #, kde-format
 msgid "Edit Mail"
 msgstr "Редагувати повідомлення"
 
-#: editmailtool/editmailtooljob.cpp:39
-#: forwardmailtool/forwardmailtooljob.cpp:37
-#: markmailtool/markmailtooljob.cpp:43 movemailtool/movemailtooljob.cpp:69
-#: openmailtool/openmailtooljob.cpp:32 readmailtool/readmailtooljob.cpp:107
+#: src/tools/editmailtool/editmailtooljob.cpp:39
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
+#: src/tools/markmailtool/markmailtooljob.cpp:43
+#: src/tools/movemailtool/movemailtooljob.cpp:50
+#: src/tools/openmailtool/openmailtooljob.cpp:32
+#: src/tools/readmailtool/readmailtooljob.cpp:107
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "Ідентифікатор повідомлення має бути додатним цілим числом"
 
-#: editmailtool/editmailtooljob.cpp:53 markmailtool/markmailtooljob.cpp:56
-#: movemailtool/movemailtooljob.cpp:84 readmailtool/readmailtooljob.cpp:151
+#: src/tools/editmailtool/editmailtooljob.cpp:53
+#: src/tools/markmailtool/markmailtooljob.cpp:56
+#: src/tools/movemailtool/movemailtooljob.cpp:65
+#: src/tools/readmailtool/readmailtooljob.cpp:151
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "Не вдалося отримати пошту: %1"
 
-#: editmailtool/editmailtooljob.cpp:58 markmailtool/markmailtooljob.cpp:61
-#: movemailtool/movemailtooljob.cpp:89 readmailtool/readmailtooljob.cpp:156
+#: src/tools/editmailtool/editmailtooljob.cpp:58
+#: src/tools/markmailtool/markmailtooljob.cpp:61
+#: src/tools/movemailtool/movemailtooljob.cpp:70
+#: src/tools/readmailtool/readmailtooljob.cpp:156
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "Поштового повідомлення %1 не знайдено"
 
-#: editmailtool/editmailtooljob.cpp:86
+#: src/tools/editmailtool/editmailtooljob.cpp:86
 #, kde-format
 msgid ""
 "Mail %1 is not stored in a Drafts folder, it can't be edited. Use mail_open "
@@ -794,244 +861,288 @@ msgstr ""
 "Поштове повідомлення %1 не збережено у теці «Чернетки» — його не можна "
 "редагувати. Скористайтеся замість цього mail_open або mail_reply"
 
-#: editmailtool/editmailtooljob.cpp:101
+#: src/tools/editmailtool/editmailtooljob.cpp:101
 #, kde-format
 msgid "Unable to edit mail %1: %2"
 msgstr "Не вдалося виконати редагування повідомлення %1: %2"
 
-#: editmailtool/editmailtooljob.cpp:108
+#: src/tools/editmailtool/editmailtooljob.cpp:108
 #, kde-format
 msgid "Unable to edit mail %1: KMail main window is not available"
 msgstr ""
 "Не вдалося виконати редагування повідомлення %1: немає доступу до головного "
 "вікна KMail"
 
-#: editmailtool/editmailtooljob.cpp:111
+#: src/tools/editmailtool/editmailtooljob.cpp:111
 #, kde-format
 msgid "Draft mail %1 opened in a KMail composer"
 msgstr "Чернетку повідомлення %1 відкрито у редакторі KMail"
 
-#: forwardmailtool/forwardmailtool.cpp:30
+#: src/tools/forwardmailtool/forwardmailtool.cpp:30
 #, kde-format
 msgid "Forward Mail"
 msgstr "Переспрямування пошти"
 
-#: forwardmailtool/forwardmailtool.cpp:64
+#: src/tools/forwardmailtool/forwardmailtool.cpp:64
 #, kde-format
 msgid "Argument mode must be one of: inline, attachment"
 msgstr "Аргумент режиму має бути одним з таких значень: inline, attachment"
 
-#: forwardmailtool/forwardmailtooljob.cpp:49
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:49
 #, kde-format
 msgid "Unable to forward mail %1: %2"
 msgstr "Не вдалося переспрямувати повідомлення %1: %2"
 
-#: forwardmailtool/forwardmailtooljob.cpp:56
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:56
 #, kde-format
 msgid "Unable to forward mail %1: KMail main window is not available"
 msgstr ""
 "Не вдалося переспрямувати повідомлення %1: немає доступу до головного вікна "
 "KMail"
 
-#: forwardmailtool/forwardmailtooljob.cpp:59
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:59
 #, kde-format
 msgid "Forward composer opened in KMail for mail %1"
 msgstr "Редактор переспрямування відкрито у KMail для повідомлення %1"
 
-#: freebusytool/freebusytool.cpp:27
+#: src/tools/freebusytool/freebusytool.cpp:27
 #, kde-format
 msgid "Free/Busy"
 msgstr "Зайнятий/Вільний"
 
-#: freebusytool/freebusytooljob.cpp:72
+#: src/tools/freebusytool/freebusytooljob.cpp:72
 #, kde-format
 msgid "Free for the whole period from %1 to %2"
 msgstr "Не зайнято увесь період від %1 до %2"
 
-#: kcm/kcm_akonadimcpserver.cpp:73
-#, kde-format
-msgid "Enabled"
-msgstr "Увімкнено"
-
-#: kcm/kcm_akonadimcpserver.cpp:74
-#, kde-format
-msgctxt "@option:check"
-msgid "Ask confirmation before running tools which modify data"
-msgstr ""
-"Питати про підтвердження до запуску інструментів, які вносять зміни у дані"
-
-#: listaddressbooks/listaddressbookstool.cpp:21
+#: src/tools/listaddressbooks/listaddressbookstool.cpp:21
 #, kde-format
 msgid "List Address Books"
 msgstr "Вивести список адресних книг"
 
-#: listaddressbooks/listaddressbookstooljob.cpp:54
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:54
 #, kde-format
 msgid "No address book found"
 msgstr "Не знайдено адресних книг"
 
-#: listcalendars/listcalendarstool.cpp:21
+#: src/tools/listcalendars/listcalendarstool.cpp:21
 #, kde-format
 msgid "List Calendars"
 msgstr "Вивести список календарів"
 
-#: listcalendars/listcalendarstooljob.cpp:83
+#: src/tools/listcalendars/listcalendarstooljob.cpp:83
 #, kde-format
 msgid "No calendar found"
 msgstr "Не знайдено жодного календаря"
 
-#: listidentities/listidentitiestool.cpp:22
+#: src/tools/listidentities/listidentitiestool.cpp:22
 #, kde-format
 msgid "List Identities"
 msgstr "Вивести список профілів"
 
-#: listidentities/listidentitiestool.cpp:42
+#: src/tools/listidentities/listidentitiestool.cpp:42
 #, kde-format
 msgid "No Identity found"
 msgstr "Не знайдено жодного профілю"
 
-#: mailsearch/searchmailtool.cpp:27
-#, kde-format
-msgid "Search Mail"
-msgstr "Шукати у пошті"
+#: src/tools/listmailfolders/listmailfolderstool.cpp:21
+#, fuzzy, kde-format
+#| msgid "List Calendars"
+msgid "List Mail Folders"
+msgstr "Вивести список календарів"
 
-#: mailsearch/searchmailtool.cpp:67
-#, kde-format
-msgid "Unknown mail field: %1"
-msgstr "Невідоме поле поштового повідомлення: %1"
-
-#: mailsearch/searchmailtool.cpp:71
-#, kde-format
-msgid "Argument field must be a string"
-msgstr "Аргумент полів має бути рядком"
-
-#: mailsearch/searchmailtool.cpp:79
-#, kde-format
-msgid "Argument limit must be an integer between 1 and %1"
-msgstr "Аргумент обмеження має бути цілим числом від 1 до %1"
-
-#: mailsearch/searchmailtool.cpp:84
-#, kde-format
-msgid "Argument limit must be an integer"
-msgstr "Аргумент обмеження має бути цілим числом"
-
-#: mailsearch/searchmailtooljob.cpp:97
-#, kde-format
-msgid "Mail search failed: %1"
-msgstr "Не вдалося виконати пошук у пошті: %1"
-
-#: mailsearch/searchmailtooljob.cpp:113 readmailtool/readmailtooljob.cpp:193
-#, kde-format
-msgid "(No subject)"
-msgstr "(Без теми)"
-
-#: mailsearch/searchmailtooljob.cpp:136
-#, kde-format
-msgid "No mail found for “%1”"
-msgstr "Не знайдено поштових повідомлень для запиту «%1»"
-
-#: main.cpp:35 main.cpp:37
-#, kde-format
-msgid "Akonadi MCP Server"
-msgstr "Сервер MCP Akonadi"
-
-#: main.cpp:39
-#, kde-format
-msgid "Copyright © 2026 Laurent Montel"
-msgstr "© Laurent Montel <montel@kde.org>, 2026"
-
-#: main.cpp:40
-#, kde-format
-msgctxt "@info:credit"
-msgid "Laurent Montel"
-msgstr "Laurent Montel"
-
-#: main.cpp:40
-#, kde-format
-msgid "Maintainer"
-msgstr "Супровідник"
-
-#: main.cpp:63
-#, kde-format
-msgid "Akonadi MCP Server is already running."
-msgstr "Сервер MCP Akonadi вже запущено."
-
-#: markmailtool/markmailtool.cpp:39
-#, kde-format
-msgid "Mark Mail"
-msgstr "Позначити повідомлення"
-
-#: markmailtool/markmailtool.cpp:70
-#, kde-format
-msgid "Argument read must be a boolean"
-msgstr "Аргумент прочитаності має бути булевим значенням"
-
-#: markmailtool/markmailtool.cpp:76
-#, kde-format
-msgid "Argument important must be a boolean"
-msgstr "Аргумент важливості має бути булевим значенням"
-
-#: markmailtool/markmailtool.cpp:80
-#, kde-format
-msgid "At least one of read or important must be given"
-msgstr "Має бути надано принаймні одне «прочитане» або «важливе»"
-
-#: markmailtool/markmailtooljob.cpp:75
-#, kde-format
-msgid "Mail modification failed: %1"
-msgstr "Не вдалося змінити поштове повідомлення: %1"
-
-#: markmailtool/markmailtooljob.cpp:78
-#, kde-format
-msgid "Mail %1 modified"
-msgstr "Поштове повідомлення %1 змінено"
-
-#: movemailtool/movemailtool.cpp:25
-#, kde-format
-msgid "Move Mail"
-msgstr "Пересунути повідомлення"
-
-#: movemailtool/movemailtool.cpp:60
-#, kde-format
-msgid "Argument folder must be a string"
-msgstr "Аргумент теки має бути рядком"
-
-#: movemailtool/movemailtool.cpp:64
-#, kde-format
-msgid "Argument folder must not be empty"
-msgstr "Аргумент теки має бути непорожнім"
-
-#: movemailtool/movemailtool.cpp:73
-#, kde-format
-msgid "Argument folder_id must be a positive integer"
-msgstr "Аргумент folder_id має бути додатним цілим числом"
-
-#: movemailtool/movemailtool.cpp:80 movemailtool/movemailtooljob.cpp:71
-#, kde-format
-msgid "Exactly one of folder or folder_id must be given"
-msgstr "Має бути надано точно один запис теки або folder_id"
-
-#: movemailtool/movemailtooljob.cpp:94
-#, kde-format
-msgid "Item %1 is not a mail"
-msgstr "Запис %1 не є записом повідомлення"
-
-#: movemailtool/movemailtooljob.cpp:107
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
+#: src/tools/movemailtool/movemailtooljob.cpp:88
 #, kde-format
 msgid "Mail folder fetch failed: %1"
 msgstr "Не вдалося отримати вміст поштової теки: %1"
 
-#: movemailtool/movemailtooljob.cpp:124
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:64
+#, fuzzy, kde-format
+#| msgid "No Drafts folder found"
+msgid "No mail folder found"
+msgstr "Не знайдено теки чернеток"
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Create Mail Transport"
+msgid "List Mail Transports"
+msgstr "Створити надсилання пошти"
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:44
+#, fuzzy, kde-format
+#| msgid "No mail transport found with id %1"
+msgid "No Mail Transport found"
+msgstr "Не знайдено шляху надсилання пошти з ідентифікатором «%1»"
+
+#: src/tools/mailsearch/searchmailtool.cpp:27
+#, kde-format
+msgid "Search Mail"
+msgstr "Шукати у пошті"
+
+#: src/tools/mailsearch/searchmailtool.cpp:67
+#, kde-format
+msgid "Unknown mail field: %1"
+msgstr "Невідоме поле поштового повідомлення: %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:71
+#, kde-format
+msgid "Argument field must be a string"
+msgstr "Аргумент полів має бути рядком"
+
+#: src/tools/mailsearch/searchmailtool.cpp:79
+#, kde-format
+msgid "Argument limit must be an integer between 1 and %1"
+msgstr "Аргумент обмеження має бути цілим числом від 1 до %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:84
+#, kde-format
+msgid "Argument limit must be an integer"
+msgstr "Аргумент обмеження має бути цілим числом"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:97
+#, kde-format
+msgid "Mail search failed: %1"
+msgstr "Не вдалося виконати пошук у пошті: %1"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:113
+#: src/tools/readmailtool/readmailtooljob.cpp:193
+#, kde-format
+msgid "(No subject)"
+msgstr "(Без теми)"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:136
+#, kde-format
+msgid "No mail found for “%1”"
+msgstr "Не знайдено поштових повідомлень для запиту «%1»"
+
+#: src/tools/markmailtool/markmailtool.cpp:39
+#, kde-format
+msgid "Mark Mail"
+msgstr "Позначити повідомлення"
+
+#: src/tools/markmailtool/markmailtool.cpp:70
+#, kde-format
+msgid "Argument read must be a boolean"
+msgstr "Аргумент прочитаності має бути булевим значенням"
+
+#: src/tools/markmailtool/markmailtool.cpp:76
+#, kde-format
+msgid "Argument important must be a boolean"
+msgstr "Аргумент важливості має бути булевим значенням"
+
+#: src/tools/markmailtool/markmailtool.cpp:80
+#, kde-format
+msgid "At least one of read or important must be given"
+msgstr "Має бути надано принаймні одне «прочитане» або «важливе»"
+
+#: src/tools/markmailtool/markmailtooljob.cpp:75
+#, kde-format
+msgid "Mail modification failed: %1"
+msgstr "Не вдалося змінити поштове повідомлення: %1"
+
+#: src/tools/markmailtool/markmailtooljob.cpp:78
+#, kde-format
+msgid "Mail %1 modified"
+msgstr "Поштове повідомлення %1 змінено"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
+#, fuzzy, kde-format
+#| msgid "No Identity found"
+msgid "Modify Identity"
+msgstr "Не знайдено жодного профілю"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:72
+#, fuzzy, kde-format
+#| msgid "Argument to must be an array of strings"
+msgid "Argument %1 must be an array of strings"
+msgstr "Аргумент «кому» має бути масивом рядків"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
+#, fuzzy, kde-format
+#| msgid "Argument identity must be a positive integer"
+msgid "Argument identity_id must be a non-negative integer"
+msgstr "Аргумент профілю має бути додатним цілим числом"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
+#, fuzzy, kde-format
+#| msgid "No mail transport found with id %1"
+msgid "No identity found with id %1"
+msgstr "Не знайдено шляху надсилання пошти з ідентифікатором «%1»"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
+#, fuzzy, kde-format
+#| msgid "Argument due must be a string"
+msgid "Argument %1 must be a string"
+msgstr "Аргумент призначення має бути рядком"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:130
+#, fuzzy, kde-format
+#| msgid "Argument name must be a non-empty string"
+msgid "Argument identity_name must be a non-empty string"
+msgstr "Аргумент назви має бути непорожнім рядком"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:134
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "An identity named “%1” already exists"
+msgstr "Створено профіль «%1» (uoid %2)"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:151
+#, kde-format
+msgid ""
+"Argument email_aliases cannot be combined with add_email_aliases or "
+"remove_email_aliases"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:229
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "Identity “%1” modified (uoid %2)"
+msgstr "Створено профіль «%1» (uoid %2)"
+
+#: src/tools/movemailtool/movemailtool.cpp:25
+#, kde-format
+msgid "Move Mail"
+msgstr "Пересунути повідомлення"
+
+#: src/tools/movemailtool/movemailtool.cpp:60
+#, kde-format
+msgid "Argument folder must be a string"
+msgstr "Аргумент теки має бути рядком"
+
+#: src/tools/movemailtool/movemailtool.cpp:64
+#, kde-format
+msgid "Argument folder must not be empty"
+msgstr "Аргумент теки має бути непорожнім"
+
+#: src/tools/movemailtool/movemailtool.cpp:73
+#, kde-format
+msgid "Argument folder_id must be a positive integer"
+msgstr "Аргумент folder_id має бути додатним цілим числом"
+
+#: src/tools/movemailtool/movemailtool.cpp:80
+#: src/tools/movemailtool/movemailtooljob.cpp:52
+#, kde-format
+msgid "Exactly one of folder or folder_id must be given"
+msgstr "Має бути надано точно один запис теки або folder_id"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:75
+#, kde-format
+msgid "Item %1 is not a mail"
+msgstr "Запис %1 не є записом повідомлення"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:105
 #, kde-format
 msgid "Mail folder %1 not found"
 msgstr "Поштової теки %1 не знайдено"
 
-#: movemailtool/movemailtooljob.cpp:147
+#: src/tools/movemailtool/movemailtooljob.cpp:128
 #, kde-format
 msgid "Mail folder “%1” not found"
 msgstr "Поштової теки %1 не знайдено"
 
-#: movemailtool/movemailtooljob.cpp:156
+#: src/tools/movemailtool/movemailtooljob.cpp:137
 #, kde-format
 msgid ""
 "Several mail folders match “%1”, use the full path or folder_id:\n"
@@ -1041,42 +1152,42 @@ msgstr ""
 "або folder_id:\n"
 "%2"
 
-#: movemailtool/movemailtooljob.cpp:165
+#: src/tools/movemailtool/movemailtooljob.cpp:146
 #, kde-format
 msgid "Mail %1 is already in folder “%2”"
 msgstr "Поштове повідомлення %1 вже у теці «%2»"
 
-#: movemailtool/movemailtooljob.cpp:169
+#: src/tools/movemailtool/movemailtooljob.cpp:150
 #, kde-format
 msgid "Mail folder “%1” is read-only"
 msgstr "Поштову теку «%1» призначено лише для читання"
 
-#: movemailtool/movemailtooljob.cpp:180
+#: src/tools/movemailtool/movemailtooljob.cpp:161
 #, kde-format
 msgid "Mail move failed: %1"
 msgstr "Не вдалося пересунути поштове повідомлення: %1"
 
-#: movemailtool/movemailtooljob.cpp:183
+#: src/tools/movemailtool/movemailtooljob.cpp:164
 #, kde-format
 msgid "Mail %1 moved to folder “%2”"
 msgstr "Поштове повідомлення %1 пересунуто до теки «%2»"
 
-#: openmailtool/openmailtool.cpp:24
+#: src/tools/openmailtool/openmailtool.cpp:24
 #, kde-format
 msgid "Open Mail"
 msgstr "Відкрити поштове повідомлення"
 
-#: openmailtool/openmailtooljob.cpp:44
+#: src/tools/openmailtool/openmailtooljob.cpp:44
 #, kde-format
 msgid "Unable to open mail %1: %2"
 msgstr "Не вдалося відкрити повідомлення %1: %2"
 
-#: openmailtool/openmailtooljob.cpp:51
+#: src/tools/openmailtool/openmailtooljob.cpp:51
 #, kde-format
 msgid "Mail %1 not found or KMail main window is not available"
 msgstr "Не знайдено повідомлення %1 або немає доступу до головного вікна KMail"
 
-#: openmailtool/openmailtooljob.cpp:54
+#: src/tools/openmailtool/openmailtooljob.cpp:54
 #, kde-format
 msgid ""
 "Mail %1 displayed in a read-only KMail viewer, it can't be modified there"
@@ -1084,45 +1195,43 @@ msgstr ""
 "Повідомлення %1 показано переглядачі KMail у режимі читання — його не можна "
 "там змінювати"
 
-#: readmailtool/readmailtool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Create Mail"
+#: src/tools/readmailtool/readmailtool.cpp:31
+#, kde-format
 msgid "Read Mail"
-msgstr "Створити поштове повідомлення"
+msgstr "Прочитати пошту"
 
-#: readmailtool/readmailtool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Argument limit must be an integer between 1 and %1"
+#: src/tools/readmailtool/readmailtool.cpp:64
+#, kde-format
 msgid "Argument max_length must be an integer between %1 and %2"
-msgstr "Аргумент обмеження має бути цілим числом від 1 до %1"
+msgstr "Аргумент max_length має бути цілим числом від %1 до %2"
 
-#: readmailtool/readmailtooljob.cpp:79
+#: src/tools/readmailtool/readmailtooljob.cpp:79
 #, kde-format
 msgid "(Unnamed)"
-msgstr ""
+msgstr "(Без назви)"
 
-#: readmailtool/readmailtooljob.cpp:239
+#: src/tools/readmailtool/readmailtooljob.cpp:239
 #, kde-format
 msgid "(No text body)"
-msgstr ""
+msgstr "(Немає текстового вмісту)"
 
-#: readmailtool/readmailtooljob.cpp:242
+#: src/tools/readmailtool/readmailtooljob.cpp:242
 #, kde-format
 msgid "[Body truncated, %1 of %2 characters shown]"
-msgstr ""
+msgstr "[Вміст обрізано, показано %1 з %2 символів]"
 
-#: replymailtool/replymailtool.cpp:44
+#: src/tools/replymailtool/replymailtool.cpp:44
 #, kde-format
 msgid "Reply to Mail"
 msgstr "Відповісти на повідомлення"
 
-#: replymailtool/replymailtool.cpp:81
+#: src/tools/replymailtool/replymailtool.cpp:81
 #, kde-format
 msgid "Argument strategy must be one of: smart, author, list, all"
 msgstr ""
 "Аргумент стратегії має бути одним з таких значень: smart, author, list, all"
 
-#: replymailtool/replymailtooljob.cpp:38
+#: src/tools/replymailtool/replymailtooljob.cpp:38
 #, kde-format
 msgid ""
 "Mail id must be a positive integer and reply strategy must be smart, author, "
@@ -1131,69 +1240,69 @@ msgstr ""
 "Ідентифікатор повідомлення має бути додатним цілим числом, а стратегія "
 "відповіді має бути одним з таких значень: smart, author, list або all"
 
-#: replymailtool/replymailtooljob.cpp:50
+#: src/tools/replymailtool/replymailtooljob.cpp:50
 #, kde-format
 msgid "Unable to reply to mail %1: %2"
 msgstr "Не вдалося відповісти на повідомлення %1: %2"
 
-#: replymailtool/replymailtooljob.cpp:57
+#: src/tools/replymailtool/replymailtooljob.cpp:57
 #, kde-format
 msgid "Unable to reply to mail %1: KMail main window is not available"
 msgstr ""
 "Не вдалося відповісти на повідомлення %1: немає доступу до головного вікна "
 "KMail"
 
-#: replymailtool/replymailtooljob.cpp:60
+#: src/tools/replymailtool/replymailtooljob.cpp:60
 #, kde-format
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "Редактор відповіді відкрито у KMail для повідомлення %1"
 
-#: todolisttool/todolisttool.cpp:27
+#: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
 msgid "To-do List"
 msgstr "Список завдань"
 
-#: todolisttool/todolisttool.cpp:48
+#: src/tools/todolisttool/todolisttool.cpp:48
 #, kde-format
 msgid "Argument include_completed must be a boolean"
 msgstr "Аргумент include_completed має бути булевим значенням"
 
-#: todolisttool/todolisttool.cpp:56
+#: src/tools/todolisttool/todolisttool.cpp:56
 #, kde-format
 msgid "Argument due_within_days must be an integer between 1 and %1"
 msgstr "Аргумент due_within_days має бути цілим числом від 1 до %1"
 
-#: todolisttool/todolisttool.cpp:61
+#: src/tools/todolisttool/todolisttool.cpp:61
 #, kde-format
 msgid "Argument due_within_days must be an integer"
 msgstr "Аргумент due_within_days має бути цілим числом"
 
-#: todolisttool/todolisttooljob.cpp:96
+#: src/tools/todolisttool/todolisttooljob.cpp:96
 #, kde-format
 msgid "No to-do found"
 msgstr "Не знайдено завдань"
 
-#: upcomingbirthdaystool/upcomingbirthdaystool.cpp:28
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:28
 #, kde-format
 msgid "Upcoming Birthdays"
 msgstr "Майбутні дні народження"
 
-#: upcomingbirthdaystool/upcomingbirthdaystool.cpp:45
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:45
 #, kde-format
 msgid "Argument days must be an integer between 1 and %1"
 msgstr "Аргумент днів має бути цілим числом від 1 до %1"
 
-#: upcomingbirthdaystool/upcomingbirthdaystool.cpp:50
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:50
 #, kde-format
 msgid "Argument days must be an integer"
 msgstr "Аргумент днів має бути цілим числом"
 
-#: upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:54
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:54
 #, kde-format
 msgid "Number of days must be a positive integer"
 msgstr "Кількість днів має бути додатним цілим числом"
 
-#: upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
 #, kde-format
 msgid "No birthday in the next day"
 msgid_plural "No birthday in the next %1 days"
@@ -1202,134 +1311,134 @@ msgstr[1] "Немає днів народження протягом насту�
 msgstr[2] "Немає днів народження протягом наступних %1 днів"
 msgstr[3] "Немає днів народження протягом наступного дня"
 
-#: updatecontacttool/updatecontacttool.cpp:26
+#: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format
 msgid "Update Contact"
 msgstr "Оновити запис контакту"
 
-#: updatecontacttool/updatecontacttool.cpp:97
+#: src/tools/updatecontacttool/updatecontacttool.cpp:97
 #, kde-format
 msgid "Argument organization must be a string"
 msgstr "Аргумент організації має бути рядком"
 
-#: updatecontacttool/updatecontacttool.cpp:102
+#: src/tools/updatecontacttool/updatecontacttool.cpp:102
 #, kde-format
 msgid "Argument note must be a string"
 msgstr "Аргумент нотатки має бути рядком"
 
-#: updatecontacttool/updatecontacttool.cpp:108
+#: src/tools/updatecontacttool/updatecontacttool.cpp:108
 #, kde-format
 msgid "Argument birthday must be a string"
 msgstr "Аргумент дня народження має бути рядком"
 
-#: updatecontacttool/updatecontacttool.cpp:122
-#: updatecontacttool/updatecontacttooljob.cpp:46
-#: updateincidencetool/updateincidencetool.cpp:160
-#: updateincidencetool/updateincidencetooljob.cpp:53
+#: src/tools/updatecontacttool/updatecontacttool.cpp:122
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
+#: src/tools/updateincidencetool/updateincidencetool.cpp:160
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
 #, kde-format
 msgid "No field to update"
 msgstr "Немає полів для оновлення"
 
-#: updatecontacttool/updatecontacttooljob.cpp:84
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:84
 #, kde-format
 msgid "Contact modification failed: %1"
 msgstr "Не вдалося змінити контакт: %1"
 
-#: updatecontacttool/updatecontacttooljob.cpp:87
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:87
 #, kde-format
 msgid "Contact “%1” updated (item id: %2)"
 msgstr "Запис контакту «%1» оновлено (ідентифікатор запису: %2)"
 
-#: updateincidencetool/updateincidencetool.cpp:31
+#: src/tools/updateincidencetool/updateincidencetool.cpp:31
 #, kde-format
 msgid "Update Incidence"
 msgstr "Оновити зустріч"
 
-#: updateincidencetool/updateincidencetool.cpp:87
+#: src/tools/updateincidencetool/updateincidencetool.cpp:87
 #, kde-format
 msgid "Argument description must be a string"
 msgstr "Аргумент опису має бути рядком"
 
-#: updateincidencetool/updateincidencetool.cpp:92
+#: src/tools/updateincidencetool/updateincidencetool.cpp:92
 #, kde-format
 msgid "Argument location must be a string"
 msgstr "Аргумент місця має бути рядком"
 
-#: updateincidencetool/updateincidencetool.cpp:119
+#: src/tools/updateincidencetool/updateincidencetool.cpp:119
 #, kde-format
 msgid "Argument due must be a string"
 msgstr "Аргумент призначення має бути рядком"
 
-#: updateincidencetool/updateincidencetool.cpp:133
+#: src/tools/updateincidencetool/updateincidencetool.cpp:133
 #, kde-format
 msgid "Arguments start and due must both be dates or both be date-times"
 msgstr ""
 "Аргументи початку і призначення мають бути або обидва датами, або обидва "
 "записами дати і часу"
 
-#: updateincidencetool/updateincidencetool.cpp:153
+#: src/tools/updateincidencetool/updateincidencetool.cpp:153
 #, kde-format
 msgid "Argument completed must be a boolean"
 msgstr "Аргумент завершеності має бути булевим значенням"
 
-#: updateincidencetool/updateincidencetooljob.cpp:95
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:95
 #, kde-format
 msgid "Incidence modification failed: %1"
 msgstr "Не вдалося змінити запис контакту: %1"
 
-#: updateincidencetool/updateincidencetooljob.cpp:102
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:102
 #, kde-format
 msgid "Event “%1” updated (item id: %2)"
 msgstr "Запис події «%1» оновлено (ідентифікатор запису: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:105
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:105
 #, kde-format
 msgid "To-do “%1” updated (item id: %2)"
 msgstr "Запис завдання «%1» оновлено (ідентифікатор запису: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:108
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:108
 #, kde-format
 msgid "Journal entry “%1” updated (item id: %2)"
 msgstr "Запис журналу «%1» оновлено (ідентифікатор запису: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:111
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:111
 #, kde-format
 msgid "“%1” updated (item id: %2)"
 msgstr "«%1» оновлено (ідентифікатор запису: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:120
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:120
 #, kde-format
 msgid "Argument end is only valid for events"
 msgstr "Аргумент завершення можна використовувати лише для записів подій"
 
-#: updateincidencetool/updateincidencetooljob.cpp:123
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:123
 #, kde-format
 msgid "Arguments due, priority and completed are only valid for to-dos"
 msgstr ""
 "Аргументи дати призначення, пріоритетності та завершеності є коректними лише "
 "для записів завдань"
 
-#: updateincidencetool/updateincidencetooljob.cpp:159
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
 #, kde-format
 msgid "Argument end must be a date for an all-day event"
 msgstr ""
 "Для подій, які тривають увесь день, аргумент завершення має бути записом дати"
 
-#: updateincidencetool/updateincidencetooljob.cpp:159
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
 #, kde-format
 msgid "Argument end must be a date-time for a timed event"
 msgstr ""
 "Для призначеної на певний час події аргумент завершення має бути записом "
 "дати і часу"
 
-#: updateincidencetool/updateincidencetooljob.cpp:201
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:201
 #, kde-format
 msgid "Start and due dates of a to-do must both be dates or both be date-times"
 msgstr ""
 "Дати початку і завершення для запису завдання мають бути або обидва датами, "
 "або обидва записами дати і часу"
 
-#: updateincidencetool/updateincidencetooljob.cpp:204
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:204
 #, kde-format
 msgid "Due date must not be before start"
 msgstr "Значення дати призначення не має передувати значенню аргументу початку"

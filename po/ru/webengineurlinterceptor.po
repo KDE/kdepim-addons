@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2024-11-18 12:00+0300\n"
 "Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -32,7 +32,7 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: adblock/adblockfilterdialog.cpp:28
+#: adblock/adblockfilterdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Adblock List"
@@ -108,13 +108,13 @@ msgstr "Имя:"
 msgid "Url:"
 msgstr "URL:"
 
-#: adblock/adblockpluginurlinterceptorconfiguredialog.cpp:25
+#: adblock/adblockpluginurlinterceptorconfiguredialog.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure AdBlock Plugin"
 msgstr "Настройка модуля AdBlock"
 
-#: adblock/adblockviewfilterdialog.cpp:29
+#: adblock/adblockviewfilterdialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Adblock List"

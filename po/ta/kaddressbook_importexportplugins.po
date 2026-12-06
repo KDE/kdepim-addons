@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 12:24+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2024-05-12 12:37+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-i18n-doc@kde.org>\n"
@@ -79,35 +79,35 @@ msgstr "<qt><b>%1</b> எனும் கோப்பைத் திறக்�
 msgid "<qt>Unable to open file <b>%1</b>.</qt>"
 msgstr "<qt><b>%1</b> எனும் கோப்பைத் திறக்க முடியவில்லை.</qt>"
 
-#: csv/import/csvimportdialog.cpp:166
+#: csv/import/csvimportdialog.cpp:167
 #, fuzzy, kde-format
 #| msgid "CSV Import Dialog"
 msgctxt "@title:window"
 msgid "CSV Import Dialog"
 msgstr "CSV இறக்கு உரையாடல்"
 
-#: csv/import/csvimportdialog.cpp:221
+#: csv/import/csvimportdialog.cpp:222
 #, fuzzy, kde-format
 #| msgid "Importing contacts"
 msgctxt "@label"
 msgid "Importing contacts"
 msgstr "தொடர்புகளை இறக்குதல்"
 
-#: csv/import/csvimportdialog.cpp:292
+#: csv/import/csvimportdialog.cpp:293
 #, fuzzy, kde-format
 #| msgid "File to import:"
 msgctxt "@label"
 msgid "File to import:"
 msgstr "இறக்க வேண்டிய கோப்பு:"
 
-#: csv/import/csvimportdialog.cpp:300
+#: csv/import/csvimportdialog.cpp:301
 #, fuzzy, kde-format
 #| msgid "Select vCard to Import"
 msgctxt "@info:tooltip"
 msgid "Select a csv file to import"
 msgstr "வி கார்டை இறக்க தேர்ந்தெடு"
 
-#: csv/import/csvimportdialog.cpp:302
+#: csv/import/csvimportdialog.cpp:303
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -115,70 +115,70 @@ msgid ""
 "csv file to import."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:309
+#: csv/import/csvimportdialog.cpp:310
 #, fuzzy, kde-format
 #| msgid "Delimiter"
 msgctxt "@title:group"
 msgid "Delimiter"
 msgstr "விளிம்பு"
 
-#: csv/import/csvimportdialog.cpp:319
+#: csv/import/csvimportdialog.cpp:320
 #, fuzzy, kde-format
 #| msgid "Comma"
 msgctxt "@option:radio Field separator"
 msgid "Comma"
 msgstr "கால் புள்ளி"
 
-#: csv/import/csvimportdialog.cpp:320
+#: csv/import/csvimportdialog.cpp:321
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a comma"
 msgstr "Select the field you want to remove:"
 
-#: csv/import/csvimportdialog.cpp:321
+#: csv/import/csvimportdialog.cpp:322
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the comma as a field separator."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:326
+#: csv/import/csvimportdialog.cpp:327
 #, fuzzy, kde-format
 #| msgid "Semicolon"
 msgctxt "@option:radio Field separator"
 msgid "Semicolon"
 msgstr "அரைப்புள்ளி"
 
-#: csv/import/csvimportdialog.cpp:327
+#: csv/import/csvimportdialog.cpp:328
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a semicolon"
 msgstr "Select the field you want to remove:"
 
-#: csv/import/csvimportdialog.cpp:328
+#: csv/import/csvimportdialog.cpp:329
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the semicolon as a field separator."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:332
+#: csv/import/csvimportdialog.cpp:333
 #, fuzzy, kde-format
 #| msgid "Tabulator"
 msgctxt "@option:radio Field separator"
 msgid "Tabulator"
 msgstr "அட்டவணைப்படுத்தி"
 
-#: csv/import/csvimportdialog.cpp:333
+#: csv/import/csvimportdialog.cpp:334
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a tab character"
 msgstr "Select the field you want to remove:"
 
-#: csv/import/csvimportdialog.cpp:334
+#: csv/import/csvimportdialog.cpp:335
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -186,21 +186,21 @@ msgid ""
 "separator."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:338
+#: csv/import/csvimportdialog.cpp:339
 #, fuzzy, kde-format
 #| msgid "Space"
 msgctxt "@option:radio Field separator"
 msgid "Space"
 msgstr "இடைவெளி"
 
-#: csv/import/csvimportdialog.cpp:339
+#: csv/import/csvimportdialog.cpp:340
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a space character"
 msgstr "Select the field you want to remove:"
 
-#: csv/import/csvimportdialog.cpp:340
+#: csv/import/csvimportdialog.cpp:341
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -208,21 +208,21 @@ msgid ""
 "separator."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:344
+#: csv/import/csvimportdialog.cpp:345
 #, fuzzy, kde-format
 #| msgid "Other"
 msgctxt "@option:radio Custom field separator"
 msgid "Other"
 msgstr "பிற"
 
-#: csv/import/csvimportdialog.cpp:345
+#: csv/import/csvimportdialog.cpp:346
 #, fuzzy, kde-format
 #| msgid "Select the field you want to remove:"
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a custom character"
 msgstr "Select the field you want to remove:"
 
-#: csv/import/csvimportdialog.cpp:347
+#: csv/import/csvimportdialog.cpp:348
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -230,14 +230,14 @@ msgid ""
 "the data in your csv file."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:353
+#: csv/import/csvimportdialog.cpp:354
 #, fuzzy, kde-format
 #| msgid "Select the key type:"
 msgctxt "@info:tooltip"
 msgid "Set the custom delimiter character"
 msgstr "விசை வகை தெரி"
 
-#: csv/import/csvimportdialog.cpp:355
+#: csv/import/csvimportdialog.cpp:356
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -246,21 +246,21 @@ msgid ""
 "characters will be ignored."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:361
+#: csv/import/csvimportdialog.cpp:362
 #, fuzzy, kde-format
 #| msgid "Textquote:"
 msgctxt "@label:listbox"
 msgid "Text quote:"
 msgstr "உரை மேற்கோள் குறி"
 
-#: csv/import/csvimportdialog.cpp:367
+#: csv/import/csvimportdialog.cpp:368
 #, fuzzy, kde-format
 #| msgid "Select the key type:"
 msgctxt "@info:tooltip"
 msgid "Select the quote character"
 msgstr "விசை வகை தெரி"
 
-#: csv/import/csvimportdialog.cpp:369
+#: csv/import/csvimportdialog.cpp:370
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -270,35 +270,35 @@ msgid ""
 "will be \"quoted\" by the character specified here."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:374
+#: csv/import/csvimportdialog.cpp:375
 #, fuzzy, kde-format
 #| msgid "\""
 msgctxt "@item:inlistbox Quote character option"
 msgid "\""
 msgstr "\""
 
-#: csv/import/csvimportdialog.cpp:375
+#: csv/import/csvimportdialog.cpp:376
 #, fuzzy, kde-format
 #| msgid "'"
 msgctxt "@item:inlistbox Quote character option"
 msgid "'"
 msgstr "'"
 
-#: csv/import/csvimportdialog.cpp:376
+#: csv/import/csvimportdialog.cpp:377
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "@item:inlistbox Quote character option"
 msgid "None"
 msgstr "ஒன்றுமில்லை"
 
-#: csv/import/csvimportdialog.cpp:380
+#: csv/import/csvimportdialog.cpp:381
 #, fuzzy, kde-format
 #| msgid "Date format:"
 msgctxt "@label:listbox"
 msgid "Date format:"
 msgstr "தேதி வடிவம்:"
 
-#: csv/import/csvimportdialog.cpp:388
+#: csv/import/csvimportdialog.cpp:389
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<ul><li>y: year with 2 digits</li><li>Y: year with 4 digits</li><li>m: "
@@ -316,7 +316,7 @@ msgstr ""
 "2 இலக்கமுடைய மாதம்/li><li>M: 2 இலக்கத்துடன் மாதம்</li><li>d: 1 அல்லது 2 இலக்கமுடைய "
 "தினம்/li><li>D: 2 இலக்கத்துடன் தினம்</li></ul>"
 
-#: csv/import/csvimportdialog.cpp:399
+#: csv/import/csvimportdialog.cpp:400
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<ul><li>y: year with 2 digits</li><li>Y: year with 4 digits</li><li>m: "
@@ -338,39 +338,39 @@ msgstr ""
 "2 இலக்கமுடைய மாதம்/li><li>M: 2 இலக்கத்துடன் மாதம்</li><li>d: 1 அல்லது 2 இலக்கமுடைய "
 "தினம்/li><li>D: 2 இலக்கத்துடன் தினம்</li></ul>"
 
-#: csv/import/csvimportdialog.cpp:415
+#: csv/import/csvimportdialog.cpp:416
 #, fuzzy, kde-format
 #| msgid "Textquote:"
 msgctxt "@label:listbox"
 msgid "Text codec:"
 msgstr "உரை மேற்கோள் குறி"
 
-#: csv/import/csvimportdialog.cpp:421
+#: csv/import/csvimportdialog.cpp:422
 #, fuzzy, kde-format
 #| msgid "Select the key type:"
 msgctxt "@info:tooltip"
 msgid "Select the text codec"
 msgstr "விசை வகை தெரி"
 
-#: csv/import/csvimportdialog.cpp:422
+#: csv/import/csvimportdialog.cpp:423
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose the character encoding of the data in your csv file."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:426
+#: csv/import/csvimportdialog.cpp:427
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip first row of file"
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:428
+#: csv/import/csvimportdialog.cpp:429
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Skip first row of csv file when importing"
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:430
+#: csv/import/csvimportdialog.cpp:431
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -379,84 +379,84 @@ msgid ""
 "describing the order of the data fields included in the file."
 msgstr ""
 
-#: csv/import/csvimportdialog.cpp:446
+#: csv/import/csvimportdialog.cpp:447
 #, fuzzy, kde-format
 #| msgid "Apply Template..."
 msgctxt "@action:button"
 msgid "Apply Template…"
 msgstr "வார்ப்புருவை பயன்படுத்து..."
 
-#: csv/import/csvimportdialog.cpp:447
+#: csv/import/csvimportdialog.cpp:448
 #, fuzzy, kde-format
 #| msgid "Save Template..."
 msgctxt "@action:button"
 msgid "Save Template…"
 msgstr "வார்ப்புருவைச் சேமி..."
 
-#: csv/import/csvimportdialog.cpp:468
+#: csv/import/csvimportdialog.cpp:469
 #, fuzzy, kde-format
 #| msgid "Local (%1)"
 msgctxt "@item:inlistbox Codec setting"
 msgid "Local (%1)"
 msgstr "உள்(%1)"
 
-#: csv/import/csvimportdialog.cpp:469
+#: csv/import/csvimportdialog.cpp:470
 #, fuzzy, kde-format
 #| msgid "Latin1"
 msgctxt "@item:inlistbox Codec setting"
 msgid "Latin1"
 msgstr "லட்வியா 1"
 
-#: csv/import/csvimportdialog.cpp:470
+#: csv/import/csvimportdialog.cpp:471
 #, fuzzy, kde-format
 #| msgid "Unicode"
 msgctxt "@item:inlistbox Codec setting"
 msgid "Unicode"
 msgstr "யூனிக்கோடு"
 
-#: csv/import/csvimportdialog.cpp:471
+#: csv/import/csvimportdialog.cpp:472
 #, fuzzy, kde-format
 #| msgid "Microsoft Unicode"
 msgctxt "@item:inlistbox Codec setting"
 msgid "Microsoft Unicode"
 msgstr "மைக்ரோ யூனிக்கோடு"
 
-#: csv/import/csvimportdialog.cpp:572
+#: csv/import/csvimportdialog.cpp:573
 #, fuzzy, kde-format
 #| msgid "You have to assign at least one column."
 msgctxt "@info:status"
 msgid "You must assign at least one column."
 msgstr "நீங்கள் ஒரு நெடுவரிசையாவது ஒதுக்க வேண்டும்"
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, fuzzy, kde-format
 #| msgid "(No preview available.)"
 msgctxt "@label"
 msgid "There are no templates available yet."
 msgstr "(முன் இருந்தவை கிடைக்கவில்லை.)"
 
-#: csv/import/csvimportdialog.cpp:582
+#: csv/import/csvimportdialog.cpp:583
 #, fuzzy, kde-format
 #| msgid "(No preview available.)"
 msgctxt "@title:window"
 msgid "No templates available"
 msgstr "(முன் இருந்தவை கிடைக்கவில்லை.)"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, fuzzy, kde-format
 #| msgid "Template Name"
 msgctxt "@title:window"
 msgid "Template Name"
 msgstr "மாதிரி உரு பெயர்"
 
-#: csv/import/csvimportdialog.cpp:647
+#: csv/import/csvimportdialog.cpp:648
 #, fuzzy, kde-format
 #| msgid "Please enter a name for the template:"
 msgctxt "@info"
 msgid "Please enter a name for the template:"
 msgstr "தயவு செய்து மாதிரி உருக்கான பெயரை உள்ளிடு:"
 
-#: csv/import/csvimportdialog.cpp:697
+#: csv/import/csvimportdialog.cpp:702
 #, fuzzy, kde-format
 #| msgid "Cannot open input file."
 msgctxt "@info:status"
@@ -717,21 +717,21 @@ msgid ""
 "correctly in GMail or Android."
 msgstr ""
 
-#: vcards/engine/vcardviewerdialog.cpp:30
+#: vcards/engine/vcardviewerdialog.cpp:31
 #, fuzzy, kde-format
 #| msgid "Import vCard"
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "வி கார்டை இறக்குமதி செய்"
 
-#: vcards/engine/vcardviewerdialog.cpp:53
+#: vcards/engine/vcardviewerdialog.cpp:54
 #, fuzzy, kde-format
 #| msgid "Do you want to import this contact in your address book?"
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr "முகவரிப் புத்தகத்திலிருந்து ஒரு தொடர்பை காண வேண்டுமா?"
 
-#: vcards/engine/vcardviewerdialog.cpp:63
+#: vcards/engine/vcardviewerdialog.cpp:64
 #, fuzzy, kde-format
 #| msgid "Import All..."
 msgctxt "@action:button"

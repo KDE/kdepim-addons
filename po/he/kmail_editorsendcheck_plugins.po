@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 07:06+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2024-07-30 10:10+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -219,24 +219,24 @@ msgstr "נא למלא כתובת דוא״ל חדשה:"
 msgid "Do you want to remove this email address?"
 msgstr "להסיר את כתובת הדוא״ל הזאת?"
 
-#: confirm-address/confirmaddressdialog.cpp:28
+#: confirm-address/confirmaddressdialog.cpp:29
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Selected Emails to WhiteList"
 msgstr "הוספת כתובות הדוא״ל הנבחרות לרשימת ההיתר"
 
-#: confirm-address/confirmaddressdialog.cpp:30
+#: confirm-address/confirmaddressdialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Addresses"
 msgstr "אישור כתובות"
 
-#: confirm-address/confirmaddressdialog.cpp:90
+#: confirm-address/confirmaddressdialog.cpp:95
 #, kde-format
 msgid "All selected emails are added to white list"
 msgstr "כל כתובות הדוא״ל הנבחרות נוספות לרשימת היתר"
 
-#: confirm-address/confirmaddressdialog.cpp:90
+#: confirm-address/confirmaddressdialog.cpp:95
 #, kde-format
 msgctxt "@title:window"
 msgid "Emails added to white list"

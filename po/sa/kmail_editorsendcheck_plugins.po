@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 07:06+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2024-12-20 12:25+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -222,24 +222,24 @@ msgstr "नूतनं ईमेल-सङ्केतं प्रविशत
 msgid "Do you want to remove this email address?"
 msgstr "किं भवान् एतत् ईमेल-सङ्केतं हर्तुं इच्छति ?"
 
-#: confirm-address/confirmaddressdialog.cpp:28
+#: confirm-address/confirmaddressdialog.cpp:29
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Selected Emails to WhiteList"
 msgstr "WhiteList मध्ये चयनित-ईमेलं योजयन्तु"
 
-#: confirm-address/confirmaddressdialog.cpp:30
+#: confirm-address/confirmaddressdialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Addresses"
 msgstr "सम्बोधनानि पुष्टयन्तु"
 
-#: confirm-address/confirmaddressdialog.cpp:90
+#: confirm-address/confirmaddressdialog.cpp:95
 #, kde-format
 msgid "All selected emails are added to white list"
 msgstr "सर्वाणि चयनित-ईमेल-पत्राणि श्वेतसूचौ योजिताः भवन्ति"
 
-#: confirm-address/confirmaddressdialog.cpp:90
+#: confirm-address/confirmaddressdialog.cpp:95
 #, kde-format
 msgctxt "@title:window"
 msgid "Emails added to white list"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messageviewer_text_calendar_plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2021-11-10 18:32+0000\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -694,7 +694,7 @@ msgstr ""
 msgid "Participants:"
 msgstr ""
 
-#: reactiontoinvitationdialog.cpp:32
+#: reactiontoinvitationdialog.cpp:33
 #, fuzzy, kde-format
 #| msgid "Comment:"
 msgctxt "@label:textbox"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sieveeditor_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 12:17+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2025-11-08 21:10-0300\n"
 "Last-Translator: Guilherme Marçal Silva <guimarcalsilva@gmail.com>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -57,13 +57,13 @@ msgstr "Criar pasta"
 msgid "Error during creating folder: %1"
 msgstr "Erro durante a criação da pasta: %1"
 
-#: imapfoldercompletion/selectimapfolderdialog.cpp:29
+#: imapfoldercompletion/selectimapfolderdialog.cpp:30
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Folder…"
 msgstr "Criar pasta…"
 
-#: imapfoldercompletion/selectimapfolderdialog.cpp:31
+#: imapfoldercompletion/selectimapfolderdialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Select IMAP folder"

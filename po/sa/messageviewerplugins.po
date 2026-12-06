@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 12:17+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2024-12-20 21:52+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -209,42 +209,42 @@ msgctxt "@title:window"
 msgid "Configure \"External Script\" Plugin"
 msgstr "\"बाह्यस्क्रिप्ट्\" प्लगिन् विन्यस्यताम्"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:61
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:62
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Script…"
 msgstr "स्क्रिप्ट् योजयतु…"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:62
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:63
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove Script"
 msgstr "स्क्रिप्ट् निष्कासयन्तु"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:63
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:64
 #, kde-format
 msgctxt "@action:button"
 msgid "Modify Script…"
 msgstr "स्क्रिप्ट् परिवर्तनं कुर्वन्तु…"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:69
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:70
 #, kde-format
 msgctxt "@label:textbox"
 msgid "External Script:"
 msgstr "बाह्यलिपिः :"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:108
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:109
 #, kde-format
 msgid "Do you want to remove this script \"%1\"?"
 msgstr "किं भवान् एतां स्क्रिप्ट् \"%1\" अपसारयितुम् इच्छति?"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:109
+#: externalscriptplugin/configuredialog/viewerpluginexternalconfigurewidget.cpp:110
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove External Script"
 msgstr "बाह्यलिपिं निष्कासयन्तु"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternaleditdialog.cpp:28
+#: externalscriptplugin/configuredialog/viewerpluginexternaleditdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Add or Modify External Script"

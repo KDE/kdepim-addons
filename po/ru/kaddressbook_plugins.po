@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcontactmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 07:02+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2024-11-15 16:43+0300\n"
 "Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -57,19 +57,19 @@ msgstr "Выбрана группа контактов."
 msgid "Too many contacts selected."
 msgstr "Выбрано слишком много контактов."
 
-#: checkgravatar/gravatar/widgets/gravatarupdatedialog.cpp:28
+#: checkgravatar/gravatar/widgets/gravatarupdatedialog.cpp:29
 #, kde-format
 msgctxt "@action:button"
 msgid "Save Image"
 msgstr "Сохранить изображение"
 
-#: checkgravatar/gravatar/widgets/gravatarupdatedialog.cpp:29
+#: checkgravatar/gravatar/widgets/gravatarupdatedialog.cpp:30
 #, kde-format
 msgctxt "@action:button"
 msgid "Save Image URL"
 msgstr "Сохранить адрес изображения"
 
-#: checkgravatar/gravatar/widgets/gravatarupdatedialog.cpp:32
+#: checkgravatar/gravatar/widgets/gravatarupdatedialog.cpp:33
 #, kde-format
 msgctxt "@title:window"
 msgid "Check and update Gravatar"
@@ -102,7 +102,7 @@ msgstr "Не найдено изображений на Gravatar."
 msgid "Merge Contacts…"
 msgstr "Объединить контакты…"
 
-#: mergelib/manualmerge/mergecontactsdialog.cpp:41
+#: mergelib/manualmerge/mergecontactsdialog.cpp:42
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Contacts to merge"
@@ -155,7 +155,7 @@ msgstr "Контакты"
 msgid "Duplicate contact \"%1\" (%2 times)"
 msgstr "Повторный контакт «%1» (количество повторов: %2)"
 
-#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:43
+#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:44
 #, kde-format
 msgctxt "@title:window"
 msgid "Search and Select Duplicate Contacts to merge"

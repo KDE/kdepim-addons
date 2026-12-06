@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:05+0000\n"
-"PO-Revision-Date: 2026-12-03 07:33+0100\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"PO-Revision-Date: 2026-12-05 11:26+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -25,120 +25,167 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "matjaz.jeran@amis.net"
 
-#: akonadimcpcommandlineparser.cpp:27
+#: kcm/kcm_akonadimcpserver.cpp:74
+#, kde-format
+msgid "Enabled"
+msgstr "Omogočeno"
+
+#: kcm/kcm_akonadimcpserver.cpp:75
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask confirmation before running tools which modify data"
+msgstr "Prosi za potrditev pred zagonom orodij, ki spreminjajo podatke"
+
+#: src/apps/akonadimcpcommandlineparser.cpp:27
 #, kde-format
 msgctxt "@info:shell"
 msgid "Url where server listens."
 msgstr "URL, na katerem posluša strežnik."
 
-#: akonadimcpcommandlineparser.cpp:29
+#: src/apps/akonadimcpcommandlineparser.cpp:29
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr "Navedi podprta orodja MCP in končaj."
 
-#: akonadimcpcommandlineparser.cpp:30
+#: src/apps/akonadimcpcommandlineparser.cpp:32
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "List supported MCP tools and exit."
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr "Navedi podprta orodja MCP in končaj."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:34
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
 msgstr "Zamenjaj obstoječi pojavek."
 
-#: akonadimcpcommandlineparser.cpp:54
+#: src/apps/akonadimcpcommandlineparser.cpp:62
 #, kde-format
 msgid "List of Tools:"
 msgstr "Seznam orodij:"
 
-#: akonadimcpprotocolmanager.cpp:59
+#: src/apps/akonadimcpprotocolmanager.cpp:62
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Upravljanje informacij iz Akonadija"
 
-#: akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
+#: src/apps/main.cpp:35 src/apps/main.cpp:37
+#, kde-format
+msgid "Akonadi MCP Server"
+msgstr "Akonadi MCP Server"
+
+#: src/apps/main.cpp:39
+#, kde-format
+msgid "Copyright © 2026 Laurent Montel"
+msgstr "Copyright © 2026 Laurent Montel"
+
+#: src/apps/main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: src/apps/main.cpp:40
+#, kde-format
+msgid "Maintainer"
+msgstr "Vzdrževalec"
+
+#: src/apps/main.cpp:70
+#, kde-format
+msgid "Akonadi MCP Server is already running."
+msgstr "Akonadi MCP Server že teče."
+
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
 msgid "Akonadi Resources Status"
 msgstr "Stanje virov Akonadi"
 
-#: akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
 #, kde-format
 msgid "No Akonadi resource found"
 msgstr "Ni najdenih virov Akonadi"
 
-#: calendarcommon/calendartooljobbase.cpp:34
-#: calendarcommon/createincidencetooljob.cpp:57
-#: listcalendars/listcalendarstooljob.cpp:60
+#: src/tools/calendarcommon/calendartooljobbase.cpp:34
+#: src/tools/calendarcommon/createincidencetooljob.cpp:57
+#: src/tools/listcalendars/listcalendarstooljob.cpp:60
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "Pridobivanje koledarja ni uspelo: %1"
 
-#: calendarcommon/createincidencetooljob.cpp:38
+#: src/tools/calendarcommon/createincidencetooljob.cpp:38
 #, kde-format
 msgid "Summary must be a non-empty string"
 msgstr "Povzetek mora biti neprazen niz"
 
-#: calendarcommon/createincidencetooljob.cpp:70
+#: src/tools/calendarcommon/createincidencetooljob.cpp:70
 #, kde-format
 msgid "Calendar %1 does not exist or does not accept new items"
 msgstr "Koledar %1 ne obstaja ali ne sprejema novih elementov"
 
-#: calendarcommon/createincidencetooljob.cpp:72
+#: src/tools/calendarcommon/createincidencetooljob.cpp:72
 #, kde-format
 msgid "No writable calendar found"
 msgstr "Ni najdenega koledarja za pisanje"
 
-#: calendarcommon/createincidencetooljob.cpp:90
+#: src/tools/calendarcommon/createincidencetooljob.cpp:90
 #, kde-format
 msgid "Creation failed: %1"
 msgstr "Kreiranje ni uspelo: %1"
 
-#: calendarcommon/createincidencetooljob.cpp:98
+#: src/tools/calendarcommon/createincidencetooljob.cpp:98
 #, kde-format
 msgid "Event “%1” created in calendar “%2” (item id: %3)"
 msgstr "Dogodek \"%1\" je bil ustvarjen v koledarju \"%2\" (ID elementa: %3)"
 
-#: calendarcommon/createincidencetooljob.cpp:101
+#: src/tools/calendarcommon/createincidencetooljob.cpp:101
 #, kde-format
 msgid "To-do “%1” created in calendar “%2” (item id: %3)"
 msgstr ""
 "Opravilo \"%1\" je bilo ustvarjeno v koledarju \"%2\" (ID elementa: %3)"
 
-#: calendarcommon/createincidencetooljob.cpp:104
+#: src/tools/calendarcommon/createincidencetooljob.cpp:104
 #, kde-format
 msgid "Journal entry “%1” created in calendar “%2” (item id: %3)"
 msgstr ""
 "Vnos v dnevnik \"%1\" je bilo ustvarjen v koledarju \"%2\" (ID elementa: %3)"
 
-#: calendarcommon/createincidencetooljob.cpp:107
+#: src/tools/calendarcommon/createincidencetooljob.cpp:107
 #, kde-format
 msgid "“%1” created in calendar “%2” (item id: %3)"
 msgstr "\"%1\" je bil ustvarjen v koledarju \"%2\" (ID elementa: %3)"
 
-#: calendareventstool/calendareventstool.cpp:29
+#: src/tools/calendareventstool/calendareventstool.cpp:29
 #, kde-format
 msgid "Calendar Events"
 msgstr "Koledarski dogodki"
 
-#: calendareventstool/calendareventstool.cpp:52
-#: createeventtool/createeventtool.cpp:63 freebusytool/freebusytool.cpp:49
-#: updateincidencetool/updateincidencetool.cpp:100
+#: src/tools/calendareventstool/calendareventstool.cpp:52
+#: src/tools/createeventtool/createeventtool.cpp:63
+#: src/tools/freebusytool/freebusytool.cpp:49
+#: src/tools/updateincidencetool/updateincidencetool.cpp:100
 #, kde-format
 msgid "Argument start must be an ISO 8601 date or date-time"
 msgstr "Argument start mora biti datum ali datum in čas v formatu ISO 8601"
 
-#: calendareventstool/calendareventstool.cpp:62
-#: createeventtool/createeventtool.cpp:71 freebusytool/freebusytool.cpp:54
-#: updateincidencetool/updateincidencetool.cpp:108
+#: src/tools/calendareventstool/calendareventstool.cpp:62
+#: src/tools/createeventtool/createeventtool.cpp:71
+#: src/tools/freebusytool/freebusytool.cpp:54
+#: src/tools/updateincidencetool/updateincidencetool.cpp:108
 #, kde-format
 msgid "Argument end must be an ISO 8601 date or date-time"
 msgstr "Argument end mora biti datum ali datum in čas v formatu ISO 8601"
 
-#: calendareventstool/calendareventstool.cpp:68
-#: freebusytool/freebusytool.cpp:58
+#: src/tools/calendareventstool/calendareventstool.cpp:68
+#: src/tools/freebusytool/freebusytool.cpp:58
 #, kde-format
 msgid "Argument end must be after start"
 msgstr "Argument end mora biti kasneje od argumenta start"
 
-#: calendareventstool/calendareventstool.cpp:72
-#: freebusytool/freebusytool.cpp:62
+#: src/tools/calendareventstool/calendareventstool.cpp:72
+#: src/tools/freebusytool/freebusytool.cpp:62
 #, kde-format
 msgid "Period must not exceed %1 day"
 msgid_plural "Period must not exceed %1 days"
@@ -147,27 +194,27 @@ msgstr[1] "Obdobje ne sme presegati %1 dan"
 msgstr[2] "Obdobje ne sme presegati %1 dni"
 msgstr[3] "Obdobje ne sme presegati %1 dni"
 
-#: calendareventstool/calendareventstooljob.cpp:49
+#: src/tools/calendareventstool/calendareventstooljob.cpp:49
 #, kde-format
 msgid "No event between %1 and %2"
 msgstr "Ni dogodkov med %1 in %2"
 
-#: common/kmaildbustooljobbase.cpp:51
+#: src/tools/common/kmaildbustooljobbase.cpp:51
 #, kde-format
 msgid "Unable to start KMail: %1"
 msgstr "KMail-a ni mogoče zagnati: %1"
 
-#: common/toolbase.cpp:96
+#: src/tools/common/toolbase.cpp:96
 #, kde-format
 msgid "Another confirmation is pending"
 msgstr "Čakanje na še eno potrditev"
 
-#: common/toolbase.cpp:102
+#: src/tools/common/toolbase.cpp:102
 #, kde-format
 msgid "MCP tool asks confirmation"
 msgstr "Orodje MCP prosi za potrdilo"
 
-#: common/toolbase.cpp:103
+#: src/tools/common/toolbase.cpp:103
 #, kde-format
 msgid ""
 "Run “%1”?\n"
@@ -176,192 +223,194 @@ msgstr ""
 "Naj zaženem \"%1\"?\n"
 "%2"
 
-#: common/toolbase.cpp:117
+#: src/tools/common/toolbase.cpp:117
 #, kde-format
 msgid "Action refused by user"
 msgstr "Uporabnik je zavrnil dejanje"
 
-#: common/toolbase.cpp:120
+#: src/tools/common/toolbase.cpp:120
 #, kde-format
 msgid "Accept"
 msgstr "Sprejmi"
 
-#: common/toolbase.cpp:128
+#: src/tools/common/toolbase.cpp:128
 #, kde-format
 msgid "Reject"
 msgstr "Zavrni"
 
-#: common/tooljobbase.cpp:37
+#: src/tools/common/tooljobbase.cpp:37
 #, kde-format
 msgid "Invalid arguments"
 msgstr "Neveljavni argumenti"
 
-#: common/toolutils.cpp:16
+#: src/tools/common/toolutils.cpp:16
 #, kde-format
 msgid "Mail"
 msgstr "Pošta"
 
-#: common/toolutils.cpp:18
+#: src/tools/common/toolutils.cpp:18
 #, kde-format
 msgid "Contact"
 msgstr "Stik"
 
-#: common/toolutils.cpp:20
+#: src/tools/common/toolutils.cpp:20
 #, kde-format
 msgid "Calendar"
 msgstr "Koledar"
 
-#: common/toolutils.cpp:22
+#: src/tools/common/toolutils.cpp:22
 #, kde-format
 msgid "Akonadi"
 msgstr "Akonadi"
 
-#: contactgroupexpandtool/contactgroupexpandtool.cpp:22
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
 #, kde-format
 msgid "Search Contact Group"
 msgstr "Iskanje skupine stikov"
 
-#: contactgroupexpandtool/contactgroupexpandtool.cpp:36
-#: contactsearchtool/contactsearchtool.cpp:41 mailsearch/searchmailtool.cpp:48
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
+#: src/tools/contactsearchtool/contactsearchtool.cpp:41
+#: src/tools/mailsearch/searchmailtool.cpp:48
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "Argument query mora biti neprazen niz"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
-#: contactsearchtool/contactsearchtooljob.cpp:38
-#: mailsearch/searchmailtooljob.cpp:57
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:38
+#: src/tools/mailsearch/searchmailtooljob.cpp:57
 #, kde-format
 msgid "Search string must be a non-empty string"
 msgstr "Iskalni niz mora biti neprazen niz"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:47
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:47
 #, kde-format
 msgid "Contact group search failed: %1"
 msgstr "Iskanje skupine stikov ni uspelo: %1"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
 #, kde-format
 msgid "No contact group found for “%1”"
 msgstr "Za \"%1\" ni bilo najdene nobene skupine stikov"
 
-#: contactgroupexpandtool/contactgroupexpandtooljob.cpp:80
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:80
 #, kde-format
 msgid "%1: expand failed: %2"
 msgstr "%1: razširitev ni uspela: %2"
 
-#: contactsearchtool/contactsearchtool.cpp:24
+#: src/tools/contactsearchtool/contactsearchtool.cpp:24
 #, kde-format
 msgid "Search Contacts"
 msgstr "Iskanje stikov"
 
-#: contactsearchtool/contactsearchtool.cpp:60
+#: src/tools/contactsearchtool/contactsearchtool.cpp:60
 #, kde-format
 msgid "Unknown contact field: %1"
 msgstr "Neznano polje stika: %1"
 
-#: contactsearchtool/contactsearchtool.cpp:65
+#: src/tools/contactsearchtool/contactsearchtool.cpp:65
 #, kde-format
 msgid "Argument fields must be an array"
 msgstr "Argument fields mora biti polje"
 
-#: contactsearchtool/contactsearchtooljob.cpp:51
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:51
 #, kde-format
 msgid "Contact search failed: %1"
 msgstr "Iskanje stika ni uspelo: %1"
 
-#: contactsearchtool/contactsearchtooljob.cpp:56
-#: contactsearchtool/contactsearchtooljob.cpp:101
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:56
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:101
 #, kde-format
 msgid "No contact found for “%1”"
 msgstr "Za \"%1\" ni bilo najdenega nobenega stika"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:48
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
 #, kde-format
 msgid "Create Contact Group"
 msgstr "Ustvari skupino stikov"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:73
-#: createcontacttool/createcontacttool.cpp:52
-#: updatecontacttool/updatecontacttool.cpp:70
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
+#: src/tools/createcontacttool/createcontacttool.cpp:52
+#: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
 msgstr "Ime argumenta mora biti neprazen niz"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:79
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:79
 #, kde-format
 msgid "Argument contact_ids must be an array of positive integers"
 msgstr "Argument calendar_ids mora biti polje pozitivnih celih števil"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:85
-#: createcontacttool/createcontacttool.cpp:62
-#: updatecontacttool/updatecontacttool.cpp:80
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:85
+#: src/tools/createcontacttool/createcontacttool.cpp:62
+#: src/tools/updatecontacttool/updatecontacttool.cpp:80
 #, kde-format
 msgid "Argument emails must be an array of strings"
 msgstr "Argument emails mora biti polje nizov"
 
-#: createcontactgrouptool/createcontactgrouptool.cpp:94
-#: createcontacttool/createcontacttool.cpp:96
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:94
+#: src/tools/createcontacttool/createcontacttool.cpp:96
 #, kde-format
 msgid "Argument address_book_id must be a positive integer"
 msgstr "Argument address_book_id mora biti pozitivno celo število"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:49
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:49
 #, kde-format
 msgid "Contact group name is empty"
 msgstr "Ime skupine stikov je prazno"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:60
-#: createidentitytool/createidentitytool.cpp:59
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:60
+#: src/tools/createidentitytool/createidentitytool.cpp:59
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "Neveljaven e-poštni naslov \"%1\""
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:84
-#: deletecontacttool/deletecontacttooljob.cpp:47
-#: upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
-#: updatecontacttool/updatecontacttooljob.cpp:59
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:84
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
 #, kde-format
 msgid "Contact fetch failed: %1"
 msgstr "Pridobivanje stika ni uspelo: %1"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:93
-#: deletecontacttool/deletecontacttooljob.cpp:52
-#: updatecontacttool/updatecontacttooljob.cpp:64
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:93
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
 msgstr "Stika %1 ni mogoče najti"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:97
-#: deletecontacttool/deletecontacttooljob.cpp:57
-#: updatecontacttool/updatecontacttooljob.cpp:69
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:97
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
 msgstr "Element %1 ni stik"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:122
-#: createcontacttool/createcontacttooljob.cpp:59
-#: listaddressbooks/listaddressbookstooljob.cpp:33
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:122
+#: src/tools/createcontacttool/createcontacttooljob.cpp:59
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
 msgstr "Pridobivanje adresarja ni uspelo: %1"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:135
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:135
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr "Adresar %1 ne obstaja ali ne sprejema novih skupin stikov"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:137
-#: createcontacttool/createcontacttooljob.cpp:74
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:137
+#: src/tools/createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
 msgstr "Ni najdenega adresarja za pisanje"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:155
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:155
 #, kde-format
 msgid "Contact group creation failed: %1"
 msgstr "Ustvarjanje skupine stikov ni uspelo: %1"
 
-#: createcontactgrouptool/createcontactgrouptooljob.cpp:159
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:159
 #, kde-format
 msgid ""
 "Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
@@ -380,200 +429,205 @@ msgstr[3] ""
 "Skupina stikov \"%2\" s %1 člani je bila ustvarjena v imeniku \"%3\" (id "
 "elementa: %4)"
 
-#: createcontacttool/createcontacttool.cpp:26
+#: src/tools/createcontacttool/createcontacttool.cpp:26
 #, kde-format
 msgid "Create Contact"
 msgstr "Ustvari stik"
 
-#: createcontacttool/createcontacttool.cpp:69
-#: updatecontacttool/updatecontacttool.cpp:90
+#: src/tools/createcontacttool/createcontacttool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:90
 #, kde-format
 msgid "Argument phone_numbers must be an array of strings"
 msgstr "Argument phone_numbers mora biti polje nizov"
 
-#: createcontacttool/createcontacttool.cpp:85
-#: updatecontacttool/updatecontacttool.cpp:115
+#: src/tools/createcontacttool/createcontacttool.cpp:85
+#: src/tools/updatecontacttool/updatecontacttool.cpp:115
 #, kde-format
 msgid "Invalid birthday “%1”, expected format is YYYY-MM-DD"
 msgstr "Neveljaven datum rojstva \"%1\"; pričakovana oblika je LLLL-MM-DD"
 
-#: createcontacttool/createcontacttool.cpp:100
+#: src/tools/createcontacttool/createcontacttool.cpp:100
 #, kde-format
 msgid "Argument address_book_id must be an integer"
 msgstr "Argument address_book_id mora biti celo število"
 
-#: createcontacttool/createcontacttooljob.cpp:40
+#: src/tools/createcontacttool/createcontacttooljob.cpp:40
 #, kde-format
 msgid "Contact is empty"
 msgstr "Stik je prazen"
 
-#: createcontacttool/createcontacttooljob.cpp:72
+#: src/tools/createcontacttool/createcontacttooljob.cpp:72
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contacts"
 msgstr "Adresar %1 ne obstaja ali ne sprejema novih stikov"
 
-#: createcontacttool/createcontacttooljob.cpp:92
+#: src/tools/createcontacttool/createcontacttooljob.cpp:92
 #, kde-format
 msgid "Contact creation failed: %1"
 msgstr "Ustvarjanje stika ni uspelo: %1"
 
-#: createcontacttool/createcontacttooljob.cpp:96
+#: src/tools/createcontacttool/createcontacttooljob.cpp:96
 #, kde-format
 msgid "Contact “%1” created in address book “%2” (item id: %3)"
 msgstr "Stik \"%1\" je bil ustvarjen v imeniku \"%2\" (ID elementa: %3)"
 
-#: createeventtool/createeventtool.cpp:29
+#: src/tools/createeventtool/createeventtool.cpp:29
 #, kde-format
 msgid "Create Event"
 msgstr "Ustvari dogodek"
 
-#: createeventtool/createeventtool.cpp:57
-#: createjournaltool/createjournaltool.cpp:50
-#: createtodotool/createtodotool.cpp:53
-#: updateincidencetool/updateincidencetool.cpp:80
+#: src/tools/createeventtool/createeventtool.cpp:57
+#: src/tools/createjournaltool/createjournaltool.cpp:50
+#: src/tools/createtodotool/createtodotool.cpp:53
+#: src/tools/updateincidencetool/updateincidencetool.cpp:80
 #, kde-format
 msgid "Argument summary must be a non-empty string"
 msgstr "Argument summary mora biti neprazen niz"
 
-#: createeventtool/createeventtool.cpp:75
-#: updateincidencetool/updateincidencetool.cpp:112
+#: src/tools/createeventtool/createeventtool.cpp:75
+#: src/tools/updateincidencetool/updateincidencetool.cpp:112
 #, kde-format
 msgid "Arguments start and end must both be dates or both be date-times"
 msgstr ""
 "Argumenta start in end morata biti oba datuma ali pa oba datuma s časom"
 
-#: createeventtool/createeventtool.cpp:81
-#: updateincidencetool/updateincidencetooljob.cpp:173
+#: src/tools/createeventtool/createeventtool.cpp:81
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:173
 #, kde-format
 msgid "Argument end must not be before start"
 msgstr "Argument end ne sme biti prej od argumenta start"
 
-#: createeventtool/createeventtool.cpp:102
-#: createjournaltool/createjournaltool.cpp:76
-#: createtodotool/createtodotool.cpp:91
+#: src/tools/createeventtool/createeventtool.cpp:102
+#: src/tools/createjournaltool/createjournaltool.cpp:76
+#: src/tools/createtodotool/createtodotool.cpp:91
 #, kde-format
 msgid "Argument calendar_id must be a positive integer"
 msgstr "Argument calendar_id mora biti pozitivno celo število"
 
-#: createeventtool/createeventtool.cpp:106
-#: createjournaltool/createjournaltool.cpp:80
-#: createtodotool/createtodotool.cpp:95
+#: src/tools/createeventtool/createeventtool.cpp:106
+#: src/tools/createjournaltool/createjournaltool.cpp:80
+#: src/tools/createtodotool/createtodotool.cpp:95
 #, kde-format
 msgid "Argument calendar_id must be an integer"
 msgstr "Argument calendar_id mora biti celo število"
 
-#: createidentitytool/createidentitytool.cpp:28
+#: src/tools/createidentitytool/createidentitytool.cpp:28
 #, kde-format
 msgid "Create Identity"
 msgstr "Ustvari identiteto"
 
-#: createidentitytool/createidentitytool.cpp:55
+#: src/tools/createidentitytool/createidentitytool.cpp:55
 #, kde-format
 msgid "Argument email must be a non-empty string"
 msgstr "Argument email mora biti neprazen niz"
 
-#: createidentitytool/createidentitytool.cpp:65
+#: src/tools/createidentitytool/createidentitytool.cpp:65
 #, kde-format
 msgid "Argument email_aliases must be an array of strings"
 msgstr "Argument email_aliases mora biti polje nizov"
 
-#: createidentitytool/createidentitytool.cpp:70
+#: src/tools/createidentitytool/createidentitytool.cpp:70
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:78
 #, kde-format
 msgid "Invalid email alias “%1”"
 msgstr "Neveljaven vzdevek e-pošte \"%1\""
 
-#: createidentitytool/createidentitytool.cpp:79
+#: src/tools/createidentitytool/createidentitytool.cpp:79
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:159
 #, kde-format
 msgid "No mail transport found with id %1"
 msgstr "Ni mogoče najti poštnega transporta z id %1"
 
-#: createidentitytool/createidentitytool.cpp:84
+#: src/tools/createidentitytool/createidentitytool.cpp:84
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:164
 #, kde-format
 msgid "Argument transport_id must be an integer"
 msgstr "Argument transport_id mora biti celo število"
 
-#: createidentitytool/createidentitytool.cpp:93
-#: createtransporttool/createtransporttool.cpp:136
+#: src/tools/createidentitytool/createidentitytool.cpp:93
+#: src/tools/createtransporttool/createtransporttool.cpp:136
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
 msgstr "Argument set_as_default mora biti boolova vrednost"
 
-#: createidentitytool/createidentitytool.cpp:136
+#: src/tools/createidentitytool/createidentitytool.cpp:136
 #, kde-format
 msgid "Identity “%1” created (uoid %2)"
 msgstr "Identiteta \"%1\" je ustvarila (uoid: %2)"
 
-#: createjournaltool/createjournaltool.cpp:27
+#: src/tools/createjournaltool/createjournaltool.cpp:27
 #, kde-format
 msgid "Create Journal Entry"
 msgstr "Ustvari vnos v dnevnik"
 
-#: createjournaltool/createjournaltool.cpp:58
+#: src/tools/createjournaltool/createjournaltool.cpp:58
 #, kde-format
 msgid "Argument date must be an ISO 8601 date or date-time"
 msgstr "Argument date mora biti datum ali datum in čas v formatu ISO 8601"
 
-#: createmailtool/createmailtool.cpp:24
+#: src/tools/createmailtool/createmailtool.cpp:24
 #, kde-format
 msgid "Create Mail"
 msgstr "Ustvari pošto"
 
-#: createmailtool/createmailtool.cpp:46
+#: src/tools/createmailtool/createmailtool.cpp:46
 #, kde-format
 msgid "Argument subject must be a non-empty string"
 msgstr "Argument subject mora biti neprazen niz"
 
-#: createmailtool/createmailtool.cpp:52
+#: src/tools/createmailtool/createmailtool.cpp:52
 #, kde-format
 msgid "Argument to must be an array of strings"
 msgstr "Argument to mora biti polje nizov"
 
-#: createmailtool/createmailtool.cpp:57
+#: src/tools/createmailtool/createmailtool.cpp:57
 #, kde-format
 msgid "Argument cc must be an array of strings"
 msgstr "Argument cc mora biti polje nizov"
 
-#: createmailtool/createmailtool.cpp:62
+#: src/tools/createmailtool/createmailtool.cpp:62
 #, kde-format
 msgid "Argument bcc must be an array of strings"
 msgstr "Argument bcc mora biti polje nizov"
 
-#: createmailtool/createmailtool.cpp:68
+#: src/tools/createmailtool/createmailtool.cpp:68
 #, kde-format
 msgid "Argument body must be a string"
 msgstr "Argument body mora biti celo niz"
 
-#: createmailtool/createmailtool.cpp:77
+#: src/tools/createmailtool/createmailtool.cpp:77
 #, kde-format
 msgid "Argument identity must be a positive integer"
 msgstr "Argument identity mora biti pozitivno celo število"
 
-#: createmailtool/createmailtool.cpp:82
+#: src/tools/createmailtool/createmailtool.cpp:82
 #, kde-format
 msgid "Argument identity must be an integer"
 msgstr "Argument identity mora biti celo število"
 
-#: createmailtool/createmailtooljob.cpp:66
+#: src/tools/createmailtool/createmailtooljob.cpp:66
 #, kde-format
 msgid "Subject must be a non-empty string"
 msgstr "Subject mora biti neprazen niz"
 
-#: createmailtool/createmailtooljob.cpp:79 editmailtool/editmailtooljob.cpp:81
+#: src/tools/createmailtool/createmailtooljob.cpp:79
+#: src/tools/editmailtool/editmailtooljob.cpp:81
 #, kde-format
 msgid "Drafts folder fetch failed: %1"
 msgstr "Pridobivanje mape z osnutki ni uspelo: %1"
 
-#: createmailtool/createmailtooljob.cpp:84
+#: src/tools/createmailtool/createmailtooljob.cpp:84
 #, kde-format
 msgid "No Drafts folder found"
 msgstr "Mapa Drafts (Osnutki) ni bila najdena"
 
-#: createmailtool/createmailtooljob.cpp:142
+#: src/tools/createmailtool/createmailtooljob.cpp:142
 #, kde-format
 msgid "Mail creation failed: %1"
 msgstr "Kreiranje pošte ni uspelo: %1"
 
-#: createmailtool/createmailtooljob.cpp:148
+#: src/tools/createmailtool/createmailtooljob.cpp:148
 #, kde-format
 msgid ""
 "Identity %1 not found, the default identity was used. Mail “%2” created in "
@@ -583,7 +637,7 @@ msgstr ""
 "Sporočilo \"%2\" je bilo ustvarjeno v mapi \"%3\" (ID elementa: %4). V "
 "programu KMail ga je mogoče urediti z orodjem mail_edit"
 
-#: createmailtool/createmailtooljob.cpp:155
+#: src/tools/createmailtool/createmailtooljob.cpp:155
 #, kde-format
 msgid ""
 "Mail “%1” created in folder “%2” (item id: %3). It can be edited in KMail "
@@ -592,190 +646,202 @@ msgstr ""
 "Pošta \"%1\" je bilo ustvarjena v mapi \"%2\" (ID elementa: %3). V KMail-u "
 "ga je mogoče urejati z mail_edit"
 
-#: createtodotool/createtodotool.cpp:30
+#: src/tools/createtodotool/createtodotool.cpp:30
 #, kde-format
 msgid "Create To-do"
 msgstr "Ustvari opravilo"
 
-#: createtodotool/createtodotool.cpp:63
-#: updateincidencetool/updateincidencetool.cpp:129
+#: src/tools/createtodotool/createtodotool.cpp:63
+#: src/tools/updateincidencetool/updateincidencetool.cpp:129
 #, kde-format
 msgid "Argument due must be an ISO 8601 date or date-time"
 msgstr "Argument due mora biti datum v formatu ISO 8601 ali datum in čas"
 
-#: createtodotool/createtodotool.cpp:73
-#: updateincidencetool/updateincidencetool.cpp:143
+#: src/tools/createtodotool/createtodotool.cpp:73
+#: src/tools/updateincidencetool/updateincidencetool.cpp:143
 #, kde-format
 msgid "Argument priority must be an integer between %1 and %2"
 msgstr "Argument priority mora biti celo število med %1 in %2"
 
-#: createtodotool/createtodotool.cpp:78
+#: src/tools/createtodotool/createtodotool.cpp:78
 #, kde-format
 msgid "Argument priority must be an integer"
 msgstr "Argument priority mora biti celo število"
 
-#: createtransporttool/createtransporttool.cpp:59
+#: src/tools/createtransporttool/createtransporttool.cpp:59
 #, kde-format
 msgid "Create Mail Transport"
 msgstr "Ustvari transport pošte"
 
-#: createtransporttool/createtransporttool.cpp:84
+#: src/tools/createtransporttool/createtransporttool.cpp:84
 #, kde-format
 msgid "Argument host must be a non-empty string"
 msgstr "Argument host mora biti neprazen niz"
 
-#: createtransporttool/createtransporttool.cpp:95
+#: src/tools/createtransporttool/createtransporttool.cpp:95
 #, kde-format
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
 msgstr "Neveljavno šifriranje \"%1\"; pričakovano je none, ssl ali starttls"
 
-#: createtransporttool/createtransporttool.cpp:108
+#: src/tools/createtransporttool/createtransporttool.cpp:108
 #, kde-format
 msgid "Argument port must be between 1 and 65535"
 msgstr "Argument port mora biti med 1 in 65535"
 
-#: createtransporttool/createtransporttool.cpp:113
+#: src/tools/createtransporttool/createtransporttool.cpp:113
 #, kde-format
 msgid "Argument port must be an integer"
 msgstr "Argument port mora biti celo število"
 
-#: createtransporttool/createtransporttool.cpp:124
+#: src/tools/createtransporttool/createtransporttool.cpp:124
 #, kde-format
 msgid "Invalid authentication_type “%1”, expected one of: %2"
 msgstr ""
 "Neveljavna vrsta avtentikacije authentication_type \"%1\", pričakovana je "
 "ena od naslednjih: %2"
 
-#: createtransporttool/createtransporttool.cpp:170
+#: src/tools/createtransporttool/createtransporttool.cpp:170
 #, kde-format
 msgid "Transport “%1” created (id %2)"
 msgstr "Transport \"%1\" je ustvaril (id: %2)"
 
-#: deletecontacttool/deletecontacttool.cpp:25
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format
 msgid "Delete Contact"
 msgstr "Zbriši stik"
 
-#: deletecontacttool/deletecontacttool.cpp:42
-#: deleteincidencetool/deleteincidencetool.cpp:43
-#: editmailtool/editmailtool.cpp:41 forwardmailtool/forwardmailtool.cpp:49
-#: markmailtool/markmailtool.cpp:59 movemailtool/movemailtool.cpp:49
-#: openmailtool/openmailtool.cpp:40 readmailtool/readmailtool.cpp:51
-#: replymailtool/replymailtool.cpp:64
-#: updatecontacttool/updatecontacttool.cpp:56
-#: updateincidencetool/updateincidencetool.cpp:65
+#: src/tools/deletecontacttool/deletecontacttool.cpp:42
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
+#: src/tools/editmailtool/editmailtool.cpp:41
+#: src/tools/forwardmailtool/forwardmailtool.cpp:49
+#: src/tools/markmailtool/markmailtool.cpp:59
+#: src/tools/movemailtool/movemailtool.cpp:49
+#: src/tools/openmailtool/openmailtool.cpp:40
+#: src/tools/readmailtool/readmailtool.cpp:51
+#: src/tools/replymailtool/replymailtool.cpp:64
+#: src/tools/updatecontacttool/updatecontacttool.cpp:56
+#: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "Argument id mora biti celo število"
 
-#: deletecontacttool/deletecontacttool.cpp:47
-#: deleteincidencetool/deleteincidencetool.cpp:48
-#: editmailtool/editmailtool.cpp:46 forwardmailtool/forwardmailtool.cpp:54
-#: markmailtool/markmailtool.cpp:64 movemailtool/movemailtool.cpp:54
-#: openmailtool/openmailtool.cpp:45 readmailtool/readmailtool.cpp:56
-#: replymailtool/replymailtool.cpp:69
-#: updatecontacttool/updatecontacttool.cpp:61
-#: updateincidencetool/updateincidencetool.cpp:70
+#: src/tools/deletecontacttool/deletecontacttool.cpp:47
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
+#: src/tools/editmailtool/editmailtool.cpp:46
+#: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/markmailtool/markmailtool.cpp:64
+#: src/tools/movemailtool/movemailtool.cpp:54
+#: src/tools/openmailtool/openmailtool.cpp:45
+#: src/tools/readmailtool/readmailtool.cpp:56
+#: src/tools/replymailtool/replymailtool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:61
+#: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "Argument id mora biti pozitivno celo število"
 
-#: deletecontacttool/deletecontacttooljob.cpp:33
-#: updatecontacttool/updatecontacttooljob.cpp:44
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
 #, kde-format
 msgid "Contact id must be a positive integer"
 msgstr "Id stika mora biti pozitivno celo število"
 
-#: deletecontacttool/deletecontacttooljob.cpp:69
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:69
 #, kde-format
 msgid "Contact deletion failed: %1"
 msgstr "Brisanje stika ni uspelo: %1"
 
-#: deletecontacttool/deletecontacttooljob.cpp:72
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:72
 #, kde-format
 msgid "Contact “%1” deleted (item id: %2)"
 msgstr "Stik \"%1\" je zbrisan (id elementa: %2)"
 
-#: deleteincidencetool/deleteincidencetool.cpp:25
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
 msgid "Delete Incidence"
 msgstr "Zbriši pogostost"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:34
-#: updateincidencetool/updateincidencetooljob.cpp:51
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:34
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:51
 #, kde-format
 msgid "Incidence id must be a positive integer"
 msgstr "Incidence id mora biti pozitivno celo število"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:48
-#: updateincidencetool/updateincidencetooljob.cpp:66
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:48
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:66
 #, kde-format
 msgid "Incidence fetch failed: %1"
 msgstr "Pridobivanje argumenta incidence ni uspelo: %1"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:53
-#: updateincidencetool/updateincidencetooljob.cpp:71
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:53
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:71
 #, kde-format
 msgid "Incidence %1 not found"
 msgstr "Argumenta incidence %1 ni bilo mogoče najti"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:59
-#: updateincidencetool/updateincidencetooljob.cpp:77
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:59
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:77
 #, kde-format
 msgid "Item %1 is not an event, a to-do or a journal entry"
 msgstr "Element %1 ni dogodek, opravilo ali vnos v dnevnik"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:72
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:72
 #, kde-format
 msgid "Incidence deletion failed: %1"
 msgstr "Brisanje pogostosti ni uspela: %1"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:79
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:79
 #, kde-format
 msgid "Event “%1” deleted (item id: %2)"
 msgstr "Dogodek \"%1\" je zbrisan (id elementa: %2)"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:82
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:82
 #, kde-format
 msgid "To-do “%1” deleted (item id: %2)"
 msgstr "Opravilo \"%1\" je zbrisano (id elementa: %2)"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:85
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:85
 #, kde-format
 msgid "Journal entry “%1” deleted (item id: %2)"
 msgstr "Vnos v dnevnik \"%1\" je zbrisan (id elementa: %2)"
 
-#: deleteincidencetool/deleteincidencetooljob.cpp:88
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:88
 #, kde-format
 msgid "“%1” deleted (item id: %2)"
 msgstr "\"%1\" je zbrisan (id elementa: %2)"
 
-#: editmailtool/editmailtool.cpp:24
+#: src/tools/editmailtool/editmailtool.cpp:24
 #, kde-format
 msgid "Edit Mail"
 msgstr "Uredi pošto"
 
-#: editmailtool/editmailtooljob.cpp:39
-#: forwardmailtool/forwardmailtooljob.cpp:37
-#: markmailtool/markmailtooljob.cpp:43 movemailtool/movemailtooljob.cpp:69
-#: openmailtool/openmailtooljob.cpp:32 readmailtool/readmailtooljob.cpp:107
+#: src/tools/editmailtool/editmailtooljob.cpp:39
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
+#: src/tools/markmailtool/markmailtooljob.cpp:43
+#: src/tools/movemailtool/movemailtooljob.cpp:50
+#: src/tools/openmailtool/openmailtooljob.cpp:32
+#: src/tools/readmailtool/readmailtooljob.cpp:107
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "Mail id mora biti pozitivno celo število"
 
-#: editmailtool/editmailtooljob.cpp:53 markmailtool/markmailtooljob.cpp:56
-#: movemailtool/movemailtooljob.cpp:84 readmailtool/readmailtooljob.cpp:151
+#: src/tools/editmailtool/editmailtooljob.cpp:53
+#: src/tools/markmailtool/markmailtooljob.cpp:56
+#: src/tools/movemailtool/movemailtooljob.cpp:65
+#: src/tools/readmailtool/readmailtooljob.cpp:151
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "Iskanje pošte ni uspelo: %1"
 
-#: editmailtool/editmailtooljob.cpp:58 markmailtool/markmailtooljob.cpp:61
-#: movemailtool/movemailtooljob.cpp:89 readmailtool/readmailtooljob.cpp:156
+#: src/tools/editmailtool/editmailtooljob.cpp:58
+#: src/tools/markmailtool/markmailtooljob.cpp:61
+#: src/tools/movemailtool/movemailtooljob.cpp:70
+#: src/tools/readmailtool/readmailtooljob.cpp:156
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "Pošte %1 ni mogoče najti"
 
-#: editmailtool/editmailtooljob.cpp:86
+#: src/tools/editmailtool/editmailtooljob.cpp:86
 #, kde-format
 msgid ""
 "Mail %1 is not stored in a Drafts folder, it can't be edited. Use mail_open "
@@ -784,240 +850,285 @@ msgstr ""
 "Pošta %1 ni shranjena v mapi Osnutki (Drafts), zato je ni mogoče urejati. "
 "Namesto tega uporabite mail_open ali mail_reply"
 
-#: editmailtool/editmailtooljob.cpp:101
+#: src/tools/editmailtool/editmailtooljob.cpp:101
 #, kde-format
 msgid "Unable to edit mail %1: %2"
 msgstr "Ni mogoče urejati pošte %1: %2"
 
-#: editmailtool/editmailtooljob.cpp:108
+#: src/tools/editmailtool/editmailtooljob.cpp:108
 #, kde-format
 msgid "Unable to edit mail %1: KMail main window is not available"
 msgstr "Pošte %1 ni mogoče urediti: glavno okno programa KMail ni na voljo"
 
-#: editmailtool/editmailtooljob.cpp:111
+#: src/tools/editmailtool/editmailtooljob.cpp:111
 #, kde-format
 msgid "Draft mail %1 opened in a KMail composer"
 msgstr "Osnutek pošte %1 je odprt v KMail composerju"
 
-#: forwardmailtool/forwardmailtool.cpp:30
+#: src/tools/forwardmailtool/forwardmailtool.cpp:30
 #, kde-format
 msgid "Forward Mail"
 msgstr "Posreduj pošto"
 
-#: forwardmailtool/forwardmailtool.cpp:64
+#: src/tools/forwardmailtool/forwardmailtool.cpp:64
 #, kde-format
 msgid "Argument mode must be one of: inline, attachment"
 msgstr "Argument mode mora biti eno od: inline, attachment"
 
-#: forwardmailtool/forwardmailtooljob.cpp:49
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:49
 #, kde-format
 msgid "Unable to forward mail %1: %2"
 msgstr "Ni mogoče posredovati pošte %1: %2"
 
-#: forwardmailtool/forwardmailtooljob.cpp:56
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:56
 #, kde-format
 msgid "Unable to forward mail %1: KMail main window is not available"
 msgstr "Ni mogoče posredovati pošte %1: glavno okno programa KMail ni na voljo"
 
-#: forwardmailtool/forwardmailtooljob.cpp:59
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:59
 #, kde-format
 msgid "Forward composer opened in KMail for mail %1"
 msgstr ""
 "Sestavljalnik posredovanja se je odprl v programu KMail za sporočilo %1"
 
-#: freebusytool/freebusytool.cpp:27
+#: src/tools/freebusytool/freebusytool.cpp:27
 #, kde-format
 msgid "Free/Busy"
 msgstr "Prosto/zasedeno"
 
-#: freebusytool/freebusytooljob.cpp:72
+#: src/tools/freebusytool/freebusytooljob.cpp:72
 #, kde-format
 msgid "Free for the whole period from %1 to %2"
 msgstr "Prost v celotnem obdobju od %1 do %2"
 
-#: kcm/kcm_akonadimcpserver.cpp:73
-#, kde-format
-msgid "Enabled"
-msgstr "Omogočeno"
-
-#: kcm/kcm_akonadimcpserver.cpp:74
-#, kde-format
-msgctxt "@option:check"
-msgid "Ask confirmation before running tools which modify data"
-msgstr "Prosi za potrditev pred zagonom orodij, ki spreminjajo podatke"
-
-#: listaddressbooks/listaddressbookstool.cpp:21
+#: src/tools/listaddressbooks/listaddressbookstool.cpp:21
 #, kde-format
 msgid "List Address Books"
 msgstr "Seznam adresarjev"
 
-#: listaddressbooks/listaddressbookstooljob.cpp:54
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:54
 #, kde-format
 msgid "No address book found"
 msgstr "Adresar ni najden"
 
-#: listcalendars/listcalendarstool.cpp:21
+#: src/tools/listcalendars/listcalendarstool.cpp:21
 #, kde-format
 msgid "List Calendars"
 msgstr "Seznam koledarjev"
 
-#: listcalendars/listcalendarstooljob.cpp:83
+#: src/tools/listcalendars/listcalendarstooljob.cpp:83
 #, kde-format
 msgid "No calendar found"
 msgstr "Ni najdenih koledarjev"
 
-#: listidentities/listidentitiestool.cpp:22
+#: src/tools/listidentities/listidentitiestool.cpp:22
 #, kde-format
 msgid "List Identities"
 msgstr "Seznam identitet"
 
-#: listidentities/listidentitiestool.cpp:42
+#: src/tools/listidentities/listidentitiestool.cpp:42
 #, kde-format
 msgid "No Identity found"
 msgstr "Ni najdenih identitet"
 
-#: mailsearch/searchmailtool.cpp:27
-#, kde-format
-msgid "Search Mail"
-msgstr "Iskanje pošte"
+#: src/tools/listmailfolders/listmailfolderstool.cpp:21
+#, fuzzy, kde-format
+#| msgid "List Calendars"
+msgid "List Mail Folders"
+msgstr "Seznam koledarjev"
 
-#: mailsearch/searchmailtool.cpp:67
-#, kde-format
-msgid "Unknown mail field: %1"
-msgstr "Neznano polje pošte: %1"
-
-#: mailsearch/searchmailtool.cpp:71
-#, kde-format
-msgid "Argument field must be a string"
-msgstr "Argument fields mora biti polje"
-
-#: mailsearch/searchmailtool.cpp:79
-#, kde-format
-msgid "Argument limit must be an integer between 1 and %1"
-msgstr "Argument limit mora biti celo število med 1 in %1"
-
-#: mailsearch/searchmailtool.cpp:84
-#, kde-format
-msgid "Argument limit must be an integer"
-msgstr "Argument limit mora biti celo število"
-
-#: mailsearch/searchmailtooljob.cpp:97
-#, kde-format
-msgid "Mail search failed: %1"
-msgstr "Iskanje pošte ni uspelo: %1"
-
-#: mailsearch/searchmailtooljob.cpp:113 readmailtool/readmailtooljob.cpp:193
-#, kde-format
-msgid "(No subject)"
-msgstr "(Ni zadeve)"
-
-#: mailsearch/searchmailtooljob.cpp:136
-#, kde-format
-msgid "No mail found for “%1”"
-msgstr "Ni najdene pošte za \"%1\""
-
-#: main.cpp:35 main.cpp:37
-#, kde-format
-msgid "Akonadi MCP Server"
-msgstr "Akonadi MCP Server"
-
-#: main.cpp:39
-#, kde-format
-msgid "Copyright © 2026 Laurent Montel"
-msgstr "Copyright © 2026 Laurent Montel"
-
-#: main.cpp:40
-#, kde-format
-msgctxt "@info:credit"
-msgid "Laurent Montel"
-msgstr "Laurent Montel"
-
-#: main.cpp:40
-#, kde-format
-msgid "Maintainer"
-msgstr "Vzdrževalec"
-
-#: main.cpp:63
-#, kde-format
-msgid "Akonadi MCP Server is already running."
-msgstr "Akonadi MCP Server že teče."
-
-#: markmailtool/markmailtool.cpp:39
-#, kde-format
-msgid "Mark Mail"
-msgstr "Označi pošto"
-
-#: markmailtool/markmailtool.cpp:70
-#, kde-format
-msgid "Argument read must be a boolean"
-msgstr "Argument read mora biti boolova vrednost"
-
-#: markmailtool/markmailtool.cpp:76
-#, kde-format
-msgid "Argument important must be a boolean"
-msgstr "Argument important mora biti boolova vrednost"
-
-#: markmailtool/markmailtool.cpp:80
-#, kde-format
-msgid "At least one of read or important must be given"
-msgstr "Navesti je treba vsaj enega od parametrov: read ali important"
-
-#: markmailtool/markmailtooljob.cpp:75
-#, kde-format
-msgid "Mail modification failed: %1"
-msgstr "Sprememba pošte ni uspela: %1"
-
-#: markmailtool/markmailtooljob.cpp:78
-#, kde-format
-msgid "Mail %1 modified"
-msgstr "Pošta %1 spremenjena"
-
-#: movemailtool/movemailtool.cpp:25
-#, kde-format
-msgid "Move Mail"
-msgstr "Prenesi pošto"
-
-#: movemailtool/movemailtool.cpp:60
-#, kde-format
-msgid "Argument folder must be a string"
-msgstr "Argument folder mora biti niz"
-
-#: movemailtool/movemailtool.cpp:64
-#, kde-format
-msgid "Argument folder must not be empty"
-msgstr "Argument folder ne sme biti prazen"
-
-#: movemailtool/movemailtool.cpp:73
-#, kde-format
-msgid "Argument folder_id must be a positive integer"
-msgstr "Argument folder_id mora biti pozitivno celo število"
-
-#: movemailtool/movemailtool.cpp:80 movemailtool/movemailtooljob.cpp:71
-#, kde-format
-msgid "Exactly one of folder or folder_id must be given"
-msgstr "Naveden mora biti natanko en izmed folder ali folder_id"
-
-#: movemailtool/movemailtooljob.cpp:94
-#, kde-format
-msgid "Item %1 is not a mail"
-msgstr "Element %1 ni pošta"
-
-#: movemailtool/movemailtooljob.cpp:107
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
+#: src/tools/movemailtool/movemailtooljob.cpp:88
 #, kde-format
 msgid "Mail folder fetch failed: %1"
 msgstr "Pridobivanje mape s pošto ni uspelo: %1"
 
-#: movemailtool/movemailtooljob.cpp:124
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:64
+#, fuzzy, kde-format
+#| msgid "No Drafts folder found"
+msgid "No mail folder found"
+msgstr "Mapa Drafts (Osnutki) ni bila najdena"
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Create Mail Transport"
+msgid "List Mail Transports"
+msgstr "Ustvari transport pošte"
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:44
+#, fuzzy, kde-format
+#| msgid "No mail transport found with id %1"
+msgid "No Mail Transport found"
+msgstr "Ni mogoče najti poštnega transporta z id %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:27
+#, kde-format
+msgid "Search Mail"
+msgstr "Iskanje pošte"
+
+#: src/tools/mailsearch/searchmailtool.cpp:67
+#, kde-format
+msgid "Unknown mail field: %1"
+msgstr "Neznano polje pošte: %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:71
+#, kde-format
+msgid "Argument field must be a string"
+msgstr "Argument fields mora biti polje"
+
+#: src/tools/mailsearch/searchmailtool.cpp:79
+#, kde-format
+msgid "Argument limit must be an integer between 1 and %1"
+msgstr "Argument limit mora biti celo število med 1 in %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:84
+#, kde-format
+msgid "Argument limit must be an integer"
+msgstr "Argument limit mora biti celo število"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:97
+#, kde-format
+msgid "Mail search failed: %1"
+msgstr "Iskanje pošte ni uspelo: %1"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:113
+#: src/tools/readmailtool/readmailtooljob.cpp:193
+#, kde-format
+msgid "(No subject)"
+msgstr "(Ni zadeve)"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:136
+#, kde-format
+msgid "No mail found for “%1”"
+msgstr "Ni najdene pošte za \"%1\""
+
+#: src/tools/markmailtool/markmailtool.cpp:39
+#, kde-format
+msgid "Mark Mail"
+msgstr "Označi pošto"
+
+#: src/tools/markmailtool/markmailtool.cpp:70
+#, kde-format
+msgid "Argument read must be a boolean"
+msgstr "Argument read mora biti boolova vrednost"
+
+#: src/tools/markmailtool/markmailtool.cpp:76
+#, kde-format
+msgid "Argument important must be a boolean"
+msgstr "Argument important mora biti boolova vrednost"
+
+#: src/tools/markmailtool/markmailtool.cpp:80
+#, kde-format
+msgid "At least one of read or important must be given"
+msgstr "Navesti je treba vsaj enega od parametrov: read ali important"
+
+#: src/tools/markmailtool/markmailtooljob.cpp:75
+#, kde-format
+msgid "Mail modification failed: %1"
+msgstr "Sprememba pošte ni uspela: %1"
+
+#: src/tools/markmailtool/markmailtooljob.cpp:78
+#, kde-format
+msgid "Mail %1 modified"
+msgstr "Pošta %1 spremenjena"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
+#, fuzzy, kde-format
+#| msgid "No Identity found"
+msgid "Modify Identity"
+msgstr "Ni najdenih identitet"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:72
+#, fuzzy, kde-format
+#| msgid "Argument to must be an array of strings"
+msgid "Argument %1 must be an array of strings"
+msgstr "Argument to mora biti polje nizov"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
+#, fuzzy, kde-format
+#| msgid "Argument identity must be a positive integer"
+msgid "Argument identity_id must be a non-negative integer"
+msgstr "Argument identity mora biti pozitivno celo število"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
+#, fuzzy, kde-format
+#| msgid "No mail transport found with id %1"
+msgid "No identity found with id %1"
+msgstr "Ni mogoče najti poštnega transporta z id %1"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
+#, fuzzy, kde-format
+#| msgid "Argument due must be a string"
+msgid "Argument %1 must be a string"
+msgstr "Argument due mora biti niz"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:130
+#, fuzzy, kde-format
+#| msgid "Argument name must be a non-empty string"
+msgid "Argument identity_name must be a non-empty string"
+msgstr "Ime argumenta mora biti neprazen niz"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:134
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "An identity named “%1” already exists"
+msgstr "Identiteta \"%1\" je ustvarila (uoid: %2)"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:151
+#, kde-format
+msgid ""
+"Argument email_aliases cannot be combined with add_email_aliases or "
+"remove_email_aliases"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:229
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "Identity “%1” modified (uoid %2)"
+msgstr "Identiteta \"%1\" je ustvarila (uoid: %2)"
+
+#: src/tools/movemailtool/movemailtool.cpp:25
+#, kde-format
+msgid "Move Mail"
+msgstr "Prenesi pošto"
+
+#: src/tools/movemailtool/movemailtool.cpp:60
+#, kde-format
+msgid "Argument folder must be a string"
+msgstr "Argument folder mora biti niz"
+
+#: src/tools/movemailtool/movemailtool.cpp:64
+#, kde-format
+msgid "Argument folder must not be empty"
+msgstr "Argument folder ne sme biti prazen"
+
+#: src/tools/movemailtool/movemailtool.cpp:73
+#, kde-format
+msgid "Argument folder_id must be a positive integer"
+msgstr "Argument folder_id mora biti pozitivno celo število"
+
+#: src/tools/movemailtool/movemailtool.cpp:80
+#: src/tools/movemailtool/movemailtooljob.cpp:52
+#, kde-format
+msgid "Exactly one of folder or folder_id must be given"
+msgstr "Naveden mora biti natanko en izmed folder ali folder_id"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:75
+#, kde-format
+msgid "Item %1 is not a mail"
+msgstr "Element %1 ni pošta"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:105
 #, kde-format
 msgid "Mail folder %1 not found"
 msgstr "Mape pošte %1 ni mogoče najti"
 
-#: movemailtool/movemailtooljob.cpp:147
+#: src/tools/movemailtool/movemailtooljob.cpp:128
 #, kde-format
 msgid "Mail folder “%1” not found"
 msgstr "Mape pošte %1 ni mogoče najti"
 
-#: movemailtool/movemailtooljob.cpp:156
+#: src/tools/movemailtool/movemailtooljob.cpp:137
 #, kde-format
 msgid ""
 "Several mail folders match “%1”, use the full path or folder_id:\n"
@@ -1026,42 +1137,42 @@ msgstr ""
 "Več poštnih map ustreza \"%1\", uporabite celotno pot ali folder_id:\n"
 "%2"
 
-#: movemailtool/movemailtooljob.cpp:165
+#: src/tools/movemailtool/movemailtooljob.cpp:146
 #, kde-format
 msgid "Mail %1 is already in folder “%2”"
 msgstr "Pošta %1 je že v mapi \"%2\""
 
-#: movemailtool/movemailtooljob.cpp:169
+#: src/tools/movemailtool/movemailtooljob.cpp:150
 #, kde-format
 msgid "Mail folder “%1” is read-only"
 msgstr "Poštna mapa \"%1\" je samo za branje"
 
-#: movemailtool/movemailtooljob.cpp:180
+#: src/tools/movemailtool/movemailtooljob.cpp:161
 #, kde-format
 msgid "Mail move failed: %1"
 msgstr "Premikanje pošte ni uspelo: %1"
 
-#: movemailtool/movemailtooljob.cpp:183
+#: src/tools/movemailtool/movemailtooljob.cpp:164
 #, kde-format
 msgid "Mail %1 moved to folder “%2”"
 msgstr "Pošta %1 je bila premaknjena v mapo \"%2\""
 
-#: openmailtool/openmailtool.cpp:24
+#: src/tools/openmailtool/openmailtool.cpp:24
 #, kde-format
 msgid "Open Mail"
 msgstr "Odpri pošto"
 
-#: openmailtool/openmailtooljob.cpp:44
+#: src/tools/openmailtool/openmailtooljob.cpp:44
 #, kde-format
 msgid "Unable to open mail %1: %2"
 msgstr "Ni mogoče odpreti pošte %1: %2"
 
-#: openmailtool/openmailtooljob.cpp:51
+#: src/tools/openmailtool/openmailtooljob.cpp:51
 #, kde-format
 msgid "Mail %1 not found or KMail main window is not available"
 msgstr "Pošta %1 ni bila najdena ali pa glavno okno programa KMail ni na voljo"
 
-#: openmailtool/openmailtooljob.cpp:54
+#: src/tools/openmailtool/openmailtooljob.cpp:54
 #, kde-format
 msgid ""
 "Mail %1 displayed in a read-only KMail viewer, it can't be modified there"
@@ -1069,46 +1180,44 @@ msgstr ""
 "Pošta %1 je prikazana v pregledovalniku KMail samo za branje, tam je ni "
 "mogoče spreminjati"
 
-#: readmailtool/readmailtool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Create Mail"
+#: src/tools/readmailtool/readmailtool.cpp:31
+#, kde-format
 msgid "Read Mail"
-msgstr "Ustvari pošto"
+msgstr "Beri pošto"
 
-#: readmailtool/readmailtool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Argument limit must be an integer between 1 and %1"
+#: src/tools/readmailtool/readmailtool.cpp:64
+#, kde-format
 msgid "Argument max_length must be an integer between %1 and %2"
-msgstr "Argument limit mora biti celo število med 1 in %1"
+msgstr "Argument max_length mora biti celo število med %1 in %2"
 
-#: readmailtool/readmailtooljob.cpp:79
+#: src/tools/readmailtool/readmailtooljob.cpp:79
 #, kde-format
 msgid "(Unnamed)"
-msgstr ""
+msgstr "(Neimenovano)"
 
-#: readmailtool/readmailtooljob.cpp:239
+#: src/tools/readmailtool/readmailtooljob.cpp:239
 #, kde-format
 msgid "(No text body)"
-msgstr ""
+msgstr "(Ni telesa besedila)"
 
-#: readmailtool/readmailtooljob.cpp:242
+#: src/tools/readmailtool/readmailtooljob.cpp:242
 #, kde-format
 msgid "[Body truncated, %1 of %2 characters shown]"
-msgstr ""
+msgstr "[Telo besedila je okrnjeno, prikazanih je %1 od %2 znakov]"
 
-#: replymailtool/replymailtool.cpp:44
+#: src/tools/replymailtool/replymailtool.cpp:44
 #, kde-format
 msgid "Reply to Mail"
 msgstr "Odgovori na pošto"
 
-#: replymailtool/replymailtool.cpp:81
+#: src/tools/replymailtool/replymailtool.cpp:81
 #, kde-format
 msgid "Argument strategy must be one of: smart, author, list, all"
 msgstr ""
 "Strategija argumentov mora biti ena izmed naslednjih: pametno, avtor, "
 "seznam, vse"
 
-#: replymailtool/replymailtooljob.cpp:38
+#: src/tools/replymailtool/replymailtooljob.cpp:38
 #, kde-format
 msgid ""
 "Mail id must be a positive integer and reply strategy must be smart, author, "
@@ -1117,67 +1226,67 @@ msgstr ""
 "ID sporočila mora biti pozitivno celo število, strategija odgovarjanja pa "
 "mora biti smart, author, list ali all"
 
-#: replymailtool/replymailtooljob.cpp:50
+#: src/tools/replymailtool/replymailtooljob.cpp:50
 #, kde-format
 msgid "Unable to reply to mail %1: %2"
 msgstr "Ni mogoče odgovoriti na pošto %1: %2"
 
-#: replymailtool/replymailtooljob.cpp:57
+#: src/tools/replymailtool/replymailtooljob.cpp:57
 #, kde-format
 msgid "Unable to reply to mail %1: KMail main window is not available"
 msgstr "Ni mogoče odgovoriti na pošto %1: glavno okno KMail ni na voljo"
 
-#: replymailtool/replymailtooljob.cpp:60
+#: src/tools/replymailtool/replymailtooljob.cpp:60
 #, kde-format
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "V programu KMail se je odprlo okno za pisanje odgovora na sporočilo %1"
 
-#: todolisttool/todolisttool.cpp:27
+#: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
 msgid "To-do List"
 msgstr "Seznam opravil"
 
-#: todolisttool/todolisttool.cpp:48
+#: src/tools/todolisttool/todolisttool.cpp:48
 #, kde-format
 msgid "Argument include_completed must be a boolean"
 msgstr "Argument include_completed mora biti boolova vrednost"
 
-#: todolisttool/todolisttool.cpp:56
+#: src/tools/todolisttool/todolisttool.cpp:56
 #, kde-format
 msgid "Argument due_within_days must be an integer between 1 and %1"
 msgstr "Argument due_within_days mora biti celo število med 1 in %1"
 
-#: todolisttool/todolisttool.cpp:61
+#: src/tools/todolisttool/todolisttool.cpp:61
 #, kde-format
 msgid "Argument due_within_days must be an integer"
 msgstr "Argument due_within_days mora biti celo število"
 
-#: todolisttool/todolisttooljob.cpp:96
+#: src/tools/todolisttool/todolisttooljob.cpp:96
 #, kde-format
 msgid "No to-do found"
 msgstr "Opravila ni najdenega"
 
-#: upcomingbirthdaystool/upcomingbirthdaystool.cpp:28
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:28
 #, kde-format
 msgid "Upcoming Birthdays"
 msgstr "Prihajajoči rojstni dnevi"
 
-#: upcomingbirthdaystool/upcomingbirthdaystool.cpp:45
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:45
 #, kde-format
 msgid "Argument days must be an integer between 1 and %1"
 msgstr "Argument days mora biti celo število med 1 in %1"
 
-#: upcomingbirthdaystool/upcomingbirthdaystool.cpp:50
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:50
 #, kde-format
 msgid "Argument days must be an integer"
 msgstr "Argument days mora biti celo število"
 
-#: upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:54
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:54
 #, kde-format
 msgid "Number of days must be a positive integer"
 msgstr "Število dni mora biti pozitivno celo število"
 
-#: upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
 #, kde-format
 msgid "No birthday in the next day"
 msgid_plural "No birthday in the next %1 days"
@@ -1186,127 +1295,127 @@ msgstr[1] "Ni rojstnega dne v naslednjih %1 dneh"
 msgstr[2] "Ni rojstnega dne v naslednjih %1 dneh"
 msgstr[3] "Ni rojstnega dne v naslednjih %1 dneh"
 
-#: updatecontacttool/updatecontacttool.cpp:26
+#: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format
 msgid "Update Contact"
 msgstr "Posodobi stik"
 
-#: updatecontacttool/updatecontacttool.cpp:97
+#: src/tools/updatecontacttool/updatecontacttool.cpp:97
 #, kde-format
 msgid "Argument organization must be a string"
 msgstr "Argument organization mora biti niz"
 
-#: updatecontacttool/updatecontacttool.cpp:102
+#: src/tools/updatecontacttool/updatecontacttool.cpp:102
 #, kde-format
 msgid "Argument note must be a string"
 msgstr "Argument note mora biti niz"
 
-#: updatecontacttool/updatecontacttool.cpp:108
+#: src/tools/updatecontacttool/updatecontacttool.cpp:108
 #, kde-format
 msgid "Argument birthday must be a string"
 msgstr "Argument birthday mora biti niz"
 
-#: updatecontacttool/updatecontacttool.cpp:122
-#: updatecontacttool/updatecontacttooljob.cpp:46
-#: updateincidencetool/updateincidencetool.cpp:160
-#: updateincidencetool/updateincidencetooljob.cpp:53
+#: src/tools/updatecontacttool/updatecontacttool.cpp:122
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
+#: src/tools/updateincidencetool/updateincidencetool.cpp:160
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
 #, kde-format
 msgid "No field to update"
 msgstr "Ni polja za posodobitev"
 
-#: updatecontacttool/updatecontacttooljob.cpp:84
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:84
 #, kde-format
 msgid "Contact modification failed: %1"
 msgstr "Sprememba stika ni uspelo: %1"
 
-#: updatecontacttool/updatecontacttooljob.cpp:87
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:87
 #, kde-format
 msgid "Contact “%1” updated (item id: %2)"
 msgstr "Stik \"%1\" je posodobljen (id elementa: %2)"
 
-#: updateincidencetool/updateincidencetool.cpp:31
+#: src/tools/updateincidencetool/updateincidencetool.cpp:31
 #, kde-format
 msgid "Update Incidence"
 msgstr "Posodobi pogostost"
 
-#: updateincidencetool/updateincidencetool.cpp:87
+#: src/tools/updateincidencetool/updateincidencetool.cpp:87
 #, kde-format
 msgid "Argument description must be a string"
 msgstr "Argument description mora biti niz"
 
-#: updateincidencetool/updateincidencetool.cpp:92
+#: src/tools/updateincidencetool/updateincidencetool.cpp:92
 #, kde-format
 msgid "Argument location must be a string"
 msgstr "Argument location mora biti niz"
 
-#: updateincidencetool/updateincidencetool.cpp:119
+#: src/tools/updateincidencetool/updateincidencetool.cpp:119
 #, kde-format
 msgid "Argument due must be a string"
 msgstr "Argument due mora biti niz"
 
-#: updateincidencetool/updateincidencetool.cpp:133
+#: src/tools/updateincidencetool/updateincidencetool.cpp:133
 #, kde-format
 msgid "Arguments start and due must both be dates or both be date-times"
 msgstr ""
 "Argumenta start in end morata biti oba datuma ali pa oba datuma s časom"
 
-#: updateincidencetool/updateincidencetool.cpp:153
+#: src/tools/updateincidencetool/updateincidencetool.cpp:153
 #, kde-format
 msgid "Argument completed must be a boolean"
 msgstr "Argument completed mora biti boolova vrednost"
 
-#: updateincidencetool/updateincidencetooljob.cpp:95
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:95
 #, kde-format
 msgid "Incidence modification failed: %1"
 msgstr "Sprememba incidence ni uspela: %1"
 
-#: updateincidencetool/updateincidencetooljob.cpp:102
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:102
 #, kde-format
 msgid "Event “%1” updated (item id: %2)"
 msgstr "Dogodek \"%1\" je posodobljen (id elementa: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:105
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:105
 #, kde-format
 msgid "To-do “%1” updated (item id: %2)"
 msgstr "Opravilo \"%1\" je posodobljeno (id elementa: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:108
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:108
 #, kde-format
 msgid "Journal entry “%1” updated (item id: %2)"
 msgstr "Vnos v dnevnik \"%1\" je posodobljen (id elementa: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:111
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:111
 #, kde-format
 msgid "“%1” updated (item id: %2)"
 msgstr "\"%1\" je posodobljen (id elementa: %2)"
 
-#: updateincidencetool/updateincidencetooljob.cpp:120
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:120
 #, kde-format
 msgid "Argument end is only valid for events"
 msgstr "Argument end je veljaven le za dogodke"
 
-#: updateincidencetool/updateincidencetooljob.cpp:123
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:123
 #, kde-format
 msgid "Arguments due, priority and completed are only valid for to-dos"
 msgstr "Argumenti due, priority in completed so veljavni le za dogodke"
 
-#: updateincidencetool/updateincidencetooljob.cpp:159
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
 #, kde-format
 msgid "Argument end must be a date for an all-day event"
 msgstr "Argument end mora biti datum za celodnevni dogodek"
 
-#: updateincidencetool/updateincidencetooljob.cpp:159
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
 #, kde-format
 msgid "Argument end must be a date-time for a timed event"
 msgstr "Argument end mora biti datum in čas za časovno določen dogodek"
 
-#: updateincidencetool/updateincidencetooljob.cpp:201
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:201
 #, kde-format
 msgid "Start and due dates of a to-do must both be dates or both be date-times"
 msgstr ""
 "Argumenta start in end morata biti oba datuma ali pa oba datuma s časom"
 
-#: updateincidencetool/updateincidencetooljob.cpp:204
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:204
 #, kde-format
 msgid "Due date must not be before start"
 msgstr "Argument due ne sme biti prej od argumenta start"

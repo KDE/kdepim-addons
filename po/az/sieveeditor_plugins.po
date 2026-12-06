@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 12:17+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2022-07-22 16:30+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -56,14 +56,14 @@ msgstr "Qovluq yaradın"
 msgid "Error during creating folder: %1"
 msgstr "Qovluq yaradılması zamanı xəta: %1"
 
-#: imapfoldercompletion/selectimapfolderdialog.cpp:29
+#: imapfoldercompletion/selectimapfolderdialog.cpp:30
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgctxt "@action:button"
 msgid "Create Folder…"
 msgstr "Qovluq yaradın"
 
-#: imapfoldercompletion/selectimapfolderdialog.cpp:31
+#: imapfoldercompletion/selectimapfolderdialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Select IMAP folder"
