@@ -9,7 +9,6 @@
 #include "changecaseeditorplugin_debug.h"
 #include <KActionCollection>
 #include <PimCommon/KActionMenuChangeCase>
-#include <QAction>
 #include <TextCustomEditor/RichTextEditor>
 #include <TextUtils/ConvertText>
 

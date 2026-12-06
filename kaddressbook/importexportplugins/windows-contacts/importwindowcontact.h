@@ -7,7 +7,6 @@
 #pragma once
 
 #include <KContacts/Addressee>
-#include <QString>
 class QDomDocument;
 class QFile;
 class QWidget;

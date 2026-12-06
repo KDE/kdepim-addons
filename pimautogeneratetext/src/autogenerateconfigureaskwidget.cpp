@@ -8,7 +8,6 @@
 #include "autogenerateconfigureaskmodel.h"
 #include "autogenerateconfigurelistview.h"
 #include <KLineEditEventHandler>
-#include <KLocalizedString>
 #include <QHBoxLayout>
 #include <QLineEdit>
 #include <QPlainTextEdit>

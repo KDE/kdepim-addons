@@ -6,11 +6,19 @@
 
 #pragma once
 #include "kmailconfirmbeforedeleting_export.h"
-#include <Akonadi/Item>
-#include <KConfigGroup>
-#include <KMime/Message>
+#include <QObject>
 #include <QString>
+#include <memory>
 class QDebug;
+class KConfigGroup;
+namespace Akonadi
+{
+class Item;
+}
+namespace KMime
+{
+class Message;
+}
 class KMAILCONFIRMBEFOREDELETING_EXPORT ConfirmBeforeDeletingRule
 {
     Q_GADGET

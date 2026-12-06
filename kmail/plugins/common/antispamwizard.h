@@ -10,8 +10,11 @@
 #include <KAssistantDialog>
 #include <KSharedConfig>
 
-#include <Akonadi/Collection>
 #include <QList>
+namespace Akonadi
+{
+class Collection;
+}
 
 class QLabel;
 class QCheckBox;

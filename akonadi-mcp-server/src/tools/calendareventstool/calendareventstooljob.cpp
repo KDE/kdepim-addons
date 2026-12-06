@@ -7,6 +7,7 @@
 #include "calendarcommon/calendartoolutils.h"
 #include <KCalendarCore/Event>
 #include <KLocalizedString>
+#include <algorithm>
 
 using namespace Qt::Literals::StringLiterals;
 

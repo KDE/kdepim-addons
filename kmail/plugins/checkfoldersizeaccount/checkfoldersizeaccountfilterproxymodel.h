@@ -5,6 +5,7 @@
 */
 #pragma once
 #include <TextAddonsWidgets/SortFilterProxyModelBase>
+#include <cstdint>
 
 class CheckFolderSizeAccountFilterProxyModel : public TextAddonsWidgets::SortFilterProxyModelBase
 {

@@ -7,8 +7,11 @@
 #include "confirmbeforedeletingrule.h"
 
 #include "confirmbeforedeletingplugin_debug.h"
+#include <Akonadi/Item>
 #include <Akonadi/MessageStatus>
+#include <KConfigGroup>
 #include <KLocalizedString>
+#include <KMime/Message>
 
 #include <QDebug>
 
@@ -115,8 +118,7 @@ bool ConfirmBeforeDeletingRule::deletingNeedToConfirm(const Akonadi::Item &item,
         auto msg = item.payload<std::shared_ptr<KMime::Message>>();
         switch (mRuleType) {
         case Body: {
-            const auto ba = msg->decodedText().toUtf8();
-            if (QString::fromUtf8(ba).contains(pattern())) {
+            if (msg->decodedText().contains(pattern())) {
                 needToConfirm = true;
                 generateConfirmMessageInfo(msg, checkFoundInfo);
             }

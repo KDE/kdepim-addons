@@ -12,7 +12,6 @@ class KTimeComboBox;
 class KDateComboBox;
 namespace MessageViewer
 {
-class EventDateTimeWidgetPrivate;
 class EventDateTimeWidget : public QWidget
 {
     Q_OBJECT

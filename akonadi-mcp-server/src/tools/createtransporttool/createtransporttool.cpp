@@ -12,6 +12,7 @@
 #include <QJsonValue>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolArguments>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
+#include <algorithm>
 
 using namespace Qt::Literals::StringLiterals;
 

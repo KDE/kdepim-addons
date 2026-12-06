@@ -16,7 +16,6 @@
 #include <GrantleeTheme/GrantleeKi18nLocalizer>
 #include <GrantleeTheme/GrantleeThemeEngine>
 
-#include <KItinerary/Flight>
 #include <KItinerary/Reservation>
 #include <KItinerary/Ticket>
 

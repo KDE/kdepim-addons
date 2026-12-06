@@ -8,6 +8,7 @@
 
 #include "syncitiphandler.h"
 #include "text_calendar_debug.h"
+#include <IncidenceEditor/GroupwareUiDelegate>
 
 using namespace Akonadi;
 

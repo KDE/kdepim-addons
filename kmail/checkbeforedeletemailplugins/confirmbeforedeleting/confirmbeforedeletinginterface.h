@@ -7,7 +7,6 @@
 #pragma once
 
 #include <MessageViewer/MessageViewerCheckBeforeDeletingInterface>
-#include <QObject>
 class QAction;
 class KActionCollection;
 class ConfirmBeforeDeletingInterface : public MessageViewer::MessageViewerCheckBeforeDeletingInterface

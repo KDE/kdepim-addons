@@ -8,7 +8,6 @@
 
 #include "kaddressbookmergelib_export.h"
 #include "searchduplicateresultwidget.h"
-#include <Akonadi/Item>
 #include <QTabWidget>
 
 namespace KABMergeContacts

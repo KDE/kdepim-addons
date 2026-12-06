@@ -8,7 +8,6 @@
 
 #include <MessageViewer/HeaderStyleInterface>
 
-class KActionCollection;
 namespace MessageViewer
 {
 class BriefHeaderStyleInterface : public MessageViewer::HeaderStyleInterface

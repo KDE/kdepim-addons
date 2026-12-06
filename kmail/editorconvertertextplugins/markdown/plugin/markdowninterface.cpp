@@ -28,6 +28,7 @@
 #include <MessageComposer/TextPart>
 
 #include <MessageComposer/StatusBarLabelToggledState>
+#include <QFont>
 
 using namespace Qt::Literals::StringLiterals;
 

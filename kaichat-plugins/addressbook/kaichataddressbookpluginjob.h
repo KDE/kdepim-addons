@@ -5,7 +5,6 @@
 */
 #pragma once
 #include <TextAutoGenerateText/TextAutoGenerateTextToolPluginJob>
-class KJob;
 class KAIChatAddressBookPluginJob : public TextAutoGenerateText::TextAutoGenerateTextToolPluginJob
 {
     Q_OBJECT

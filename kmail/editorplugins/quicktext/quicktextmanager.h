@@ -8,11 +8,10 @@
 
 #include <QObject>
 
-#include <memory>
-
 class QAbstractItemModel;
 class QItemSelectionModel;
-class QuicktextManagerPrivate;
+class QModelIndex;
+class QWidget;
 namespace MailCommon
 {
 class SnippetsModel;

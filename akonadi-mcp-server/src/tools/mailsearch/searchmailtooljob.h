@@ -7,6 +7,7 @@
 #pragma once
 
 #include "common/tooljobbase.h"
+#include <cstdint>
 
 class SearchMailToolJob : public ToolJobBase
 {

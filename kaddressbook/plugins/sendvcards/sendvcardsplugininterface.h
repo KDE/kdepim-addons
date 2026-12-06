@@ -7,6 +7,7 @@
 #pragma once
 
 #include <PimCommonAkonadi/GenericPluginInterface>
+class QAction;
 
 class SendVcardsPluginInterface : public PimCommon::GenericPluginInterface
 {

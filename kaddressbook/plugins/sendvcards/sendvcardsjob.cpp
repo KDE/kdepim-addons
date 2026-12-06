@@ -8,8 +8,6 @@
 
 #include "kaddressbook_sendvcardsplugin_debug.h"
 #include <Akonadi/ContactGroupExpandJob>
-#include <Akonadi/ItemFetchJob>
-#include <Akonadi/ItemFetchScope>
 #include <KEMailClientLauncherJob>
 #include <KLocalizedString>
 #include <MimeTreeParser/AttachmentTemporaryFilesDirs>

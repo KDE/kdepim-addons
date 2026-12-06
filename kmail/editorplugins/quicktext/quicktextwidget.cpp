@@ -11,6 +11,7 @@
 #include <MailCommon/SnippetWidget>
 #include <MailCommon/SnippetsModel>
 #include <QHBoxLayout>
+#include <QItemSelectionModel>
 #include <QStackedWidget>
 using namespace Qt::Literals::StringLiterals;
 

@@ -8,6 +8,7 @@
 #include "gnupgwks_debug.h"
 #include "gnupgwksmessagepart.h"
 
+#include <QEventLoop>
 #include <QProcess>
 #include <QString>
 #include <QUrlQuery>

@@ -7,6 +7,7 @@
 #pragma once
 
 #include <MessageComposer/PluginEditorConvertText>
+#include <QVariant>
 
 class MarkdownPlugin : public MessageComposer::PluginEditorConvertText
 {

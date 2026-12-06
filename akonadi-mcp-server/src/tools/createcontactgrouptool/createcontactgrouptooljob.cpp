@@ -11,6 +11,7 @@
 #include <Akonadi/ItemFetchScope>
 #include <KContacts/Addressee>
 #include <KLocalizedString>
+#include <algorithm>
 
 CreateContactGroupToolJob::CreateContactGroupToolJob(QObject *parent)
     : ToolJobBase{parent}

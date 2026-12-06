@@ -10,10 +10,13 @@
 
 #include <Akonadi/CalendarBase>
 #include <Akonadi/ITIPHandler>
-#include <IncidenceEditor/GroupwareUiDelegate>
 
 #include <QEventLoop>
 #include <QObject>
+namespace IncidenceEditorNG
+{
+class GroupwareUiDelegate;
+}
 
 class SyncItipHandler : public QObject
 {

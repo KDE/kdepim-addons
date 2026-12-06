@@ -11,11 +11,11 @@
 #include <QList>
 #include <QNetworkAccessManager>
 #include <QObject>
-#include <QWebEngineUrlRequestInfo>
 
 #include <adblock.rs.h>
 #include <future>
 #include <optional>
+class QWebEngineUrlRequestInfo;
 
 class AdblockListsManager;
 class QNetworkReply;

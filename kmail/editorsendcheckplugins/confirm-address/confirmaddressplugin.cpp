@@ -6,7 +6,6 @@
 
 #include "confirmaddressplugin.h"
 #include "confirmaddressconfiguredialog.h"
-#include "confirmaddressconfigurewidget.h"
 #include "confirmaddressinterface.h"
 
 #include <KPluginFactory>

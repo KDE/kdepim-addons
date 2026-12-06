@@ -8,7 +8,10 @@
 
 #include <MessageComposer/PluginEditorInterface>
 #include <QPointer>
-#include <TextAddonsWidgets/SelectSpecialCharDialog>
+namespace TextAddonsWidgets
+{
+class SelectSpecialCharDialog;
+}
 
 class InsertSpecialCharacterPluginEditorInterface : public MessageComposer::PluginEditorInterface
 {

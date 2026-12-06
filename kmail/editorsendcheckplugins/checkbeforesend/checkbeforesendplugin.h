@@ -7,6 +7,7 @@
 #pragma once
 
 #include <MessageComposer/PluginEditorCheckBeforeSend>
+#include <QVariant>
 
 class CheckBeforeSendPlugin : public MessageComposer::PluginEditorCheckBeforeSend
 {

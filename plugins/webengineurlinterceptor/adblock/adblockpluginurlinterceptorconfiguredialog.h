@@ -8,7 +8,6 @@
 
 #include "libadblockplugin_export.h"
 #include <PimCommon/ConfigurePluginDialog>
-class QWidget;
 
 class AdblockPluginUrlInterceptorConfigureWidget;
 class LIBADBLOCKPLUGIN_EXPORT AdblockPluginUrlInterceptorConfigureDialog : public PimCommon::ConfigurePluginDialog

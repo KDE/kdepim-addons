@@ -9,6 +9,7 @@
 #include <KActionCollection>
 #include <KLocalizedString>
 #include <QAction>
+#include <TextAddonsWidgets/SelectSpecialCharDialog>
 
 using namespace Qt::Literals::StringLiterals;
 

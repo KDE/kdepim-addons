@@ -7,7 +7,6 @@
 #include "confirmaddressinterface.h"
 
 #include "confirmaddresscheckjob.h"
-#include "confirmaddressconfigurewidget.h"
 #include "confirmaddressdialog.h"
 
 #include <KConfigGroup>
@@ -17,7 +16,6 @@
 
 #include <KIdentityManagementCore/Identity>
 #include <KIdentityManagementCore/IdentityManager>
-#include <MessageComposer/AliasesExpandJob>
 #include <PimCommon/PimUtil>
 
 using namespace Qt::Literals::StringLiterals;

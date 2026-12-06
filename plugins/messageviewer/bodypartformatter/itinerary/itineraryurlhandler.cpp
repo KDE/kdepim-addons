@@ -29,11 +29,8 @@
 #include <QDate>
 #include <QIcon>
 #include <QMenu>
-#include <QStandardPaths>
 #include <QTemporaryFile>
 
-#include <memory>
-#include <type_traits>
 using namespace Qt::Literals::StringLiterals;
 
 using namespace KItinerary;

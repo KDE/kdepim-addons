@@ -22,6 +22,7 @@
 #include <PimCommon/PimUtil>
 
 #include <Akonadi/AgentInstance>
+#include <Akonadi/Collection>
 
 #include <KLocalizedString>
 #include <KProcess>
@@ -32,10 +33,12 @@
 #include <QApplication>
 #include <QBoxLayout>
 #include <QCheckBox>
+#include <QDebug>
 #include <QEventLoop>
 #include <QGridLayout>
 #include <QLabel>
 #include <QListWidget>
+#include <QPixmap>
 #include <QPushButton>
 #include <QTextEdit>
 #include <QTimer>

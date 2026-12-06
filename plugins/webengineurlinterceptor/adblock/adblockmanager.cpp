@@ -17,6 +17,7 @@
 #include <QNetworkReply>
 #include <QNetworkRequest>
 #include <QStandardPaths>
+#include <QWebEngineUrlRequestInfo>
 using namespace Qt::Literals::StringLiterals;
 
 [[nodiscard]] QString filterListPath()

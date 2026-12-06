@@ -12,6 +12,7 @@
 #include <KCalendarCore/Event>
 #include <KCalendarCore/Journal>
 #include <KCalendarCore/Todo>
+#include <algorithm>
 using namespace Qt::Literals::StringLiterals;
 namespace
 {

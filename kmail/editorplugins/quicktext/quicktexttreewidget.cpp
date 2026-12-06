@@ -12,6 +12,7 @@
 #include <KMessageBox>
 
 #include <MailCommon/SnippetsModel>
+#include <QAction>
 #include <QContextMenuEvent>
 #include <QHeaderView>
 #include <QMenu>

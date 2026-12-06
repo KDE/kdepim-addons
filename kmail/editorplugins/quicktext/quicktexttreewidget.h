@@ -7,6 +7,8 @@
 
 #include "quicktext_export.h"
 #include <QTreeView>
+class QAction;
+class QDropEvent;
 class QContextMenuEvent;
 
 class QuicktextManager;

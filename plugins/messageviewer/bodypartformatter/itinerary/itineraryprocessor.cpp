@@ -20,7 +20,6 @@
 #include <KPkPass/Pass>
 
 #include <QJsonArray>
-#include <QJsonDocument>
 using namespace Qt::Literals::StringLiterals;
 
 using namespace KItinerary;

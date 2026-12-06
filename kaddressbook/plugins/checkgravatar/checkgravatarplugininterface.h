@@ -7,6 +7,8 @@
 #pragma once
 
 #include <PimCommonAkonadi/GenericPluginInterface>
+class QAction;
+class KJob;
 
 class CheckGravatarPluginInterface : public PimCommon::GenericPluginInterface
 {

@@ -7,7 +7,6 @@
 #include "tinyurlengineinterface.h"
 
 #include "../shorturlengineplugin.h"
-#include <KLocalizedString>
 
 #include <QNetworkAccessManager>
 

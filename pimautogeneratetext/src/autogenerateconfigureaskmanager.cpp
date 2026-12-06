@@ -7,6 +7,7 @@
 
 #include <KConfigGroup>
 #include <QRegularExpression>
+#include <algorithm>
 #include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 

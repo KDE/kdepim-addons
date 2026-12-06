@@ -5,9 +5,12 @@
 */
 
 #include "selectimaplineedit.h"
+// #define COMPLETION_LINE_EDIT 1
+#ifdef COMPLETION_LINE_EDIT
 #include "selectimaplineeditcompletermodel.h"
 #include <QCompleter>
-// #define COMPLETION_LINE_EDIT 1
+#endif
+
 SelectImapLineEdit::SelectImapLineEdit(QWidget *parent)
     : QLineEdit(parent)
 {

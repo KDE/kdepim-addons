@@ -7,6 +7,7 @@
 #include "mergecontactwidgetlist.h"
 
 #include <KLocalizedString>
+#include <QCursor>
 #include <QMenu>
 
 using namespace KABMergeContacts;

@@ -12,6 +12,7 @@
 #include "selectimaploadfoldersjob.h"
 #include <KMessageBox>
 #include <QHeaderView>
+#include <QIcon>
 #include <QInputDialog>
 #include <QLineEdit>
 #include <QSortFilterProxyModel>

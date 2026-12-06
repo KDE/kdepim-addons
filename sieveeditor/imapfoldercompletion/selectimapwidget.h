@@ -9,7 +9,6 @@
 #include <KSieveCore/SieveImapAccountSettings>
 #include <KSieveUi/AbstractMoveImapFolderWidget>
 #include <QPointer>
-class QWidget;
 class QToolButton;
 class SelectImapLineEdit;
 class SelectImapFolderDialog;

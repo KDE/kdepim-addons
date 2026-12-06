@@ -8,7 +8,6 @@
 
 #include <MessageComposer/PluginEditorInit>
 
-#include <MessageComposer/PluginEditorInterface>
 #include <QVariant>
 
 class ExternalComposerPluginEditor : public MessageComposer::PluginEditorInit

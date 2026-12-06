@@ -7,6 +7,7 @@
 #pragma once
 
 #include <MessageComposer/PluginEditorCheckBeforeSend>
+#include <QVariant>
 
 class AutomaticAddContactsPlugin : public MessageComposer::PluginEditorCheckBeforeSend
 {

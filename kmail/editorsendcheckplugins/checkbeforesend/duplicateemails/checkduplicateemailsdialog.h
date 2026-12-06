@@ -7,6 +7,7 @@
 #pragma once
 
 #include <QDialog>
+#include <QMap>
 
 class QListWidget;
 class CheckDuplicateEmailsDialog : public QDialog

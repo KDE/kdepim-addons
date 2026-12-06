@@ -6,6 +6,7 @@
 #pragma once
 
 #include "common/kmaildbustooljobbase.h"
+#include <cstdint>
 
 class ReplyMailToolJob : public KMailDBusToolJobBase
 {

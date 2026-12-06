@@ -7,7 +7,6 @@
 #pragma once
 
 #include <MessageComposer/PluginEditorConfigureBaseWidget>
-class QWidget;
 class ConfirmAddressConfigureTab;
 class ConfirmAddressConfigureWidget : public MessageComposer::PluginEditorConfigureBaseWidget
 {

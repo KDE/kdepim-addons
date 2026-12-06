@@ -10,6 +10,7 @@
 #include "confirmbeforedeletingmanager.h"
 #include <KLocalizedString>
 #include <KMessageBox>
+#include <QCursor>
 #include <QHeaderView>
 #include <QIcon>
 #include <QMenu>

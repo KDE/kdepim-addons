@@ -8,6 +8,7 @@
 #include "autogenerateconfigureaskinfo.h"
 
 #include <QAbstractListModel>
+#include <cstdint>
 
 class AutogenerateConfigureAskModel : public QAbstractListModel
 {

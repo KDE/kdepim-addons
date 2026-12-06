@@ -12,7 +12,6 @@
 #include <KLocalizedString>
 #include <TextCustomEditor/RichTextEditor>
 
-#include <QAction>
 #include <QMenu>
 
 using namespace Qt::Literals::StringLiterals;

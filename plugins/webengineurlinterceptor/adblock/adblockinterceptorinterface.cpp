@@ -9,6 +9,7 @@
 #include "adblockmanager.h"
 #include <QAction>
 #include <QDebug>
+#include <QWebEngineUrlRequestInfo>
 
 AdblockInterceptorInterface::AdblockInterceptorInterface(QObject *parent)
     : WebEngineViewer::NetworkPluginUrlInterceptorInterface(parent)

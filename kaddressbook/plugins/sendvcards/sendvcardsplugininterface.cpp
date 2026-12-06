@@ -12,6 +12,7 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <QAction>
+#include <QIcon>
 using namespace Qt::Literals::StringLiterals;
 
 SendVcardsPluginInterface::SendVcardsPluginInterface(QObject *parent)

@@ -10,8 +10,6 @@
 #include <MimeTreeParser/BodyPartFormatter>
 #include <MimeTreeParser/MessagePart>
 
-#include <memory>
-
 /** Processor plugin for MimeTreeParser. */
 class ItineraryProcessor : public MimeTreeParser::Interface::BodyPartFormatter
 {

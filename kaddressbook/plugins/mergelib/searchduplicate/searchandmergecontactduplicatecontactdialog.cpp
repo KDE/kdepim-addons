@@ -19,7 +19,6 @@
 
 #include <KWindowConfig>
 #include <QDialogButtonBox>
-#include <QPushButton>
 #include <QStackedWidget>
 #include <QVBoxLayout>
 #include <QWindow>

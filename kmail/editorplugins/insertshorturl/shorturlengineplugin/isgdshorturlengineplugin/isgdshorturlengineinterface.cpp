@@ -9,6 +9,7 @@
 #include "isgdshorturlengineplugin_debug.h"
 
 #include <QJsonDocument>
+#include <QNetworkAccessManager>
 #include <QNetworkReply>
 #include <QNetworkRequest>
 

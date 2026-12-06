@@ -13,7 +13,6 @@
 
 #include <MessageViewer/Viewer>
 #include <MimeTreeParser/BodyPart>
-#include <MimeTreeParser/NodeHelper>
 
 #include <QGpgME/ImportJob>
 #include <QGpgME/Protocol>

@@ -12,6 +12,8 @@
 #include <KMessageBox>
 #include <QAction>
 #include <QDesktopServices>
+#include <QIcon>
+#include <QUrl>
 using namespace Qt::Literals::StringLiterals;
 
 SendMailPluginInterface::SendMailPluginInterface(QObject *parent)

@@ -9,7 +9,9 @@
 #include <Akonadi/CollectionStatistics>
 #include <Akonadi/EntityTreeModel>
 #include <KFormat>
+#include <QDebug>
 #include <QPainter>
+#include <QStyle>
 #include <QTreeView>
 using namespace Qt::Literals::StringLiterals;
 

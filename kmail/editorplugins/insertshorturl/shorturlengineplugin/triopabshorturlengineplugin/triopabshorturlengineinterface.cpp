@@ -8,6 +8,7 @@
 
 #include "../shorturlengineplugin.h"
 
+#include <QNetworkAccessManager>
 #include <QNetworkReply>
 #include <QNetworkRequest>
 

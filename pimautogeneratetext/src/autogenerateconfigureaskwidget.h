@@ -8,6 +8,7 @@
 #include "autogenerateconfigureaskinfo.h"
 #include "pimautogeneratetext_private_export.h"
 #include <QWidget>
+class QModelIndex;
 class QLineEdit;
 class QPlainTextEdit;
 class AutogenerateConfigureListView;
