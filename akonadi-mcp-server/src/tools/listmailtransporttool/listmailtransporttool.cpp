@@ -32,6 +32,7 @@ void ListMailTransportTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProto
     const int defaultTransportId = manager->defaultTransportId();
     const auto transports = manager->transports();
     QStringList entries;
+    entries.reserve(transports.count());
     for (const auto &transport : transports) {
         QString entry = u"%1 %2 (id %3)"_s.arg(transport->name(), transport->host(), QString::number(transport->id()));
         if (transport->id() == defaultTransportId) {

@@ -37,7 +37,7 @@ void MailSenderJob::start()
             const auto contact = item.payload<KContacts::Addressee>();
             const QString preferredEmail = contact.preferredEmail();
             if (!preferredEmail.isEmpty() && !mEmailAddresses.contains(preferredEmail)) {
-                if (KEmailAddress::isValidSimpleAddress(contact.preferredEmail())) {
+                if (KEmailAddress::isValidSimpleAddress(preferredEmail)) {
                     mEmailAddresses << KEmailAddress::normalizedAddress(contact.formattedName(), preferredEmail);
                 }
             }
