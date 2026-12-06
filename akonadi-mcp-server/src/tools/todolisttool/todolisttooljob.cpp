@@ -108,3 +108,5 @@ QString TodoListToolJob::generateResult(const KCalendarCore::Calendar::Ptr &cale
     }
     return entries.join(u'\n');
 }
+
+#include "moc_todolisttooljob.cpp"

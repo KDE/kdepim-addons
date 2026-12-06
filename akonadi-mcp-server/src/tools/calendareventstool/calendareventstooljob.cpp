@@ -59,3 +59,5 @@ QString CalendarEventsToolJob::generateResult(const KCalendarCore::Calendar::Ptr
     }
     return entries.join(u'\n');
 }
+
+#include "moc_calendareventstooljob.cpp"

@@ -90,3 +90,5 @@ QString FreeBusyToolJob::generateResult(const KCalendarCore::Calendar::Ptr &cale
     result += u"\nFree:\n"_s + (freeEntries.isEmpty() ? u"  none"_s : freeEntries.join(u'\n'));
     return result;
 }
+
+#include "moc_freebusytooljob.cpp"
