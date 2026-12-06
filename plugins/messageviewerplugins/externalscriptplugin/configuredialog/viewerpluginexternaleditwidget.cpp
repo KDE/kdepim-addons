@@ -51,6 +51,7 @@ ViewerPluginExternalEditWidget::ViewerPluginExternalEditWidget(QWidget *parent)
         "<ul>"
         "<li>%s - the subject of message</li>"
         "<li>%from - the from email address</li>"
+        "<li>%to - the to email address</li>"
         "<li>%cc - the list of cc email address</li>"
         "<li>%bcc - the list of bcc email address</li>"
         "<li>%body - the body of message</li>"
