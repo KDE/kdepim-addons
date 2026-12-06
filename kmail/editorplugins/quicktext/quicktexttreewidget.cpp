@@ -177,7 +177,7 @@ void QuicktextTreeWidget::deleteSnippetGroup()
             return;
         }
     } else {
-        if (KMessageBox::warningContinueCancel(nullptr,
+        if (KMessageBox::warningContinueCancel(this,
                                                i18nc("@info", "Do you really want to remove group \"%1\"?", groupName),
                                                QString(),
                                                KStandardGuiItem::remove())
