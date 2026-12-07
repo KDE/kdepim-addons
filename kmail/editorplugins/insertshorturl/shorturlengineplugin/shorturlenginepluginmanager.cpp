@@ -69,6 +69,7 @@ void ShortUrlEnginePluginManagerPrivate::loadPlugin(ShortUrlEnginePluginInfo *it
 QList<ShortUrlEnginePlugin *> ShortUrlEnginePluginManagerPrivate::pluginsList() const
 {
     QList<ShortUrlEnginePlugin *> lst;
+    lst.reserve(mPluginList.count());
     QList<ShortUrlEnginePluginInfo>::ConstIterator end(mPluginList.constEnd());
     for (QList<ShortUrlEnginePluginInfo>::ConstIterator it = mPluginList.constBegin(); it != end; ++it) {
         if ((*it).plugin) {
