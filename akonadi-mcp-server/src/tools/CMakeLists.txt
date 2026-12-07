@@ -139,6 +139,10 @@ target_sources(
         listmailfolders/listmailfolderstooljob.cpp
         akonadisyncresource/akonadisyncresourcetool.h
         akonadisyncresource/akonadisyncresourcetool.cpp
+        akonadisynccollection/akonadisynccollectiontool.h
+        akonadisynccollection/akonadisynccollectiontool.cpp
+        akonadisynccollection/akonadisynccollectiontooljob.h
+        akonadisynccollection/akonadisynccollectiontooljob.cpp
 )
 target_include_directories(
     akonadimcptools
