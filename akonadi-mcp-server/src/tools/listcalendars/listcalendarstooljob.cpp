@@ -39,8 +39,6 @@ QString listCalendarType(const QStringList &mimeTypes)
 
 }
 
-using namespace Qt::Literals::StringLiterals;
-
 ListCalendarsToolJob::ListCalendarsToolJob(QObject *parent)
     : ToolJobBase{parent}
 {
