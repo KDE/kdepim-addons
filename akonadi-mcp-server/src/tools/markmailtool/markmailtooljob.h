@@ -27,6 +27,7 @@ public:
 
     void setRead(std::optional<bool> read);
     void setImportant(std::optional<bool> important);
+    void setIgnored(std::optional<bool> ignored);
 
 protected:
     void startJob() override;
@@ -39,4 +40,5 @@ private:
     qint64 mItemId = -1;
     std::optional<bool> mRead;
     std::optional<bool> mImportant;
+    std::optional<bool> mIgnored;
 };

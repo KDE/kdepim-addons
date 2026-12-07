@@ -37,12 +37,13 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool MarkMailTool::definition() 
     TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
         u"mail_mark"_s,
         i18n("Mark Mail"),
-        u"Mark a mail as read or unread, important or not important"_s,
+        u"Mark a mail as read or unread, important or not important, ignored or not ignored"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify,
         QMap<QString, QJsonObject>{
             {u"id"_s, McpProtocolServerTool::schemaProperty(u"integer"_s, u"Identifier of the mail item (see mail_search)"_s)},
             {u"read"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as read (true) or unread (false)"_s)},
-            {u"important"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as important (true) or not important (false)"_s)}},
+            {u"important"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as important (true) or not important (false)"_s)},
+            {u"ignored"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as ignored (true) or not ignored (false)"_s)}},
         {u"id"_s});
     TextAutoGenerateTextMcpProtocolCore::McpProtocolToolAnnotations annotation = tool.annotations().value();
     annotation.setIdempotentHint(true);
@@ -76,8 +77,14 @@ void MarkMailTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServer
         call->finishWithText(i18n("Argument important must be a boolean"), true);
         return;
     }
-    if (!readValue && !important) {
-        call->finishWithText(i18n("At least one of read or important must be given"), true);
+
+    std::optional<bool> ignored;
+    if (!readOptionalBool(call->arguments(), u"ignored"_s, ignored)) {
+        call->finishWithText(i18n("Argument ignored must be a boolean"), true);
+        return;
+    }
+    if (!readValue && !important && !ignored) {
+        call->finishWithText(i18n("At least one of read, important or ignored must be given"), true);
         return;
     }
 
@@ -86,5 +93,6 @@ void MarkMailTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServer
     job->setItemId(itemId);
     job->setRead(readValue);
     job->setImportant(important);
+    job->setIgnored(ignored);
     job->start();
 }

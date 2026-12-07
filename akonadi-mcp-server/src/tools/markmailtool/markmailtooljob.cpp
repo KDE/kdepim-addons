@@ -38,6 +38,11 @@ void MarkMailToolJob::setImportant(std::optional<bool> important)
     mImportant = important;
 }
 
+void MarkMailToolJob::setIgnored(std::optional<bool> ignored)
+{
+    mIgnored = ignored;
+}
+
 QString MarkMailToolJob::invalidArgumentsMessage() const
 {
     return i18n("Mail id must be a positive integer");
@@ -64,6 +69,7 @@ void MarkMailToolJob::slotItemFetchResult(KJob *job)
     Akonadi::Item item = items.at(0);
     applyFlag(item, Akonadi::MessageFlags::Seen, mRead);
     applyFlag(item, Akonadi::MessageFlags::Flagged, mImportant);
+    applyFlag(item, Akonadi::MessageFlags::Ignored, mIgnored);
     auto modifyJob = new Akonadi::ItemModifyJob(item, this);
     connect(modifyJob, &KJob::result, this, &MarkMailToolJob::slotItemModifyResult);
     modifyJob->setIgnorePayload(true);
