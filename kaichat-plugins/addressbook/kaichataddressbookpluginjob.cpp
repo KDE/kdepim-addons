@@ -27,7 +27,7 @@ void KAIChatAddressBookPluginJob::start()
     }
 
     // qDebug() << " toolArguments " << toolArguments();
-    Q_EMIT toolInProgress(i18n("Get Email..."));
+    Q_EMIT toolInProgress(i18n("Searching address book…"));
     QString userName;
     const QStringList lst = required();
     KAIChatAddressBookPluginUtils::AddressBookInformationTypeEnum typeAddressBook = KAIChatAddressBookPluginUtils::AddressBookInformationTypeEnum::Unknown;
