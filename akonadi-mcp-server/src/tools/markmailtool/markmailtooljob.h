@@ -34,7 +34,7 @@ protected:
 
 private:
     void slotItemFetchResult(KJob *job);
-    void applyFlag(Akonadi::Item &item, const QByteArray &flag, std::optional<bool> value);
+    static void applyFlag(Akonadi::Item &item, const QByteArray &flag, std::optional<bool> value);
     void slotItemModifyResult(KJob *job);
     qint64 mItemId = -1;
     std::optional<bool> mRead;
