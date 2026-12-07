@@ -85,7 +85,7 @@ void ConfirmBeforeDeletingWidget::updateButtons()
 
 void ConfirmBeforeDeletingWidget::fillRules()
 {
-    const QList<ConfirmBeforeDeletingRule> rules = ConfirmBeforeDeletingManager::self()->rules();
+    const QList<ConfirmBeforeDeletingRule> &rules = ConfirmBeforeDeletingManager::self()->rules();
     for (const ConfirmBeforeDeletingRule &r : rules) {
         auto item = new QTreeWidgetItem(mTreeWidget);
         const ConfirmBeforeDeletingCreateRuleWidget::ConfirmBeforeDeletingInfo info(r.pattern(), ConfirmBeforeDeletingRule::ruleTypeToString(r.ruleType()));
