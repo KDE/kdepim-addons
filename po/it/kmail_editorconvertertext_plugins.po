@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-06 21:29+0000\n"
 "PO-Revision-Date: 2024-07-31 22:28+0200\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -109,69 +109,69 @@ msgstr "Anteprima della resa del documento Markdown"
 msgid "Converter Error"
 msgstr "Errore di conversione"
 
-#: markdown/plugin/markdowninterface.cpp:43
+#: markdown/plugin/markdowninterface.cpp:44
 #, kde-format
 msgctxt "@action"
 msgid "Generate HTML from markdown language."
 msgstr "Genera HTML dal linguaggio Markdown."
 
-#: markdown/plugin/markdowninterface.cpp:60
+#: markdown/plugin/markdowninterface.cpp:61
 #, kde-format
 msgid "Markdown"
 msgstr "Markdown"
 
-#: markdown/plugin/markdowninterface.cpp:62
+#: markdown/plugin/markdowninterface.cpp:63
 #, kde-format
 msgctxt "@action"
 msgid "Markdown Action"
 msgstr "Azione Markdown"
 
-#: markdown/plugin/markdowninterface.cpp:67
+#: markdown/plugin/markdowninterface.cpp:68
 #, kde-format
 msgid "Add Title"
 msgstr "Aggiungi titolo"
 
-#: markdown/plugin/markdowninterface.cpp:70
+#: markdown/plugin/markdowninterface.cpp:71
 #, kde-format
 msgid "Level %1"
 msgstr "Livello %1"
 
-#: markdown/plugin/markdowninterface.cpp:74
+#: markdown/plugin/markdowninterface.cpp:75
 #, kde-format
 msgid "Horizontal Rule"
 msgstr "Linea orizzontale"
 
-#: markdown/plugin/markdowninterface.cpp:76
+#: markdown/plugin/markdowninterface.cpp:77
 #, kde-format
 msgid "Change Selected Text as Bold"
 msgstr "Cambia il testo selezionato in grassetto"
 
-#: markdown/plugin/markdowninterface.cpp:78
+#: markdown/plugin/markdowninterface.cpp:79
 #, kde-format
 msgid "Change Selected Text as Italic"
 msgstr "Cambia il testo selezionato in corsivo"
 
-#: markdown/plugin/markdowninterface.cpp:80
+#: markdown/plugin/markdowninterface.cpp:81
 #, kde-format
 msgid "Change Selected Text as Code"
 msgstr "Cambia il testo selezionato in codice"
 
-#: markdown/plugin/markdowninterface.cpp:82
+#: markdown/plugin/markdowninterface.cpp:83
 #, kde-format
 msgid "Change Selected Text as Block Quote"
 msgstr "Cambia il testo selezionato in una citazione lunga"
 
-#: markdown/plugin/markdowninterface.cpp:85
+#: markdown/plugin/markdowninterface.cpp:86
 #, kde-format
 msgid "Add Link"
 msgstr "Aggiungi collegamento"
 
-#: markdown/plugin/markdowninterface.cpp:86
+#: markdown/plugin/markdowninterface.cpp:87
 #, kde-format
 msgid "Add Image"
 msgstr "Aggiungi immagine"
 
-#: markdown/plugin/markdownplugin.cpp:48
+#: markdown/plugin/markdownplugin.cpp:47
 #, kde-format
 msgid "Generate HTML from markdown language."
 msgstr "Genera HTML dal linguaggio Markdown."

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 21:36+0000\n"
 "PO-Revision-Date: 2024-07-16 11:12+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -26,7 +26,7 @@ msgid "Check Gravatar…"
 msgstr "Egiaztatu «Gravatar»..."
 
 #: checkgravatar/checkgravatarplugininterface.cpp:61
-#: sendmail/sendmailplugininterface.cpp:60
+#: sendmail/sendmailplugininterface.cpp:62
 #, kde-format
 msgid "You have not selected any contacts."
 msgstr "Ez duzu kontakturik hautatu."
@@ -115,16 +115,16 @@ msgctxt "@label:textbox"
 msgid "Select the addressbook in which to store merged contacts:"
 msgstr "Hautatu bateratutako kontaktuak gordetzeko helbide-liburua:"
 
-#: mergelib/manualmerge/mergecontactwidgetlist.cpp:38
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:56
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:116
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:57
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
 #, kde-format
 msgid "Select All"
 msgstr "Hautatu dena"
 
-#: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:60
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:40
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:61
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:118
 #, kde-format
 msgid "Deselect All"
 msgstr "Desautatu dena"
@@ -144,37 +144,37 @@ msgstr "Kontaktuak"
 msgid "Duplicate contact \"%1\" (%2 times)"
 msgstr "Bikoiztutako kontaktua \"%1\" (%2 aldiz)"
 
-#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:44
+#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:43
 #, kde-format
 msgctxt "@title:window"
 msgid "Search and Select Duplicate Contacts to merge"
 msgstr "Bilatu eta hautatu bateratu beharreko bikoiztutako kontaktuak"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:49
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:50
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search in result…"
 msgstr "Bilatu emaitzan..."
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:87
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:88
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select AddressBook:"
 msgstr "Hautatu helbide-liburua:"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:101
 #: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge"
 msgstr "Bateratu"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:113
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
 #, kde-format
 msgid "Expand All"
 msgstr "Zabaldu dena"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:115
 #, kde-format
 msgid "Collapse All"
 msgstr "Tolestu dena"
@@ -241,6 +241,11 @@ msgstr "Urteurrena"
 msgid "Blog Feed"
 msgstr "Blog-jarioa"
 
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:76
+#, kde-format
+msgid "HomePage"
+msgstr ""
+
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:82
 #, kde-format
 msgid "Profession"
@@ -261,10 +266,20 @@ msgstr "Kudeatzailea"
 msgid "Assistant"
 msgstr "Laguntzailea"
 
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:100
+#, kde-format
+msgid "FreeBusy"
+msgstr ""
+
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:106
 #, kde-format
 msgid "Spouse"
 msgstr "Ezkontidea"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:109
+#, kde-format
+msgid "Keys"
+msgstr ""
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format
@@ -281,22 +296,22 @@ msgstr "Bilatu bikoiztutako kontaktuak..."
 msgid "No emails found in selected contacts."
 msgstr "Hautatutako kontaktuetan ez da e-postarik aurkitu."
 
-#: sendmail/sendmailplugininterface.cpp:27
+#: sendmail/sendmailplugininterface.cpp:29
 #, kde-format
 msgid "Send an email…"
 msgstr "Bidali e-posta bat..."
 
-#: sendvcards/sendvcardsjob.cpp:123
+#: sendvcards/sendvcardsjob.cpp:121
 #, kde-format
 msgid "No vCard created."
 msgstr "Ez da «vCard»ik sortu."
 
-#: sendvcards/sendvcardsjob.cpp:161
+#: sendvcards/sendvcardsjob.cpp:159
 #, kde-format
 msgid "Temporary file '%1' cannot be created"
 msgstr "Aldi baterako '%1' fitxategia ezin da sortu"
 
-#: sendvcards/sendvcardsplugininterface.cpp:35
+#: sendvcards/sendvcardsplugininterface.cpp:36
 #, kde-format
 msgid "Send vCards…"
 msgstr "Bidali «vCard»ak..."

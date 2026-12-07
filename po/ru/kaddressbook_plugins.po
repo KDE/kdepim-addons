@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcontactmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 21:36+0000\n"
 "PO-Revision-Date: 2024-11-15 16:43+0300\n"
 "Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -37,7 +37,7 @@ msgid "Check Gravatar…"
 msgstr "Проверить Gravatar…"
 
 #: checkgravatar/checkgravatarplugininterface.cpp:61
-#: sendmail/sendmailplugininterface.cpp:60
+#: sendmail/sendmailplugininterface.cpp:62
 #, kde-format
 msgid "You have not selected any contacts."
 msgstr "Не выбраны получатели для написания письма."
@@ -126,16 +126,16 @@ msgctxt "@label:textbox"
 msgid "Select the addressbook in which to store merged contacts:"
 msgstr "Адресная книга для сохранения контактов после объединения:"
 
-#: mergelib/manualmerge/mergecontactwidgetlist.cpp:38
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:56
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:116
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:57
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
 #, kde-format
 msgid "Select All"
 msgstr "Выбрать все"
 
-#: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:60
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:40
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:61
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:118
 #, kde-format
 msgid "Deselect All"
 msgstr "Отменить выбор"
@@ -155,37 +155,37 @@ msgstr "Контакты"
 msgid "Duplicate contact \"%1\" (%2 times)"
 msgstr "Повторный контакт «%1» (количество повторов: %2)"
 
-#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:44
+#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:43
 #, kde-format
 msgctxt "@title:window"
 msgid "Search and Select Duplicate Contacts to merge"
 msgstr "Поиск и выбор повторных контактов для слияния"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:49
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:50
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search in result…"
 msgstr "Поиск в результатах…"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:87
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:88
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select AddressBook:"
 msgstr "Адресная книга:"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:101
 #: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge"
 msgstr "Объединить"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:113
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
 #, kde-format
 msgid "Expand All"
 msgstr "Развернуть все"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:115
 #, kde-format
 msgid "Collapse All"
 msgstr "Свернуть все"
@@ -252,6 +252,12 @@ msgstr "Годовщина свадьбы"
 msgid "Blog Feed"
 msgstr "Блог"
 
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:76
+#, fuzzy, kde-format
+#| msgid "Homepage:"
+msgid "HomePage"
+msgstr "Веб-сайт:"
+
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:82
 #, kde-format
 msgid "Profession"
@@ -272,10 +278,21 @@ msgstr "Руководитель"
 msgid "Assistant"
 msgstr "Секретарь"
 
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:100
+#, fuzzy, kde-format
+#| msgid "Free/Busy:"
+msgid "FreeBusy"
+msgstr "Занятое время:"
+
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:106
 #, kde-format
 msgid "Spouse"
 msgstr "Супруг(а)"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:109
+#, kde-format
+msgid "Keys"
+msgstr ""
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format
@@ -293,22 +310,22 @@ msgid "No emails found in selected contacts."
 msgstr ""
 "Ни у одного из выбранных контактов не указаны адреса электронной почты."
 
-#: sendmail/sendmailplugininterface.cpp:27
+#: sendmail/sendmailplugininterface.cpp:29
 #, kde-format
 msgid "Send an email…"
 msgstr "Отправить письмо…"
 
-#: sendvcards/sendvcardsjob.cpp:123
+#: sendvcards/sendvcardsjob.cpp:121
 #, kde-format
 msgid "No vCard created."
 msgstr "Не удалось создать ни одной электронной визитки в формате vCard."
 
-#: sendvcards/sendvcardsjob.cpp:161
+#: sendvcards/sendvcardsjob.cpp:159
 #, kde-format
 msgid "Temporary file '%1' cannot be created"
 msgstr "Не удалось создать временный файл «%1»."
 
-#: sendvcards/sendvcardsplugininterface.cpp:35
+#: sendvcards/sendvcardsplugininterface.cpp:36
 #, kde-format
 msgid "Send vCards…"
 msgstr "Отправить визитки vCard…"
@@ -2200,9 +2217,6 @@ msgstr "Отправить визитки vCard…"
 #~ msgid "Pronunciation:"
 #~ msgstr "Произношение:"
 
-#~ msgid "Homepage:"
-#~ msgstr "Веб-сайт:"
-
 #~ msgid "Blog:"
 #~ msgstr "Блог:"
 
@@ -2226,9 +2240,6 @@ msgstr "Отправить визитки vCard…"
 
 #~ msgid "Department:"
 #~ msgstr "Отдел:"
-
-#~ msgid "Free/Busy:"
-#~ msgstr "Занятое время:"
 
 #~ msgid "Personal"
 #~ msgstr "Личные данные"

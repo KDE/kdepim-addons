@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 21:30+0000\n"
 "PO-Revision-Date: 2024-12-14 01:48+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -170,19 +170,19 @@ msgstr ""
 "सर्वरेण निवेदिता त्रुटिः:\n"
 "'%1' इति ।"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:24
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:25
 #, kde-format
 msgctxt "@action"
 msgid "Insert Special Character…"
 msgstr "विशेषवर्णं सम्मिलितं कुर्वन्तु…"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:40
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Special Character"
 msgstr "विशेष वर्ण सम्मिलित करें"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:41
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:42
 #, kde-format
 msgid "Insert"
 msgstr "युज्"
@@ -235,48 +235,48 @@ msgctxt "@action:button"
 msgid "Variables"
 msgstr "चराः"
 
-#: quicktext/quicktexttreewidget.cpp:40
+#: quicktext/quicktexttreewidget.cpp:41
 #, kde-format
 msgctxt "@action"
 msgid "Add Snippet…"
 msgstr "स्निपेट् योजयतु…"
 
-#: quicktext/quicktexttreewidget.cpp:42
+#: quicktext/quicktexttreewidget.cpp:43
 #, kde-format
 msgctxt "@action"
 msgid "Edit Snippet…"
 msgstr "स्निपेट सम्पादयतु…"
 
-#: quicktext/quicktexttreewidget.cpp:44
+#: quicktext/quicktexttreewidget.cpp:45
 #, kde-format
 msgctxt "@action"
 msgid "Remove Snippet"
 msgstr "स्निपेटं निष्कासयन्तु"
 
-#: quicktext/quicktexttreewidget.cpp:47
+#: quicktext/quicktexttreewidget.cpp:48
 #, kde-format
 msgctxt "@action"
 msgid "Add Group…"
 msgstr "समूहं योजयतु…"
 
-#: quicktext/quicktexttreewidget.cpp:49
+#: quicktext/quicktexttreewidget.cpp:50
 #, kde-format
 msgctxt "@action"
 msgid "Rename Group…"
 msgstr "समूहस्य नाम परिवर्तनं कुर्वन्तु…"
 
-#: quicktext/quicktexttreewidget.cpp:51
+#: quicktext/quicktexttreewidget.cpp:52
 #, kde-format
 msgctxt "@action"
 msgid "Remove Group"
 msgstr "समूहं निष्कासयन्तु"
 
-#: quicktext/quicktexttreewidget.cpp:88
+#: quicktext/quicktexttreewidget.cpp:89
 #, kde-format
 msgid "Text Snippets"
 msgstr "पाठ स्निपेट्स्"
 
-#: quicktext/quicktexttreewidget.cpp:145
+#: quicktext/quicktexttreewidget.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -286,7 +286,7 @@ msgstr ""
 "किं भवान् वास्तवमेव \"%1\" इति स्निपेट् अपसारयितुम् इच्छति?<nl/><warning>निष्कासनं पूर्ववत् "
 "कर्तुं कोऽपि उपायः नास्ति ।</warning>"
 
-#: quicktext/quicktexttreewidget.cpp:170
+#: quicktext/quicktexttreewidget.cpp:171
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -296,29 +296,29 @@ msgstr ""
 "किं भवान् वास्तवमेव \"%1\" समूहं तस्य सर्वैः स्निपेट्-सहितं निष्कासयितुम् इच्छति?<nl/"
 "><warning>निष्कासनं पूर्ववत् कर्तुं कोऽपि उपायः नास्ति ।</warning>"
 
-#: quicktext/quicktexttreewidget.cpp:180
+#: quicktext/quicktexttreewidget.cpp:181
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to remove group \"%1\"?"
 msgstr "किं भवान् वास्तवमेव \"%1\" इति समूहं हर्तुं इच्छति?"
 
-#: quicktext/quicktextwidget.cpp:69
+#: quicktext/quicktextwidget.cpp:70
 #, kde-format
 msgid "QuickText was changed. Do you want to save it?"
 msgstr "QuickText परिवर्तनं जातम्। किं त्वं तत् रक्षितुम् इच्छसि ?"
 
-#: quicktext/quicktextwidget.cpp:70
+#: quicktext/quicktextwidget.cpp:71
 #, kde-format
 msgctxt "@title:window"
 msgid "Save"
 msgstr "रक्ष्"
 
-#: quicktext/quicktextwidget.cpp:112
+#: quicktext/quicktextwidget.cpp:113
 #, kde-format
 msgid "General"
 msgstr "सामान्य"
 
-#: sharetext/sharetextplugineditorinterface.cpp:34
+#: sharetext/sharetextplugineditorinterface.cpp:33
 #, kde-format
 msgid "Share Mail Text…"
 msgstr "मेल पाठं साझां कुर्वन्तु…"

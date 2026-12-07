@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 20:44+0000\n"
 "PO-Revision-Date: 2024-07-14 16:15+0200\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -41,8 +41,8 @@ msgid "Select Emails"
 msgstr "Seleziona messaggi di posta"
 
 #: imapfoldercompletion/selectimapcreatefolderjob.cpp:90
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Folder"
@@ -75,34 +75,34 @@ msgstr "Impossibile caricare l'elenco delle cartelle"
 msgid "Loading in progress…"
 msgstr "Caricamento in corso…"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:43
+#: imapfoldercompletion/selectimapfolderwidget.cpp:44
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search…"
 msgstr "Cerca…"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:49
+#: imapfoldercompletion/selectimapfolderwidget.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Refresh IMAP Folder List"
 msgstr "Aggiorna l'elenco delle cartelle IMAP"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Create Folder"
 msgstr "Crea cartella"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Folder Name:"
 msgstr "Nome cartella:"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
 #, kde-format
 msgid "Slashes are not allowed in folder names."
 msgstr "Le barre non sono consentite nei nomi di cartelle."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, kde-format
 msgid "Empty folder name is not supported."
 msgstr "Un nome di cartella vuoto non è supportato."

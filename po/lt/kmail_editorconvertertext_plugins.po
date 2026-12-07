@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-06 21:29+0000\n"
 "PO-Revision-Date: 2019-04-20 03:34+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: lt\n"
@@ -110,69 +110,69 @@ msgstr ""
 msgid "Converter Error"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:43
+#: markdown/plugin/markdowninterface.cpp:44
 #, kde-format
 msgctxt "@action"
 msgid "Generate HTML from markdown language."
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:60
+#: markdown/plugin/markdowninterface.cpp:61
 #, kde-format
 msgid "Markdown"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:62
+#: markdown/plugin/markdowninterface.cpp:63
 #, kde-format
 msgctxt "@action"
 msgid "Markdown Action"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:67
+#: markdown/plugin/markdowninterface.cpp:68
 #, kde-format
 msgid "Add Title"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:70
+#: markdown/plugin/markdowninterface.cpp:71
 #, kde-format
 msgid "Level %1"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:74
+#: markdown/plugin/markdowninterface.cpp:75
 #, kde-format
 msgid "Horizontal Rule"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:76
+#: markdown/plugin/markdowninterface.cpp:77
 #, kde-format
 msgid "Change Selected Text as Bold"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:78
+#: markdown/plugin/markdowninterface.cpp:79
 #, kde-format
 msgid "Change Selected Text as Italic"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:80
+#: markdown/plugin/markdowninterface.cpp:81
 #, kde-format
 msgid "Change Selected Text as Code"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:82
+#: markdown/plugin/markdowninterface.cpp:83
 #, kde-format
 msgid "Change Selected Text as Block Quote"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:85
+#: markdown/plugin/markdowninterface.cpp:86
 #, kde-format
 msgid "Add Link"
 msgstr ""
 
-#: markdown/plugin/markdowninterface.cpp:86
+#: markdown/plugin/markdowninterface.cpp:87
 #, kde-format
 msgid "Add Image"
 msgstr ""
 
-#: markdown/plugin/markdownplugin.cpp:48
+#: markdown/plugin/markdownplugin.cpp:47
 #, kde-format
 msgid "Generate HTML from markdown language."
 msgstr ""

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 20:44+0000\n"
 "PO-Revision-Date: 2022-07-22 16:30+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -43,8 +43,8 @@ msgid "Select Emails"
 msgstr "E-poçtları seçin"
 
 #: imapfoldercompletion/selectimapcreatefolderjob.cpp:90
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgctxt "@title:window"
@@ -80,36 +80,36 @@ msgstr "Qovluqlar siyahısı yüklənə bilmədi"
 msgid "Loading in progress…"
 msgstr "Yüklənir..."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:43
+#: imapfoldercompletion/selectimapfolderwidget.cpp:44
 #, fuzzy, kde-format
 #| msgid "Search..."
 msgctxt "@info:placeholder"
 msgid "Search…"
 msgstr "Axtarış..."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:49
+#: imapfoldercompletion/selectimapfolderwidget.cpp:50
 #, fuzzy, kde-format
 #| msgid "Refresh IMAP Folder List"
 msgctxt "@info:tooltip"
 msgid "Refresh IMAP Folder List"
 msgstr "IMAP qovluqları siyahısını yeniləyin"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Create Folder"
 msgstr "Qovluq yaradın"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Folder Name:"
 msgstr "Qovluğun adı:"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
 #, kde-format
 msgid "Slashes are not allowed in folder names."
 msgstr "Qovluq adlarında kəsir işarəsinə (/) icazə verilmir."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, kde-format
 msgid "Empty folder name is not supported."
 msgstr "Boş qovluq adı dəstəklənmir."

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-06 21:29+0000\n"
 "PO-Revision-Date: 2024-08-04 09:59+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -112,69 +112,69 @@ msgstr "«Markdown» errendatze aurreikuspegia"
 msgid "Converter Error"
 msgstr "Bihurtzailearen errorea"
 
-#: markdown/plugin/markdowninterface.cpp:43
+#: markdown/plugin/markdowninterface.cpp:44
 #, kde-format
 msgctxt "@action"
 msgid "Generate HTML from markdown language."
 msgstr "Sortu HTML «markdown» lengoaiatik."
 
-#: markdown/plugin/markdowninterface.cpp:60
+#: markdown/plugin/markdowninterface.cpp:61
 #, kde-format
 msgid "Markdown"
 msgstr "Markdown"
 
-#: markdown/plugin/markdowninterface.cpp:62
+#: markdown/plugin/markdowninterface.cpp:63
 #, kde-format
 msgctxt "@action"
 msgid "Markdown Action"
 msgstr "«Markdown» ekintza"
 
-#: markdown/plugin/markdowninterface.cpp:67
+#: markdown/plugin/markdowninterface.cpp:68
 #, kde-format
 msgid "Add Title"
 msgstr "Gehitu titulua"
 
-#: markdown/plugin/markdowninterface.cpp:70
+#: markdown/plugin/markdowninterface.cpp:71
 #, kde-format
 msgid "Level %1"
 msgstr "%1. maila"
 
-#: markdown/plugin/markdowninterface.cpp:74
+#: markdown/plugin/markdowninterface.cpp:75
 #, kde-format
 msgid "Horizontal Rule"
 msgstr "Zuzen horizontala"
 
-#: markdown/plugin/markdowninterface.cpp:76
+#: markdown/plugin/markdowninterface.cpp:77
 #, kde-format
 msgid "Change Selected Text as Bold"
 msgstr "Aldatu hautatutako testua Lodira"
 
-#: markdown/plugin/markdowninterface.cpp:78
+#: markdown/plugin/markdowninterface.cpp:79
 #, kde-format
 msgid "Change Selected Text as Italic"
 msgstr "Aldatu hautatutako testua Etzanera"
 
-#: markdown/plugin/markdowninterface.cpp:80
+#: markdown/plugin/markdowninterface.cpp:81
 #, kde-format
 msgid "Change Selected Text as Code"
 msgstr "Aldatu hautatutako testua Kodera"
 
-#: markdown/plugin/markdowninterface.cpp:82
+#: markdown/plugin/markdowninterface.cpp:83
 #, kde-format
 msgid "Change Selected Text as Block Quote"
 msgstr "Aldatu hautatutako testua Aipu-blokera"
 
-#: markdown/plugin/markdowninterface.cpp:85
+#: markdown/plugin/markdowninterface.cpp:86
 #, kde-format
 msgid "Add Link"
 msgstr "Gehitu esteka"
 
-#: markdown/plugin/markdowninterface.cpp:86
+#: markdown/plugin/markdowninterface.cpp:87
 #, kde-format
 msgid "Add Image"
 msgstr "Gehitu irudia"
 
-#: markdown/plugin/markdownplugin.cpp:48
+#: markdown/plugin/markdownplugin.cpp:47
 #, kde-format
 msgid "Generate HTML from markdown language."
 msgstr "Sortu HTML «markdown» lengoaiatik."

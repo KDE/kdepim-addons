@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_editor_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 21:30+0000\n"
 "PO-Revision-Date: 2026-08-17 14:01+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -164,19 +164,19 @@ msgstr ""
 "Error notificado por el servidor:\n"
 "«%1»"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:24
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:25
 #, kde-format
 msgctxt "@action"
 msgid "Insert Special Character…"
 msgstr "Insertar carácter especial…"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:40
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Special Character"
 msgstr "Insertar carácter especial"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:41
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:42
 #, kde-format
 msgid "Insert"
 msgstr "Insertar"
@@ -229,48 +229,48 @@ msgctxt "@action:button"
 msgid "Variables"
 msgstr "Variables"
 
-#: quicktext/quicktexttreewidget.cpp:40
+#: quicktext/quicktexttreewidget.cpp:41
 #, kde-format
 msgctxt "@action"
 msgid "Add Snippet…"
 msgstr "Añadir fragmento…"
 
-#: quicktext/quicktexttreewidget.cpp:42
+#: quicktext/quicktexttreewidget.cpp:43
 #, kde-format
 msgctxt "@action"
 msgid "Edit Snippet…"
 msgstr "Editar fragmento…"
 
-#: quicktext/quicktexttreewidget.cpp:44
+#: quicktext/quicktexttreewidget.cpp:45
 #, kde-format
 msgctxt "@action"
 msgid "Remove Snippet"
 msgstr "Eliminar fragmento"
 
-#: quicktext/quicktexttreewidget.cpp:47
+#: quicktext/quicktexttreewidget.cpp:48
 #, kde-format
 msgctxt "@action"
 msgid "Add Group…"
 msgstr "Añadir grupo…"
 
-#: quicktext/quicktexttreewidget.cpp:49
+#: quicktext/quicktexttreewidget.cpp:50
 #, kde-format
 msgctxt "@action"
 msgid "Rename Group…"
 msgstr "Cambiar nombre de grupo…"
 
-#: quicktext/quicktexttreewidget.cpp:51
+#: quicktext/quicktexttreewidget.cpp:52
 #, kde-format
 msgctxt "@action"
 msgid "Remove Group"
 msgstr "Eliminar grupo"
 
-#: quicktext/quicktexttreewidget.cpp:88
+#: quicktext/quicktexttreewidget.cpp:89
 #, kde-format
 msgid "Text Snippets"
 msgstr "Fragmentos de texto"
 
-#: quicktext/quicktexttreewidget.cpp:145
+#: quicktext/quicktexttreewidget.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -280,7 +280,7 @@ msgstr ""
 "¿Realmente desea eliminar el fragmento «%1»?<nl/><warning>No se puede "
 "deshacer la eliminación.</warning>"
 
-#: quicktext/quicktexttreewidget.cpp:170
+#: quicktext/quicktexttreewidget.cpp:171
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -290,29 +290,29 @@ msgstr ""
 "¿Realmente desea eliminar el grupo «%1» junto con todos sus fragmentos?<nl/"
 "><warning>No se puede deshacer la eliminación.</warning>"
 
-#: quicktext/quicktexttreewidget.cpp:180
+#: quicktext/quicktexttreewidget.cpp:181
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to remove group \"%1\"?"
 msgstr "¿Realmente desea eliminar el grupo «%1»?"
 
-#: quicktext/quicktextwidget.cpp:69
+#: quicktext/quicktextwidget.cpp:70
 #, kde-format
 msgid "QuickText was changed. Do you want to save it?"
 msgstr "QuickText modificado. ¿Desea guardarlo?"
 
-#: quicktext/quicktextwidget.cpp:70
+#: quicktext/quicktextwidget.cpp:71
 #, kde-format
 msgctxt "@title:window"
 msgid "Save"
 msgstr "Guardar"
 
-#: quicktext/quicktextwidget.cpp:112
+#: quicktext/quicktextwidget.cpp:113
 #, kde-format
 msgid "General"
 msgstr "General"
 
-#: sharetext/sharetextplugineditorinterface.cpp:34
+#: sharetext/sharetextplugineditorinterface.cpp:33
 #, kde-format
 msgid "Share Mail Text…"
 msgstr "Compartir texto del correo…"

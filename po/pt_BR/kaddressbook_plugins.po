@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 21:36+0000\n"
 "PO-Revision-Date: 2025-11-08 21:10-0300\n"
 "Last-Translator: Guilherme Marçal Silva <guimarcalsilva@gmail.com>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -27,7 +27,7 @@ msgid "Check Gravatar…"
 msgstr "Verificar o Gravatar…"
 
 #: checkgravatar/checkgravatarplugininterface.cpp:61
-#: sendmail/sendmailplugininterface.cpp:60
+#: sendmail/sendmailplugininterface.cpp:62
 #, kde-format
 msgid "You have not selected any contacts."
 msgstr "Você não selecionou nenhum contato."
@@ -117,16 +117,16 @@ msgctxt "@label:textbox"
 msgid "Select the addressbook in which to store merged contacts:"
 msgstr "Selecione o livro de endereços onde armazenar os contatos mesclados:"
 
-#: mergelib/manualmerge/mergecontactwidgetlist.cpp:38
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:56
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:116
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:57
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
 #, kde-format
 msgid "Select All"
 msgstr "Selecionar tudo"
 
-#: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:60
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:40
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:61
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:118
 #, kde-format
 msgid "Deselect All"
 msgstr "Desmarcar tudo"
@@ -146,37 +146,37 @@ msgstr "Contatos"
 msgid "Duplicate contact \"%1\" (%2 times)"
 msgstr "Contato duplicado \"%1\" (%2 vezes)"
 
-#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:44
+#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:43
 #, kde-format
 msgctxt "@title:window"
 msgid "Search and Select Duplicate Contacts to merge"
 msgstr "Procurar e selecionar os contatos duplicados a mesclar"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:49
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:50
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search in result…"
 msgstr "Pesquisar nos resultados…"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:87
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:88
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select AddressBook:"
 msgstr "Selecionar livro de endereços:"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:101
 #: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge"
 msgstr "Mesclar"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:113
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
 #, kde-format
 msgid "Expand All"
 msgstr "Expandir tudo"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:115
 #, kde-format
 msgid "Collapse All"
 msgstr "Recolher tudo"
@@ -243,6 +243,11 @@ msgstr "Aniversário de casamento"
 msgid "Blog Feed"
 msgstr "Fonte do blog"
 
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:76
+#, kde-format
+msgid "HomePage"
+msgstr ""
+
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:82
 #, kde-format
 msgid "Profession"
@@ -263,10 +268,20 @@ msgstr "Gerenciador"
 msgid "Assistant"
 msgstr "Assistente"
 
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:100
+#, kde-format
+msgid "FreeBusy"
+msgstr ""
+
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:106
 #, kde-format
 msgid "Spouse"
 msgstr "Cônjuge"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:109
+#, kde-format
+msgid "Keys"
+msgstr ""
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format
@@ -283,22 +298,22 @@ msgstr "Procurar contatos duplicados…"
 msgid "No emails found in selected contacts."
 msgstr "Nenhum e-mail encontrado nos contatos selecionados."
 
-#: sendmail/sendmailplugininterface.cpp:27
+#: sendmail/sendmailplugininterface.cpp:29
 #, kde-format
 msgid "Send an email…"
 msgstr "Enviar um e-mail…"
 
-#: sendvcards/sendvcardsjob.cpp:123
+#: sendvcards/sendvcardsjob.cpp:121
 #, kde-format
 msgid "No vCard created."
 msgstr "Nenhum vCard criado."
 
-#: sendvcards/sendvcardsjob.cpp:161
+#: sendvcards/sendvcardsjob.cpp:159
 #, kde-format
 msgid "Temporary file '%1' cannot be created"
 msgstr "O arquivo temporário '%1' não pode ser criado"
 
-#: sendvcards/sendvcardsplugininterface.cpp:35
+#: sendvcards/sendvcardsplugininterface.cpp:36
 #, kde-format
 msgid "Send vCards…"
 msgstr "Enviar vCards…"

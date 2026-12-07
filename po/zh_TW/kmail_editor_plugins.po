@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_editor_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 21:30+0000\n"
 "PO-Revision-Date: 2026-10-01 04:45+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -163,19 +163,19 @@ msgstr ""
 "來自伺服器的錯誤回報：\n"
 "「%1」"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:24
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:25
 #, kde-format
 msgctxt "@action"
 msgid "Insert Special Character…"
 msgstr "插入特殊符號…"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:40
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Special Character"
 msgstr "插入特殊符號"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:41
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:42
 #, kde-format
 msgid "Insert"
 msgstr "插入"
@@ -228,48 +228,48 @@ msgctxt "@action:button"
 msgid "Variables"
 msgstr "變數"
 
-#: quicktext/quicktexttreewidget.cpp:40
+#: quicktext/quicktexttreewidget.cpp:41
 #, kde-format
 msgctxt "@action"
 msgid "Add Snippet…"
 msgstr "新增片段…"
 
-#: quicktext/quicktexttreewidget.cpp:42
+#: quicktext/quicktexttreewidget.cpp:43
 #, kde-format
 msgctxt "@action"
 msgid "Edit Snippet…"
 msgstr "編輯片段…"
 
-#: quicktext/quicktexttreewidget.cpp:44
+#: quicktext/quicktexttreewidget.cpp:45
 #, kde-format
 msgctxt "@action"
 msgid "Remove Snippet"
 msgstr "移除片段"
 
-#: quicktext/quicktexttreewidget.cpp:47
+#: quicktext/quicktexttreewidget.cpp:48
 #, kde-format
 msgctxt "@action"
 msgid "Add Group…"
 msgstr "新增群組…"
 
-#: quicktext/quicktexttreewidget.cpp:49
+#: quicktext/quicktexttreewidget.cpp:50
 #, kde-format
 msgctxt "@action"
 msgid "Rename Group…"
 msgstr "重新命名群組…"
 
-#: quicktext/quicktexttreewidget.cpp:51
+#: quicktext/quicktexttreewidget.cpp:52
 #, kde-format
 msgctxt "@action"
 msgid "Remove Group"
 msgstr "移除群組"
 
-#: quicktext/quicktexttreewidget.cpp:88
+#: quicktext/quicktexttreewidget.cpp:89
 #, kde-format
 msgid "Text Snippets"
 msgstr "文字片段"
 
-#: quicktext/quicktexttreewidget.cpp:145
+#: quicktext/quicktexttreewidget.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -277,7 +277,7 @@ msgid ""
 "undo the removal.</warning>"
 msgstr "您確定要移除片段 %1 嗎？<nl/><warning>此移除沒有辦法回復。</warning>"
 
-#: quicktext/quicktexttreewidget.cpp:170
+#: quicktext/quicktexttreewidget.cpp:171
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -287,29 +287,29 @@ msgstr ""
 "您確定要移除群組 %1 與它所有的片段嗎？<nl/><warning>此移除沒有辦法回復。</"
 "warning>"
 
-#: quicktext/quicktexttreewidget.cpp:180
+#: quicktext/quicktexttreewidget.cpp:181
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to remove group \"%1\"?"
 msgstr "您確定要移除群組 %1 嗎？"
 
-#: quicktext/quicktextwidget.cpp:69
+#: quicktext/quicktextwidget.cpp:70
 #, kde-format
 msgid "QuickText was changed. Do you want to save it?"
 msgstr "快速文字已變更。您要儲存嗎？"
 
-#: quicktext/quicktextwidget.cpp:70
+#: quicktext/quicktextwidget.cpp:71
 #, kde-format
 msgctxt "@title:window"
 msgid "Save"
 msgstr "另存為"
 
-#: quicktext/quicktextwidget.cpp:112
+#: quicktext/quicktextwidget.cpp:113
 #, kde-format
 msgid "General"
 msgstr "一般"
 
-#: sharetext/sharetextplugineditorinterface.cpp:34
+#: sharetext/sharetextplugineditorinterface.cpp:33
 #, kde-format
 msgid "Share Mail Text…"
 msgstr "分享信件文字…"

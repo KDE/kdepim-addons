@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sieveeditor_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 20:44+0000\n"
 "PO-Revision-Date: 2019-12-17 11:53+0000\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -39,8 +39,8 @@ msgid "Select Emails"
 msgstr "Seleccionar os E-Mails"
 
 #: imapfoldercompletion/selectimapcreatefolderjob.cpp:90
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgctxt "@title:window"
@@ -76,36 +76,36 @@ msgstr "Não é possível carregar a lista de pastas"
 msgid "Loading in progress…"
 msgstr "Carregamento em curso..."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:43
+#: imapfoldercompletion/selectimapfolderwidget.cpp:44
 #, fuzzy, kde-format
 #| msgid "Search..."
 msgctxt "@info:placeholder"
 msgid "Search…"
 msgstr "Procurar..."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:49
+#: imapfoldercompletion/selectimapfolderwidget.cpp:50
 #, fuzzy, kde-format
 #| msgid "Refresh IMAP Folder List"
 msgctxt "@info:tooltip"
 msgid "Refresh IMAP Folder List"
 msgstr "Actualizar a Lista de Pastas de IMAP"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Create Folder"
 msgstr "Criar uma Pasta"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Folder Name:"
 msgstr "Nome da Pasta:"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
 #, kde-format
 msgid "Slashes are not allowed in folder names."
 msgstr "As barras não são permitidas nos nomes das pastas."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, kde-format
 msgid "Empty folder name is not supported."
 msgstr "Um nome de pasta em branco não é suportado."

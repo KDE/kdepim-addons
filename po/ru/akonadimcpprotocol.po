@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadimcpprotocol\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2026-12-05 09:17+0200\n"
+"POT-Creation-Date: 2026-12-07 01:07+0000\n"
+"PO-Revision-Date: 2026-12-06 08:40+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -52,12 +52,11 @@ msgid "List supported MCP tools and exit."
 msgstr "Показать список поддерживаемых инструментов MCP и выйти."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "List supported MCP tools and exit."
+#, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr "Показать список поддерживаемых инструментов MCP и выйти."
+msgstr ""
+"Показать список поддерживаемых инструментов MCP с их аргументами и выйти."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:34
 #, kde-format
@@ -113,7 +112,7 @@ msgstr "Ресурсы Akonadi не найдены"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
-#: src/tools/listcalendars/listcalendarstooljob.cpp:60
+#: src/tools/listcalendars/listcalendarstooljob.cpp:61
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "Не удалось получить календарь: %1"
@@ -197,7 +196,7 @@ msgstr[1] "Период не должен превышать %1 дня"
 msgstr[2] "Период не должен превышать %1 дней"
 msgstr[3] "Период не должен превышать %1 день"
 
-#: src/tools/calendareventstool/calendareventstooljob.cpp:49
+#: src/tools/calendareventstool/calendareventstooljob.cpp:50
 #, kde-format
 msgid "No event between %1 and %2"
 msgstr "Нет событий с %1 по %2"
@@ -356,19 +355,19 @@ msgstr "Аргумент emails должен быть массивом стро�
 msgid "Argument address_book_id must be a positive integer"
 msgstr "Аргумент address_book_id должен быть положительным целым числом"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:49
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:50
 #, kde-format
 msgid "Contact group name is empty"
 msgstr "Не указано название группы контактов"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:60
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
 #: src/tools/createidentitytool/createidentitytool.cpp:59
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "Недопустимый адрес электронной почты «%1»"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:84
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
 #: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
@@ -376,45 +375,45 @@ msgstr "Недопустимый адрес электронной почты «
 msgid "Contact fetch failed: %1"
 msgstr "Не удалось получить контакты: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:93
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
 msgstr "Контакт %1 не найден"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:97
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
 msgstr "Элемент %1 не является контактом"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:122
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:123
 #: src/tools/createcontacttool/createcontacttooljob.cpp:59
 #: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
 msgstr "Не удалось получить адресную книгу: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:135
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:136
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr ""
 "Адресная книга %1 не существует или не принимает новые группы контактов"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:137
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:138
 #: src/tools/createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
 msgstr "Не найдено адресных книг, доступных для записи"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:155
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:156
 #, kde-format
 msgid "Contact group creation failed: %1"
 msgstr "Не удалось создать группу контактов: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:159
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:160
 #, kde-format
 msgid ""
 "Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
@@ -548,7 +547,7 @@ msgid "Argument transport_id must be an integer"
 msgstr "Аргумент transport_id должен быть целым числом"
 
 #: src/tools/createidentitytool/createidentitytool.cpp:93
-#: src/tools/createtransporttool/createtransporttool.cpp:136
+#: src/tools/createtransporttool/createtransporttool.cpp:137
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
@@ -672,38 +671,38 @@ msgstr "Аргумент priority должен быть целым числом 
 msgid "Argument priority must be an integer"
 msgstr "Аргумент priority должен быть целым числом"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:59
+#: src/tools/createtransporttool/createtransporttool.cpp:60
 #, kde-format
 msgid "Create Mail Transport"
 msgstr "Создать метод отправки почты"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:84
+#: src/tools/createtransporttool/createtransporttool.cpp:85
 #, kde-format
 msgid "Argument host must be a non-empty string"
 msgstr "Аргумент host должен быть непустой строкой"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:95
+#: src/tools/createtransporttool/createtransporttool.cpp:96
 #, kde-format
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
 msgstr ""
 "Некорректное значение encryption «%1», ожидается none, ssl или starttls"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:108
+#: src/tools/createtransporttool/createtransporttool.cpp:109
 #, kde-format
 msgid "Argument port must be between 1 and 65535"
 msgstr "Аргумент port должен быть в диапазоне от 1 до 65535"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:113
+#: src/tools/createtransporttool/createtransporttool.cpp:114
 #, kde-format
 msgid "Argument port must be an integer"
 msgstr "Аргумент port должен быть целым числом"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:124
+#: src/tools/createtransporttool/createtransporttool.cpp:125
 #, kde-format
 msgid "Invalid authentication_type “%1”, expected one of: %2"
 msgstr "Некорректное значение authentication_type «%1», ожидается одно из: %2"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:170
+#: src/tools/createtransporttool/createtransporttool.cpp:171
 #, kde-format
 msgid "Transport “%1” created (id %2)"
 msgstr "Метод отправки «%1» создан (идентификатор %2)"
@@ -899,7 +898,7 @@ msgstr "В KMail открыт редактор пересылки письма %
 msgid "Free/Busy"
 msgstr "Занятое время"
 
-#: src/tools/freebusytool/freebusytooljob.cpp:72
+#: src/tools/freebusytool/freebusytooljob.cpp:73
 #, kde-format
 msgid "Free for the whole period from %1 to %2"
 msgstr "Свободно весь период с %1 по %2"
@@ -919,7 +918,7 @@ msgstr "Адресные книги не найдены"
 msgid "List Calendars"
 msgstr "Список календарей"
 
-#: src/tools/listcalendars/listcalendarstooljob.cpp:83
+#: src/tools/listcalendars/listcalendarstooljob.cpp:84
 #, kde-format
 msgid "No calendar found"
 msgstr "Календари не найдены"
@@ -935,10 +934,9 @@ msgid "No Identity found"
 msgstr "Профили не найдены"
 
 #: src/tools/listmailfolders/listmailfolderstool.cpp:21
-#, fuzzy, kde-format
-#| msgid "List Calendars"
+#, kde-format
 msgid "List Mail Folders"
-msgstr "Список календарей"
+msgstr "Список почтовых папок"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
 #: src/tools/movemailtool/movemailtooljob.cpp:88
@@ -947,22 +945,19 @@ msgid "Mail folder fetch failed: %1"
 msgstr "Не удалось получить почтовую папку: %1"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:64
-#, fuzzy, kde-format
-#| msgid "No Drafts folder found"
+#, kde-format
 msgid "No mail folder found"
-msgstr "Папка черновиков не найдена"
+msgstr "Почтовые папки не найдены"
 
 #: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Create Mail Transport"
+#, kde-format
 msgid "List Mail Transports"
-msgstr "Создать метод отправки почты"
+msgstr "Список методов отправки почты"
 
-#: src/tools/listmailtransporttool/listmailtransporttool.cpp:44
-#, fuzzy, kde-format
-#| msgid "No mail transport found with id %1"
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
+#, kde-format
 msgid "No Mail Transport found"
-msgstr "Метод отправки почты с идентификатором %1 не найден"
+msgstr "Методы отправки почты не найдены"
 
 #: src/tools/mailsearch/searchmailtool.cpp:27
 #, kde-format
@@ -1036,46 +1031,39 @@ msgid "Mail %1 modified"
 msgstr "Письмо %1 изменено"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
-#, fuzzy, kde-format
-#| msgid "No Identity found"
+#, kde-format
 msgid "Modify Identity"
-msgstr "Профили не найдены"
+msgstr "Изменить профиль"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Argument to must be an array of strings"
+#, kde-format
 msgid "Argument %1 must be an array of strings"
-msgstr "Аргумент to должен быть массивом строк"
+msgstr "Аргумент %1 должен быть массивом строк"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
-#, fuzzy, kde-format
-#| msgid "Argument identity must be a positive integer"
+#, kde-format
 msgid "Argument identity_id must be a non-negative integer"
-msgstr "Аргумент identity должен быть положительным целым числом"
+msgstr "Аргумент identity_id должен быть неотрицательным целым числом"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
-#, fuzzy, kde-format
-#| msgid "No mail transport found with id %1"
+#, kde-format
 msgid "No identity found with id %1"
-msgstr "Метод отправки почты с идентификатором %1 не найден"
+msgstr "Профиль с идентификатором %1 не найден"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
-#, fuzzy, kde-format
-#| msgid "Argument due must be a string"
+#, kde-format
 msgid "Argument %1 must be a string"
-msgstr "Аргумент due должен быть строкой"
+msgstr "Аргумент %1 должен быть строкой"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:130
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument identity_name must be a non-empty string"
-msgstr "Аргумент name должен быть непустой строкой"
+msgstr "Аргумент identity_name должен быть непустой строкой"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:134
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "An identity named “%1” already exists"
-msgstr "Профиль «%1» создан (uoid %2)"
+msgstr "Профиль с именем «%1» уже существует"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:151
 #, kde-format
@@ -1083,12 +1071,13 @@ msgid ""
 "Argument email_aliases cannot be combined with add_email_aliases or "
 "remove_email_aliases"
 msgstr ""
+"Аргумент email_aliases нельзя использовать вместе с add_email_aliases или "
+"remove_email_aliases"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:229
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Identity “%1” modified (uoid %2)"
-msgstr "Профиль «%1» создан (uoid %2)"
+msgstr "Профиль «%1» изменён (uoid %2)"
 
 #: src/tools/movemailtool/movemailtool.cpp:25
 #, kde-format

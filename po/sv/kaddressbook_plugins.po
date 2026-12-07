@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 21:36+0000\n"
 "PO-Revision-Date: 2024-07-05 04:08+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -23,7 +23,7 @@ msgid "Check Gravatar…"
 msgstr "Kontrollera Gravatar…"
 
 #: checkgravatar/checkgravatarplugininterface.cpp:61
-#: sendmail/sendmailplugininterface.cpp:60
+#: sendmail/sendmailplugininterface.cpp:62
 #, kde-format
 msgid "You have not selected any contacts."
 msgstr "Du har inte markerat några kontakter."
@@ -112,16 +112,16 @@ msgctxt "@label:textbox"
 msgid "Select the addressbook in which to store merged contacts:"
 msgstr "Välj adressbok där sammanfogade kontakter ska lagras:"
 
-#: mergelib/manualmerge/mergecontactwidgetlist.cpp:38
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:56
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:116
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:57
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
 #, kde-format
 msgid "Select All"
 msgstr "Markera alla"
 
-#: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:60
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:117
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:40
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:61
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:118
 #, kde-format
 msgid "Deselect All"
 msgstr "Avmarkera alla"
@@ -141,37 +141,37 @@ msgstr "Kontakter"
 msgid "Duplicate contact \"%1\" (%2 times)"
 msgstr "Duplicerad kontakt \"%1\" (%2 gånger)"
 
-#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:44
+#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:43
 #, kde-format
 msgctxt "@title:window"
 msgid "Search and Select Duplicate Contacts to merge"
 msgstr "Sök och markera duplicerade kontakter att sammanfoga"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:49
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:50
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search in result…"
 msgstr "Sök i resultat…"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:87
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:88
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select AddressBook:"
 msgstr "Välj adressbok:"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:101
 #: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge"
 msgstr "Sammanfoga"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:113
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
 #, kde-format
 msgid "Expand All"
 msgstr "Expandera alla"
 
-#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:114
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:115
 #, kde-format
 msgid "Collapse All"
 msgstr "Dra ihop alla"
@@ -238,6 +238,11 @@ msgstr "Årsdag"
 msgid "Blog Feed"
 msgstr "Bloggkanal"
 
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:76
+#, kde-format
+msgid "HomePage"
+msgstr ""
+
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:82
 #, kde-format
 msgid "Profession"
@@ -258,10 +263,20 @@ msgstr "Chef"
 msgid "Assistant"
 msgstr "Sekreterare"
 
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:100
+#, kde-format
+msgid "FreeBusy"
+msgstr ""
+
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:106
 #, kde-format
 msgid "Spouse"
 msgstr "Make/maka"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:109
+#, kde-format
+msgid "Keys"
+msgstr ""
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format
@@ -278,22 +293,22 @@ msgstr "Sök efter duplicerade kontakter…"
 msgid "No emails found in selected contacts."
 msgstr "Inga brev hittades för markerade kontakter."
 
-#: sendmail/sendmailplugininterface.cpp:27
+#: sendmail/sendmailplugininterface.cpp:29
 #, kde-format
 msgid "Send an email…"
 msgstr "Skicka ett brev…"
 
-#: sendvcards/sendvcardsjob.cpp:123
+#: sendvcards/sendvcardsjob.cpp:121
 #, kde-format
 msgid "No vCard created."
 msgstr "Inget visitkort skapat."
 
-#: sendvcards/sendvcardsjob.cpp:161
+#: sendvcards/sendvcardsjob.cpp:159
 #, kde-format
 msgid "Temporary file '%1' cannot be created"
 msgstr "Tillfällig fil '%1' kan inte skapas"
 
-#: sendvcards/sendvcardsplugininterface.cpp:35
+#: sendvcards/sendvcardsplugininterface.cpp:36
 #, kde-format
 msgid "Send vCards…"
 msgstr "Skicka visitkort…"

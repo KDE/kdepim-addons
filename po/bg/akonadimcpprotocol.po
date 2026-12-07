@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-07 01:07+0000\n"
 "PO-Revision-Date: 2026-11-28 10:06+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -113,7 +113,7 @@ msgstr "Няма намерени ресурси на Akonadi"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
-#: src/tools/listcalendars/listcalendarstooljob.cpp:60
+#: src/tools/listcalendars/listcalendarstooljob.cpp:61
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "Грешка при извличане на календара: %1"
@@ -194,7 +194,7 @@ msgid_plural "Period must not exceed %1 days"
 msgstr[0] "Периодът не трябва да надвишава %1 дни"
 msgstr[1] "Периодът не трябва да надвишава %1 дни"
 
-#: src/tools/calendareventstool/calendareventstooljob.cpp:49
+#: src/tools/calendareventstool/calendareventstooljob.cpp:50
 #, kde-format
 msgid "No event between %1 and %2"
 msgstr "Няма събития между %1 и %2"
@@ -353,19 +353,19 @@ msgstr "Аргументът emails трябва да бъде масив от �
 msgid "Argument address_book_id must be a positive integer"
 msgstr "Аргументът address_book_id трябва да бъде положително цяло число"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:49
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:50
 #, kde-format
 msgid "Contact group name is empty"
 msgstr "Името на групата контакти е празно"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:60
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
 #: src/tools/createidentitytool/createidentitytool.cpp:59
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "Невалиден имейл адрес „%1“"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:84
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
 #: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
@@ -373,44 +373,44 @@ msgstr "Невалиден имейл адрес „%1“"
 msgid "Contact fetch failed: %1"
 msgstr "Грешка при извличане на контакти: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:93
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
 msgstr "Контакт %1 не е намерен"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:97
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
 msgstr "Елемент %1 не е контакт"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:122
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:123
 #: src/tools/createcontacttool/createcontacttooljob.cpp:59
 #: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
 msgstr "Грешка при извличане на адресната книга: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:135
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:136
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr "Адресната книга %1 не съществува или не приема нови групи контакти"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:137
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:138
 #: src/tools/createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
 msgstr "Не е намерена адресна книга за запис"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:155
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:156
 #, kde-format
 msgid "Contact group creation failed: %1"
 msgstr "Грешка при създаване на група контакти: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:159
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:160
 #, kde-format
 msgid ""
 "Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
@@ -540,7 +540,7 @@ msgid "Argument transport_id must be an integer"
 msgstr "Аргументът transport_id трябва да бъде цяло число"
 
 #: src/tools/createidentitytool/createidentitytool.cpp:93
-#: src/tools/createtransporttool/createtransporttool.cpp:136
+#: src/tools/createtransporttool/createtransporttool.cpp:137
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
@@ -664,37 +664,37 @@ msgstr "Приоритетът на аргумента трябва да бъд�
 msgid "Argument priority must be an integer"
 msgstr "Приоритетът на аргумента трябва да бъде цяло число"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:59
+#: src/tools/createtransporttool/createtransporttool.cpp:60
 #, kde-format
 msgid "Create Mail Transport"
 msgstr "Създаване на транспорт за поща"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:84
+#: src/tools/createtransporttool/createtransporttool.cpp:85
 #, kde-format
 msgid "Argument host must be a non-empty string"
 msgstr "Аргументът за хост трябва да бъде непразен низ"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:95
+#: src/tools/createtransporttool/createtransporttool.cpp:96
 #, kde-format
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
 msgstr "Невалидно криптиране „%1“, очаква се none, ssl или starttls"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:108
+#: src/tools/createtransporttool/createtransporttool.cpp:109
 #, kde-format
 msgid "Argument port must be between 1 and 65535"
 msgstr "Аргументът за порта трябва да бъде между 1 и 65535"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:113
+#: src/tools/createtransporttool/createtransporttool.cpp:114
 #, kde-format
 msgid "Argument port must be an integer"
 msgstr "Аргументът за порта трябва да бъде цяло число"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:124
+#: src/tools/createtransporttool/createtransporttool.cpp:125
 #, kde-format
 msgid "Invalid authentication_type “%1”, expected one of: %2"
 msgstr "Невалиден authentication_type „%1“, очаква се един от: %2"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:170
+#: src/tools/createtransporttool/createtransporttool.cpp:171
 #, kde-format
 msgid "Transport “%1” created (id %2)"
 msgstr "Транспорт „%1“ създаден (id %2)"
@@ -894,7 +894,7 @@ msgstr "Отваряне на редактор за препращане в KMai
 msgid "Free/Busy"
 msgstr "Свободно/заето"
 
-#: src/tools/freebusytool/freebusytooljob.cpp:72
+#: src/tools/freebusytool/freebusytooljob.cpp:73
 #, kde-format
 msgid "Free for the whole period from %1 to %2"
 msgstr "Свободен за целия период от %1 до %2"
@@ -914,7 +914,7 @@ msgstr "Не е намерена адресна книга"
 msgid "List Calendars"
 msgstr "Списък с календари"
 
-#: src/tools/listcalendars/listcalendarstooljob.cpp:83
+#: src/tools/listcalendars/listcalendarstooljob.cpp:84
 #, kde-format
 msgid "No calendar found"
 msgstr "Не е намерен календар"
@@ -953,7 +953,7 @@ msgstr "Не е намерена папка за чернови"
 msgid "List Mail Transports"
 msgstr "Създаване на транспорт за поща"
 
-#: src/tools/listmailtransporttool/listmailtransporttool.cpp:44
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
 #, fuzzy, kde-format
 #| msgid "No mail transport found with id %1"
 msgid "No Mail Transport found"

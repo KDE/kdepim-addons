@@ -2,786 +2,790 @@
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kmail_text_calendar_plugin\n"
+"Project-Id-Version: messageviewer_text_calendar_plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2006-02-12 21:11+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: attendeeselector.cpp:21
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Attendees"
-msgstr ""
+msgstr "Iştirokçilarni tanlaş"
 
 #: attendeeselector.cpp:40
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Click to add a new attendee"
-msgstr ""
+msgstr "Yangi iştirokçi qöşiş uçun bosing"
 
 #. i18n: ectx: property (text), widget (QPushButton, addButton)
 #: attendeeselector.ui:24
 #, kde-format
 msgid "Add"
-msgstr ""
+msgstr "Qöşiş"
 
 #. i18n: ectx: property (text), widget (QPushButton, removeButton)
 #: attendeeselector.ui:37
 #, kde-format
 msgid "Remove"
-msgstr ""
+msgstr "Olib taşlaş"
 
 #: delegateselector.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "Keep me informed about status changes of this incidence."
-msgstr ""
+msgstr "Uşbu hodisaning holat özgarişlari haqida meni xabardor qilib turiş."
 
 #: delegateselector.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Select delegate"
-msgstr ""
+msgstr "Vakilni tanlaş"
 
 #: delegateselector.cpp:29
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Delegate:"
-msgstr ""
+msgstr "Vakil:"
 
 #: itipformatter.cpp:131
 #, kde-format
 msgid "Organizer Unknown"
-msgstr ""
+msgstr "Taşkilotçi noma‘lum"
 
 #: itipformatter.cpp:153 itipformatter.cpp:814
 #, kde-format
 msgid "Sender"
-msgstr ""
+msgstr "Yuboruvçi"
 
 #: itipformatter.cpp:211
 #, kde-format
 msgid "Summary unspecified"
-msgstr ""
+msgstr "Xulosa körsatilmagan"
 
 #: itipformatter.cpp:223
 #, kde-format
 msgid "Location unspecified"
-msgstr ""
+msgstr "Joylaşuv körsatilmagan"
 
 #: itipformatter.cpp:347
 #, kde-format
 msgid "Your response is requested."
-msgstr ""
+msgstr "Sizning javobingiz söralmoqda."
 
 #: itipformatter.cpp:349
 #, kde-format
 msgid "Your response as <b>%1</b> is requested."
-msgstr ""
+msgstr "<b>%1</b> sifatida javobingiz söralmoqda."
 
 #: itipformatter.cpp:353
 #, kde-format
 msgid "No response is necessary."
-msgstr ""
+msgstr "Javob beriş şart emas."
 
 #: itipformatter.cpp:355
 #, kde-format
 msgid "No response as <b>%1</b> is necessary."
-msgstr ""
+msgstr "<b>%1</b> sifatida javob beriş şart emas."
 
 #: itipformatter.cpp:365
 #, kde-format
 msgid "(<b>Note</b>: the Organizer preset your response to <b>%1</b>)"
 msgstr ""
+"(<b>Eslatma</b>: Taşkilotçi sizning javobingizni oldindan <b>%1</b> qilib "
+"belgilagan)"
 
 #: itipformatter.cpp:504 itipformatter.cpp:563
-#, fuzzy, kde-format
-#| msgid "Check my calendar..."
+#, kde-format
 msgid "Check my calendar"
-msgstr "Kalendarni tekshirish"
+msgstr "Taqvimimni tekşiriş"
 
 #: itipformatter.cpp:549 itipformatter.cpp:617
 #, kde-format
 msgid "Please respond again to the original proposal."
-msgstr ""
+msgstr "Iltimos, asl taklifga yana javob bering."
 
 #: itipformatter.cpp:598 itipformatter.cpp:628
 #, kde-format
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: itipformatter.cpp:713
 #, kde-format
 msgid "This invitation has been published."
-msgstr ""
+msgstr "Uşbu taklifnoma e‘lon qilindi."
 
 #: itipformatter.cpp:718
 #, kde-format
 msgid "This invitation has been updated by the organizer %1."
-msgstr ""
+msgstr "Uşbu taklifnoma taşkilotçi %1 tomonidan yangilandi."
 
 #: itipformatter.cpp:720
 #, kde-format
 msgid "This invitation has been updated by %1 as a representative of %2."
-msgstr ""
+msgstr "Uşbu taklifnoma %2 ning vakili sifatida %1 tomonidan yangilandi."
 
 #: itipformatter.cpp:724
 #, kde-format
 msgid "I created this invitation."
-msgstr ""
+msgstr "Men uşbu taklifnomani yaratdim."
 
 #: itipformatter.cpp:728
 #, kde-format
 msgid "You received an invitation from %1."
-msgstr ""
+msgstr "Siz %1 dan taklifnoma oldingiz."
 
 #: itipformatter.cpp:730
 #, kde-format
 msgid "You received an invitation from %1 as a representative of %2."
-msgstr ""
+msgstr "Siz %2 ning vakili sifatida %1 dan taklifnoma oldingiz."
 
 #: itipformatter.cpp:734
 #, kde-format
 msgid "This invitation was refreshed."
-msgstr ""
+msgstr "Uşbu taklifnoma yangilandi."
 
 #: itipformatter.cpp:737
 #, kde-format
 msgid "This invitation has been canceled."
-msgstr ""
+msgstr "Uşbu taklifnoma bekor qilindi."
 
 #: itipformatter.cpp:739
 #, kde-format
 msgid "The organizer has revoked the invitation."
-msgstr ""
+msgstr "Taşkilotçi taklifnomani bekor qildi."
 
 #: itipformatter.cpp:742
 #, kde-format
 msgid "Addition to the invitation."
-msgstr ""
+msgstr "Taklifnomaga qöşimça."
 
 #: itipformatter.cpp:764
 #, kde-format
 msgid "%1 indicates this invitation still needs some action."
-msgstr ""
+msgstr "%1 uşbu taklifnoma hali ham biror harakatni talab qilişini bildirdi."
 
 #: itipformatter.cpp:768
 #, kde-format
 msgid "This invitation has been updated by attendee %1."
-msgstr ""
+msgstr "Uşbu taklifnoma iştirokçi %1 tomonidan yangilandi."
 
 #: itipformatter.cpp:770
 #, kde-format
 msgid "This invitation has been updated by an attendee."
-msgstr ""
+msgstr "Uşbu taklifnoma iştirokçi tomonidan yangilandi."
 
 #: itipformatter.cpp:774
 #, kde-format
 msgid "%1 accepts this invitation."
-msgstr ""
+msgstr "%1 uşbu taklifnomani qabul qildi."
 
 #: itipformatter.cpp:776
 #, kde-format
 msgid "%1 accepts this invitation on behalf of %2."
-msgstr ""
+msgstr "%1 %2 nomidan uşbu taklifnomani qabul qildi."
 
 #: itipformatter.cpp:781
 #, kde-format
 msgid "%1 tentatively accepts this invitation."
-msgstr ""
+msgstr "%1 uşbu taklifnomani dastlabki tarzda qabul qildi."
 
 #: itipformatter.cpp:783
 #, kde-format
 msgid "%1 tentatively accepts this invitation on behalf of %2."
-msgstr ""
+msgstr "%1 %2 nomidan uşbu taklifnomani dastlabki tarzda qabul qildi."
 
 #: itipformatter.cpp:787
 #, kde-format
 msgid "%1 declines this invitation."
-msgstr ""
+msgstr "%1 uşbu taklifnomani rad etdi."
 
 #: itipformatter.cpp:789
 #, kde-format
 msgid "%1 declines this invitation on behalf of %2."
-msgstr ""
+msgstr "%1 %2 nomidan uşbu taklifnomani rad etdi."
 
 #: itipformatter.cpp:799
 #, kde-format
 msgid "%1 has delegated this invitation to %2."
-msgstr ""
+msgstr "%1 uşbu taklifnomani %2 ga topşirdi."
 
 #: itipformatter.cpp:801
 #, kde-format
 msgid "%1 has delegated this invitation."
-msgstr ""
+msgstr "%1 uşbu taklifnomani boşqasiga topşirdi."
 
 #: itipformatter.cpp:805
 #, kde-format
 msgid "This invitation is now completed."
-msgstr ""
+msgstr "Uşbu taklifnoma endi yakunlandi."
 
 #: itipformatter.cpp:807
 #, kde-format
 msgid "%1 is still processing the invitation."
-msgstr ""
+msgstr "%1 hali ham taklifnomani körib çiqmoqda."
 
 #: itipformatter.cpp:809
 #, kde-format
 msgid "Unknown response to this invitation."
-msgstr ""
+msgstr "Uşbu taklifnomaga noma‘lum javob."
 
 #: itipformatter.cpp:814 itipformatter.cpp:951
 #, kde-format
 msgid "%1 makes this counter proposal."
-msgstr ""
+msgstr "%1 uşbu qarşi taklifni bildirdi."
 
 #: itipformatter.cpp:819
 #, kde-format
 msgid "%1 declines your counter proposal."
-msgstr ""
+msgstr "%1 sizning qarşi taklifingizni rad etdi."
 
 #: itipformatter.cpp:821
 #, kde-format
 msgid "%1 declines your counter proposal on behalf of %2."
-msgstr ""
+msgstr "%1 %2 nomidan sizning qarşi taklifingizni rad etdi."
 
 #: itipformatter.cpp:826
 #, kde-format
 msgid "Error: Event iTIP message with unknown method."
-msgstr ""
+msgstr "Xato: Noma‘lum usulga ega tadbir iTIP xabari."
 
 #: itipformatter.cpp:841
 #, kde-format
 msgid "This to-do has been published."
-msgstr ""
+msgstr "Uşbu vazifa e‘lon qilindi."
 
 #: itipformatter.cpp:846
 #, kde-format
 msgid "This to-do has been updated by the organizer %1."
-msgstr ""
+msgstr "Uşbu vazifa taşkilotçi %1 tomonidan yangilandi."
 
 #: itipformatter.cpp:848
 #, kde-format
 msgid "This to-do has been updated by %1 as a representative of %2."
-msgstr ""
+msgstr "Uşbu vazifa %2 ning vakili sifatida %1 tomonidan yangilandi."
 
 #: itipformatter.cpp:852
 #, kde-format
 msgid "I created this to-do."
-msgstr ""
+msgstr "Men uşbu vazifani yaratdim."
 
 #: itipformatter.cpp:856
 #, kde-format
 msgid "You have been assigned this to-do by %1."
-msgstr ""
+msgstr "Sizga uşbu vazifa %1 tomonidan tayinlandi."
 
 #: itipformatter.cpp:858
 #, kde-format
 msgid "You have been assigned this to-do by %1 as a representative of %2."
-msgstr ""
+msgstr "Sizga uşbu vazifa %2 ning vakili sifatida %1 tomonidan tayinlandi."
 
 #: itipformatter.cpp:863
 #, kde-format
 msgid "This to-do was refreshed."
-msgstr ""
+msgstr "Uşbu vazifa yangilandi."
 
 #: itipformatter.cpp:866
 #, kde-format
 msgid "This to-do was canceled."
-msgstr ""
+msgstr "Uşbu vazifa bekor qilindi."
 
 #: itipformatter.cpp:868
 #, kde-format
 msgid "The organizer has revoked this to-do."
-msgstr ""
+msgstr "Taşkilotçi uşbu vazifani bekor qildi."
 
 #: itipformatter.cpp:871
 #, kde-format
 msgid "Addition to the to-do."
-msgstr ""
+msgstr "Vazifaga qöşimça."
 
 #: itipformatter.cpp:893
 #, kde-format
 msgid "%1 indicates this to-do assignment still needs some action."
 msgstr ""
+"%1 uşbu vazifa topşiriği hali ham biror harakatni talab qilişini bildirdi."
 
 #: itipformatter.cpp:898
 #, kde-format
 msgid "This to-do has been completed by assignee %1."
-msgstr ""
+msgstr "Uşbu vazifa ijroçi %1 tomonidan bajarildi."
 
 #: itipformatter.cpp:900
 #, kde-format
 msgid "This to-do has been updated by assignee %1."
-msgstr ""
+msgstr "Uşbu vazifa ijroçi %1 tomonidan yangilandi."
 
 #: itipformatter.cpp:904
 #, kde-format
 msgid "This to-do has been completed by an assignee."
-msgstr ""
+msgstr "Uşbu vazifa ijroçi tomonidan bajarildi."
 
 #: itipformatter.cpp:906
 #, kde-format
 msgid "This to-do has been updated by an assignee."
-msgstr ""
+msgstr "Uşbu vazifa ijroçi tomonidan yangilandi."
 
 #: itipformatter.cpp:911
 #, kde-format
 msgid "%1 accepts this to-do."
-msgstr ""
+msgstr "%1 uşbu vazifani qabul qildi."
 
 #: itipformatter.cpp:913
 #, kde-format
 msgid "%1 accepts this to-do on behalf of %2."
-msgstr ""
+msgstr "%1 %2 nomidan uşbu vazifani qabul qildi."
 
 #: itipformatter.cpp:918
 #, kde-format
 msgid "%1 tentatively accepts this to-do."
-msgstr ""
+msgstr "%1 uşbu vazifani dastlabki tarzda qabul qildi."
 
 #: itipformatter.cpp:920
 #, kde-format
 msgid "%1 tentatively accepts this to-do on behalf of %2."
-msgstr ""
+msgstr "%1 %2 nomidan uşbu vazifani dastlabki tarzda qabul qildi."
 
 #: itipformatter.cpp:924
 #, kde-format
 msgid "%1 declines this to-do."
-msgstr ""
+msgstr "%1 uşbu vazifani rad etdi."
 
 #: itipformatter.cpp:926
 #, kde-format
 msgid "%1 declines this to-do on behalf of %2."
-msgstr ""
+msgstr "%1 %2 nomidan uşbu vazifani rad etdi."
 
 #: itipformatter.cpp:936
 #, kde-format
 msgid "%1 has delegated this to-do to %2."
-msgstr ""
+msgstr "%1 uşbu vazifani %2 ga topşirdi."
 
 #: itipformatter.cpp:938
 #, kde-format
 msgid "%1 has delegated this to-do."
-msgstr ""
+msgstr "%1 uşbu vazifani boşqasiga topşirdi."
 
 #: itipformatter.cpp:942
 #, kde-format
 msgid "The request for this to-do is now completed."
-msgstr ""
+msgstr "Uşbu vazifa sörovi endi yakunlandi."
 
 #: itipformatter.cpp:944
 #, kde-format
 msgid "%1 is still processing the to-do."
-msgstr ""
+msgstr "%1 hali ham vazifani körib çiqmoqda."
 
 #: itipformatter.cpp:946
 #, kde-format
 msgid "Unknown response to this to-do."
-msgstr ""
+msgstr "Uşbu vazifaga noma‘lum javob."
 
 #: itipformatter.cpp:956
 #, kde-format
 msgid "%1 declines the counter proposal."
-msgstr ""
+msgstr "%1 qarşi taklifni rad etdi."
 
 #: itipformatter.cpp:958
 #, kde-format
 msgid "%1 declines the counter proposal on behalf of %2."
-msgstr ""
+msgstr "%1 %2 nomidan qarşi taklifni rad etdi."
 
 #: itipformatter.cpp:963
 #, kde-format
 msgid "Error: To-do iTIP message with unknown method."
-msgstr ""
+msgstr "Xato: Noma‘lum usulga ega vazifa iTIP xabari."
 
 #: itipformatter.cpp:977
 #, kde-format
 msgid "This journal has been published."
-msgstr ""
+msgstr "Uşbu jurnal e‘lon qilindi."
 
 #: itipformatter.cpp:979
 #, kde-format
 msgid "You have been assigned this journal."
-msgstr ""
+msgstr "Sizga uşbu jurnal tayinlandi."
 
 #: itipformatter.cpp:981
 #, kde-format
 msgid "This journal was refreshed."
-msgstr ""
+msgstr "Uşbu jurnal yangilandi."
 
 #: itipformatter.cpp:983
 #, kde-format
 msgid "This journal was canceled."
-msgstr ""
+msgstr "Uşbu jurnal bekor qilindi."
 
 #: itipformatter.cpp:985
 #, kde-format
 msgid "Addition to the journal."
-msgstr ""
+msgstr "Jurnalga qöşimça."
 
 #: itipformatter.cpp:999
 #, kde-format
 msgid "Sender indicates this journal assignment still needs some action."
 msgstr ""
+"Yuboruvçi uşbu jurnal topşiriği hali ham biror harakatni talab qilişini "
+"bildirdi."
 
 #: itipformatter.cpp:1001
 #, kde-format
 msgid "Sender accepts this journal."
-msgstr ""
+msgstr "Yuboruvçi uşbu jurnalni qabul qildi."
 
 #: itipformatter.cpp:1003
 #, kde-format
 msgid "Sender tentatively accepts this journal."
-msgstr ""
+msgstr "Yuboruvçi uşbu jurnalni dastlabki tarzda qabul qildi."
 
 #: itipformatter.cpp:1005
 #, kde-format
 msgid "Sender declines this journal."
-msgstr ""
+msgstr "Yuboruvçi uşbu jurnalni rad etdi."
 
 #: itipformatter.cpp:1007
 #, kde-format
 msgid "Sender has delegated this request for the journal."
-msgstr ""
+msgstr "Yuboruvçi jurnal uçun uşbu sörovni boşqasiga topşirdi."
 
 #: itipformatter.cpp:1009
 #, kde-format
 msgid "The request for this journal is now completed."
-msgstr ""
+msgstr "Uşbu jurnal sörovi endi yakunlandi."
 
 #: itipformatter.cpp:1011
 #, kde-format
 msgid "Sender is still processing the invitation."
-msgstr ""
+msgstr "Yuboruvçi hali ham taklifnomani körib çiqmoqda."
 
 #: itipformatter.cpp:1013
 #, kde-format
 msgid "Unknown response to this journal."
-msgstr ""
+msgstr "Uşbu jurnalga noma‘lum javob."
 
 #: itipformatter.cpp:1018 itipformatter.cpp:1048
 #, kde-format
 msgid "Sender makes this counter proposal."
-msgstr ""
+msgstr "Yuboruvçi uşbu qarşi taklifni bildirdi."
 
 #: itipformatter.cpp:1020 itipformatter.cpp:1050
 #, kde-format
 msgid "Sender declines the counter proposal."
-msgstr ""
+msgstr "Yuboruvçi qarşi taklifni rad etdi."
 
 #: itipformatter.cpp:1022
 #, kde-format
 msgid "Error: Journal iTIP message with unknown method."
-msgstr ""
+msgstr "Xato: Noma‘lum usulga ega jurnal iTIP xabari."
 
 #: itipformatter.cpp:1036
 #, kde-format
 msgid "This free/busy list has been published."
-msgstr ""
+msgstr "Uşbu böş/band röyxati e‘lon qilindi."
 
 #: itipformatter.cpp:1038
 #, kde-format
 msgid "The free/busy list has been requested."
-msgstr ""
+msgstr "Böş/band röyxati söraldi."
 
 #: itipformatter.cpp:1040
 #, kde-format
 msgid "This free/busy list was refreshed."
-msgstr ""
+msgstr "Uşbu böş/band röyxati yangilandi."
 
 #: itipformatter.cpp:1042
 #, kde-format
 msgid "This free/busy list was canceled."
-msgstr ""
+msgstr "Uşbu böş/band röyxati bekor qilindi."
 
 #: itipformatter.cpp:1044
 #, kde-format
 msgid "Addition to the free/busy list."
-msgstr ""
+msgstr "Böş/band röyxatiga qöşimça."
 
 #: itipformatter.cpp:1046
 #, kde-format
 msgid "Reply to the free/busy list."
-msgstr ""
+msgstr "Böş/band röyxatiga javob beriş."
 
 #: itipformatter.cpp:1052
 #, kde-format
 msgid "Error: Free/Busy iTIP message with unknown method."
-msgstr ""
+msgstr "Xato: Noma‘lum usulga ega Böş/Band iTIP xabari."
 
 #: itipformatter.cpp:1108
 #, kde-format
 msgid "%1 (<i>unrecorded</i>)"
-msgstr ""
+msgstr "%1 (<i>qayd etilmagan</i>)"
 
 #: itipformatter.cpp:1296
 #, kde-format
 msgid "Record"
-msgstr ""
+msgstr "Yozib oliş"
 
 #: itipformatter.cpp:1299
 #, kde-format
 msgid "Move to Trash"
-msgstr ""
+msgstr "Çiqindi qutisiga taşlaş"
 
 #: itipformatter.cpp:1303
 #, kde-format
 msgctxt "accept invitation"
 msgid "Accept"
-msgstr ""
+msgstr "Qabul qiliş"
 
 #: itipformatter.cpp:1309
 #, kde-format
 msgctxt "Accept invitation conditionally"
 msgid "Tentative"
-msgstr ""
+msgstr "Taxminiy"
 
 #: itipformatter.cpp:1316
 #, kde-format
 msgctxt "decline invitation"
 msgid "Decline"
-msgstr ""
+msgstr "Rad etiş"
 
 #: itipformatter.cpp:1321
 #, kde-format
 msgctxt "invitation counter proposal"
 msgid "Counter proposal ..."
-msgstr ""
+msgstr "Qarşi taklif ..."
 
 #: itipformatter.cpp:1329
 #, kde-format
 msgctxt "delegate invitation to another"
 msgid "Delegate ..."
-msgstr ""
+msgstr "Vakilga topşiriş ..."
 
 #: itipformatter.cpp:1341
 #, kde-format
 msgid "Accept"
-msgstr ""
+msgstr "Qabul qiliş"
 
 #: itipformatter.cpp:1344
 #, kde-format
 msgid "Decline"
-msgstr ""
+msgstr "Rad etiş"
 
 #: itipformatter.cpp:1354
 #, kde-format
 msgid "Record invitation in my to-do list"
-msgstr ""
+msgstr "Taklifnomani vazifalar röyxatimga qayd etiş"
 
 #: itipformatter.cpp:1355
 #, kde-format
 msgid "Record invitation in my calendar"
-msgstr ""
+msgstr "Taklifnomani taqvimimga qayd etiş"
 
 #: itipformatter.cpp:1368
 #, kde-format
 msgid "Record response in my to-do list"
-msgstr ""
+msgstr "Javobni vazifalar röyxatimga qayd etiş"
 
 #: itipformatter.cpp:1368
 #, kde-format
 msgid "Record response in my calendar"
-msgstr ""
+msgstr "Javobni taqvimimga qayd etiş"
 
 #: itipformatter.cpp:1382
 #, kde-format
 msgid "Remove invitation from my to-do list"
-msgstr ""
+msgstr "Taklifnomani vazifalar röyxatimdan olib taşlaş"
 
 #: itipformatter.cpp:1383 text_calendar.cpp:1384
 #, kde-format
 msgid "Remove invitation from my calendar"
-msgstr ""
+msgstr "Taklifnomani taqvimimdan olib taşlaş"
 
 #: itipformatter.cpp:1512
 #, kde-format
 msgid "Your <b>%1</b> response has been recorded."
-msgstr ""
+msgstr "Sizning <b>%1</b> javobingiz qayd etildi."
 
 #: itipformatter.cpp:1514
 #, kde-format
 msgid "Your status for this invitation is <b>%1</b>."
-msgstr ""
+msgstr "Uşbu taklifnoma böyiça holatingiz: <b>%1</b>."
 
 #: itipformatter.cpp:1518
 #, kde-format
 msgid "This invitation was canceled."
-msgstr ""
+msgstr "Uşbu taklifnoma bekor qilindi."
 
 #: itipformatter.cpp:1520
 #, kde-format
 msgid "This invitation was accepted."
-msgstr ""
+msgstr "Uşbu taklifnoma qabul qilindi."
 
 #: itipformatter.cpp:1528
 #, kde-format
 msgid "Awaiting delegation response."
-msgstr ""
+msgstr "Topşiriş javobi kutilmoqda."
 
 #: itipformatter.cpp:1594
 #, kde-format
 msgid "The <b>%1</b> response has been recorded"
-msgstr ""
+msgstr "<b>%1</b> javobi qayd etildi"
 
 #: itipformatter.cpp:1621
 #, kde-format
 msgid "Assignees:"
-msgstr ""
+msgstr "Ijroçilar:"
 
 #: itipformatter.cpp:1623
 #, kde-format
 msgid "Participants:"
-msgstr ""
+msgstr "Iştirokçilar:"
 
 #: reactiontoinvitationdialog.cpp:33
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Comment:"
-msgstr ""
+msgstr "Izoh:"
 
 #: templates/attendee_row.html:17
 msgid "organizer"
-msgstr ""
+msgstr "taşkilotçi"
 
 #: templates/attendee_row.html:21
 msgid "myself"
-msgstr ""
+msgstr "özim"
 
 #: templates/attendee_row.html:25
 #, kde-format
 msgid "delegated by %1)"
-msgstr ""
+msgstr "%1 tomonidan topşirilgan)"
 
 #: templates/attendee_row.html:29
 #, kde-format
 msgid "delegated to %1)"
-msgstr ""
+msgstr "%1 ga topşirilgan)"
 
 #: templates/attendee_row.html:36
 msgid "Send email"
-msgstr ""
+msgstr "Elektron xat yuboriş"
 
 #: templates/itip.html:80
 msgid "Comment:"
-msgstr ""
+msgstr "Izoh:"
 
 #: templates/itip.html:83
 msgid "Comments:"
-msgstr ""
+msgstr "Izohlar:"
 
 #: templates/itip.html:122
 msgid "Attachments:"
-msgstr ""
+msgstr "Biriktirmalar:"
 
 #: templates/itip_event.html:6
 msgid "First event:"
-msgstr ""
+msgstr "Birinçi tadbir:"
 
 #: templates/itip_event.html:8 templates/itip_todo.html:13
 msgid "When:"
-msgstr ""
+msgstr "Qaçon:"
 
 #: templates/itip_event.html:15 templates/itip_todo.html:6
 msgid "Where:"
-msgstr ""
+msgstr "Qayerda:"
 
 #: templates/itip_event.html:22 templates/itip_todo.html:46
 msgid "Recurrence:"
-msgstr ""
+msgstr "Takrorlaniş:"
 
 #: templates/itip_event.html:29 templates/itip_journal.html:11
 #: templates/itip_todo.html:53
 msgid "Description:"
-msgstr ""
+msgstr "Tavsifi:"
 
 #: templates/itip_event.html:42
 msgid "Events on these days:"
-msgstr ""
+msgstr "Uşbu kunlardagi tadbirlar:"
 
 #: templates/itip_event.html:44
 msgid "Events on this day:"
-msgstr ""
+msgstr "Uşbu kundagi tadbirlar:"
 
 #: templates/itip_freebusy.html:5
 msgid "Person:"
-msgstr ""
+msgstr "Şaxs:"
 
 #: templates/itip_freebusy.html:10
 msgid "Start date:"
-msgstr ""
+msgstr "Boşlaniş sanasi:"
 
 #: templates/itip_freebusy.html:15
 msgid "End date:"
-msgstr ""
+msgstr "Tugaş sanasi:"
 
 #: templates/itip_freebusy.html:23
 msgid "Busy periods given in this free/busy object:"
-msgstr ""
+msgstr "Uşbu böş/band obyektida berilgan band davrlar:"
 
 #: templates/itip_freebusy.html:31
 #, kde-format
 msgctxt "<startDate> for <duration>"
 msgid "%1 for %2"
-msgstr ""
+msgstr "%1 (%2 davomida)"
 
 #: templates/itip_freebusy.html:34
 #, kde-format
 msgctxt "<startDate> - <endDate>"
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: templates/itip_freebusy.html:36
 #, kde-format
 msgctxt "<date>, <startTime> - <endTime>"
 msgid "%1, %2 - %3"
-msgstr ""
+msgstr "%1, %2 - %3"
 
 #: templates/itip_journal.html:5
 msgid "Date:"
-msgstr ""
+msgstr "Sana:"
 
 #: templates/itip_todo.html:16
 #, kde-format
 msgctxt "<beginDate> - <endDate>"
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: templates/itip_todo.html:22
 #, kde-format
 msgctxt "<beginDateTime> - <endDateTime>"
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: templates/itip_todo.html:24
 #, kde-format
 msgctxt "<beginDateTime> - <endTime>"
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: templates/itip_todo.html:32
 msgid "Percent Done:"
-msgstr ""
+msgstr "Bajariliş foizi:"
 
 #: templates/itip_todo.html:39
 msgid "Due:"
-msgstr ""
+msgstr "Muddati:"
 
 #: text_calendar.cpp:354
 #, kde-format
 msgid "No attachment named \"%1\" found in the invitation."
-msgstr ""
+msgstr "Taklifnomada «%1» nomli biriktirma topilmadi."
 
 #: text_calendar.cpp:369
 #, kde-format
@@ -790,6 +794,9 @@ msgid ""
 "this computer. Please ask the event organizer to resend the invitation with "
 "this attachment stored inline instead of a link."
 msgstr ""
+"«%1» taklifnoma biriktirmasi uşbu kompyuterdan kirib bölmaydigan veb-"
+"havoladir. Iltimos, tadbir taşkilotçisidan taklifnomani uşbu biriktirmani "
+"havola örniga xat içida saqlangan holda qayta yuborişini sörang."
 
 #: text_calendar.cpp:421
 #, kde-format
@@ -798,6 +805,10 @@ msgid ""
 "choose which of the following addresses is yours,<br/> if any, or select one "
 "of your identities to use in the reply:</qt>"
 msgstr ""
+"<qt>Şaxsiyatlaringizning heç biri uşbu xabar qabul qiluvçisiga mos kelmaydi,"
+"<br/>iltimos, agar mavjud bölsa, quyidagi manzillardan qaysi biri sizniki "
+"ekanligini tanlang<br/>yoki javobda foydalaniş uçun şaxsiyatlaringizdan "
+"birini tanlang:</qt>"
 
 #: text_calendar.cpp:427
 #, kde-format
@@ -805,45 +816,47 @@ msgid ""
 "<qt>Several of your identities match the receiver of this message,<br/"
 ">please choose which of the following addresses is yours:</qt>"
 msgstr ""
+"<qt>Şaxsiyatlaringizning bir neçtasi uşbu xabar qabul qiluvçisiga mos keladi,"
+"<br/>iltimos, quyidagi manzillardan qaysi biri sizniki ekanligini tanlang:</"
+"qt>"
 
 #: text_calendar.cpp:442
 #, kde-format
 msgid "Select Address"
-msgstr ""
+msgstr "Manzilni tanlaş"
 
 #: text_calendar.cpp:504
-#, fuzzy, kde-format
-#| msgid "Answer: %1"
+#, kde-format
 msgid "Answer: "
-msgstr "Javob: %1"
+msgstr "Javob: "
 
 #: text_calendar.cpp:506
 #, kde-format
 msgctxt "Not able to attend."
 msgid "Declined: %1"
-msgstr ""
+msgstr "Rad etildi: %1"
 
 #: text_calendar.cpp:508
 #, kde-format
 msgctxt "Unsure if it is possible to attend."
 msgid "Tentative: %1"
-msgstr ""
+msgstr "Taxminiy: %1"
 
 #: text_calendar.cpp:510
 #, kde-format
 msgctxt "Accepted the invitation."
 msgid "Accepted: %1"
-msgstr ""
+msgstr "Qabul qilindi: %1"
 
 #: text_calendar.cpp:532 text_calendar.cpp:551
 #, kde-format
 msgid "Invitation answer attached."
-msgstr ""
+msgstr "Taklifnomaga javob biriktirildi."
 
 #: text_calendar.cpp:658
 #, kde-format
 msgid "Incidence with no summary"
-msgstr ""
+msgstr "Xulosasiz hodisa"
 
 #: text_calendar.cpp:663
 #, kde-format
@@ -853,191 +866,191 @@ msgstr "Javob: %1"
 #: text_calendar.cpp:666
 #, kde-format
 msgid "Delegated: %1"
-msgstr ""
+msgstr "Topşirildi: %1"
 
 #: text_calendar.cpp:669
 #, kde-format
 msgid "Forwarded: %1"
-msgstr ""
+msgstr "Uzatildi: %1"
 
 #: text_calendar.cpp:672
 #, kde-format
 msgid "Declined Counter Proposal: %1"
-msgstr ""
+msgstr "Rad etilgan qarşi taklif: %1"
 
 #: text_calendar.cpp:736 text_calendar.cpp:742
 #, kde-format
 msgid "\"%1\" occurred already."
-msgstr ""
+msgstr "«%1» allaqaçon sodir bölgan."
 
 #: text_calendar.cpp:738 text_calendar.cpp:755
 #, kde-format
 msgid "\"%1\" is currently in-progress."
-msgstr ""
+msgstr "«%1» hozirda davom etmoqda."
 
 #: text_calendar.cpp:744
 #, kde-format
 msgid "\"%1\", happening all day today, is currently in-progress."
-msgstr ""
+msgstr "Bugun kun böyi davom etadigan «%1» hozirda davom etmoqda."
 
 #: text_calendar.cpp:753 text_calendar.cpp:765
 #, kde-format
 msgid "\"%1\" is past due."
-msgstr ""
+msgstr "«%1» ning muddati ötib ketgan."
 
 #: text_calendar.cpp:759
 #, kde-format
 msgid "\"%1\" has already started."
-msgstr ""
+msgstr "«%1» allaqaçon boşlangan."
 
 #: text_calendar.cpp:767
 #, kde-format
 msgid "\"%1\", happening all-day today, is currently in-progress."
-msgstr ""
+msgstr "Bugun kun böyi davom etadigan «%1» hozirda davom etmoqda."
 
 #: text_calendar.cpp:771
 #, kde-format
 msgid "\"%1\", happening all day, has already started."
-msgstr ""
+msgstr "Kun böyi davom etadigan «%1» allaqaçon boşlangan."
 
 #: text_calendar.cpp:783
 #, kde-format
 msgid "Do you still want to accept the task?"
-msgstr ""
+msgstr "Hali ham vazifani qabul qilmoqçimisiz?"
 
 #: text_calendar.cpp:785
 #, kde-format
 msgid "Do you still want to accept the invitation?"
-msgstr ""
+msgstr "Hali ham taklifnomani qabul qilmoqçimisiz?"
 
 #: text_calendar.cpp:787 text_calendar.cpp:799
 #, kde-format
 msgctxt "@action:button"
 msgid "Accept"
-msgstr ""
+msgstr "Qabul qiliş"
 
 #: text_calendar.cpp:791
 #, kde-format
 msgid "Do you still want to send conditional acceptance of the task?"
-msgstr ""
+msgstr "Hali ham vazifani şartli qabul qiliş haqida javob yubormoqçimisiz?"
 
 #: text_calendar.cpp:793
 #, kde-format
 msgid "Do you still want to send conditional acceptance of the invitation?"
-msgstr ""
+msgstr "Hali ham taklifnomani şartli qabul qiliş haqida javob yubormoqçimisiz?"
 
 #: text_calendar.cpp:795 text_calendar.cpp:803 text_calendar.cpp:807
 #, kde-format
 msgctxt "@action:button"
 msgid "Send"
-msgstr ""
+msgstr "Yuboriş"
 
 #: text_calendar.cpp:798
 #, kde-format
 msgid "Do you still want to accept the counter proposal?"
-msgstr ""
+msgstr "Hali ham qarşi taklifni qabul qilmoqçimisiz?"
 
 #: text_calendar.cpp:802
 #, kde-format
 msgid "Do you still want to send a counter proposal?"
-msgstr ""
+msgstr "Hali ham qarşi taklif yubormoqçimisiz?"
 
 #: text_calendar.cpp:806
 #, kde-format
 msgid "Do you still want to send a decline response?"
-msgstr ""
+msgstr "Hali ham rad etiş javobini yubormoqçimisiz?"
 
 #: text_calendar.cpp:810
 #, kde-format
 msgid "Do you still want to decline the counter proposal?"
-msgstr ""
+msgstr "Hali ham qarşi taklifni rad etmoqçimisiz?"
 
 #: text_calendar.cpp:811
 #, kde-format
 msgctxt "@action:button"
 msgid "Decline"
-msgstr ""
+msgstr "Rad etiş"
 
 #: text_calendar.cpp:813
 #, kde-format
 msgid "Do you still want to record this response in your calendar?"
-msgstr ""
+msgstr "Hali ham uşbu javobni taqvimingizga qayd etmoqçimisiz?"
 
 #: text_calendar.cpp:814 text_calendar.cpp:847
 #, kde-format
 msgctxt "@action:button"
 msgid "Record"
-msgstr ""
+msgstr "Yozib oliş"
 
 #: text_calendar.cpp:817
 #, kde-format
 msgid "Do you still want to delegate this task?"
-msgstr ""
+msgstr "Hali ham uşbu vazifani boşqasiga topşirmoqçimisiz?"
 
 #: text_calendar.cpp:819
 #, kde-format
 msgid "Do you still want to delegate this invitation?"
-msgstr ""
+msgstr "Hali ham uşbu taklifnomani boşqasiga topşirmoqçimisiz?"
 
 #: text_calendar.cpp:821
 #, kde-format
 msgctxt "@action:button"
 msgid "Delegate"
-msgstr ""
+msgstr "Topşiriş"
 
 #: text_calendar.cpp:824
 #, kde-format
 msgid "Do you still want to forward this task?"
-msgstr ""
+msgstr "Hali ham uşbu vazifani uzatmoqçimisiz?"
 
 #: text_calendar.cpp:826
 #, kde-format
 msgid "Do you still want to forward this invitation?"
-msgstr ""
+msgstr "Hali ham uşbu taklifnomani uzatmoqçimisiz?"
 
 #: text_calendar.cpp:828
 #, kde-format
 msgctxt "@action:button"
 msgid "Forward"
-msgstr ""
+msgstr "Uzatiş"
 
 #: text_calendar.cpp:832
 #, kde-format
 msgid "Do you still want to cancel this task?"
-msgstr ""
+msgstr "Hali ham uşbu vazifani bekor qilmoqçimisiz?"
 
 #: text_calendar.cpp:833
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel Task"
-msgstr ""
+msgstr "Vazifani bekor qiliş"
 
 #: text_calendar.cpp:835
 #, kde-format
 msgid "Do you still want to cancel this invitation?"
-msgstr ""
+msgstr "Hali ham uşbu taklifnomani bekor qilmoqçimisiz?"
 
 #: text_calendar.cpp:836
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel Invitation"
-msgstr ""
+msgstr "Taklifnomani bekor qiliş"
 
 #: text_calendar.cpp:839
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Cancel"
-msgstr ""
+msgstr "Bekor qilinmasin"
 
 #: text_calendar.cpp:843
 #, kde-format
 msgid "Do you still want to record this task in your calendar?"
-msgstr ""
+msgstr "Hali ham uşbu vazifani taqvimingizga qayd etmoqçimisiz?"
 
 #: text_calendar.cpp:845
 #, kde-format
 msgid "Do you still want to record this invitation in your calendar?"
-msgstr ""
+msgstr "Hali ham uşbu taklifnomani taqvimingizga qayd etmoqçimisiz?"
 
 #: text_calendar.cpp:856
 #, kde-format
@@ -1045,28 +1058,30 @@ msgid ""
 "%1\n"
 "%2"
 msgstr ""
+"%1\n"
+"%2"
 
 #: text_calendar.cpp:889
 #, kde-format
 msgctxt "@title:window"
 msgid "Reaction to Invitation"
-msgstr ""
+msgstr "Taklifnomaga munosabat"
 
 #: text_calendar.cpp:900 text_calendar.cpp:1143
 #, kde-format
 msgid "You forgot to add proposal. Please add it. Thanks"
-msgstr ""
+msgstr "Taklif qöşişni unutdingiz. Iltimos, uni qöşing. Rahmat"
 
 #: text_calendar.cpp:933
 #, kde-format
 msgid "Delegation to organizer is not possible."
-msgstr ""
+msgstr "Taşkilotçiga topşiriş mumkin emas."
 
 #: text_calendar.cpp:1063
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Invitation Attachment"
-msgstr ""
+msgstr "Taklifnoma biriktirmasini saqlaş"
 
 #: text_calendar.cpp:1078 text_calendar.cpp:1083
 #, kde-format
@@ -1074,12 +1089,14 @@ msgid ""
 "Could not write the file %1:\n"
 "%2"
 msgstr ""
+"%1 fayliga yozib bölmadi:\n"
+"%2"
 
 #: text_calendar.cpp:1132
 #, kde-format
 msgctxt "@title:window"
 msgid "Decline Counter Proposal"
-msgstr ""
+msgstr "Qarşi taklifni rad etiş"
 
 #: text_calendar.cpp:1174
 #, kde-format
@@ -1088,6 +1105,10 @@ msgid ""
 "a response will not be possible.\n"
 "Please create at least 1 writable events calendar and re-sync."
 msgstr ""
+"Sizda taklifnomalar uçun yozib böladigan taqvim jildlari yöq, şuning uçun "
+"javobni saqlaş imkonsiz böladi.\n"
+"Iltimos, kamida 1 ta yozib böladigan tadbirlar taqvimini yarating va qayta "
+"sinxronlang."
 
 #: text_calendar.cpp:1192 text_calendar.cpp:1200
 #, kde-format
@@ -1095,6 +1116,8 @@ msgid ""
 "The calendar invitation stored in this email message is broken in some way. "
 "Unable to continue."
 msgstr ""
+"Uşbu elektron xatda saqlangan taqvim taklifnomasi qandaydir tarzda buzilgan. "
+"Davom etib bölmaydi."
 
 #: text_calendar.cpp:1253
 #, kde-format
@@ -1106,114 +1129,116 @@ msgid ""
 "Would you like to send the organizer a message regarding this invitation?\n"
 "Press the [Cancel] button to cancel the recording operation."
 msgstr ""
+"Taşkilotçi uşbu taklifnomaga javob kutmayapti, lekin istasangiz, unga "
+"elektron xat yuborişingiz mumkin.\n"
+"\n"
+"Uşbu taklifnoma yuzasidan taşkilotçiga xabar yuborişni xohlaysizmi?\n"
+"Qayd etiş amalini bekor qiliş uçun [Bekor qiliş] tugmasini bosing."
 
 #: text_calendar.cpp:1257
-#, fuzzy, kde-format
-#| msgid "Could not save file to KOrganizer"
+#, kde-format
 msgctxt "@title:window"
 msgid "Send Email to Organizer"
-msgstr "Faylni KOrganizer'ga saqlab boʻlmadi"
+msgstr "Taşkilotçiga elektron xat yuboriş"
 
 #: text_calendar.cpp:1258
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Send"
-msgstr ""
+msgstr "Yuborilmasin"
 
 #: text_calendar.cpp:1259
 #, kde-format
 msgctxt "@action:button"
 msgid "Send EMail"
-msgstr ""
+msgstr "Elektron xat yuboriş"
 
 #: text_calendar.cpp:1267
-#, fuzzy, kde-format
-#| msgid "Answer: %1"
+#, kde-format
 msgid "Re: %1"
 msgstr "Javob: %1"
 
 #: text_calendar.cpp:1339
 #, kde-format
 msgid "Open Attachment"
-msgstr ""
+msgstr "Biriktirmani oçiş"
 
 #: text_calendar.cpp:1340
 #, kde-format
 msgid "Save Attachment As…"
-msgstr ""
+msgstr "Biriktirmani şu sifatida saqlaş…"
 
 #: text_calendar.cpp:1356
 #, kde-format
 msgid "Accept invitation"
-msgstr ""
+msgstr "Taklifnomani qabul qiliş"
 
 #: text_calendar.cpp:1358
 #, kde-format
 msgid "Accept invitation conditionally"
-msgstr ""
+msgstr "Taklifnomani şartli qabul qiliş"
 
 #: text_calendar.cpp:1360
 #, kde-format
 msgid "Accept counter proposal"
-msgstr ""
+msgstr "Qarşi taklifni qabul qiliş"
 
 #: text_calendar.cpp:1362
 #, kde-format
 msgid "Create a counter proposal…"
-msgstr ""
+msgstr "Qarşi taklif yaratiş…"
 
 #: text_calendar.cpp:1364
 #, kde-format
 msgid "Throw mail away"
-msgstr ""
+msgstr "Xatni olib taşlaş"
 
 #: text_calendar.cpp:1366
 #, kde-format
 msgid "Decline invitation"
-msgstr ""
+msgstr "Taklifnomani rad etiş"
 
 #: text_calendar.cpp:1368
 #, kde-format
 msgid "Postpone"
-msgstr ""
+msgstr "Keyinga qoldiriş"
 
 #: text_calendar.cpp:1370
 #, kde-format
 msgid "Decline counter proposal"
-msgstr ""
+msgstr "Qarşi taklifni rad etiş"
 
 #: text_calendar.cpp:1372
-#, fuzzy, kde-format
-#| msgid "Check my calendar..."
+#, kde-format
 msgid "Check my calendar…"
-msgstr "Kalendarni tekshirish"
+msgstr "Taqvimimni tekşiriş…"
 
 #: text_calendar.cpp:1374
 #, kde-format
 msgid "Record response into my calendar"
-msgstr ""
+msgstr "Javobni taqvimimga qayd etiş"
 
 #: text_calendar.cpp:1376
 #, kde-format
 msgid "Record invitation into my calendar"
-msgstr ""
+msgstr "Taklifnomani taqvimimga qayd etiş"
 
 #: text_calendar.cpp:1378
 #, kde-format
 msgid "Move this invitation to my trash folder"
-msgstr ""
+msgstr "Uşbu taklifnomani çiqitdon jildimga köçiriş"
 
 #: text_calendar.cpp:1380
 #, kde-format
 msgid "Delegate invitation"
-msgstr ""
+msgstr "Taklifnomani topşiriş"
 
 #: text_calendar.cpp:1382
 #, kde-format
 msgid "Forward invitation"
-msgstr ""
+msgstr "Taklifnomani uzatiş"
 
 #: text_calendar.cpp:1387
 #, kde-format
 msgid "Open attachment \"%1\""
-msgstr ""
+msgstr "«%1» biriktirmasini oçiş"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_editor_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 21:30+0000\n"
 "PO-Revision-Date: 2026-08-17 08:44+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -166,19 +166,19 @@ msgstr ""
 "Сервером повідомлено про помилку:\n"
 "«%1»"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:24
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:25
 #, kde-format
 msgctxt "@action"
 msgid "Insert Special Character…"
 msgstr "Вставити спеціальний символ…"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:40
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Special Character"
 msgstr "Вставлення спеціального символу"
 
-#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:41
+#: insertspecialcharacter/insertspecialcharacterplugineditorinterface.cpp:42
 #, kde-format
 msgid "Insert"
 msgstr "Вставити"
@@ -231,48 +231,48 @@ msgctxt "@action:button"
 msgid "Variables"
 msgstr "Змінні"
 
-#: quicktext/quicktexttreewidget.cpp:40
+#: quicktext/quicktexttreewidget.cpp:41
 #, kde-format
 msgctxt "@action"
 msgid "Add Snippet…"
 msgstr "Додати фрагмент…"
 
-#: quicktext/quicktexttreewidget.cpp:42
+#: quicktext/quicktexttreewidget.cpp:43
 #, kde-format
 msgctxt "@action"
 msgid "Edit Snippet…"
 msgstr "Змінити фрагмент…"
 
-#: quicktext/quicktexttreewidget.cpp:44
+#: quicktext/quicktexttreewidget.cpp:45
 #, kde-format
 msgctxt "@action"
 msgid "Remove Snippet"
 msgstr "Вилучити фрагмент"
 
-#: quicktext/quicktexttreewidget.cpp:47
+#: quicktext/quicktexttreewidget.cpp:48
 #, kde-format
 msgctxt "@action"
 msgid "Add Group…"
 msgstr "Додати групу…"
 
-#: quicktext/quicktexttreewidget.cpp:49
+#: quicktext/quicktexttreewidget.cpp:50
 #, kde-format
 msgctxt "@action"
 msgid "Rename Group…"
 msgstr "Перейменувати групу…"
 
-#: quicktext/quicktexttreewidget.cpp:51
+#: quicktext/quicktexttreewidget.cpp:52
 #, kde-format
 msgctxt "@action"
 msgid "Remove Group"
 msgstr "Вилучити групу"
 
-#: quicktext/quicktexttreewidget.cpp:88
+#: quicktext/quicktexttreewidget.cpp:89
 #, kde-format
 msgid "Text Snippets"
 msgstr "Фрагменти тексту"
 
-#: quicktext/quicktexttreewidget.cpp:145
+#: quicktext/quicktexttreewidget.cpp:146
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -282,7 +282,7 @@ msgstr ""
 "Ви справді бажаєте вилучити фрагмент «%1»?<nl/><warning>Ви не зможете "
 "скасувати це вилучення.</warning>"
 
-#: quicktext/quicktexttreewidget.cpp:170
+#: quicktext/quicktexttreewidget.cpp:171
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -292,29 +292,29 @@ msgstr ""
 "Ви справді бажаєте вилучити групу «%1» разом з фрагментами, що у ній "
 "зберігаються?<nl/><warning>Ви не зможете скасувати це вилучення.</warning>"
 
-#: quicktext/quicktexttreewidget.cpp:180
+#: quicktext/quicktexttreewidget.cpp:181
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to remove group \"%1\"?"
 msgstr "Ви справді бажаєте вилучити групу «%1»?"
 
-#: quicktext/quicktextwidget.cpp:69
+#: quicktext/quicktextwidget.cpp:70
 #, kde-format
 msgid "QuickText was changed. Do you want to save it?"
 msgstr "Швидкий текст було змінено. Хочете зберегти його?"
 
-#: quicktext/quicktextwidget.cpp:70
+#: quicktext/quicktextwidget.cpp:71
 #, kde-format
 msgctxt "@title:window"
 msgid "Save"
 msgstr "Збереження"
 
-#: quicktext/quicktextwidget.cpp:112
+#: quicktext/quicktextwidget.cpp:113
 #, kde-format
 msgid "General"
 msgstr "Загальне"
 
-#: sharetext/sharetextplugineditorinterface.cpp:34
+#: sharetext/sharetextplugineditorinterface.cpp:33
 #, kde-format
 msgid "Share Mail Text…"
 msgstr "Оприлюднити текст повідомлення…"

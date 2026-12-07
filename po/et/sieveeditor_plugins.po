@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 20:44+0000\n"
 "PO-Revision-Date: 2019-12-18 20:06+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -43,8 +43,8 @@ msgid "Select Emails"
 msgstr "Kirjade valimine"
 
 #: imapfoldercompletion/selectimapcreatefolderjob.cpp:90
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, fuzzy, kde-format
 #| msgid "Create Folder"
 msgctxt "@title:window"
@@ -80,36 +80,36 @@ msgstr "Kaustaloendi laadimine nurjus"
 msgid "Loading in progress…"
 msgstr "Laadimine käib ..."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:43
+#: imapfoldercompletion/selectimapfolderwidget.cpp:44
 #, fuzzy, kde-format
 #| msgid "Search..."
 msgctxt "@info:placeholder"
 msgid "Search…"
 msgstr "Otsi ..."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:49
+#: imapfoldercompletion/selectimapfolderwidget.cpp:50
 #, fuzzy, kde-format
 #| msgid "Refresh IMAP Folder List"
 msgctxt "@info:tooltip"
 msgid "Refresh IMAP Folder List"
 msgstr "Värskenda IMAP kaustaloendit"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Create Folder"
 msgstr "Kausta loomine"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Folder Name:"
 msgstr "Kausta nimi:"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
 #, kde-format
 msgid "Slashes are not allowed in folder names."
 msgstr "Kaustanimes ei ole kaldkriipsud lubatud."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, kde-format
 msgid "Empty folder name is not supported."
 msgstr "Kaustanime andmata jätmine ei ole toetatud."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 20:44+0000\n"
 "PO-Revision-Date: 2024-07-04 11:58+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -42,8 +42,8 @@ msgid "Select Emails"
 msgstr "Selige messages de e-posta"
 
 #: imapfoldercompletion/selectimapcreatefolderjob.cpp:90
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Folder"
@@ -76,34 +76,34 @@ msgstr "Il non pote cargar lista de dossier"
 msgid "Loading in progress…"
 msgstr "Cargar in progresso..."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:43
+#: imapfoldercompletion/selectimapfolderwidget.cpp:44
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search…"
 msgstr "Cerca…"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:49
+#: imapfoldercompletion/selectimapfolderwidget.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Refresh IMAP Folder List"
 msgstr "Refresca lista de dossier de IMAP"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Create Folder"
 msgstr "Crea dossier"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:108
+#: imapfoldercompletion/selectimapfolderwidget.cpp:109
 #, kde-format
 msgid "Folder Name:"
 msgstr "Nomine de dossier:"
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:115
+#: imapfoldercompletion/selectimapfolderwidget.cpp:116
 #, kde-format
 msgid "Slashes are not allowed in folder names."
 msgstr "Nos non pote usar \"/\" al nomines de dossier."
 
-#: imapfoldercompletion/selectimapfolderwidget.cpp:121
+#: imapfoldercompletion/selectimapfolderwidget.cpp:122
 #, kde-format
 msgid "Empty folder name is not supported."
 msgstr "VAcue nomine de dossier non es supportate."

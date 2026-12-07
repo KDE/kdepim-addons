@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 20:44+0000\n"
 "PO-Revision-Date: 2024-08-01 21:56+0200\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -61,13 +61,13 @@ msgid "Bcc"
 msgstr "Ccn"
 
 #: confirmbeforedeleting/confirmbeforedeletingcreaterulewidget.cpp:80
-#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:170
+#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:172
 #, kde-format
 msgid "Unread"
 msgstr "Non letto"
 
 #: confirmbeforedeleting/confirmbeforedeletingcreaterulewidget.cpp:81
-#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:179
+#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:181
 #, kde-format
 msgid "Important"
 msgstr "Importante"
@@ -110,80 +110,80 @@ msgctxt "@option:check"
 msgid "Apply to All"
 msgstr "Applica a tutti"
 
-#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:199
+#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:201
 #, kde-format
 msgid "The message with subject '%2' contains '%1'"
 msgstr "Il messaggio con oggetto «%2» contiene «%1»"
 
-#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:210
+#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:212
 #, kde-format
 msgid "The message with subject '%1' is %2"
 msgstr "Il messaggio con oggetto «%1» è «%2»"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:26
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:27
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Rule…"
 msgstr "Aggiungi regola…"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:27
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:28
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove Rule"
 msgstr "Rimuovi regola"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:28
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:29
 #, kde-format
 msgctxt "@action:button"
 msgid "Modify Rule…"
 msgstr "Modifica regola…"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:45
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:46
 #, kde-format
 msgid "Type"
 msgstr "Tipo"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:45
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:46
 #, kde-format
 msgid "Pattern"
 msgstr "Schema"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:123
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:124
 #, kde-format
 msgid "Add Rule…"
 msgstr "Aggiungi regola…"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:125
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:126
 #, kde-format
 msgid "Edit Rule…"
 msgstr "Modifica regola…"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:130
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:131
 #, kde-format
 msgid "Remove Rule"
 msgid_plural "Remove Rules"
 msgstr[0] "Rimuovi regola"
 msgstr[1] "Rimuovi regole"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:142
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:143
 #, kde-format
 msgid "Do you want to remove this rule?"
 msgid_plural "Do you want to remove these rules?"
 msgstr[0] "Vuoi rimuovere questa regola?"
 msgstr[1] "Vuoi rimuovere queste regole?"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:143
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:144
 #, kde-format
 msgctxt "@title"
 msgid "Remove Rule"
 msgstr "Rimuovi regola"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:171
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:172
 #, kde-format
 msgid "Same rule already exists."
 msgstr "La stessa regola esiste già."
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:171
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:172
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Rule"

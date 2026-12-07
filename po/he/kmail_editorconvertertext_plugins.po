@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-06 21:29+0000\n"
 "PO-Revision-Date: 2024-07-30 10:09+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -110,69 +110,69 @@ msgstr "תצוגה מקדימה של עיבוד Markdown"
 msgid "Converter Error"
 msgstr "שגיאת ממיר"
 
-#: markdown/plugin/markdowninterface.cpp:43
+#: markdown/plugin/markdowninterface.cpp:44
 #, kde-format
 msgctxt "@action"
 msgid "Generate HTML from markdown language."
 msgstr "יצירת HTML משפת markdown."
 
-#: markdown/plugin/markdowninterface.cpp:60
+#: markdown/plugin/markdowninterface.cpp:61
 #, kde-format
 msgid "Markdown"
 msgstr "Markdown"
 
-#: markdown/plugin/markdowninterface.cpp:62
+#: markdown/plugin/markdowninterface.cpp:63
 #, kde-format
 msgctxt "@action"
 msgid "Markdown Action"
 msgstr "פעולת Markdown"
 
-#: markdown/plugin/markdowninterface.cpp:67
+#: markdown/plugin/markdowninterface.cpp:68
 #, kde-format
 msgid "Add Title"
 msgstr "הוספת כותרת"
 
-#: markdown/plugin/markdowninterface.cpp:70
+#: markdown/plugin/markdowninterface.cpp:71
 #, kde-format
 msgid "Level %1"
 msgstr "רמה %1"
 
-#: markdown/plugin/markdowninterface.cpp:74
+#: markdown/plugin/markdowninterface.cpp:75
 #, kde-format
 msgid "Horizontal Rule"
 msgstr "קו אופקי"
 
-#: markdown/plugin/markdowninterface.cpp:76
+#: markdown/plugin/markdowninterface.cpp:77
 #, kde-format
 msgid "Change Selected Text as Bold"
 msgstr "החלפת סגנון הטקסט למודגש"
 
-#: markdown/plugin/markdowninterface.cpp:78
+#: markdown/plugin/markdowninterface.cpp:79
 #, kde-format
 msgid "Change Selected Text as Italic"
 msgstr "החלפת סגנון הטקסט לנטוי"
 
-#: markdown/plugin/markdowninterface.cpp:80
+#: markdown/plugin/markdowninterface.cpp:81
 #, kde-format
 msgid "Change Selected Text as Code"
 msgstr "החלפת סגנון הטקסט לקוד"
 
-#: markdown/plugin/markdowninterface.cpp:82
+#: markdown/plugin/markdowninterface.cpp:83
 #, kde-format
 msgid "Change Selected Text as Block Quote"
 msgstr "החלפת סגנון הטקסט לציטטה"
 
-#: markdown/plugin/markdowninterface.cpp:85
+#: markdown/plugin/markdowninterface.cpp:86
 #, kde-format
 msgid "Add Link"
 msgstr "הוספת קישור"
 
-#: markdown/plugin/markdowninterface.cpp:86
+#: markdown/plugin/markdowninterface.cpp:87
 #, kde-format
 msgid "Add Image"
 msgstr "הוספת תמונה"
 
-#: markdown/plugin/markdownplugin.cpp:48
+#: markdown/plugin/markdownplugin.cpp:47
 #, kde-format
 msgid "Generate HTML from markdown language."
 msgstr "יצירת HTML משפת markdown."

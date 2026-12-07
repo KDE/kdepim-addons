@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-06 21:29+0000\n"
 "PO-Revision-Date: 2026-02-04 10:50+0100\n"
 "Last-Translator:  Vít Pelčák <vit@pelcak.org>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -110,69 +110,69 @@ msgstr "Náhled vykreslení Markdown"
 msgid "Converter Error"
 msgstr "Chyba konverze"
 
-#: markdown/plugin/markdowninterface.cpp:43
+#: markdown/plugin/markdowninterface.cpp:44
 #, kde-format
 msgctxt "@action"
 msgid "Generate HTML from markdown language."
 msgstr "Generovat HTML z jazyka Markdown."
 
-#: markdown/plugin/markdowninterface.cpp:60
+#: markdown/plugin/markdowninterface.cpp:61
 #, kde-format
 msgid "Markdown"
 msgstr "Markdown"
 
-#: markdown/plugin/markdowninterface.cpp:62
+#: markdown/plugin/markdowninterface.cpp:63
 #, kde-format
 msgctxt "@action"
 msgid "Markdown Action"
 msgstr "Činnost Markdown"
 
-#: markdown/plugin/markdowninterface.cpp:67
+#: markdown/plugin/markdowninterface.cpp:68
 #, kde-format
 msgid "Add Title"
 msgstr "Přidat titul"
 
-#: markdown/plugin/markdowninterface.cpp:70
+#: markdown/plugin/markdowninterface.cpp:71
 #, kde-format
 msgid "Level %1"
 msgstr "Úroveň %1"
 
-#: markdown/plugin/markdowninterface.cpp:74
+#: markdown/plugin/markdowninterface.cpp:75
 #, kde-format
 msgid "Horizontal Rule"
 msgstr "Vodorovná čára rozpínavá"
 
-#: markdown/plugin/markdowninterface.cpp:76
+#: markdown/plugin/markdowninterface.cpp:77
 #, kde-format
 msgid "Change Selected Text as Bold"
 msgstr "Změnit vybraný text na tučné písmo"
 
-#: markdown/plugin/markdowninterface.cpp:78
+#: markdown/plugin/markdowninterface.cpp:79
 #, kde-format
 msgid "Change Selected Text as Italic"
 msgstr "Změnit vybraný text na kurzívu"
 
-#: markdown/plugin/markdowninterface.cpp:80
+#: markdown/plugin/markdowninterface.cpp:81
 #, kde-format
 msgid "Change Selected Text as Code"
 msgstr "Změnit vybraný text na kód"
 
-#: markdown/plugin/markdowninterface.cpp:82
+#: markdown/plugin/markdowninterface.cpp:83
 #, kde-format
 msgid "Change Selected Text as Block Quote"
 msgstr "Změnit vybraný text na blokovou citaci"
 
-#: markdown/plugin/markdowninterface.cpp:85
+#: markdown/plugin/markdowninterface.cpp:86
 #, kde-format
 msgid "Add Link"
 msgstr "Přidat odkaz"
 
-#: markdown/plugin/markdowninterface.cpp:86
+#: markdown/plugin/markdowninterface.cpp:87
 #, kde-format
 msgid "Add Image"
 msgstr "Přidat obrázek"
 
-#: markdown/plugin/markdownplugin.cpp:48
+#: markdown/plugin/markdownplugin.cpp:47
 #, kde-format
 msgid "Generate HTML from markdown language."
 msgstr "Generovat HTML z jazyka Markdown."

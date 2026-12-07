@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"POT-Creation-Date: 2026-12-07 01:07+0000\n"
 "PO-Revision-Date: 2024-05-12 07:44+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "%100==4 ? 3 : 0);\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: gnupgwksurlhandler.cpp:87
+#: gnupgwksurlhandler.cpp:88
 #, kde-format
 msgid "Display key details"
 msgstr "Pokaži podrobnosti o ključu"
 
-#: gnupgwksurlhandler.cpp:89
+#: gnupgwksurlhandler.cpp:90
 #, kde-format
 msgid "Publish the key"
 msgstr "Objavi ključ"
@@ -33,33 +33,33 @@ msgstr "Objavi ključ"
 msgid "No valid key data in file."
 msgstr "V datoteki ni veljavnih podatkov ključa."
 
-#: pgpkeyurlhandler.cpp:47
+#: pgpkeyurlhandler.cpp:46
 #, kde-format
 msgid "Import the key"
 msgstr "Uvozi ključ"
 
-#: pgpkeyurlhandler.cpp:66
+#: pgpkeyurlhandler.cpp:65
 #, kde-format
 msgid "An error occurred while importing the key."
 msgstr "Med uvažanjem ključa je prišlo do napake."
 
-#: pgpkeyurlhandler.cpp:68 pgpkeyurlhandler.cpp:70
+#: pgpkeyurlhandler.cpp:67 pgpkeyurlhandler.cpp:69
 #, kde-format
 msgctxt "@title:window"
 msgid "Import error"
 msgstr "Napaka uvoza"
 
-#: pgpkeyurlhandler.cpp:70
+#: pgpkeyurlhandler.cpp:69
 #, kde-format
 msgid "No keys to import where found."
 msgstr "Ni najdenih ključev za uvoz."
 
-#: pgpkeyurlhandler.cpp:72
+#: pgpkeyurlhandler.cpp:71
 #, kde-format
 msgid "The key has been successfully imported."
 msgstr "Ključ je bil uspešno uvožen."
 
-#: pgpkeyurlhandler.cpp:72
+#: pgpkeyurlhandler.cpp:71
 #, kde-format
 msgctxt "@title:window"
 msgid "Import finished"

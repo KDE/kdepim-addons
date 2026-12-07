@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-07 01:07+0000\n"
 "PO-Revision-Date: 2026-10-28 10:57+0100\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -112,7 +112,7 @@ msgstr "Nenašiel sa žiadny prostriedok Akonadi"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
-#: src/tools/listcalendars/listcalendarstooljob.cpp:60
+#: src/tools/listcalendars/listcalendarstooljob.cpp:61
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "Získanie kalendára zlyhalo: %1"
@@ -198,7 +198,7 @@ msgstr[0] "Obdobie nesmie presiahnuť %1 dní"
 msgstr[1] "Obdobie nesmie presiahnuť %1 dní"
 msgstr[2] "Obdobie nesmie presiahnuť %1 dní"
 
-#: src/tools/calendareventstool/calendareventstooljob.cpp:49
+#: src/tools/calendareventstool/calendareventstooljob.cpp:50
 #, kde-format
 msgid "No event between %1 and %2"
 msgstr "Žiadna udalosť medzi %1 a %2"
@@ -362,12 +362,12 @@ msgstr "Argument emails musí byť pole reťazcov"
 msgid "Argument address_book_id must be a positive integer"
 msgstr "Argument address_book_id musí byť kladné celé číslo"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:49
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:50
 #, kde-format
 msgid "Contact group name is empty"
 msgstr "Názov skupiny kontaktov je prázdny"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:60
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
 #: src/tools/createidentitytool/createidentitytool.cpp:59
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
 #, fuzzy, kde-format
@@ -375,7 +375,7 @@ msgstr "Názov skupiny kontaktov je prázdny"
 msgid "Invalid email address “%1”"
 msgstr "Neplatná e-mailová adresa „%1“"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:84
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
 #: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
@@ -383,44 +383,44 @@ msgstr "Neplatná e-mailová adresa „%1“"
 msgid "Contact fetch failed: %1"
 msgstr "Získanie kontaktu zlyhalo: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:93
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
 msgstr "Kontakt %1 sa nenašiel"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:97
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
 msgstr "Položka %1 nie je kontakt"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:122
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:123
 #: src/tools/createcontacttool/createcontacttooljob.cpp:59
 #: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
 msgstr "Získanie adresára zlyhalo: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:135
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:136
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr "Adresár %1 neexistuje alebo neprijíma nové skupiny kontaktov"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:137
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:138
 #: src/tools/createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
 msgstr "Nenašiel sa žiadny zapisovateľný adresár"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:155
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:156
 #, kde-format
 msgid "Contact group creation failed: %1"
 msgstr "Vytvorenie skupiny kontaktov zlyhalo: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:159
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:160
 #, fuzzy, kde-format
 #| msgid ""
 #| "Contact group \"%2\" with %1 member created in address book \"%3\" (item "
@@ -560,7 +560,7 @@ msgid "Argument transport_id must be an integer"
 msgstr "Argument transport_id musí byť celé číslo"
 
 #: src/tools/createidentitytool/createidentitytool.cpp:93
-#: src/tools/createtransporttool/createtransporttool.cpp:136
+#: src/tools/createtransporttool/createtransporttool.cpp:137
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
@@ -690,39 +690,39 @@ msgstr "Argument priority musí byť celé číslo medzi %1 a %2"
 msgid "Argument priority must be an integer"
 msgstr "Argument priority musí byť celé číslo"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:59
+#: src/tools/createtransporttool/createtransporttool.cpp:60
 #, kde-format
 msgid "Create Mail Transport"
 msgstr "Vytvoriť poštový transport"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:84
+#: src/tools/createtransporttool/createtransporttool.cpp:85
 #, kde-format
 msgid "Argument host must be a non-empty string"
 msgstr "Argument host musí byť neprázdny reťazec"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:95
+#: src/tools/createtransporttool/createtransporttool.cpp:96
 #, fuzzy, kde-format
 #| msgid "Invalid encryption \"%1\", expected none, ssl or starttls"
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
 msgstr "Neplatné šifrovanie „%1“, očakáva sa none, ssl alebo starttls"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:108
+#: src/tools/createtransporttool/createtransporttool.cpp:109
 #, kde-format
 msgid "Argument port must be between 1 and 65535"
 msgstr "Argument port musí byť medzi 1 a 65535"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:113
+#: src/tools/createtransporttool/createtransporttool.cpp:114
 #, kde-format
 msgid "Argument port must be an integer"
 msgstr "Argument port musí byť celé číslo"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:124
+#: src/tools/createtransporttool/createtransporttool.cpp:125
 #, fuzzy, kde-format
 #| msgid "Invalid authentication_type \"%1\", expected one of: %2"
 msgid "Invalid authentication_type “%1”, expected one of: %2"
 msgstr "Neplatný authentication_type „%1“, očakáva sa jedna z hodnôt: %2"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:170
+#: src/tools/createtransporttool/createtransporttool.cpp:171
 #, fuzzy, kde-format
 #| msgid "Transport \"%1\" created (id %2)"
 msgid "Transport “%1” created (id %2)"
@@ -923,7 +923,7 @@ msgstr "V KMail bol otvorený editor preposlania správy %1"
 msgid "Free/Busy"
 msgstr "Voľný/Obsadený"
 
-#: src/tools/freebusytool/freebusytooljob.cpp:72
+#: src/tools/freebusytool/freebusytooljob.cpp:73
 #, kde-format
 msgid "Free for the whole period from %1 to %2"
 msgstr "Voľné počas celého obdobia od %1 do %2"
@@ -943,7 +943,7 @@ msgstr "Nenašiel sa žiadny adresár"
 msgid "List Calendars"
 msgstr "Zoznam kalendárov"
 
-#: src/tools/listcalendars/listcalendarstooljob.cpp:83
+#: src/tools/listcalendars/listcalendarstooljob.cpp:84
 #, kde-format
 msgid "No calendar found"
 msgstr "Nenašiel sa žiadny kalendár"
@@ -982,7 +982,7 @@ msgstr "Nenašiel sa žiadny priečinok Koncepty"
 msgid "List Mail Transports"
 msgstr "Vytvoriť poštový transport"
 
-#: src/tools/listmailtransporttool/listmailtransporttool.cpp:44
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
 #, fuzzy, kde-format
 #| msgid "No mail transport found with id %1"
 msgid "No Mail Transport found"

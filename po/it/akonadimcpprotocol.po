@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-07 01:07+0000\n"
 "PO-Revision-Date: 2026-12-02 15:16+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -112,7 +112,7 @@ msgstr "Nessuna risorsa di Akonadi trovata"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
-#: src/tools/listcalendars/listcalendarstooljob.cpp:60
+#: src/tools/listcalendars/listcalendarstooljob.cpp:61
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "Recupero del calendario non riuscito: %1"
@@ -194,7 +194,7 @@ msgid_plural "Period must not exceed %1 days"
 msgstr[0] "Il periodo non deve superare %1 giorno"
 msgstr[1] "Il periodo non deve superare %1 giorni"
 
-#: src/tools/calendareventstool/calendareventstooljob.cpp:49
+#: src/tools/calendareventstool/calendareventstooljob.cpp:50
 #, kde-format
 msgid "No event between %1 and %2"
 msgstr "Nessun evento tra %1 e %2"
@@ -353,19 +353,19 @@ msgstr "L'argomento «messaggi» deve essere un array di stringhe"
 msgid "Argument address_book_id must be a positive integer"
 msgstr "L'argomento «address_book_id» deve essere un intero positivo"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:49
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:50
 #, kde-format
 msgid "Contact group name is empty"
 msgstr "Il nome del gruppo di contatti è vuoto"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:60
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
 #: src/tools/createidentitytool/createidentitytool.cpp:59
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "Indirizzo di posta non valido «%1»"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:84
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
 #: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
@@ -373,44 +373,44 @@ msgstr "Indirizzo di posta non valido «%1»"
 msgid "Contact fetch failed: %1"
 msgstr "Recupero del contatto non riuscito: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:93
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
 msgstr "Contatto %1 non trovato"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:97
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
 msgstr "L'elemento %1 non è un contatto"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:122
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:123
 #: src/tools/createcontacttool/createcontacttooljob.cpp:59
 #: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
 msgstr "Recupero della rubrica non riuscito: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:135
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:136
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr "La rubrica %1 non esiste o non accetta nuovi gruppi di contatti"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:137
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:138
 #: src/tools/createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
 msgstr "Nessuna rubrica scrivibile trovata"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:155
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:156
 #, kde-format
 msgid "Contact group creation failed: %1"
 msgstr "Creazione del gruppo di contatti non riuscita: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:159
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:160
 #, kde-format
 msgid ""
 "Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
@@ -538,7 +538,7 @@ msgid "Argument transport_id must be an integer"
 msgstr "L'argomento «transport_id» deve essere un intero"
 
 #: src/tools/createidentitytool/createidentitytool.cpp:93
-#: src/tools/createtransporttool/createtransporttool.cpp:136
+#: src/tools/createtransporttool/createtransporttool.cpp:137
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
@@ -665,37 +665,37 @@ msgstr ""
 msgid "Argument priority must be an integer"
 msgstr "L'argomento «priorità» deve essere un intero"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:59
+#: src/tools/createtransporttool/createtransporttool.cpp:60
 #, kde-format
 msgid "Create Mail Transport"
 msgstr "Crea trasporto di posta"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:84
+#: src/tools/createtransporttool/createtransporttool.cpp:85
 #, kde-format
 msgid "Argument host must be a non-empty string"
 msgstr "L'argomento «host» deve essere una stringa non vuota"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:95
+#: src/tools/createtransporttool/createtransporttool.cpp:96
 #, kde-format
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
 msgstr "Cifratura non valida «%1»; i valori previsti sono none, ssl o starttls"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:108
+#: src/tools/createtransporttool/createtransporttool.cpp:109
 #, kde-format
 msgid "Argument port must be between 1 and 65535"
 msgstr "L'argomento «porta» deve essere compreso tra 1 e 65535"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:113
+#: src/tools/createtransporttool/createtransporttool.cpp:114
 #, kde-format
 msgid "Argument port must be an integer"
 msgstr "L'argomento «porta» deve essere un intero"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:124
+#: src/tools/createtransporttool/createtransporttool.cpp:125
 #, kde-format
 msgid "Invalid authentication_type “%1”, expected one of: %2"
 msgstr "authentication_type «%1» non valido; è atteso uno di: %2"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:170
+#: src/tools/createtransporttool/createtransporttool.cpp:171
 #, kde-format
 msgid "Transport “%1” created (id %2)"
 msgstr "Trasporto «%1» creato (id %2)"
@@ -895,7 +895,7 @@ msgstr "Compositore dell'inoltro aperto in KMail per il messaggio %1"
 msgid "Free/Busy"
 msgstr "Libero/occupato"
 
-#: src/tools/freebusytool/freebusytooljob.cpp:72
+#: src/tools/freebusytool/freebusytooljob.cpp:73
 #, kde-format
 msgid "Free for the whole period from %1 to %2"
 msgstr "Libero per l'intero periodo dal %1 al %2"
@@ -915,7 +915,7 @@ msgstr "Nessuna rubrica trovata"
 msgid "List Calendars"
 msgstr "Elenca i calendari"
 
-#: src/tools/listcalendars/listcalendarstooljob.cpp:83
+#: src/tools/listcalendars/listcalendarstooljob.cpp:84
 #, kde-format
 msgid "No calendar found"
 msgstr "Nessuna calendario trovato"
@@ -954,7 +954,7 @@ msgstr "Cartella Bozze non trovata"
 msgid "List Mail Transports"
 msgstr "Crea trasporto di posta"
 
-#: src/tools/listmailtransporttool/listmailtransporttool.cpp:44
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
 #, fuzzy, kde-format
 #| msgid "No mail transport found with id %1"
 msgid "No Mail Transport found"

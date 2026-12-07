@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-07 01:07+0000\n"
 "PO-Revision-Date: 2026-11-27 13:16+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -114,7 +114,7 @@ msgstr "לא נמצא משאב Akonadi"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
-#: src/tools/listcalendars/listcalendarstooljob.cpp:60
+#: src/tools/listcalendars/listcalendarstooljob.cpp:61
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "משיכת לוח שנה נכשלה: %1"
@@ -200,7 +200,7 @@ msgstr[1] "התקופה לא יכולה להימשך מעבר ל־%1 ימים"
 msgstr[2] "התקופה לא יכולה להימשך מעבר ל־%1 ימים"
 msgstr[3] "התקופה לא יכולה להימשך מעבר ל־%1 ימים"
 
-#: src/tools/calendareventstool/calendareventstooljob.cpp:49
+#: src/tools/calendareventstool/calendareventstooljob.cpp:50
 #, kde-format
 msgid "No event between %1 and %2"
 msgstr "אין אירועים בין %1 לבין %2"
@@ -363,20 +363,20 @@ msgstr "הארגומנט fields (שדות) חייב להיות מערך"
 msgid "Argument address_book_id must be a positive integer"
 msgstr "הארגומנט days (ימים) חייב להיות מספר שלם"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:49
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:50
 #, fuzzy, kde-format
 #| msgid "Contact is empty"
 msgid "Contact group name is empty"
 msgstr "פרטי הקשר ריקים"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:60
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
 #: src/tools/createidentitytool/createidentitytool.cpp:59
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "כתובת הדוא״ל „%1” שגויה"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:84
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
 #: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
@@ -384,45 +384,45 @@ msgstr "כתובת הדוא״ל „%1” שגויה"
 msgid "Contact fetch failed: %1"
 msgstr "משיכת אנשי קשר נכשלה: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:93
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
 msgstr "איש הקשר %1 לא נמצא"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:97
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
 msgstr "הפריט %1 אינו איש קשר"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:122
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:123
 #: src/tools/createcontacttool/createcontacttooljob.cpp:59
 #: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
 msgstr "משיכת פנקס כתובות נכשלה: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:135
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:136
 #, fuzzy, kde-format
 #| msgid "Address book %1 does not exist or does not accept new contacts"
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr "פנקס הכתובות %1 לא קיים או שאינו מקבל אנשי קשר חדשים"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:137
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:138
 #: src/tools/createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
 msgstr "לא נמצא פנקס כתובות שאפשר לכתוב אליו"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:155
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:156
 #, kde-format
 msgid "Contact group creation failed: %1"
 msgstr "יצירת קבוצת קשר נכשלה: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:159
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:160
 #, kde-format
 msgid ""
 "Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
@@ -552,7 +552,7 @@ msgid "Argument transport_id must be an integer"
 msgstr "הארגומנט transport_id (מזהה תעבורה) חייב להיות מספר שלם"
 
 #: src/tools/createidentitytool/createidentitytool.cpp:93
-#: src/tools/createtransporttool/createtransporttool.cpp:136
+#: src/tools/createtransporttool/createtransporttool.cpp:137
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
@@ -673,37 +673,37 @@ msgstr "הארגומנט priority (עדיפות) חייב להיות מספר ש
 msgid "Argument priority must be an integer"
 msgstr "הארגומנט priority (עדיפות) חייב להיות מספר שלם"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:59
+#: src/tools/createtransporttool/createtransporttool.cpp:60
 #, kde-format
 msgid "Create Mail Transport"
 msgstr "יצירת תעבורת דוא״ל"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:84
+#: src/tools/createtransporttool/createtransporttool.cpp:85
 #, kde-format
 msgid "Argument host must be a non-empty string"
 msgstr "הארגומנט host (מארח) חייבת להיות מחרוזת לא ריקה"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:95
+#: src/tools/createtransporttool/createtransporttool.cpp:96
 #, kde-format
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
 msgstr ""
 
-#: src/tools/createtransporttool/createtransporttool.cpp:108
+#: src/tools/createtransporttool/createtransporttool.cpp:109
 #, kde-format
 msgid "Argument port must be between 1 and 65535"
 msgstr "הארגומנט port (פתחה) חייב להיות בין 1 ל־65535"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:113
+#: src/tools/createtransporttool/createtransporttool.cpp:114
 #, kde-format
 msgid "Argument port must be an integer"
 msgstr "הארגומנט port (פתחה) חייב להיות מספר שלם"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:124
+#: src/tools/createtransporttool/createtransporttool.cpp:125
 #, kde-format
 msgid "Invalid authentication_type “%1”, expected one of: %2"
 msgstr ""
 
-#: src/tools/createtransporttool/createtransporttool.cpp:170
+#: src/tools/createtransporttool/createtransporttool.cpp:171
 #, kde-format
 msgid "Transport “%1” created (id %2)"
 msgstr "התעבורה „%1” נוצרה (מזהה %2)"
@@ -901,7 +901,7 @@ msgstr ""
 msgid "Free/Busy"
 msgstr "פנוי/עסוק"
 
-#: src/tools/freebusytool/freebusytooljob.cpp:72
+#: src/tools/freebusytool/freebusytooljob.cpp:73
 #, kde-format
 msgid "Free for the whole period from %1 to %2"
 msgstr "פנוי/ה למשך כל התקופה שבין %1 לבין %2"
@@ -921,7 +921,7 @@ msgstr "לא נמצא פנקס כתובות"
 msgid "List Calendars"
 msgstr "הצגת לוחות שנה"
 
-#: src/tools/listcalendars/listcalendarstooljob.cpp:83
+#: src/tools/listcalendars/listcalendarstooljob.cpp:84
 #, kde-format
 msgid "No calendar found"
 msgstr "לא נמצא לוח שנה"
@@ -960,7 +960,7 @@ msgstr "לא נמצאה תיקיית טיוטות"
 msgid "List Mail Transports"
 msgstr "יצירת תעבורת דוא״ל"
 
-#: src/tools/listmailtransporttool/listmailtransporttool.cpp:44
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
 #, fuzzy, kde-format
 #| msgid "No mail transport found with id %1"
 msgid "No Mail Transport found"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"POT-Creation-Date: 2026-12-07 01:07+0000\n"
 "PO-Revision-Date: 2023-05-29 21:47+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -17,12 +17,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 23.04.1\n"
 
-#: gnupgwksurlhandler.cpp:87
+#: gnupgwksurlhandler.cpp:88
 #, kde-format
 msgid "Display key details"
 msgstr "Açar parametrlərini göstərmək"
 
-#: gnupgwksurlhandler.cpp:89
+#: gnupgwksurlhandler.cpp:90
 #, kde-format
 msgid "Publish the key"
 msgstr "Açarı paylaşın"
@@ -32,34 +32,34 @@ msgstr "Açarı paylaşın"
 msgid "No valid key data in file."
 msgstr "Fayldakı açar verilənləri etibarlı deyil."
 
-#: pgpkeyurlhandler.cpp:47
+#: pgpkeyurlhandler.cpp:46
 #, kde-format
 msgid "Import the key"
 msgstr "Açarı idxal edin"
 
-#: pgpkeyurlhandler.cpp:66
+#: pgpkeyurlhandler.cpp:65
 #, kde-format
 msgid "An error occurred while importing the key."
 msgstr "Açar idxal edildiyi zaman xəta baş verdi."
 
-#: pgpkeyurlhandler.cpp:68 pgpkeyurlhandler.cpp:70
+#: pgpkeyurlhandler.cpp:67 pgpkeyurlhandler.cpp:69
 #, fuzzy, kde-format
 #| msgid "Import error"
 msgctxt "@title:window"
 msgid "Import error"
 msgstr "İdxal xətası"
 
-#: pgpkeyurlhandler.cpp:70
+#: pgpkeyurlhandler.cpp:69
 #, kde-format
 msgid "No keys to import where found."
 msgstr "İdxal ediləcək heç bir açar tapılmadı."
 
-#: pgpkeyurlhandler.cpp:72
+#: pgpkeyurlhandler.cpp:71
 #, kde-format
 msgid "The key has been successfully imported."
 msgstr "Açar uğurla idxal olundu."
 
-#: pgpkeyurlhandler.cpp:72
+#: pgpkeyurlhandler.cpp:71
 #, fuzzy, kde-format
 #| msgid "Import finished"
 msgctxt "@title:window"

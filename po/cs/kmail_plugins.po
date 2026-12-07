@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 12:17+0000\n"
+"POT-Creation-Date: 2026-12-06 20:44+0000\n"
 "PO-Revision-Date: 2026-02-04 10:54+0100\n"
 "Last-Translator:  Vít Pelčák <vit@pelcak.org>\n"
 "Language-Team: \n"
@@ -161,98 +161,98 @@ msgctxt "@action"
 msgid "Open Folder"
 msgstr "Otevřít složku"
 
-#: common/antispamwizard.cpp:87
+#: common/antispamwizard.cpp:90
 #, kde-format
 msgctxt "@title:window"
 msgid "Anti-Spam Wizard"
 msgstr "Průvodce nastavením antispamu"
 
-#: common/antispamwizard.cpp:87
+#: common/antispamwizard.cpp:90
 #, kde-format
 msgctxt "@title:window"
 msgid "Anti-Virus Wizard"
 msgstr "Průvodce nastavením antiviru"
 
-#: common/antispamwizard.cpp:89
+#: common/antispamwizard.cpp:92
 #, kde-format
 msgid "Welcome to the KMail Anti-Spam Wizard"
 msgstr "Vítejte v průvodci nastavením antispamu aplikace KMail"
 
-#: common/antispamwizard.cpp:89
+#: common/antispamwizard.cpp:92
 #, kde-format
 msgid "Welcome to the KMail Anti-Virus Wizard"
 msgstr "Vítejte v průvodci nastavením antiviru aplikace KMail"
 
-#: common/antispamwizard.cpp:94
+#: common/antispamwizard.cpp:97
 #, kde-format
 msgid "Options to fine-tune the handling of spam messages"
 msgstr "Možnosti pro podrobné zacházení se spamem"
 
-#: common/antispamwizard.cpp:98
+#: common/antispamwizard.cpp:101
 #, kde-format
 msgid "Summary of changes to be made by this wizard"
 msgstr "Shrnutí změn provedených tímto průvodcem"
 
-#: common/antispamwizard.cpp:101
+#: common/antispamwizard.cpp:104
 #, kde-format
 msgid "Options to fine-tune the handling of virus messages"
 msgstr "Podrobné nastavení pro zacházení se zavirovanými zprávami"
 
-#: common/antispamwizard.cpp:168
+#: common/antispamwizard.cpp:171
 #, kde-format
 msgid "Virus handling"
 msgstr "Zacházení s viry"
 
-#: common/antispamwizard.cpp:247 common/antispamwizard.cpp:249
-#: common/antispamwizard.cpp:552
+#: common/antispamwizard.cpp:250 common/antispamwizard.cpp:252
+#: common/antispamwizard.cpp:555
 #, kde-format
 msgid "Spam Handling"
 msgstr "Zacházení se spamem"
 
-#: common/antispamwizard.cpp:283 common/antispamwizard.cpp:285
-#: common/antispamwizard.cpp:567
+#: common/antispamwizard.cpp:286 common/antispamwizard.cpp:288
+#: common/antispamwizard.cpp:570
 #, kde-format
 msgid "Semi spam (unsure) handling"
 msgstr "Zacházení s nejistým spamem"
 
-#: common/antispamwizard.cpp:339 common/antispamwizard.cpp:341
-#: common/antispamwizard.cpp:574
+#: common/antispamwizard.cpp:342 common/antispamwizard.cpp:344
+#: common/antispamwizard.cpp:577
 #, kde-format
 msgid "Classify as Spam"
 msgstr "Označit za spam"
 
-#: common/antispamwizard.cpp:350
+#: common/antispamwizard.cpp:353
 #, kde-format
 msgid "Spam"
 msgstr "Spam"
 
-#: common/antispamwizard.cpp:378 common/antispamwizard.cpp:380
-#: common/antispamwizard.cpp:575
+#: common/antispamwizard.cpp:381 common/antispamwizard.cpp:383
+#: common/antispamwizard.cpp:578
 #, kde-format
 msgid "Classify as NOT Spam"
 msgstr "Označit jako ne-spam"
 
-#: common/antispamwizard.cpp:389
+#: common/antispamwizard.cpp:392
 #, kde-format
 msgid "Ham"
 msgstr "Ham"
 
-#: common/antispamwizard.cpp:455
+#: common/antispamwizard.cpp:458
 #, kde-format
 msgid "Scanning for %1…"
 msgstr "Vyhledávám %1…"
 
-#: common/antispamwizard.cpp:499
+#: common/antispamwizard.cpp:502
 #, kde-format
 msgid "Scanning for anti-spam tools finished."
 msgstr "Vyhledávání antispamových nástrojů ukončeno."
 
-#: common/antispamwizard.cpp:499
+#: common/antispamwizard.cpp:502
 #, kde-format
 msgid "Scanning for anti-virus tools finished."
 msgstr "Vyhledávání antivirových nástrojů ukončeno."
 
-#: common/antispamwizard.cpp:501
+#: common/antispamwizard.cpp:504
 #, kde-format
 msgid ""
 "<p>Sorry, no spam detection tools have been found. Install your spam "
@@ -262,12 +262,12 @@ msgstr ""
 "Nainstalujte software pro detekci spamu a poté znovu spusťte tohoto průvodce."
 "</p>"
 
-#: common/antispamwizard.cpp:504
+#: common/antispamwizard.cpp:507
 #, kde-format
 msgid "Scanning complete. No anti-virus tools found."
 msgstr "Vyhledávání ukončeno; žádný antivirový nástroj nenalezen."
 
-#: common/antispamwizard.cpp:526
+#: common/antispamwizard.cpp:529
 #, kde-format
 msgid ""
 "<p>Messages classified as spam are marked as read.<br />Spam messages are "
@@ -276,7 +276,7 @@ msgstr ""
 "<p>Zprávy vyhodnoceny jako spam budou označeny jako přečtené.<br />Zprávy "
 "obsahující spam budou přesunuty do složky <i>%1</i>.</p>"
 
-#: common/antispamwizard.cpp:531
+#: common/antispamwizard.cpp:534
 #, kde-format
 msgid ""
 "<p>Messages classified as spam are marked as read.<br />Spam messages are "
@@ -285,7 +285,7 @@ msgstr ""
 "<p>Zprávy vyhodnoceny jako spam budou označeny jako přečtené.<br />Zprávy "
 "obsahující spam nebudou do žádné zvláštní složky.</p>"
 
-#: common/antispamwizard.cpp:537
+#: common/antispamwizard.cpp:540
 #, kde-format
 msgid ""
 "<p>Messages classified as spam are not marked as read.<br />Spam messages "
@@ -294,7 +294,7 @@ msgstr ""
 "<p>Zprávy vyhodnoceny jako spam nebudou označeny jako přečtené.<br />Zprávy "
 "obsahující spam budou přesunuty do složky <i>%1</i>.</p>"
 
-#: common/antispamwizard.cpp:542
+#: common/antispamwizard.cpp:545
 #, kde-format
 msgid ""
 "<p>Messages classified as spam are not marked as read.<br />Spam messages "
@@ -303,7 +303,7 @@ msgstr ""
 "<p>Zprávy vyhodnoceny jako spam nebudou označeny jako přečtené.<br />Zprávy "
 "obsahující spam nebudou přesunuty do žádné zvláštní složky.</p>"
 
-#: common/antispamwizard.cpp:569
+#: common/antispamwizard.cpp:572
 #, kde-format
 msgid ""
 "<p>The folder for messages classified as unsure (probably spam) is <i>%1</i>."
@@ -311,17 +311,17 @@ msgid ""
 msgstr ""
 "<p>Složka pro zprávy vyhodnocené jako pravděpodobný spam je <i>%1</i>. </p>"
 
-#: common/antispamwizard.cpp:579
+#: common/antispamwizard.cpp:582
 #, kde-format
 msgid "<p>The wizard will create the following filters:<ul>%1</ul></p>"
 msgstr "<p>Průvodce vytvoří následující filtry:<ul>%1</ul></p>"
 
-#: common/antispamwizard.cpp:582
+#: common/antispamwizard.cpp:585
 #, kde-format
 msgid "<p>The wizard will replace the following filters:<ul>%1</ul></p>"
 msgstr "<p>Průvodce nahradí následující filtry:<ul>%1</ul></p>"
 
-#: common/antispamwizard.cpp:979
+#: common/antispamwizard.cpp:982
 #, kde-format
 msgid ""
 "The wizard will search for any tools to do spam detection\n"
@@ -330,7 +330,7 @@ msgstr ""
 "Průvodce vyhledá nástroje pro detekci spamu\n"
 "a nastaví KMail pro práci s nimi."
 
-#: common/antispamwizard.cpp:981
+#: common/antispamwizard.cpp:984
 #, kde-format
 msgid ""
 "<p>Here you can get some assistance in setting up KMail's filter rules to "
@@ -354,7 +354,7 @@ msgstr ""
 "přejete si navrátit k předešlému nastavení, smažte filtry vytvořené "
 "průvodcem.</p>"
 
-#: common/antispamwizard.cpp:1031
+#: common/antispamwizard.cpp:1034
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -363,24 +363,24 @@ msgstr ""
 "<p>Prosím, vyberte nástroj pro detekci spamu a pokračujte na následující "
 "stránce.</p>"
 
-#: common/antispamwizard.cpp:1055
+#: common/antispamwizard.cpp:1058
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "Označit detekovaný spa&m jako přečtený"
 
-#: common/antispamwizard.cpp:1056
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "Označit zprávy klasifikované jako spam jako přečtené."
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1062
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "Přesunout z&námý spam do:"
 
-#: common/antispamwizard.cpp:1061
+#: common/antispamwizard.cpp:1064
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -389,13 +389,13 @@ msgstr ""
 "Výchozí složka pro zprávy obsahující spam je koš, ale je možné ji změnit na "
 "složku ze seznamu dole."
 
-#: common/antispamwizard.cpp:1074
+#: common/antispamwizard.cpp:1077
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "&Přesunout pravděpodobný spam do:"
 
-#: common/antispamwizard.cpp:1076
+#: common/antispamwizard.cpp:1079
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -406,13 +406,13 @@ msgstr ""
 "složky níže. <p>Ne všechny nástroje podporují zařazení jako nejistý. Pokud "
 "jste nezvolili vhodný nástroj, nemůžete zvolit ani složku.</p>"
 
-#: common/antispamwizard.cpp:1186
+#: common/antispamwizard.cpp:1189
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Překontrolovat zprávy pomocí antivirových nástrojů"
 
-#: common/antispamwizard.cpp:1188
+#: common/antispamwizard.cpp:1191
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -424,13 +424,13 @@ msgstr ""
 "příslušné filtry. Zprávy jsou obvykle označeny nástroji tak, že umožní "
 "filtrům reagovat a např. přesunout zavirované zprávy do zvláštní složky."
 
-#: common/antispamwizard.cpp:1194
+#: common/antispamwizard.cpp:1197
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "Všechny zavirované zprávy přesunout do zvolené složky"
 
-#: common/antispamwizard.cpp:1196
+#: common/antispamwizard.cpp:1199
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -440,13 +440,13 @@ msgstr ""
 "Filtr detekuje zprávy označené jako zavirované a přesune je do nastavené "
 "složky. Výchozí složka je koš, ale můžete jí změnit."
 
-#: common/antispamwizard.cpp:1202
+#: common/antispamwizard.cpp:1205
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "A zároveň označit zavirované zprávy jako přečtené"
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1208
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

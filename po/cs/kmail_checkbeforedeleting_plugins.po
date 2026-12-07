@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 20:44+0000\n"
 "PO-Revision-Date: 2024-08-14 11:31+0200\n"
 "Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -61,13 +61,13 @@ msgid "Bcc"
 msgstr "Skrytá kopie"
 
 #: confirmbeforedeleting/confirmbeforedeletingcreaterulewidget.cpp:80
-#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:170
+#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:172
 #, kde-format
 msgid "Unread"
 msgstr "Nepřečteno"
 
 #: confirmbeforedeleting/confirmbeforedeletingcreaterulewidget.cpp:81
-#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:179
+#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:181
 #, kde-format
 msgid "Important"
 msgstr "Důležité"
@@ -110,55 +110,55 @@ msgctxt "@option:check"
 msgid "Apply to All"
 msgstr "Použít na všechny"
 
-#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:199
+#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:201
 #, kde-format
 msgid "The message with subject '%2' contains '%1'"
 msgstr "Zpráva s předmětem '%2' obsahuje '%1'"
 
-#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:210
+#: confirmbeforedeleting/confirmbeforedeletingrule.cpp:212
 #, kde-format
 msgid "The message with subject '%1' is %2"
 msgstr "Zpráva s předmětem '%1' je '%2'"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:26
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:27
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Rule…"
 msgstr "Přidat pravidlo…"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:27
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:28
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove Rule"
 msgstr "Odstranit pravidlo"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:28
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:29
 #, kde-format
 msgctxt "@action:button"
 msgid "Modify Rule…"
 msgstr "Upravit pravidlo…"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:45
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:46
 #, kde-format
 msgid "Type"
 msgstr "Typ"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:45
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:46
 #, kde-format
 msgid "Pattern"
 msgstr "Vzorek"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:123
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:124
 #, kde-format
 msgid "Add Rule…"
 msgstr "Přidat pravidlo…"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:125
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:126
 #, kde-format
 msgid "Edit Rule…"
 msgstr "Upravit pravidlo…"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:130
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:131
 #, kde-format
 msgid "Remove Rule"
 msgid_plural "Remove Rules"
@@ -166,7 +166,7 @@ msgstr[0] "Odstranit pravidlo"
 msgstr[1] "Odstranit pravidla"
 msgstr[2] "Odstranit pravidla"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:142
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:143
 #, kde-format
 msgid "Do you want to remove this rule?"
 msgid_plural "Do you want to remove these rules?"
@@ -174,18 +174,18 @@ msgstr[0] "Chcete odstranit toto pravidlo?"
 msgstr[1] "Chcete odstranit tato pravidla?"
 msgstr[2] "Chcete odstranit tato pravidla?"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:143
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:144
 #, kde-format
 msgctxt "@title"
 msgid "Remove Rule"
 msgstr "Odstranit pravidlo"
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:171
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:172
 #, kde-format
 msgid "Same rule already exists."
 msgstr "Stejné pravidlo již existuje."
 
-#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:171
+#: confirmbeforedeleting/confirmbeforedeletingwidget.cpp:172
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Rule"

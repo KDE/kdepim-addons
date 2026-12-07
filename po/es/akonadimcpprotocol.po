@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadimcpprotocol\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2026-12-04 00:01+0100\n"
+"POT-Creation-Date: 2026-12-07 01:07+0000\n"
+"PO-Revision-Date: 2026-12-06 17:29+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -54,12 +54,10 @@ msgid "List supported MCP tools and exit."
 msgstr "Listar las herramientas MCP compatibles y salir."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "List supported MCP tools and exit."
+#, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr "Listar las herramientas MCP compatibles y salir."
+msgstr "Listar las herramientas MCP compatibles con sus argumentos y salir."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:34
 #, kde-format
@@ -115,7 +113,7 @@ msgstr "No se han encontrado recursos de Akonadi"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
-#: src/tools/listcalendars/listcalendarstooljob.cpp:60
+#: src/tools/listcalendars/listcalendarstooljob.cpp:61
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "La obtención del calendario ha fallado: %1"
@@ -199,7 +197,7 @@ msgid_plural "Period must not exceed %1 days"
 msgstr[0] "El período no debe ser superior a %1 día"
 msgstr[1] "El período no debe ser superior a %1 días"
 
-#: src/tools/calendareventstool/calendareventstooljob.cpp:49
+#: src/tools/calendareventstool/calendareventstooljob.cpp:50
 #, kde-format
 msgid "No event between %1 and %2"
 msgstr "No hay eventos entre %1 y %2"
@@ -360,19 +358,19 @@ msgstr ""
 msgid "Argument address_book_id must be a positive integer"
 msgstr "El argumento «address_book_id» debe ser un entero positivo"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:49
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:50
 #, kde-format
 msgid "Contact group name is empty"
 msgstr "El nombre del grupo de contactos está vacío"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:60
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
 #: src/tools/createidentitytool/createidentitytool.cpp:59
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "Dirección de correo «%1» no válida"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:84
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
 #: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
@@ -380,45 +378,45 @@ msgstr "Dirección de correo «%1» no válida"
 msgid "Contact fetch failed: %1"
 msgstr "La obtención del contacto ha fallado: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:93
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
 msgstr "Contacto %1 no encontrado"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:97
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
 msgstr "El elemento %1 no es un contacto"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:122
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:123
 #: src/tools/createcontacttool/createcontacttooljob.cpp:59
 #: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
 #, kde-format
 msgid "Address book fetch failed: %1"
 msgstr "La obtención de la libreta de direcciones ha fallado: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:135
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:136
 #, kde-format
 msgid "Address book %1 does not exist or does not accept new contact groups"
 msgstr ""
 "La libreta de direcciones %1 no existe o no admite nuevos grupos de contactos"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:137
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:138
 #: src/tools/createcontacttool/createcontacttooljob.cpp:74
 #, kde-format
 msgid "No writable address book found"
 msgstr "No se ha encontrado ninguna libreta de direcciones donde escribir"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:155
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:156
 #, kde-format
 msgid "Contact group creation failed: %1"
 msgstr "La creación del grupo de contactos ha fallado: %1"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:159
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:160
 #, kde-format
 msgid ""
 "Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
@@ -547,7 +545,7 @@ msgid "Argument transport_id must be an integer"
 msgstr "El argumento «transport_id» debe ser un entero"
 
 #: src/tools/createidentitytool/createidentitytool.cpp:93
-#: src/tools/createtransporttool/createtransporttool.cpp:136
+#: src/tools/createtransporttool/createtransporttool.cpp:137
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
@@ -670,38 +668,38 @@ msgstr "El argumento «priority» debe ser un entero entre %1 y %2"
 msgid "Argument priority must be an integer"
 msgstr "El argumento «priority» debe ser un entero"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:59
+#: src/tools/createtransporttool/createtransporttool.cpp:60
 #, kde-format
 msgid "Create Mail Transport"
 msgstr "Crear transporte de correo"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:84
+#: src/tools/createtransporttool/createtransporttool.cpp:85
 #, kde-format
 msgid "Argument host must be a non-empty string"
 msgstr "El argumento «host» debe ser una cadena no vacía"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:95
+#: src/tools/createtransporttool/createtransporttool.cpp:96
 #, kde-format
 msgid "Invalid encryption “%1”, expected none, ssl or starttls"
 msgstr "Cifrado «%1» no válido. Se esperaba «none», «ssl» o «starttls»."
 
-#: src/tools/createtransporttool/createtransporttool.cpp:108
+#: src/tools/createtransporttool/createtransporttool.cpp:109
 #, kde-format
 msgid "Argument port must be between 1 and 65535"
 msgstr "El argumento «port» debe estar entre 1 y 65535"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:113
+#: src/tools/createtransporttool/createtransporttool.cpp:114
 #, kde-format
 msgid "Argument port must be an integer"
 msgstr "El argumento «port» debe ser un entero"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:124
+#: src/tools/createtransporttool/createtransporttool.cpp:125
 #, kde-format
 msgid "Invalid authentication_type “%1”, expected one of: %2"
 msgstr ""
 "El argumento «authentication_type» «%1» no es válido. Se esperaba uno de: %2"
 
-#: src/tools/createtransporttool/createtransporttool.cpp:170
+#: src/tools/createtransporttool/createtransporttool.cpp:171
 #, kde-format
 msgid "Transport “%1” created (id %2)"
 msgstr "Transporte «%1» creado (ID %2)"
@@ -901,7 +899,7 @@ msgstr "Editor de reenvío abierto en KMail para el correo %1"
 msgid "Free/Busy"
 msgstr "Disponibilidad"
 
-#: src/tools/freebusytool/freebusytooljob.cpp:72
+#: src/tools/freebusytool/freebusytooljob.cpp:73
 #, kde-format
 msgid "Free for the whole period from %1 to %2"
 msgstr "Libre para todo el período desde %1 hasta %2"
@@ -921,7 +919,7 @@ msgstr "No se ha encontrado ninguna libreta de direcciones"
 msgid "List Calendars"
 msgstr "Listar calendarios"
 
-#: src/tools/listcalendars/listcalendarstooljob.cpp:83
+#: src/tools/listcalendars/listcalendarstooljob.cpp:84
 #, kde-format
 msgid "No calendar found"
 msgstr "No se ha encontrado ningún calendario"
@@ -937,10 +935,9 @@ msgid "No Identity found"
 msgstr "No se ha encontrado ninguna identidad"
 
 #: src/tools/listmailfolders/listmailfolderstool.cpp:21
-#, fuzzy, kde-format
-#| msgid "List Calendars"
+#, kde-format
 msgid "List Mail Folders"
-msgstr "Listar calendarios"
+msgstr "Listar carpetas de correo"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
 #: src/tools/movemailtool/movemailtooljob.cpp:88
@@ -949,22 +946,19 @@ msgid "Mail folder fetch failed: %1"
 msgstr "La obtención de la carpeta de correo ha fallado: %1"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:64
-#, fuzzy, kde-format
-#| msgid "No Drafts folder found"
+#, kde-format
 msgid "No mail folder found"
-msgstr "No se ha encontrado la carpeta «Borradores»"
+msgstr "No se han encontrado carpetas de correo"
 
 #: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Create Mail Transport"
+#, kde-format
 msgid "List Mail Transports"
-msgstr "Crear transporte de correo"
+msgstr "Listar transportes de correo"
 
-#: src/tools/listmailtransporttool/listmailtransporttool.cpp:44
-#, fuzzy, kde-format
-#| msgid "No mail transport found with id %1"
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
+#, kde-format
 msgid "No Mail Transport found"
-msgstr "No se ha encontrado ningún transporte de correo con ID %1"
+msgstr "No se han encontrado transportes de correo"
 
 #: src/tools/mailsearch/searchmailtool.cpp:27
 #, kde-format
@@ -1039,46 +1033,39 @@ msgid "Mail %1 modified"
 msgstr "Correo %1 modificado"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
-#, fuzzy, kde-format
-#| msgid "No Identity found"
+#, kde-format
 msgid "Modify Identity"
-msgstr "No se ha encontrado ninguna identidad"
+msgstr "Modificar identidad"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Argument to must be an array of strings"
+#, kde-format
 msgid "Argument %1 must be an array of strings"
-msgstr "El argumento «to» debe ser un array de cadenas"
+msgstr "El argumento %1 debe ser un array de cadenas"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
-#, fuzzy, kde-format
-#| msgid "Argument identity must be a positive integer"
+#, kde-format
 msgid "Argument identity_id must be a non-negative integer"
-msgstr "El argumento «identity» debe ser un entero positivo"
+msgstr "El argumento «identity_id» debe ser un entero no negativo"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
-#, fuzzy, kde-format
-#| msgid "No mail transport found with id %1"
+#, kde-format
 msgid "No identity found with id %1"
-msgstr "No se ha encontrado ningún transporte de correo con ID %1"
+msgstr "No se ha encontrado ninguna identidad con ID %1"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
-#, fuzzy, kde-format
-#| msgid "Argument due must be a string"
+#, kde-format
 msgid "Argument %1 must be a string"
-msgstr "El argumento «due» debe ser una cadena"
+msgstr "El argumento %1 debe ser una cadena"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:130
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument identity_name must be a non-empty string"
-msgstr "El nombre del argumento debe ser una cadena no vacía"
+msgstr "El argumento «identity_name» debe ser una cadena no vacía"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:134
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "An identity named “%1” already exists"
-msgstr "Identidad «%1» creada (uoid %2)"
+msgstr "Ya existe una identidad con el nombre «%1»"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:151
 #, kde-format
@@ -1086,12 +1073,13 @@ msgid ""
 "Argument email_aliases cannot be combined with add_email_aliases or "
 "remove_email_aliases"
 msgstr ""
+"El argumento «email_aliases» no se puede combinar con «add_email_aliases» ni "
+"con «remove_email_aliases»."
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:229
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Identity “%1” modified (uoid %2)"
-msgstr "Identidad «%1» creada (uoid %2)"
+msgstr "Identidad «%1» modificada (uoid %2)"
 
 #: src/tools/movemailtool/movemailtool.cpp:25
 #, kde-format
@@ -1192,31 +1180,29 @@ msgstr ""
 "puede modificar"
 
 #: src/tools/readmailtool/readmailtool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Create Mail"
+#, kde-format
 msgid "Read Mail"
-msgstr "Crear correo"
+msgstr "Leer correo"
 
 #: src/tools/readmailtool/readmailtool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Argument limit must be an integer between 1 and %1"
+#, kde-format
 msgid "Argument max_length must be an integer between %1 and %2"
-msgstr "El argumento «limit» debe ser un entero entre 1 y %1"
+msgstr "El argumento «max_length» debe ser un entero entre %1 y %2"
 
 #: src/tools/readmailtool/readmailtooljob.cpp:79
 #, kde-format
 msgid "(Unnamed)"
-msgstr ""
+msgstr "(Sin nombre)"
 
 #: src/tools/readmailtool/readmailtooljob.cpp:239
 #, kde-format
 msgid "(No text body)"
-msgstr ""
+msgstr "(Sin cuerpo de texto)"
 
 #: src/tools/readmailtool/readmailtooljob.cpp:242
 #, kde-format
 msgid "[Body truncated, %1 of %2 characters shown]"
-msgstr ""
+msgstr "[Cuerpo truncado; se muestran %1 de %2 caracteres]"
 
 #: src/tools/replymailtool/replymailtool.cpp:44
 #, kde-format

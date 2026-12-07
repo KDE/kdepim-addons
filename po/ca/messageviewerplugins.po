@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-06 21:23+0000\n"
 "PO-Revision-Date: 2026-10-16 09:38+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -288,14 +288,21 @@ msgstr ""
 
 # skip-rule: t-sp_in
 #: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:49
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<qt><p><strong>These expressions may be used for the arguments:</strong></"
+#| "p><ul><li>%s - the subject of message</li><li>%from - the from email "
+#| "address</li><li>%cc - the list of cc email address</li><li>%bcc - the "
+#| "list of bcc email address</li><li>%body - the body of message</li><li>"
+#| "%inreplyto - the reply email address</li><li>%akonadiUrl - the akonadi "
+#| "url (as akonadi:?item=187020)</li></ul></qt>"
 msgid ""
 "<qt><p><strong>These expressions may be used for the arguments:</strong></"
 "p><ul><li>%s - the subject of message</li><li>%from - the from email "
-"address</li><li>%cc - the list of cc email address</li><li>%bcc - the list "
-"of bcc email address</li><li>%body - the body of message</li><li>%inreplyto "
-"- the reply email address</li><li>%akonadiUrl - the akonadi url (as akonadi:?"
-"item=187020)</li></ul></qt>"
+"address</li><li>%to - the to email address</li><li>%cc - the list of cc "
+"email address</li><li>%bcc - the list of bcc email address</li><li>%body - "
+"the body of message</li><li>%inreplyto - the reply email address</li><li>"
+"%akonadiUrl - the akonadi url (as akonadi:?item=187020)</li></ul></qt>"
 msgstr ""
 "<qt><p><strong>Per ala arguments es poden usar aquestes expressions:</"
 "strong></p><ul><li>%s - l'assumpte del missatge</li><li>%from - l'adreça de "
@@ -305,7 +312,7 @@ msgstr ""
 "electrònic de resposta</li><li>%akonadiUrl - l'URL de l'akonadi (com "
 "akonadi:?item=187020)</li></ul></qt>"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:71
+#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:72
 #, kde-format
 msgid "Executable:"
 msgstr "Executable:"
