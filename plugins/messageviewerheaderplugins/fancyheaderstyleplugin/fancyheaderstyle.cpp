@@ -186,7 +186,7 @@ QString FancyHeaderStyle::format(KMime::Message *message) const
             const QString to = hrd->asUnicodeString();
             headerStr.append(
                 u"<tr><th>%1</th>\n"
-                "<td>%2</tr>\n"_s.arg(i18n("MDN To: "), mHeaderStyleUtil.strToHtml(to)));
+                "<td>%2</td></tr>\n"_s.arg(i18n("MDN To: "), mHeaderStyleUtil.strToHtml(to)));
         }
     }
 
