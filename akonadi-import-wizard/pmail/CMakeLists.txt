@@ -6,7 +6,7 @@ set(pmailimporter_SRCS
 )
 
 kcoreaddons_add_plugin(pmailimporterplugin SOURCES
-    ${pmailimporter_SRCS} INSTALL_NAMESPACE importwizard
+    ${pmailimporter_SRCS} INSTALL_NAMESPACE pim6/importwizard
 )
 
 target_link_libraries(
