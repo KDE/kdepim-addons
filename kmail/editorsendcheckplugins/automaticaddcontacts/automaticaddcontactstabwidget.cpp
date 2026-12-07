@@ -68,7 +68,7 @@ void AutomaticAddContactsTabWidget::loadSettings()
     const KSharedConfig::Ptr config = KSharedConfig::openConfig();
     const KConfigGroup grp = config->group(configGroupName().arg(mIdentity));
     mEnabled->setChecked(grp.readEntry("Enabled", false));
-    mCollectionCombobox->setDefaultCollection(Akonadi::Collection(grp.readEntry("Collection", -1)));
+    mCollectionCombobox->setDefaultCollection(Akonadi::Collection(grp.readEntry("Collection", Akonadi::Collection::Id(-1))));
 }
 
 void AutomaticAddContactsTabWidget::setIdentity(uint identity)
