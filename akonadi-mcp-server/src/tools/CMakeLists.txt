@@ -143,6 +143,14 @@ target_sources(
         akonadisynccollection/akonadisynccollectiontool.cpp
         akonadisynccollection/akonadisynccollectiontooljob.h
         akonadisynccollection/akonadisynccollectiontooljob.cpp
+        akonadicreatecollection/akonadicreatecollectiontool.h
+        akonadicreatecollection/akonadicreatecollectiontool.cpp
+        akonadicreatecollection/akonadicreatecollectiontooljob.h
+        akonadicreatecollection/akonadicreatecollectiontooljob.cpp
+        akonadirenamecollection/akonadirenamecollectiontool.h
+        akonadirenamecollection/akonadirenamecollectiontool.cpp
+        akonadirenamecollection/akonadirenamecollectiontooljob.h
+        akonadirenamecollection/akonadirenamecollectiontooljob.cpp
         akonadisetresourceonline/akonadisetresourceonlinetool.h
         akonadisetresourceonline/akonadisetresourceonlinetool.cpp
         mailcommon/mailtoolutils.h
