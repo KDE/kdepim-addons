@@ -19,10 +19,7 @@ GearySettings::GearySettings(const QString &filename)
 {
 }
 
-GearySettings::~GearySettings()
-{
-    delete settings;
-}
+GearySettings::~GearySettings() = default;
 
 void GearySettings::importSettings()
 {
