@@ -4,6 +4,7 @@
    SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "listmailstool.h"
+#include "calendarcommon/calendartoolutils.h"
 #include "common/toolutils.h"
 #include "listmailstooljob.h"
 #include <KLocalizedString>
@@ -38,13 +39,15 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool ListMailsTool::definition()
     TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
         u"mail_list"_s,
         i18n("List Mails"),
-        u"List the most recent mails of an Akonadi mail folder, optionally only the unread or important ones"_s,
+        u"List the most recent mails of an Akonadi mail folder, optionally only the unread or important ones, or the ones received since a date"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::ReadOnly,
         QMap<QString, QJsonObject>{
             {u"folder_id"_s, McpProtocolServerTool::schemaProperty(u"integer"_s, u"Identifier of the mail folder (see mail_list_folders)"_s)},
             {u"unread_only"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Only list the unread mails (default false)"_s)},
             {u"important_only"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Only list the mails marked as important (default false)"_s)},
-            {u"limit"_s, McpProtocolServerTool::schemaProperty(u"integer"_s, u"Maximum number of mails to return, from 1 to 100 (default 20)"_s)}},
+            {u"limit"_s, McpProtocolServerTool::schemaProperty(u"integer"_s, u"Maximum number of mails to return, from 1 to 100 (default 20)"_s)},
+            {u"since"_s,
+             McpProtocolServerTool::schemaProperty(u"string"_s, u"Only list the mails dated from this ISO 8601 date (start of the day) or local date-time"_s)}},
         {u"folder_id"_s});
     ToolUtils::addToolMeta(tool, ToolUtils::Mail);
     return tool;
@@ -81,11 +84,23 @@ void ListMailsTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServe
         return;
     }
 
+    QDateTime since;
+    if (const QJsonValue sinceValue = arguments.value(u"since"_s);
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(sinceValue)) {
+        const std::optional<QDateTime> dateTime = CalendarToolUtils::parseDateTime(sinceValue.toString(), CalendarToolUtils::DateBound::Start);
+        if (!dateTime) {
+            call->finishWithText(i18n("Argument since must be an ISO 8601 date or date-time"), true);
+            return;
+        }
+        since = *dateTime;
+    }
+
     auto job = new ListMailsToolJob(call);
     job->setMcpProtocolServerToolCall(call);
     job->setFolderId(*folderId);
     job->setUnreadOnly(unreadOnly);
     job->setImportantOnly(importantOnly);
     job->setLimit(limit);
+    job->setSince(since);
     job->start();
 }

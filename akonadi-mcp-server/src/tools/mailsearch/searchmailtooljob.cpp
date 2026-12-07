@@ -7,6 +7,7 @@
 #include "mailcommon/mailtoolutils.h"
 #include <Akonadi/ItemFetchScope>
 #include <Akonadi/ItemSearchJob>
+#include <Akonadi/MessageFlags>
 #include <Akonadi/MessageParts>
 #include <Akonadi/SearchQuery>
 #include <KJob>
@@ -37,6 +38,21 @@ void SearchMailToolJob::setLimit(int limit)
     mLimit = limit;
 }
 
+void SearchMailToolJob::setFolderIds(const QList<Akonadi::Collection::Id> &folderIds)
+{
+    mFolderIds = folderIds;
+}
+
+void SearchMailToolJob::setRecursive(bool recursive)
+{
+    mRecursive = recursive;
+}
+
+void SearchMailToolJob::setHasAttachment(bool hasAttachment)
+{
+    mHasAttachment = hasAttachment;
+}
+
 bool SearchMailToolJob::canStart() const
 {
     return ToolJobBase::canStart() && !mSearchString.isEmpty() && mLimit > 0;
@@ -49,33 +65,49 @@ QString SearchMailToolJob::invalidArgumentsMessage() const
 
 void SearchMailToolJob::startJob()
 {
-    Akonadi::SearchQuery query(Akonadi::SearchTerm::RelOr);
+    Akonadi::SearchTerm textTerm(Akonadi::SearchTerm::RelOr);
     switch (mSearchField) {
     case SearchField::All:
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::Subject, mSearchString, Akonadi::SearchTerm::CondContains));
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderFrom, mSearchString, Akonadi::SearchTerm::CondContains));
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderTo, mSearchString, Akonadi::SearchTerm::CondContains));
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderCC, mSearchString, Akonadi::SearchTerm::CondContains));
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::Body, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::Subject, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderFrom, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderTo, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderCC, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::Body, mSearchString, Akonadi::SearchTerm::CondContains));
         break;
     case SearchField::Subject:
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::Subject, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::Subject, mSearchString, Akonadi::SearchTerm::CondContains));
         break;
     case SearchField::From:
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderFrom, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderFrom, mSearchString, Akonadi::SearchTerm::CondContains));
         break;
     case SearchField::To:
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderTo, mSearchString, Akonadi::SearchTerm::CondContains));
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderCC, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderTo, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::HeaderCC, mSearchString, Akonadi::SearchTerm::CondContains));
         break;
     case SearchField::Body:
-        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::Body, mSearchString, Akonadi::SearchTerm::CondContains));
+        textTerm.addSubTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::Body, mSearchString, Akonadi::SearchTerm::CondContains));
         break;
+    }
+    Akonadi::SearchQuery query(Akonadi::SearchTerm::RelAnd);
+    query.addTerm(textTerm);
+    if (mHasAttachment) {
+        query.addTerm(Akonadi::EmailSearchTerm(Akonadi::EmailSearchTerm::MessageStatus,
+                                               QString::fromLatin1(Akonadi::MessageFlags::HasAttachment),
+                                               Akonadi::SearchTerm::CondContains));
     }
     query.setLimit(mLimit);
 
     auto searchJob = new Akonadi::ItemSearchJob(query, this);
     searchJob->setMimeTypes({KMime::Message::mimeType()});
+    if (!mFolderIds.isEmpty()) {
+        Akonadi::Collection::List collections;
+        collections.reserve(mFolderIds.count());
+        for (const Akonadi::Collection::Id id : std::as_const(mFolderIds)) {
+            collections.append(Akonadi::Collection(id));
+        }
+        searchJob->setSearchCollections(collections);
+        searchJob->setRecursive(mRecursive);
+    }
     searchJob->fetchScope().fetchPayloadPart(Akonadi::MessagePart::Envelope);
     searchJob->fetchScope().setAncestorRetrieval(Akonadi::ItemFetchScope::Parent);
     connect(searchJob, &KJob::result, this, &SearchMailToolJob::slotResult);

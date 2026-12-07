@@ -8,6 +8,7 @@
 
 #include "common/tooljobbase.h"
 #include <Akonadi/Collection>
+#include <QDateTime>
 
 class ListMailsToolJob : public ToolJobBase
 {
@@ -22,6 +23,7 @@ public:
     void setUnreadOnly(bool unreadOnly);
     void setImportantOnly(bool importantOnly);
     void setLimit(int limit);
+    void setSince(const QDateTime &since);
 
 protected:
     void startJob() override;
@@ -30,6 +32,8 @@ protected:
 private:
     void slotFlagsFetchResult(KJob *job);
     void slotEnvelopeFetchResult(KJob *job);
+    [[nodiscard]] QString noMatchingMailMessage() const;
+    QDateTime mSince;
     Akonadi::Collection::Id mFolderId = -1;
     int mLimit = 20;
     int mMailCount = 0;

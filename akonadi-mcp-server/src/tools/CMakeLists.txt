@@ -151,6 +151,10 @@ target_sources(
         akonadirenamecollection/akonadirenamecollectiontool.cpp
         akonadirenamecollection/akonadirenamecollectiontooljob.h
         akonadirenamecollection/akonadirenamecollectiontooljob.cpp
+        akonadilisttags/akonadilisttagstool.h
+        akonadilisttags/akonadilisttagstool.cpp
+        akonadilisttags/akonadilisttagstooljob.h
+        akonadilisttags/akonadilisttagstooljob.cpp
         akonadisetresourceonline/akonadisetresourceonlinetool.h
         akonadisetresourceonline/akonadisetresourceonlinetool.cpp
         mailcommon/mailtoolutils.h

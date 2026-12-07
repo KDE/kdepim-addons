@@ -7,6 +7,7 @@
 #pragma once
 
 #include "common/tooljobbase.h"
+#include <Akonadi/Collection>
 #include <cstdint>
 
 class SearchMailToolJob : public ToolJobBase
@@ -30,6 +31,12 @@ public:
 
     void setLimit(int limit);
 
+    void setFolderIds(const QList<Akonadi::Collection::Id> &folderIds);
+
+    void setRecursive(bool recursive);
+
+    void setHasAttachment(bool hasAttachment);
+
     [[nodiscard]] bool canStart() const override;
 
 protected:
@@ -40,5 +47,8 @@ private:
     void slotResult(KJob *job);
     QString mSearchString;
     SearchField mSearchField = SearchField::All;
+    QList<Akonadi::Collection::Id> mFolderIds;
     int mLimit = 20;
+    bool mRecursive = false;
+    bool mHasAttachment = false;
 };

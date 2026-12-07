@@ -48,9 +48,19 @@ void ListMailsToolJob::setLimit(int limit)
     mLimit = limit;
 }
 
+void ListMailsToolJob::setSince(const QDateTime &since)
+{
+    mSince = since;
+}
+
 QString ListMailsToolJob::invalidArgumentsMessage() const
 {
     return i18n("Folder id must be a positive integer");
+}
+
+QString ListMailsToolJob::noMatchingMailMessage() const
+{
+    return i18n("No matching mail in folder %1 (%2 mails, %3 unread)", mFolderId, mMailCount, mUnreadCount);
 }
 
 void ListMailsToolJob::startJob()
@@ -82,19 +92,26 @@ void ListMailsToolJob::slotFlagsFetchResult(KJob *job)
         if ((mUnreadOnly && !unread) || (mImportantOnly && !item.hasFlag(Akonadi::MessageFlags::Flagged))) {
             continue;
         }
+        // A mail is stored in Akonadi after it was sent, so its modification time is a safe lower bound for its date
+        if (mSince.isValid() && item.modificationTime().isValid() && item.modificationTime() < mSince) {
+            continue;
+        }
         selectedItems.append(item);
     }
     mMatchingCount = selectedItems.count();
     if (selectedItems.isEmpty()) {
-        finish(i18n("No matching mail in folder %1 (%2 mails, %3 unread)", mFolderId, mMailCount, mUnreadCount));
+        finish(noMatchingMailMessage());
         return;
     }
-    // A higher identifier means a more recently added mail
-    std::sort(selectedItems.begin(), selectedItems.end(), [](const Akonadi::Item &left, const Akonadi::Item &right) {
-        return left.id() > right.id();
-    });
-    if (selectedItems.count() > mLimit) {
-        selectedItems.resize(mLimit);
+    // With since the date of each mail is needed, the limit is applied after the envelope fetch
+    if (!mSince.isValid()) {
+        // A higher identifier means a more recently added mail
+        std::sort(selectedItems.begin(), selectedItems.end(), [](const Akonadi::Item &left, const Akonadi::Item &right) {
+            return left.id() > right.id();
+        });
+        if (selectedItems.count() > mLimit) {
+            selectedItems.resize(mLimit);
+        }
     }
 
     auto fetchJob = new Akonadi::ItemFetchJob(selectedItems, this);
@@ -113,11 +130,28 @@ void ListMailsToolJob::slotEnvelopeFetchResult(KJob *job)
     summaries.reserve(items.count());
     for (const Akonadi::Item &item : items) {
         if (std::optional<MailToolUtils::MailSummary> summary = MailToolUtils::mailSummary(item, false)) {
+            if (mSince.isValid()) {
+                const QDateTime date = summary->date.isValid() ? summary->date : item.modificationTime();
+                if (date < mSince) {
+                    continue;
+                }
+            }
             summaries.append(std::move(*summary));
         }
     }
-    const QString header =
-        i18n("Folder %1: %2 mails, %3 unread, %4 matching, %5 shown", mFolderId, mMailCount, mUnreadCount, mMatchingCount, summaries.count());
+    if (mSince.isValid()) {
+        mMatchingCount = summaries.count();
+        if (summaries.isEmpty()) {
+            finish(noMatchingMailMessage());
+            return;
+        }
+    }
+    const QString header = i18n("Folder %1: %2 mails, %3 unread, %4 matching, %5 shown",
+                                mFolderId,
+                                mMailCount,
+                                mUnreadCount,
+                                mMatchingCount,
+                                std::min<qsizetype>(summaries.count(), mLimit));
     finish(header + u'\n' + MailToolUtils::formatMailSummaries(summaries, mLimit));
 }
 
