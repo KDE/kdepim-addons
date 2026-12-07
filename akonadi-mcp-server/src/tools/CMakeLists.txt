@@ -145,6 +145,12 @@ target_sources(
         akonadisynccollection/akonadisynccollectiontooljob.cpp
         akonadisetresourceonline/akonadisetresourceonlinetool.h
         akonadisetresourceonline/akonadisetresourceonlinetool.cpp
+        mailcommon/mailtoolutils.h
+        mailcommon/mailtoolutils.cpp
+        listmails/listmailstool.h
+        listmails/listmailstool.cpp
+        listmails/listmailstooljob.h
+        listmails/listmailstooljob.cpp
 )
 target_include_directories(
     akonadimcptools

@@ -29,6 +29,7 @@
 #include "listcalendars/listcalendarstool.h"
 #include "listidentities/listidentitiestool.h"
 #include "listmailfolders/listmailfolderstool.h"
+#include "listmails/listmailstool.h"
 #include "listmailtransporttool/listmailtransporttool.h"
 #include "mailsearch/searchmailtool.h"
 #include "markmailtool/markmailtool.h"
@@ -101,6 +102,7 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<AkonadiSyncResourceTool>());
     addTool(std::make_unique<AkonadiSyncCollectionTool>());
     addTool(std::make_unique<AkonadiSetResourceOnlineTool>());
+    addTool(std::make_unique<ListMailsTool>());
 }
 
 AkonadiMcpProtocolManager::~AkonadiMcpProtocolManager() = default;
