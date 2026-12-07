@@ -33,7 +33,7 @@ public:
         HomePage = 256,
         Organization = 512,
         Profession = 1024,
-        Title = 2056,
+        Title = 2048,
         Departement = 4096,
         Office = 8192,
         ManagerName = 16384,
