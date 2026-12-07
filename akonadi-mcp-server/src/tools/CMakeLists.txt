@@ -143,6 +143,8 @@ target_sources(
         akonadisynccollection/akonadisynccollectiontool.cpp
         akonadisynccollection/akonadisynccollectiontooljob.h
         akonadisynccollection/akonadisynccollectiontooljob.cpp
+        akonadisetresourceonline/akonadisetresourceonlinetool.h
+        akonadisetresourceonline/akonadisetresourceonlinetool.cpp
 )
 target_include_directories(
     akonadimcptools
