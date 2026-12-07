@@ -43,6 +43,16 @@ void MarkMailToolJob::setIgnored(std::optional<bool> ignored)
     mIgnored = ignored;
 }
 
+void MarkMailToolJob::setSpam(std::optional<bool> spam)
+{
+    mSpam = spam;
+}
+
+void MarkMailToolJob::setToAct(std::optional<bool> toAct)
+{
+    mToAct = toAct;
+}
+
 QString MarkMailToolJob::invalidArgumentsMessage() const
 {
     return i18n("Mail id must be a positive integer");
@@ -70,6 +80,12 @@ void MarkMailToolJob::slotItemFetchResult(KJob *job)
     applyFlag(item, Akonadi::MessageFlags::Seen, mRead);
     applyFlag(item, Akonadi::MessageFlags::Flagged, mImportant);
     applyFlag(item, Akonadi::MessageFlags::Ignored, mIgnored);
+    applyFlag(item, Akonadi::MessageFlags::Spam, mSpam);
+    applyFlag(item, Akonadi::MessageFlags::ToAct, mToAct);
+    if (mSpam.value_or(false)) {
+        // Spam and ham are mutually exclusive (see Akonadi::MessageStatus::setSpam)
+        item.clearFlag(Akonadi::MessageFlags::Ham);
+    }
     auto modifyJob = new Akonadi::ItemModifyJob(item, this);
     connect(modifyJob, &KJob::result, this, &MarkMailToolJob::slotItemModifyResult);
     modifyJob->setIgnorePayload(true);

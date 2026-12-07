@@ -28,6 +28,8 @@ public:
     void setRead(std::optional<bool> read);
     void setImportant(std::optional<bool> important);
     void setIgnored(std::optional<bool> ignored);
+    void setSpam(std::optional<bool> spam);
+    void setToAct(std::optional<bool> toAct);
 
 protected:
     void startJob() override;
@@ -41,4 +43,6 @@ private:
     std::optional<bool> mRead;
     std::optional<bool> mImportant;
     std::optional<bool> mIgnored;
+    std::optional<bool> mSpam;
+    std::optional<bool> mToAct;
 };

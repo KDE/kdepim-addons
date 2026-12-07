@@ -37,13 +37,15 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool MarkMailTool::definition() 
     TextAutoGenerateTextMcpProtocolCore::McpProtocolTool tool = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::createTool(
         u"mail_mark"_s,
         i18n("Mark Mail"),
-        u"Mark a mail as read or unread, important or not important, ignored or not ignored"_s,
+        u"Mark a mail as read or unread, important or not important, ignored or not ignored, spam or not spam, to act or not to act"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::Modify,
         QMap<QString, QJsonObject>{
             {u"id"_s, McpProtocolServerTool::schemaProperty(u"integer"_s, u"Identifier of the mail item (see mail_search)"_s)},
             {u"read"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as read (true) or unread (false)"_s)},
             {u"important"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as important (true) or not important (false)"_s)},
-            {u"ignored"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as ignored (true) or not ignored (false)"_s)}},
+            {u"ignored"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as ignored (true) or not ignored (false)"_s)},
+            {u"spam"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as spam (true) or not spam (false)"_s)},
+            {u"toact"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"Mark the mail as action item (true) or not (false)"_s)}},
         {u"id"_s});
     TextAutoGenerateTextMcpProtocolCore::McpProtocolToolAnnotations annotation = tool.annotations().value();
     annotation.setIdempotentHint(true);
@@ -83,8 +85,20 @@ void MarkMailTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServer
         call->finishWithText(i18n("Argument ignored must be a boolean"), true);
         return;
     }
-    if (!readValue && !important && !ignored) {
-        call->finishWithText(i18n("At least one of read, important or ignored must be given"), true);
+
+    std::optional<bool> spam;
+    if (!readOptionalBool(call->arguments(), u"spam"_s, spam)) {
+        call->finishWithText(i18n("Argument spam must be a boolean"), true);
+        return;
+    }
+
+    std::optional<bool> toAct;
+    if (!readOptionalBool(call->arguments(), u"toact"_s, toAct)) {
+        call->finishWithText(i18n("Argument toact must be a boolean"), true);
+        return;
+    }
+    if (!readValue && !important && !ignored && !spam && !toAct) {
+        call->finishWithText(i18n("At least one of read, important, ignored, spam or toact must be given"), true);
         return;
     }
 
@@ -94,5 +108,7 @@ void MarkMailTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServer
     job->setRead(readValue);
     job->setImportant(important);
     job->setIgnored(ignored);
+    job->setSpam(spam);
+    job->setToAct(toAct);
     job->start();
 }
