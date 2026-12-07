@@ -6,6 +6,7 @@
 
 #include "akonadimcpprotocolmanager.h"
 #include "akonadiresourcesstatus/akonadiresourcesstatustool.h"
+#include "akonadisyncresource/akonadisyncresourcetool.h"
 #include "calendareventstool/calendareventstool.h"
 #include "contactgroupexpandtool/contactgroupexpandtool.h"
 #include "contactsearchtool/contactsearchtool.h"
@@ -95,6 +96,7 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<ModifyIdentityTool>());
     addTool(std::make_unique<ListMailTransportTool>());
     addTool(std::make_unique<ListMailFoldersTool>());
+    addTool(std::make_unique<AkonadiSyncResourceTool>());
 }
 
 AkonadiMcpProtocolManager::~AkonadiMcpProtocolManager() = default;

@@ -137,6 +137,8 @@ target_sources(
         listmailfolders/listmailfolderstool.cpp
         listmailfolders/listmailfolderstooljob.h
         listmailfolders/listmailfolderstooljob.cpp
+        akonadisyncresource/akonadisyncresourcetool.h
+        akonadisyncresource/akonadisyncresourcetool.cpp
 )
 target_include_directories(
     akonadimcptools
