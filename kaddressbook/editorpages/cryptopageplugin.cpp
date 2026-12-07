@@ -174,7 +174,6 @@ void CryptoPagePlugin::storeContact(KContacts::Addressee &contact) const
 
 void CryptoPagePlugin::setReadOnly(bool readOnly)
 {
-    mReadOnly = readOnly;
     for (uint i = 0; i < NumberOfProtocols; ++i) {
         mProtocolCB[i]->setEnabled(!readOnly);
     }

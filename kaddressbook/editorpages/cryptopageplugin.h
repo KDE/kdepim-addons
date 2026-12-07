@@ -39,5 +39,4 @@ private:
     QComboBox *mCryptPref = nullptr;
     Kleo::KeyRequester *const mPgpKey;
     Kleo::KeyRequester *const mSmimeCert;
-    bool mReadOnly = false;
 };
