@@ -10,6 +10,11 @@
 #include <QString>
 #include <optional>
 
+namespace KMime
+{
+class Content;
+}
+
 namespace MailToolUtils
 {
 struct MailSummary {
@@ -22,4 +27,6 @@ struct MailSummary {
 [[nodiscard]] std::optional<MailSummary> mailSummary(const Akonadi::Item &item, bool includeFolder);
 // Sort by date, most recent first, keep at most limit entries and join them
 [[nodiscard]] QString formatMailSummaries(QList<MailSummary> &summaries, int limit);
+// File name of an attachment, from its Content-Disposition or Content-Type header
+[[nodiscard]] QString attachmentName(const KMime::Content *content);
 }

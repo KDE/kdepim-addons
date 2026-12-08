@@ -73,3 +73,18 @@ QString MailToolUtils::formatMailSummaries(QList<MailSummary> &summaries, int li
     }
     return texts.join(u'\n');
 }
+
+QString MailToolUtils::attachmentName(const KMime::Content *content)
+{
+    if (const auto disposition = content->contentDisposition()) {
+        if (const QString fileName = disposition->filename(); !fileName.isEmpty()) {
+            return fileName;
+        }
+    }
+    if (const auto contentType = content->contentType()) {
+        if (const QString name = contentType->name(); !name.isEmpty()) {
+            return name;
+        }
+    }
+    return i18n("(Unnamed)");
+}

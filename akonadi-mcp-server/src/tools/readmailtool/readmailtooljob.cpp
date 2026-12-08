@@ -5,6 +5,7 @@
 */
 
 #include "readmailtooljob.h"
+#include "mailcommon/mailtoolutils.h"
 #include <Akonadi/CollectionFetchJob>
 #include <Akonadi/ItemFetchJob>
 #include <Akonadi/ItemFetchScope>
@@ -62,21 +63,6 @@ namespace
     }
     result += QStringView(text).mid(position);
     return result;
-}
-
-[[nodiscard]] QString attachmentName(KMime::Content *content)
-{
-    if (const auto disposition = content->contentDisposition(KMime::DontCreate)) {
-        if (const QString fileName = disposition->filename(); !fileName.isEmpty()) {
-            return fileName;
-        }
-    }
-    if (const auto contentType = content->contentType(KMime::DontCreate)) {
-        if (const QString name = contentType->name(); !name.isEmpty()) {
-            return name;
-        }
-    }
-    return i18n("(Unnamed)");
 }
 }
 
@@ -223,7 +209,7 @@ QString ReadMailToolJob::formatMail(const Akonadi::Collection &collection) const
             if (const auto contentType = attachment->contentType(KMime::DontCreate)) {
                 mimeType = QString::fromLatin1(contentType->mimeType());
             }
-            lines.append(u"  - %1 (%2, %3)"_s.arg(attachmentName(attachment), mimeType, locale.formattedDataSize(attachment->size())));
+            lines.append(u"  - %1 (%2, %3)"_s.arg(MailToolUtils::attachmentName(attachment), mimeType, locale.formattedDataSize(attachment->size())));
         }
     }
 

@@ -77,6 +77,10 @@ target_sources(
         readmailtool/readmailtool.cpp
         readmailtool/readmailtooljob.h
         readmailtool/readmailtooljob.cpp
+        mailattachmentstool/mailattachmentstool.h
+        mailattachmentstool/mailattachmentstool.cpp
+        mailattachmentstool/mailattachmentstooljob.h
+        mailattachmentstool/mailattachmentstooljob.cpp
         replymailtool/replymailtool.h
         replymailtool/replymailtool.cpp
         replymailtool/replymailtooljob.h

@@ -30,7 +30,7 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool ReadMailTool::definition() 
         u"mail_read"_s,
         i18n("Read Mail"),
         u"Return the headers, the list of attachments and the plain text body of a mail. HTML only mails are converted to plain text. "
-        u"The mail is not marked as read, use mail_mark for that"_s,
+        u"The mail is not marked as read, use mail_mark for that. Use mail_attachments to extract the text of an attachment"_s,
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerTool::ToolKind::ReadOnly,
         QMap<QString, QJsonObject>{
             {u"id"_s, McpProtocolServerTool::schemaProperty(u"integer"_s, u"Identifier of the mail item (see mail_search or mail_create)"_s)},
