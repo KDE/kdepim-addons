@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat_addressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-07 05:56+0000\n"
 "PO-Revision-Date: 2026-10-09 19:38+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -42,8 +42,8 @@ msgstr "Настройка модуля инструмента адресной 
 
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
-msgid "Get Email..."
-msgstr "Получить адрес электронной почты…"
+msgid "Searching address book…"
+msgstr ""
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
@@ -79,3 +79,6 @@ msgstr "Не найден адрес для %1"
 #, kde-format
 msgid "Address found for %1 is %2"
 msgstr "Найденный для %1 адрес: %2"
+
+#~ msgid "Get Email..."
+#~ msgstr "Получить адрес электронной почты…"

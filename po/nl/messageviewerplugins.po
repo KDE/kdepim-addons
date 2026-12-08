@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 21:23+0000\n"
-"PO-Revision-Date: 2026-10-16 12:24+0200\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-07 17:42+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.04.1\n"
 
 #: common/expandurlplugin/viewerpluginexpandurlinterface.cpp:42
 #, kde-format
@@ -280,14 +280,7 @@ msgid "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"
 msgstr "<qt><a href=\"whatsthis1\">Argument voor formaatinformatie…</a></qt>"
 
 #: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:49
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt><p><strong>These expressions may be used for the arguments:</strong></"
-#| "p><ul><li>%s - the subject of message</li><li>%from - the from email "
-#| "address</li><li>%cc - the list of cc email address</li><li>%bcc - the "
-#| "list of bcc email address</li><li>%body - the body of message</li><li>"
-#| "%inreplyto - the reply email address</li><li>%akonadiUrl - the akonadi "
-#| "url (as akonadi:?item=187020)</li></ul></qt>"
+#, kde-format
 msgid ""
 "<qt><p><strong>These expressions may be used for the arguments:</strong></"
 "p><ul><li>%s - the subject of message</li><li>%from - the from email "
@@ -298,10 +291,11 @@ msgid ""
 msgstr ""
 "<qt><p><strong>Deze expressies kunnen gebruikt worden voor de argumenten:</"
 "strong></p><ul><li>%s - het onderwerp van het bericht</li><li>%from - het "
-"van-e-mailadres</li><li>%cc - de lijst met cc-e-mailadressen</li><li>%bcc - "
-"de lijst met bcc-e-mailadressen</li><li>%body - de inhoud van het bericht</"
-"li><li>%inreplyto - het antwoord-e-mailadres</li><li>%akonadiUrl - de "
-"akonadi-url (zoals akonadi:?item=187020)</li></ul></qt>"
+"van-e-mailadres</li><li>%to - het aan e-mailadres</li><li>%cc - de lijst met "
+"cc-e-mailadressen</li><li>%bcc - de lijst met bcc-e-mailadressen</li><li>"
+"%body - de inhoud van het bericht</li><li>%inreplyto - het antwoord-e-"
+"mailadres</li><li>%akonadiUrl - de akonadi-url (zoals akonadi:?item=187020)</"
+"li></ul></qt>"
 
 #: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:72
 #, kde-format

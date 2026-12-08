@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-07 05:56+0000\n"
 "PO-Revision-Date: 2026-06-26 23:25+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -44,8 +44,8 @@ msgstr "Nastavení modulu Addressbook Tool"
 
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
-msgid "Get Email..."
-msgstr "Získat e-mail..."
+msgid "Searching address book…"
+msgstr ""
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
@@ -81,3 +81,6 @@ msgstr "Pro %1 nebyla nalezena žádná adresa"
 #, kde-format
 msgid "Address found for %1 is %2"
 msgstr "Adresa nalezená pro %1 je %2"
+
+#~ msgid "Get Email..."
+#~ msgstr "Získat e-mail..."

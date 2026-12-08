@@ -277,7 +277,7 @@ msgstr "Manžel(ka)"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:109
 #, kde-format
 msgid "Keys"
-msgstr ""
+msgstr "Klávesy"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format

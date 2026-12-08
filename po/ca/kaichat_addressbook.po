@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-07 05:56+0000\n"
 "PO-Revision-Date: 2025-10-29 10:30+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -46,8 +46,8 @@ msgstr "Configura el connector de l'eina de la llibreta d'adreces"
 
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
-msgid "Get Email..."
-msgstr "Obtén un correu electrònic..."
+msgid "Searching address book…"
+msgstr ""
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
@@ -83,6 +83,9 @@ msgstr "No s'ha trobat cap adreça de %1"
 #, kde-format
 msgid "Address found for %1 is %2"
 msgstr "L'adreça trobada de %1 és %2"
+
+#~ msgid "Get Email..."
+#~ msgstr "Obtén un correu electrònic..."
 
 #~ msgid "Get email address"
 #~ msgstr "Obtén una adreça de correu electrònic"

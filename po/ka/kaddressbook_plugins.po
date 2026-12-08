@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 21:36+0000\n"
-"PO-Revision-Date: 2024-07-04 05:47+0200\n"
+"PO-Revision-Date: 2026-12-07 08:57+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.3.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: checkgravatar/checkgravatarplugininterface.cpp:37
 #, kde-format
@@ -243,7 +243,7 @@ msgstr "ბლოგის ლენტა"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:76
 #, kde-format
 msgid "HomePage"
-msgstr ""
+msgstr "მთავარი გვერდი"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:82
 #, kde-format
@@ -268,7 +268,7 @@ msgstr "დამხმარე"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:100
 #, kde-format
 msgid "FreeBusy"
-msgstr ""
+msgstr "დაკავ. სტატუსი"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:106
 #, kde-format
@@ -278,7 +278,7 @@ msgstr "მეუღლე"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:109
 #, kde-format
 msgid "Keys"
-msgstr ""
+msgstr "გასაღებები"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format

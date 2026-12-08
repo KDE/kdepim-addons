@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-07 05:56+0000\n"
 "PO-Revision-Date: 2025-11-01 09:49+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -43,8 +43,8 @@ msgstr "Ustawienia wtyczki książki adresowej"
 
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
-msgid "Get Email..."
-msgstr "Pobierz adres pocztowy…"
+msgid "Searching address book…"
+msgstr ""
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
@@ -80,3 +80,6 @@ msgstr "Nie znaleziono żadnego adresu dla %1"
 #, kde-format
 msgid "Address found for %1 is %2"
 msgstr "Adres dla %1 to %2"
+
+#~ msgid "Get Email..."
+#~ msgstr "Pobierz adres pocztowy…"

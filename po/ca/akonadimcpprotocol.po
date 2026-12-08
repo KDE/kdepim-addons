@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:07+0000\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
 "PO-Revision-Date: 2026-12-06 10:30+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -70,7 +70,7 @@ msgstr "Substitueix una instància existent."
 msgid "List of Tools:"
 msgstr "Llista d'eines:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:62
+#: src/apps/akonadimcpprotocolmanager.cpp:69
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Gestiona la informació de l'Akonadi"
@@ -101,6 +101,158 @@ msgstr "Mantenidor"
 msgid "Akonadi MCP Server is already running."
 msgstr "El servidor MCP de l'Akonadi ja està executant-se."
 
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:21
+#, kde-format
+msgid "Akonadi Create Collection"
+msgstr ""
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
+#, fuzzy, kde-format
+#| msgid "Argument id must be a positive integer"
+msgid "Argument parent_id must be a positive integer"
+msgstr "L'argument «id» ha de ser un enter positiu"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
+#, fuzzy, kde-format
+#| msgid "Argument note must be a string"
+msgid "Argument name must be a string"
+msgstr "L'argument «nota» ha de ser una cadena"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
+#, fuzzy, kde-format
+#| msgid "Argument folder must not be empty"
+msgid "Argument name must not be empty"
+msgstr "L'argument «carpeta» no pot ser buit"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:53
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:57
+#, fuzzy, kde-format
+#| msgid "Argument name must be a non-empty string"
+msgid "Argument name must not contain '/'"
+msgstr "L'argument «nom» ha de ser una cadena no buida"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
+#, fuzzy, kde-format
+#| msgid "Contact id must be a positive integer"
+msgid "Parent collection id must be a positive integer"
+msgstr "L'«id del contacte» ha de ser un enter positiu"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:40
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
+#, fuzzy, kde-format
+#| msgid "Argument folder must not be empty"
+msgid "Collection name must not be empty"
+msgstr "L'argument «carpeta» no pot ser buit"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
+#, fuzzy, kde-format
+#| msgid "Contact fetch failed: %1"
+msgid "Collection fetch failed: %1"
+msgstr "Ha fallat la recuperació del contacte: %1"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
+#, fuzzy, kde-format
+#| msgid "Contact %1 not found"
+msgid "Collection %1 not found"
+msgstr "No s'ha trobat el contacte %1"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
+#, kde-format
+msgid "Collection %1 does not allow creating sub-collections"
+msgstr ""
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:78
+#, fuzzy, kde-format
+#| msgid "Contact creation failed: %1"
+msgid "Collection creation failed: %1"
+msgstr "Ha fallat la creació del contacte: %1"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:82
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "Collection “%1” created (id: %2) in collection %3"
+msgstr "S'ha creat la identitat «%1» (UOID %2)"
+
+#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
+#, kde-format
+msgid "Akonadi List Tags"
+msgstr ""
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
+#, fuzzy, kde-format
+#| msgid "Mail fetch failed: %1"
+msgid "Tag fetch failed: %1"
+msgstr "Ha fallat la recuperació del correu: %1"
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
+#, fuzzy, kde-format
+#| msgid "No to-do found"
+msgid "No tag found"
+msgstr "No s'ha trobat cap tasca pendent"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Rename Collection"
+msgstr ""
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
+#: src/tools/deletecontacttool/deletecontacttool.cpp:47
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
+#: src/tools/editmailtool/editmailtool.cpp:46
+#: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/markmailtool/markmailtool.cpp:67
+#: src/tools/movemailtool/movemailtool.cpp:54
+#: src/tools/openmailtool/openmailtool.cpp:45
+#: src/tools/readmailtool/readmailtool.cpp:56
+#: src/tools/replymailtool/replymailtool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:61
+#: src/tools/updateincidencetool/updateincidencetool.cpp:70
+#, kde-format
+msgid "Argument id must be a positive integer"
+msgstr "L'argument «id» ha de ser un enter positiu"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
+#, fuzzy, kde-format
+#| msgid "Contact id must be a positive integer"
+msgid "Collection id must be a positive integer"
+msgstr "L'«id del contacte» ha de ser un enter positiu"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
+#, kde-format
+msgid "Collection %1 cannot be renamed"
+msgstr ""
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
+#, fuzzy, kde-format
+#| msgid "Mail folder “%1” is read-only"
+msgid "Collection %1 is read-only"
+msgstr "La carpeta de correu «%1» només és de lectura"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
+#, fuzzy, kde-format
+#| msgid "Mail %1 is already in folder “%2”"
+msgid "Collection %1 is already named “%2”"
+msgstr "El correu %1 ja està a la carpeta «%2»"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:89
+#, fuzzy, kde-format
+#| msgid "Creation failed: %1"
+msgid "Collection rename failed: %1"
+msgstr "Ha fallat la creació: %1"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
+#, kde-format
+msgid "Collection %1 renamed from “%2” to “%3”"
+msgstr ""
+
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
 msgid "Akonadi Resources Status"
@@ -111,9 +263,102 @@ msgstr "Estat dels recursos de l'Akonadi"
 msgid "No Akonadi resource found"
 msgstr "No s'ha trobat cap recurs de l'Akonadi"
 
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi Resources Status"
+msgid "Akonadi Set Resource Online"
+msgstr "Estat dels recursos de l'Akonadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
+#, fuzzy, kde-format
+#| msgid "Argument email must be a non-empty string"
+msgid "Argument id must be a non-empty string"
+msgstr "L'argument «email» ha de ser una cadena no buida"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:48
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument online must be a boolean"
+msgstr "L'argument «read» ha de ser un booleà"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:54
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:46
+#, fuzzy, kde-format
+#| msgid "No Akonadi resource found"
+msgid "No Akonadi resource %1 found"
+msgstr "No s'ha trobat cap recurs de l'Akonadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
+#, fuzzy, kde-format
+#| msgid "Akonadi MCP Server is already running."
+msgid "Akonadi resource %1 is already online"
+msgstr "El servidor MCP de l'Akonadi ja està executant-se."
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
+#, fuzzy, kde-format
+#| msgid "Akonadi MCP Server is already running."
+msgid "Akonadi resource %1 is already offline"
+msgstr "El servidor MCP de l'Akonadi ja està executant-se."
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
+#, fuzzy, kde-format
+#| msgid "No Akonadi resource found"
+msgid "Akonadi resource %1 switched online"
+msgstr "No s'ha trobat cap recurs de l'Akonadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
+#, fuzzy, kde-format
+#| msgid "No Akonadi resource found"
+msgid "Akonadi resource %1 switched offline"
+msgstr "No s'ha trobat cap recurs de l'Akonadi"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:21
+#, kde-format
+msgid "Akonadi Sync Collection"
+msgstr ""
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:51
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument recursive must be a boolean"
+msgstr "L'argument «read» ha de ser un booleà"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:61
+#, kde-format
+msgid "Collection %1 cannot be synchronized"
+msgstr ""
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:65
+#, kde-format
+msgid "Akonadi resource %1 of collection %2 is offline"
+msgstr ""
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:69
+#, kde-format
+msgid "Synchronization of collection %1 started"
+msgstr ""
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi Resources Status"
+msgid "Akonadi Sync Resource"
+msgstr "Estat dels recursos de l'Akonadi"
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:50
+#, fuzzy, kde-format
+#| msgid "No Akonadi resource found"
+msgid "Akonadi resource %1 is offline"
+msgstr "No s'ha trobat cap recurs de l'Akonadi"
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:54
+#, kde-format
+msgid "Synchronization of Akonadi resource %1 started"
+msgstr ""
+
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
-#: src/tools/listcalendars/listcalendarstooljob.cpp:61
+#: src/tools/listcalendars/listcalendarstooljob.cpp:59
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "Ha fallat la recuperació del calendari: %1"
@@ -271,14 +516,14 @@ msgstr "Cerca un grup de contactes"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
 #: src/tools/contactsearchtool/contactsearchtool.cpp:41
-#: src/tools/mailsearch/searchmailtool.cpp:48
+#: src/tools/mailsearch/searchmailtool.cpp:90
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "L'argument «consulta» ha de ser una cadena no buida"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
 #: src/tools/contactsearchtool/contactsearchtooljob.cpp:38
-#: src/tools/mailsearch/searchmailtooljob.cpp:57
+#: src/tools/mailsearch/searchmailtooljob.cpp:63
 #, kde-format
 msgid "Search string must be a non-empty string"
 msgstr "La cadena de cerca ha de ser una cadena no buida"
@@ -709,7 +954,7 @@ msgstr "Suprimeix el contacte"
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
 #: src/tools/forwardmailtool/forwardmailtool.cpp:49
-#: src/tools/markmailtool/markmailtool.cpp:59
+#: src/tools/markmailtool/markmailtool.cpp:62
 #: src/tools/movemailtool/movemailtool.cpp:49
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
@@ -719,21 +964,6 @@ msgstr "Suprimeix el contacte"
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "L'argument «id» ha de ser un enter"
-
-#: src/tools/deletecontacttool/deletecontacttool.cpp:47
-#: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
-#: src/tools/editmailtool/editmailtool.cpp:46
-#: src/tools/forwardmailtool/forwardmailtool.cpp:54
-#: src/tools/markmailtool/markmailtool.cpp:64
-#: src/tools/movemailtool/movemailtool.cpp:54
-#: src/tools/openmailtool/openmailtool.cpp:45
-#: src/tools/readmailtool/readmailtool.cpp:56
-#: src/tools/replymailtool/replymailtool.cpp:69
-#: src/tools/updatecontacttool/updatecontacttool.cpp:61
-#: src/tools/updateincidencetool/updateincidencetool.cpp:70
-#, kde-format
-msgid "Argument id must be a positive integer"
-msgstr "L'argument «id» ha de ser un enter positiu"
 
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
@@ -812,7 +1042,7 @@ msgstr "Edita un correu"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:39
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
-#: src/tools/markmailtool/markmailtooljob.cpp:43
+#: src/tools/markmailtool/markmailtooljob.cpp:58
 #: src/tools/movemailtool/movemailtooljob.cpp:50
 #: src/tools/openmailtool/openmailtooljob.cpp:32
 #: src/tools/readmailtool/readmailtooljob.cpp:107
@@ -821,7 +1051,8 @@ msgid "Mail id must be a positive integer"
 msgstr "L'«id del correu» ha de ser un enter positiu"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:53
-#: src/tools/markmailtool/markmailtooljob.cpp:56
+#: src/tools/listmails/listmailstooljob.cpp:125
+#: src/tools/markmailtool/markmailtooljob.cpp:71
 #: src/tools/movemailtool/movemailtooljob.cpp:65
 #: src/tools/readmailtool/readmailtooljob.cpp:151
 #, kde-format
@@ -829,7 +1060,7 @@ msgid "Mail fetch failed: %1"
 msgstr "Ha fallat la recuperació del correu: %1"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:58
-#: src/tools/markmailtool/markmailtooljob.cpp:61
+#: src/tools/markmailtool/markmailtooljob.cpp:76
 #: src/tools/movemailtool/movemailtooljob.cpp:70
 #: src/tools/readmailtool/readmailtooljob.cpp:156
 #, kde-format
@@ -914,7 +1145,7 @@ msgstr "No s'ha trobat cap llibreta d'adreces"
 msgid "List Calendars"
 msgstr "Llista de calendaris"
 
-#: src/tools/listcalendars/listcalendarstooljob.cpp:84
+#: src/tools/listcalendars/listcalendarstooljob.cpp:82
 #, kde-format
 msgid "No calendar found"
 msgstr "No s'ha trobat cap calendari"
@@ -935,6 +1166,7 @@ msgid "List Mail Folders"
 msgstr "Llista de carpetes de correu"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
+#: src/tools/listmails/listmailstooljob.cpp:77
 #: src/tools/movemailtool/movemailtooljob.cpp:88
 #, kde-format
 msgid "Mail folder fetch failed: %1"
@@ -944,6 +1176,59 @@ msgstr "Ha fallat la recuperació de la carpeta de correus: %1"
 #, kde-format
 msgid "No mail folder found"
 msgstr "No s'ha trobat cap carpeta de correu"
+
+#: src/tools/listmails/listmailstool.cpp:28
+#: src/tools/mailsearch/searchmailtool.cpp:49
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument %1 must be a boolean"
+msgstr "L'argument «read» ha de ser un booleà"
+
+#: src/tools/listmails/listmailstool.cpp:41
+#, fuzzy, kde-format
+#| msgid "List Mail Folders"
+msgid "List Mails"
+msgstr "Llista de carpetes de correu"
+
+#: src/tools/listmails/listmailstool.cpp:61
+#: src/tools/movemailtool/movemailtool.cpp:73
+#, kde-format
+msgid "Argument folder_id must be a positive integer"
+msgstr "L'argument «folder_id» ha de ser un enter positiu"
+
+#: src/tools/listmails/listmailstool.cpp:78
+#: src/tools/mailsearch/searchmailtool.cpp:121
+#, kde-format
+msgid "Argument limit must be an integer between 1 and %1"
+msgstr "L'argument «límit» ha de ser un enter entre 1 i %1"
+
+#: src/tools/listmails/listmailstool.cpp:83
+#: src/tools/mailsearch/searchmailtool.cpp:126
+#, kde-format
+msgid "Argument limit must be an integer"
+msgstr "L'argument «límit» ha de ser un enter"
+
+#: src/tools/listmails/listmailstool.cpp:92
+#, fuzzy, kde-format
+#| msgid "Argument due must be an ISO 8601 date or date-time"
+msgid "Argument since must be an ISO 8601 date or date-time"
+msgstr "L'argument «venciment» ha de ser una data ISO 8601 o data-hora"
+
+#: src/tools/listmails/listmailstooljob.cpp:58
+#, fuzzy, kde-format
+#| msgid "Mail id must be a positive integer"
+msgid "Folder id must be a positive integer"
+msgstr "L'«id del correu» ha de ser un enter positiu"
+
+#: src/tools/listmails/listmailstooljob.cpp:63
+#, kde-format
+msgid "No matching mail in folder %1 (%2 mails, %3 unread)"
+msgstr ""
+
+#: src/tools/listmails/listmailstooljob.cpp:149
+#, kde-format
+msgid "Folder %1: %2 mails, %3 unread, %4 matching, %5 shown"
+msgstr ""
 
 #: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
 #, kde-format
@@ -955,43 +1240,39 @@ msgstr "Llista els transports de correu"
 msgid "No Mail Transport found"
 msgstr "No s'ha trobat cap transport de correu"
 
-#: src/tools/mailsearch/searchmailtool.cpp:27
-#, kde-format
-msgid "Search Mail"
-msgstr "Cerca correu"
-
-#: src/tools/mailsearch/searchmailtool.cpp:67
-#, kde-format
-msgid "Unknown mail field: %1"
-msgstr "Camp desconegut de correu: %1"
-
-#: src/tools/mailsearch/searchmailtool.cpp:71
-#, kde-format
-msgid "Argument field must be a string"
-msgstr "L'argument «camp» ha de ser una cadena"
-
-#: src/tools/mailsearch/searchmailtool.cpp:79
-#, kde-format
-msgid "Argument limit must be an integer between 1 and %1"
-msgstr "L'argument «límit» ha de ser un enter entre 1 i %1"
-
-#: src/tools/mailsearch/searchmailtool.cpp:84
-#, kde-format
-msgid "Argument limit must be an integer"
-msgstr "L'argument «límit» ha de ser un enter"
-
-#: src/tools/mailsearch/searchmailtooljob.cpp:97
-#, kde-format
-msgid "Mail search failed: %1"
-msgstr "Ha fallat la cerca del correu: %1"
-
-#: src/tools/mailsearch/searchmailtooljob.cpp:113
+#: src/tools/mailcommon/mailtoolutils.cpp:26
 #: src/tools/readmailtool/readmailtooljob.cpp:193
 #, kde-format
 msgid "(No subject)"
 msgstr "(Sense assumpte)"
 
-#: src/tools/mailsearch/searchmailtooljob.cpp:136
+#: src/tools/mailsearch/searchmailtool.cpp:62
+#, kde-format
+msgid "Search Mail"
+msgstr "Cerca correu"
+
+#: src/tools/mailsearch/searchmailtool.cpp:109
+#, kde-format
+msgid "Unknown mail field: %1"
+msgstr "Camp desconegut de correu: %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:113
+#, kde-format
+msgid "Argument field must be a string"
+msgstr "L'argument «camp» ha de ser una cadena"
+
+#: src/tools/mailsearch/searchmailtool.cpp:132
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument folder_ids must be an array of positive integers"
+msgstr "L'argument «contact_ids» ha de ser una matriu d'enters positius"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:119
+#, kde-format
+msgid "Mail search failed: %1"
+msgstr "Ha fallat la cerca del correu: %1"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:131
 #, kde-format
 msgid "No mail found for “%1”"
 msgstr "No s'ha trobat cap correu per a «%1»"
@@ -1001,27 +1282,46 @@ msgstr "No s'ha trobat cap correu per a «%1»"
 msgid "Mark Mail"
 msgstr "Marca el correu"
 
-#: src/tools/markmailtool/markmailtool.cpp:70
+#: src/tools/markmailtool/markmailtool.cpp:73
 #, kde-format
 msgid "Argument read must be a boolean"
 msgstr "L'argument «read» ha de ser un booleà"
 
-#: src/tools/markmailtool/markmailtool.cpp:76
+#: src/tools/markmailtool/markmailtool.cpp:79
 #, kde-format
 msgid "Argument important must be a boolean"
 msgstr "L'argument «important» ha de ser un booleà"
 
-#: src/tools/markmailtool/markmailtool.cpp:80
-#, kde-format
-msgid "At least one of read or important must be given"
+#: src/tools/markmailtool/markmailtool.cpp:85
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument ignored must be a boolean"
+msgstr "L'argument «read» ha de ser un booleà"
+
+#: src/tools/markmailtool/markmailtool.cpp:91
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument spam must be a boolean"
+msgstr "L'argument «read» ha de ser un booleà"
+
+#: src/tools/markmailtool/markmailtool.cpp:97
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument toact must be a boolean"
+msgstr "L'argument «read» ha de ser un booleà"
+
+#: src/tools/markmailtool/markmailtool.cpp:101
+#, fuzzy, kde-format
+#| msgid "At least one of read or important must be given"
+msgid "At least one of read, important, ignored, spam or toact must be given"
 msgstr "Com a mínim s'ha d'indicar «read» o «important»"
 
-#: src/tools/markmailtool/markmailtooljob.cpp:75
+#: src/tools/markmailtool/markmailtooljob.cpp:97
 #, kde-format
 msgid "Mail modification failed: %1"
 msgstr "Ha fallat la modificació del correu: %1"
 
-#: src/tools/markmailtool/markmailtooljob.cpp:78
+#: src/tools/markmailtool/markmailtooljob.cpp:100
 #, kde-format
 msgid "Mail %1 modified"
 msgstr "S'ha modificat el correu %1"
@@ -1089,11 +1389,6 @@ msgstr "L'argument «carpeta» ha de ser una cadena"
 #, kde-format
 msgid "Argument folder must not be empty"
 msgstr "L'argument «carpeta» no pot ser buit"
-
-#: src/tools/movemailtool/movemailtool.cpp:73
-#, kde-format
-msgid "Argument folder_id must be a positive integer"
-msgstr "L'argument «folder_id» ha de ser un enter positiu"
 
 #: src/tools/movemailtool/movemailtool.cpp:80
 #: src/tools/movemailtool/movemailtooljob.cpp:52

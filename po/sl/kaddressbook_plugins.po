@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 21:36+0000\n"
-"PO-Revision-Date: 2025-08-20 14:20+0200\n"
+"PO-Revision-Date: 2026-12-07 09:45+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #: checkgravatar/checkgravatarplugininterface.cpp:37
 #, kde-format
@@ -243,7 +243,7 @@ msgstr "Vir bloga"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:76
 #, kde-format
 msgid "HomePage"
-msgstr ""
+msgstr "Domača stran"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:82
 #, kde-format
@@ -268,7 +268,7 @@ msgstr "Pomočnik"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:100
 #, kde-format
 msgid "FreeBusy"
-msgstr ""
+msgstr "ProstoZasedeno"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:106
 #, kde-format
@@ -278,7 +278,7 @@ msgstr "Partner"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:109
 #, kde-format
 msgid "Keys"
-msgstr ""
+msgstr "Ključi"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format

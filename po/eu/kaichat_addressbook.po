@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-07 05:56+0000\n"
 "PO-Revision-Date: 2026-09-12 23:30+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -54,8 +54,8 @@ msgstr "Helbide-libururako tresna-plugina konfiguratu"
 
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
-msgid "Get Email..."
-msgstr "E-posta lortu…"
+msgid "Searching address book…"
+msgstr ""
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
@@ -91,6 +91,9 @@ msgstr "Ez da %1(e)ren helbiderik aurkitu"
 #, kde-format
 msgid "Address found for %1 is %2"
 msgstr "%1(e)rentzat aurkitutako helbidea %2 da"
+
+#~ msgid "Get Email..."
+#~ msgstr "E-posta lortu…"
 
 #~ msgid "Get email address"
 #~ msgstr "E-posta helbidea lortu"

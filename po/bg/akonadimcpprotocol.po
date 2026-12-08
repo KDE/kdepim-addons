@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:07+0000\n"
-"PO-Revision-Date: 2026-11-28 10:06+0100\n"
+"POT-Creation-Date: 2026-12-08 01:01+0000\n"
+"PO-Revision-Date: 2026-12-07 21:20+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -51,25 +51,23 @@ msgid "List supported MCP tools and exit."
 msgstr "Извеждане на списък с поддържаните инструменти на MCP и изход."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "List supported MCP tools and exit."
+#, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr "Извеждане на списък с поддържаните инструменти на MCP и изход."
+msgstr "Списък с поддържаните инструменти на MCP с техните аргументи и изход."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:34
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Замяна на съществуващ екземпляр."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:62
 #, kde-format
 msgid "List of Tools:"
 msgstr "Списък с инструменти:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:62
+#: src/apps/akonadimcpprotocolmanager.cpp:69
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Управление на информация от Akonadi"
@@ -96,10 +94,161 @@ msgid "Maintainer"
 msgstr "Поддръжка"
 
 #: src/apps/main.cpp:70
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server"
+#, kde-format
 msgid "Akonadi MCP Server is already running."
-msgstr "MCP сървър на Akonadi"
+msgstr "MCP сървърът на Akonadi вече е стартиран."
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:21
+#, kde-format
+msgid "Akonadi Create Collection"
+msgstr ""
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
+#, fuzzy, kde-format
+#| msgid "Argument id must be a positive integer"
+msgid "Argument parent_id must be a positive integer"
+msgstr "Аргументът id трябва да бъде положително цяло число"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
+#, fuzzy, kde-format
+#| msgid "Argument note must be a string"
+msgid "Argument name must be a string"
+msgstr "Бележката към аргумента трябва да бъде низ"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
+#, fuzzy, kde-format
+#| msgid "Argument folder must not be empty"
+msgid "Argument name must not be empty"
+msgstr "Аргументът за папка не трябва да бъде празен"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:53
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:57
+#, fuzzy, kde-format
+#| msgid "Argument name must be a non-empty string"
+msgid "Argument name must not contain '/'"
+msgstr "Името на аргумента трябва да бъде непразен низ"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
+#, fuzzy, kde-format
+#| msgid "Contact id must be a positive integer"
+msgid "Parent collection id must be a positive integer"
+msgstr "Идентификаторът на контакта трябва да бъде положително цяло число"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:40
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
+#, fuzzy, kde-format
+#| msgid "Argument folder must not be empty"
+msgid "Collection name must not be empty"
+msgstr "Аргументът за папка не трябва да бъде празен"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
+#, fuzzy, kde-format
+#| msgid "Contact fetch failed: %1"
+msgid "Collection fetch failed: %1"
+msgstr "Грешка при извличане на контакти: %1"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
+#, fuzzy, kde-format
+#| msgid "Contact %1 not found"
+msgid "Collection %1 not found"
+msgstr "Контакт %1 не е намерен"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
+#, kde-format
+msgid "Collection %1 does not allow creating sub-collections"
+msgstr ""
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:78
+#, fuzzy, kde-format
+#| msgid "Contact creation failed: %1"
+msgid "Collection creation failed: %1"
+msgstr "Грешка при създаване на контакт: %1"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:82
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "Collection “%1” created (id: %2) in collection %3"
+msgstr "Самоличност „%1“ създадена (uoid %2)"
+
+#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
+#, kde-format
+msgid "Akonadi List Tags"
+msgstr ""
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
+#, fuzzy, kde-format
+#| msgid "Mail fetch failed: %1"
+msgid "Tag fetch failed: %1"
+msgstr "Грешка при изтегляне на поща: %1"
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
+#, fuzzy, kde-format
+#| msgid "No to-do found"
+msgid "No tag found"
+msgstr "Няма намерени задачи"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Rename Collection"
+msgstr ""
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
+#: src/tools/deletecontacttool/deletecontacttool.cpp:47
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
+#: src/tools/editmailtool/editmailtool.cpp:46
+#: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/markmailtool/markmailtool.cpp:67
+#: src/tools/movemailtool/movemailtool.cpp:54
+#: src/tools/openmailtool/openmailtool.cpp:45
+#: src/tools/readmailtool/readmailtool.cpp:56
+#: src/tools/replymailtool/replymailtool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:61
+#: src/tools/updateincidencetool/updateincidencetool.cpp:70
+#, kde-format
+msgid "Argument id must be a positive integer"
+msgstr "Аргументът id трябва да бъде положително цяло число"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
+#, fuzzy, kde-format
+#| msgid "Contact id must be a positive integer"
+msgid "Collection id must be a positive integer"
+msgstr "Идентификаторът на контакта трябва да бъде положително цяло число"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
+#, kde-format
+msgid "Collection %1 cannot be renamed"
+msgstr ""
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
+#, fuzzy, kde-format
+#| msgid "Mail folder “%1” is read-only"
+msgid "Collection %1 is read-only"
+msgstr "Пощенската папка „%1“ е само за четене"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
+#, fuzzy, kde-format
+#| msgid "Mail %1 is already in folder “%2”"
+msgid "Collection %1 is already named “%2”"
+msgstr "Имейл %1 вече се намира в папка „%2“"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:89
+#, fuzzy, kde-format
+#| msgid "Creation failed: %1"
+msgid "Collection rename failed: %1"
+msgstr "Грешка при създаване: %1"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
+#, kde-format
+msgid "Collection %1 renamed from “%2” to “%3”"
+msgstr ""
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -111,9 +260,102 @@ msgstr "Статус на ресурсите на Akonadi"
 msgid "No Akonadi resource found"
 msgstr "Няма намерени ресурси на Akonadi"
 
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi Resources Status"
+msgid "Akonadi Set Resource Online"
+msgstr "Статус на ресурсите на Akonadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
+#, fuzzy, kde-format
+#| msgid "Argument email must be a non-empty string"
+msgid "Argument id must be a non-empty string"
+msgstr "Аргументът за имейл трябва да бъде непразен низ"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:48
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument online must be a boolean"
+msgstr "Прочитаният аргумент трябва да бъде булеви стойност"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:54
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:46
+#, fuzzy, kde-format
+#| msgid "No Akonadi resource found"
+msgid "No Akonadi resource %1 found"
+msgstr "Няма намерени ресурси на Akonadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
+#, fuzzy, kde-format
+#| msgid "Akonadi MCP Server is already running."
+msgid "Akonadi resource %1 is already online"
+msgstr "MCP сървърът на Akonadi вече е стартиран."
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
+#, fuzzy, kde-format
+#| msgid "Akonadi MCP Server is already running."
+msgid "Akonadi resource %1 is already offline"
+msgstr "MCP сървърът на Akonadi вече е стартиран."
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
+#, fuzzy, kde-format
+#| msgid "No Akonadi resource found"
+msgid "Akonadi resource %1 switched online"
+msgstr "Няма намерени ресурси на Akonadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
+#, fuzzy, kde-format
+#| msgid "No Akonadi resource found"
+msgid "Akonadi resource %1 switched offline"
+msgstr "Няма намерени ресурси на Akonadi"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:21
+#, kde-format
+msgid "Akonadi Sync Collection"
+msgstr ""
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:51
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument recursive must be a boolean"
+msgstr "Прочитаният аргумент трябва да бъде булеви стойност"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:61
+#, kde-format
+msgid "Collection %1 cannot be synchronized"
+msgstr ""
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:65
+#, kde-format
+msgid "Akonadi resource %1 of collection %2 is offline"
+msgstr ""
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:69
+#, kde-format
+msgid "Synchronization of collection %1 started"
+msgstr ""
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi Resources Status"
+msgid "Akonadi Sync Resource"
+msgstr "Статус на ресурсите на Akonadi"
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:50
+#, fuzzy, kde-format
+#| msgid "No Akonadi resource found"
+msgid "Akonadi resource %1 is offline"
+msgstr "Няма намерени ресурси на Akonadi"
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:54
+#, kde-format
+msgid "Synchronization of Akonadi resource %1 started"
+msgstr ""
+
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
-#: src/tools/listcalendars/listcalendarstooljob.cpp:61
+#: src/tools/listcalendars/listcalendarstooljob.cpp:59
 #, kde-format
 msgid "Calendar fetch failed: %1"
 msgstr "Грешка при извличане на календара: %1"
@@ -270,14 +512,14 @@ msgstr "Търсене на група контакти"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
 #: src/tools/contactsearchtool/contactsearchtool.cpp:41
-#: src/tools/mailsearch/searchmailtool.cpp:48
+#: src/tools/mailsearch/searchmailtool.cpp:90
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "Аргументът за заявка трябва да бъде непразен низ"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
 #: src/tools/contactsearchtool/contactsearchtooljob.cpp:38
-#: src/tools/mailsearch/searchmailtooljob.cpp:57
+#: src/tools/mailsearch/searchmailtooljob.cpp:63
 #, kde-format
 msgid "Search string must be a non-empty string"
 msgstr "Низът за търсене трябва да бъде непразен низ"
@@ -708,7 +950,7 @@ msgstr "Изтриване на контакт"
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
 #: src/tools/forwardmailtool/forwardmailtool.cpp:49
-#: src/tools/markmailtool/markmailtool.cpp:59
+#: src/tools/markmailtool/markmailtool.cpp:62
 #: src/tools/movemailtool/movemailtool.cpp:49
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
@@ -718,21 +960,6 @@ msgstr "Изтриване на контакт"
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "Аргументът id трябва да бъде цяло число"
-
-#: src/tools/deletecontacttool/deletecontacttool.cpp:47
-#: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
-#: src/tools/editmailtool/editmailtool.cpp:46
-#: src/tools/forwardmailtool/forwardmailtool.cpp:54
-#: src/tools/markmailtool/markmailtool.cpp:64
-#: src/tools/movemailtool/movemailtool.cpp:54
-#: src/tools/openmailtool/openmailtool.cpp:45
-#: src/tools/readmailtool/readmailtool.cpp:56
-#: src/tools/replymailtool/replymailtool.cpp:69
-#: src/tools/updatecontacttool/updatecontacttool.cpp:61
-#: src/tools/updateincidencetool/updateincidencetool.cpp:70
-#, kde-format
-msgid "Argument id must be a positive integer"
-msgstr "Аргументът id трябва да бъде положително цяло число"
 
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
@@ -811,7 +1038,7 @@ msgstr "Редактиране на имейл"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:39
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
-#: src/tools/markmailtool/markmailtooljob.cpp:43
+#: src/tools/markmailtool/markmailtooljob.cpp:58
 #: src/tools/movemailtool/movemailtooljob.cpp:50
 #: src/tools/openmailtool/openmailtooljob.cpp:32
 #: src/tools/readmailtool/readmailtooljob.cpp:107
@@ -820,7 +1047,8 @@ msgid "Mail id must be a positive integer"
 msgstr "Идентификаторът на имейла трябва да бъде положително цяло число"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:53
-#: src/tools/markmailtool/markmailtooljob.cpp:56
+#: src/tools/listmails/listmailstooljob.cpp:125
+#: src/tools/markmailtool/markmailtooljob.cpp:71
 #: src/tools/movemailtool/movemailtooljob.cpp:65
 #: src/tools/readmailtool/readmailtooljob.cpp:151
 #, kde-format
@@ -828,7 +1056,7 @@ msgid "Mail fetch failed: %1"
 msgstr "Грешка при изтегляне на поща: %1"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:58
-#: src/tools/markmailtool/markmailtooljob.cpp:61
+#: src/tools/markmailtool/markmailtooljob.cpp:76
 #: src/tools/movemailtool/movemailtooljob.cpp:70
 #: src/tools/readmailtool/readmailtooljob.cpp:156
 #, kde-format
@@ -914,7 +1142,7 @@ msgstr "Не е намерена адресна книга"
 msgid "List Calendars"
 msgstr "Списък с календари"
 
-#: src/tools/listcalendars/listcalendarstooljob.cpp:84
+#: src/tools/listcalendars/listcalendarstooljob.cpp:82
 #, kde-format
 msgid "No calendar found"
 msgstr "Не е намерен календар"
@@ -930,72 +1158,118 @@ msgid "No Identity found"
 msgstr "Няма намерена самоличност"
 
 #: src/tools/listmailfolders/listmailfolderstool.cpp:21
-#, fuzzy, kde-format
-#| msgid "List Calendars"
+#, kde-format
 msgid "List Mail Folders"
-msgstr "Списък с календари"
+msgstr "Списък с пощенски папки"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
+#: src/tools/listmails/listmailstooljob.cpp:77
 #: src/tools/movemailtool/movemailtooljob.cpp:88
 #, kde-format
 msgid "Mail folder fetch failed: %1"
 msgstr "Грешка при извличане на пощенската папка: %1"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:64
-#, fuzzy, kde-format
-#| msgid "No Drafts folder found"
+#, kde-format
 msgid "No mail folder found"
-msgstr "Не е намерена папка за чернови"
+msgstr "Не е намерена папка за поща"
 
-#: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
+#: src/tools/listmails/listmailstool.cpp:28
+#: src/tools/mailsearch/searchmailtool.cpp:49
 #, fuzzy, kde-format
-#| msgid "Create Mail Transport"
-msgid "List Mail Transports"
-msgstr "Създаване на транспорт за поща"
+#| msgid "Argument read must be a boolean"
+msgid "Argument %1 must be a boolean"
+msgstr "Прочитаният аргумент трябва да бъде булеви стойност"
 
-#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
+#: src/tools/listmails/listmailstool.cpp:41
 #, fuzzy, kde-format
-#| msgid "No mail transport found with id %1"
-msgid "No Mail Transport found"
-msgstr "Не е намерен транспорт за поща с идентификатор %1"
+#| msgid "List Mail Folders"
+msgid "List Mails"
+msgstr "Списък с пощенски папки"
 
-#: src/tools/mailsearch/searchmailtool.cpp:27
+#: src/tools/listmails/listmailstool.cpp:61
+#: src/tools/movemailtool/movemailtool.cpp:73
 #, kde-format
-msgid "Search Mail"
-msgstr "Търсене на поща"
+msgid "Argument folder_id must be a positive integer"
+msgstr "Аргументът folder_id трябва да бъде положително цяло число"
 
-#: src/tools/mailsearch/searchmailtool.cpp:67
-#, kde-format
-msgid "Unknown mail field: %1"
-msgstr "Непознато поле на имейла: %1"
-
-#: src/tools/mailsearch/searchmailtool.cpp:71
-#, kde-format
-msgid "Argument field must be a string"
-msgstr "Полето за аргумент трябва да бъде низ"
-
-#: src/tools/mailsearch/searchmailtool.cpp:79
+#: src/tools/listmails/listmailstool.cpp:78
+#: src/tools/mailsearch/searchmailtool.cpp:121
 #, kde-format
 msgid "Argument limit must be an integer between 1 and %1"
 msgstr "Лимитът на аргументите трябва да бъде цяло число между 1 и %1"
 
-#: src/tools/mailsearch/searchmailtool.cpp:84
+#: src/tools/listmails/listmailstool.cpp:83
+#: src/tools/mailsearch/searchmailtool.cpp:126
 #, kde-format
 msgid "Argument limit must be an integer"
 msgstr "Лимитът на аргументите трябва да бъде цяло число"
 
-#: src/tools/mailsearch/searchmailtooljob.cpp:97
-#, kde-format
-msgid "Mail search failed: %1"
-msgstr "Грешка при търсене на поща: %1"
+#: src/tools/listmails/listmailstool.cpp:92
+#, fuzzy, kde-format
+#| msgid "Argument due must be an ISO 8601 date or date-time"
+msgid "Argument since must be an ISO 8601 date or date-time"
+msgstr "Аргументът due трябва да бъде дата или дата и час в ISO 8601 формат"
 
-#: src/tools/mailsearch/searchmailtooljob.cpp:113
+#: src/tools/listmails/listmailstooljob.cpp:58
+#, fuzzy, kde-format
+#| msgid "Mail id must be a positive integer"
+msgid "Folder id must be a positive integer"
+msgstr "Идентификаторът на имейла трябва да бъде положително цяло число"
+
+#: src/tools/listmails/listmailstooljob.cpp:63
+#, kde-format
+msgid "No matching mail in folder %1 (%2 mails, %3 unread)"
+msgstr ""
+
+#: src/tools/listmails/listmailstooljob.cpp:149
+#, kde-format
+msgid "Folder %1: %2 mails, %3 unread, %4 matching, %5 shown"
+msgstr ""
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
+#, kde-format
+msgid "List Mail Transports"
+msgstr "Списък с транспорти за поща"
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
+#, kde-format
+msgid "No Mail Transport found"
+msgstr "Не е намерен транспорт за поща"
+
+#: src/tools/mailcommon/mailtoolutils.cpp:26
 #: src/tools/readmailtool/readmailtooljob.cpp:193
 #, kde-format
 msgid "(No subject)"
 msgstr "(Няма тема)"
 
-#: src/tools/mailsearch/searchmailtooljob.cpp:136
+#: src/tools/mailsearch/searchmailtool.cpp:62
+#, kde-format
+msgid "Search Mail"
+msgstr "Търсене на поща"
+
+#: src/tools/mailsearch/searchmailtool.cpp:109
+#, kde-format
+msgid "Unknown mail field: %1"
+msgstr "Непознато поле на имейла: %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:113
+#, kde-format
+msgid "Argument field must be a string"
+msgstr "Полето за аргумент трябва да бъде низ"
+
+#: src/tools/mailsearch/searchmailtool.cpp:132
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument folder_ids must be an array of positive integers"
+msgstr "Аргументът contact_ids трябва да бъде масив от положителни цели числа"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:119
+#, kde-format
+msgid "Mail search failed: %1"
+msgstr "Грешка при търсене на поща: %1"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:131
 #, kde-format
 msgid "No mail found for “%1”"
 msgstr "Няма намерени имейли за „%1“"
@@ -1005,72 +1279,84 @@ msgstr "Няма намерени имейли за „%1“"
 msgid "Mark Mail"
 msgstr "Маркиране на пощата"
 
-#: src/tools/markmailtool/markmailtool.cpp:70
+#: src/tools/markmailtool/markmailtool.cpp:73
 #, kde-format
 msgid "Argument read must be a boolean"
 msgstr "Прочитаният аргумент трябва да бъде булеви стойност"
 
-#: src/tools/markmailtool/markmailtool.cpp:76
+#: src/tools/markmailtool/markmailtool.cpp:79
 #, kde-format
 msgid "Argument important must be a boolean"
 msgstr "Аргументът important трябва да бъде булеви стойности"
 
-#: src/tools/markmailtool/markmailtool.cpp:80
-#, kde-format
-msgid "At least one of read or important must be given"
+#: src/tools/markmailtool/markmailtool.cpp:85
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument ignored must be a boolean"
+msgstr "Прочитаният аргумент трябва да бъде булеви стойност"
+
+#: src/tools/markmailtool/markmailtool.cpp:91
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument spam must be a boolean"
+msgstr "Прочитаният аргумент трябва да бъде булеви стойност"
+
+#: src/tools/markmailtool/markmailtool.cpp:97
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument toact must be a boolean"
+msgstr "Прочитаният аргумент трябва да бъде булеви стойност"
+
+#: src/tools/markmailtool/markmailtool.cpp:101
+#, fuzzy, kde-format
+#| msgid "At least one of read or important must be given"
+msgid "At least one of read, important, ignored, spam or toact must be given"
 msgstr "Трябва да бъде посочен поне един от признаците „прочетено“ или „важно“"
 
-#: src/tools/markmailtool/markmailtooljob.cpp:75
+#: src/tools/markmailtool/markmailtooljob.cpp:97
 #, kde-format
 msgid "Mail modification failed: %1"
 msgstr "Грешка при модификация на пощата: %1"
 
-#: src/tools/markmailtool/markmailtooljob.cpp:78
+#: src/tools/markmailtool/markmailtooljob.cpp:100
 #, kde-format
 msgid "Mail %1 modified"
 msgstr "Имейл %1 променен"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
-#, fuzzy, kde-format
-#| msgid "No Identity found"
+#, kde-format
 msgid "Modify Identity"
-msgstr "Няма намерена самоличност"
+msgstr "Редактиране на самоличност"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Argument to must be an array of strings"
+#, kde-format
 msgid "Argument %1 must be an array of strings"
-msgstr "Аргументът трябва да бъде масив от низове"
+msgstr "Аргументът %1 трябва да бъде масив от низове"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
-#, fuzzy, kde-format
-#| msgid "Argument identity must be a positive integer"
+#, kde-format
 msgid "Argument identity_id must be a non-negative integer"
-msgstr "Аргументът за идентификатор трябва да бъде положително цяло число"
+msgstr "Аргументът identity_id трябва да бъде неотрицателно цяло число"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
-#, fuzzy, kde-format
-#| msgid "No mail transport found with id %1"
+#, kde-format
 msgid "No identity found with id %1"
-msgstr "Не е намерен транспорт за поща с идентификатор %1"
+msgstr "Не е намерена идентичност с идентификатор %1"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
-#, fuzzy, kde-format
-#| msgid "Argument due must be a string"
+#, kde-format
 msgid "Argument %1 must be a string"
-msgstr "Аргументът due трябва да бъде низ"
+msgstr "Аргументът %1 трябва да бъде низ"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:130
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument identity_name must be a non-empty string"
-msgstr "Името на аргумента трябва да бъде непразен низ"
+msgstr "Аргументът identity_name трябва да бъде непразен низ"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:134
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "An identity named “%1” already exists"
-msgstr "Самоличност „%1“ създадена (uoid %2)"
+msgstr "Самоличност с име „%1“ вече съществува"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:151
 #, kde-format
@@ -1078,12 +1364,13 @@ msgid ""
 "Argument email_aliases cannot be combined with add_email_aliases or "
 "remove_email_aliases"
 msgstr ""
+"Аргументът email_aliases не може да се комбинира с add_email_aliases или "
+"remove_email_aliases"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:229
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Identity “%1” modified (uoid %2)"
-msgstr "Самоличност „%1“ създадена (uoid %2)"
+msgstr "Самоличност „%1“ e променена (uoid %2)"
 
 #: src/tools/movemailtool/movemailtool.cpp:25
 #, kde-format
@@ -1099,11 +1386,6 @@ msgstr "Аргументът „папка“ трябва да бъде низ"
 #, kde-format
 msgid "Argument folder must not be empty"
 msgstr "Аргументът за папка не трябва да бъде празен"
-
-#: src/tools/movemailtool/movemailtool.cpp:73
-#, kde-format
-msgid "Argument folder_id must be a positive integer"
-msgstr "Аргументът folder_id трябва да бъде положително цяло число"
 
 #: src/tools/movemailtool/movemailtool.cpp:80
 #: src/tools/movemailtool/movemailtooljob.cpp:52
@@ -1180,31 +1462,29 @@ msgstr ""
 "възможни"
 
 #: src/tools/readmailtool/readmailtool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Create Mail"
+#, kde-format
 msgid "Read Mail"
-msgstr "Създаване на имейл"
+msgstr "Четене на имейл"
 
 #: src/tools/readmailtool/readmailtool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Argument limit must be an integer between 1 and %1"
+#, kde-format
 msgid "Argument max_length must be an integer between %1 and %2"
-msgstr "Лимитът на аргументите трябва да бъде цяло число между 1 и %1"
+msgstr "Аргументът max_length трябва да бъде цяло число между %1 и %2"
 
 #: src/tools/readmailtool/readmailtooljob.cpp:79
 #, kde-format
 msgid "(Unnamed)"
-msgstr ""
+msgstr "(Неозаглавен)"
 
 #: src/tools/readmailtool/readmailtooljob.cpp:239
 #, kde-format
 msgid "(No text body)"
-msgstr ""
+msgstr "(Няма тяло на съобщението)"
 
 #: src/tools/readmailtool/readmailtooljob.cpp:242
 #, kde-format
 msgid "[Body truncated, %1 of %2 characters shown]"
-msgstr ""
+msgstr "[Текстът е съкратен, показани са %1 от %2 знака]"
 
 #: src/tools/replymailtool/replymailtool.cpp:44
 #, kde-format

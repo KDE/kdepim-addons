@@ -17,8 +17,8 @@ msgstr ""
 "Project-Id-Version: kcontactmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 21:36+0000\n"
-"PO-Revision-Date: 2024-11-15 16:43+0300\n"
-"Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
+"PO-Revision-Date: 2026-12-07 07:43+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -253,10 +253,9 @@ msgid "Blog Feed"
 msgstr "Блог"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:76
-#, fuzzy, kde-format
-#| msgid "Homepage:"
+#, kde-format
 msgid "HomePage"
-msgstr "Веб-сайт:"
+msgstr "Веб-сайт"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:82
 #, kde-format
@@ -279,10 +278,9 @@ msgid "Assistant"
 msgstr "Секретарь"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:100
-#, fuzzy, kde-format
-#| msgid "Free/Busy:"
+#, kde-format
 msgid "FreeBusy"
-msgstr "Занятое время:"
+msgstr "Занятое время"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:106
 #, kde-format
@@ -292,7 +290,7 @@ msgstr "Супруг(а)"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:109
 #, kde-format
 msgid "Keys"
-msgstr ""
+msgstr "Ключи"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format

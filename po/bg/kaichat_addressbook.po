@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-07 05:56+0000\n"
 "PO-Revision-Date: 2025-11-07 18:43+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -44,8 +44,8 @@ msgstr " Конфигуриране на плъгина за инструмен�
 
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
-msgid "Get Email..."
-msgstr " Получаване на имейл..."
+msgid "Searching address book…"
+msgstr ""
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
@@ -81,3 +81,6 @@ msgstr " Не е намерен адрес за %1"
 #, kde-format
 msgid "Address found for %1 is %2"
 msgstr " Намереният адрес за %1 е %2"
+
+#~ msgid "Get Email..."
+#~ msgstr " Получаване на имейл..."

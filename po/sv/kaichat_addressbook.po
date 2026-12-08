@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 07:29+0000\n"
+"POT-Creation-Date: 2026-12-07 05:56+0000\n"
 "PO-Revision-Date: 2026-07-07 10:26+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -43,8 +43,8 @@ msgstr "Anpassa verktygsinsticksprogrammet adressbok"
 
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
-msgid "Get Email..."
-msgstr "Hämta e-post..."
+msgid "Searching address book…"
+msgstr ""
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
@@ -80,6 +80,9 @@ msgstr "Ingen adress hittades för %1"
 #, kde-format
 msgid "Address found for %1 is %2"
 msgstr "Adressen som hittades för %1 är %2"
+
+#~ msgid "Get Email..."
+#~ msgstr "Hämta e-post..."
 
 #~ msgid "Get email address"
 #~ msgstr "Hämta e-postadress"
