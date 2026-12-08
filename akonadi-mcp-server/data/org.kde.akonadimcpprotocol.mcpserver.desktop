@@ -5,6 +5,7 @@
 Type=Service
 Name=Akonadi MCP
 Name[ar]=أكونادي MCP
+Name[bg]=Akonadi MCP
 Name[ca]=MCP d'Akonadi
 Name[cs]=Akonadi MCP
 Name[es]=Akonadi MCP
@@ -18,6 +19,7 @@ Name[tr]=Akonadi MCP
 Name[uk]=MCP Akonadi
 Comment=Control the Akonadi Data
 Comment[ar]=تحكّم في بيانات أكونادي
+Comment[bg]=Контрол на данните на Akonadi
 Comment[ca]=Controla les dades de l'Akonadi
 Comment[cs]=Správa dat Akonadi
 Comment[es]=Controlar los datos de Akonadi
