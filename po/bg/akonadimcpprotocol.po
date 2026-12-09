@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 03:12+0000\n"
-"PO-Revision-Date: 2026-11-24 22:24+0100\n"
+"PO-Revision-Date: 2026-12-08 19:33+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -259,7 +259,7 @@ msgstr "Създаване на група за контакти"
 #: updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
-msgstr "Името на аргумента трябва да бъде непразен низ"
+msgstr "Аргументът name  трябва да бъде непразен низ"
 
 #: createcontactgrouptool/createcontactgrouptool.cpp:79
 #, kde-format
