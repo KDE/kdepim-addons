@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
-"PO-Revision-Date: 2026-12-06 14:39+0100\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"PO-Revision-Date: 2026-12-08 11:31+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.04.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -71,7 +71,7 @@ msgstr "Vervang een bestaand exemplaar."
 msgid "List of Tools:"
 msgstr "Lijst met hulpmiddelen:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:69
+#: src/apps/akonadimcpprotocolmanager.cpp:70
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Beheer informatie uit Akonadi"
@@ -105,102 +105,90 @@ msgstr "Akonadi MCP-server is al actief."
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:21
 #, kde-format
 msgid "Akonadi Create Collection"
-msgstr ""
+msgstr "Akonadi Verzameling aanmaken"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
-#, fuzzy, kde-format
-#| msgid "Argument id must be a positive integer"
+#, kde-format
 msgid "Argument parent_id must be a positive integer"
-msgstr "Argument id moet een positief geheel getal zijn"
+msgstr "Argument parent_id moet een positief geheel getal zijn"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Argument note must be a string"
+#, kde-format
 msgid "Argument name must be a string"
-msgstr "Argument notitie(note) moet een tekenreeks zijn"
+msgstr "Argument naam moet een tekenreeks zijn"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
-#, fuzzy, kde-format
-#| msgid "Argument folder must not be empty"
+#, kde-format
 msgid "Argument name must not be empty"
-msgstr "Argument map moet niet leeg zijn"
+msgstr "Argument naam mag niet leeg zijn"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:53
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:57
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument name must not contain '/'"
-msgstr "Argument moet een niet-lege tekenreeks zijn"
+msgstr "Argument naam mag geen '/' bevatten"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Parent collection id must be a positive integer"
-msgstr "Contactpersoon-id moet een positief geheel getal zijn"
+msgstr "Ouder-verzameling-id moet een positief geheel getal zijn"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:40
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Argument folder must not be empty"
+#, kde-format
 msgid "Collection name must not be empty"
-msgstr "Argument map moet niet leeg zijn"
+msgstr "Verzameling-naam mag niet leeg zijn"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
-#, fuzzy, kde-format
-#| msgid "Contact fetch failed: %1"
+#, kde-format
 msgid "Collection fetch failed: %1"
-msgstr "Contactpersonen ophalen is mislukt: %1"
+msgstr "Verzameling ophalen is mislukt: %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Collection %1 not found"
-msgstr "Contactpersoon %1 niet gevonden"
+msgstr "Verzameling %1 niet gevonden"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
 #, kde-format
 msgid "Collection %1 does not allow creating sub-collections"
-msgstr ""
+msgstr "Verzameling %1 staat niet toe sub-verzamelingen aan te maken"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:78
-#, fuzzy, kde-format
-#| msgid "Contact creation failed: %1"
+#, kde-format
 msgid "Collection creation failed: %1"
-msgstr "Contactpersonen aanmaken is mislukt: %1"
+msgstr "Verzameling aanmaken is mislukt: %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Collection “%1” created (id: %2) in collection %3"
-msgstr "Transport “%1” aangemaakt (uoid %2)"
+msgstr "Verzameling “%1” aangemaakt (id %2) in verzameling %3"
 
 #: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
 #, kde-format
 msgid "Akonadi List Tags"
-msgstr ""
+msgstr "Akonadi Tags weergeven"
 
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
-#, fuzzy, kde-format
-#| msgid "Mail fetch failed: %1"
+#, kde-format
 msgid "Tag fetch failed: %1"
-msgstr "Ophalen e-mail is mislukt: %1"
+msgstr "Ophalen tag is mislukt: %1"
 
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
-#, fuzzy, kde-format
-#| msgid "No to-do found"
+#, kde-format
 msgid "No tag found"
-msgstr "Geen Te-doens gevonden"
+msgstr "Geen tag gevonden"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
 msgid "Akonadi Rename Collection"
-msgstr ""
+msgstr "Akonadi Hernoem verzameling"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
@@ -208,6 +196,7 @@ msgstr ""
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
 #: src/tools/editmailtool/editmailtool.cpp:46
 #: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:63
 #: src/tools/markmailtool/markmailtool.cpp:67
 #: src/tools/movemailtool/movemailtool.cpp:54
 #: src/tools/openmailtool/openmailtool.cpp:45
@@ -221,38 +210,34 @@ msgstr "Argument id moet een positief geheel getal zijn"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Collection id must be a positive integer"
-msgstr "Contactpersoon-id moet een positief geheel getal zijn"
+msgstr "Verzameling-id moet een positief geheel getal zijn"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
 #, kde-format
 msgid "Collection %1 cannot be renamed"
-msgstr ""
+msgstr "Verzameling %1 kan niet hernoemd worden"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
-#, fuzzy, kde-format
-#| msgid "Mail folder “%1” is read-only"
+#, kde-format
 msgid "Collection %1 is read-only"
-msgstr "E-mailmap “%1” is alleen-lezen"
+msgstr "Verzameling %1 is alleen-lezen"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
-#, fuzzy, kde-format
-#| msgid "Mail %1 is already in folder “%2”"
+#, kde-format
 msgid "Collection %1 is already named “%2”"
-msgstr "E-mail %1 is al in map “%2”"
+msgstr "Verzameling %1 heeft al de naam “%2”"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:89
-#, fuzzy, kde-format
-#| msgid "Creation failed: %1"
+#, kde-format
 msgid "Collection rename failed: %1"
-msgstr "Aanmaken is mislukt: %1"
+msgstr "Verzameling hernoemen is mislukt: %1"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
 #, kde-format
 msgid "Collection %1 renamed from “%2” to “%3”"
-msgstr ""
+msgstr "Verzameling %1 hernoemd van “%2” naar “%3”"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -265,97 +250,86 @@ msgid "No Akonadi resource found"
 msgstr "Geen Akonadi-hulpbron gevonden"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Set Resource Online"
-msgstr "Status van Akonadi-hulpbronnen"
+msgstr "Akonadi Hulpbron online zetten"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
-#, fuzzy, kde-format
-#| msgid "Argument email must be a non-empty string"
+#, kde-format
 msgid "Argument id must be a non-empty string"
-msgstr "Argument email moet een niet-lege tekenreeks zijn"
+msgstr "Argument-id moet een niet-lege tekenreeks zijn"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:48
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument online must be a boolean"
-msgstr "Argument read(gelezen) moet een boolean zijn"
+msgstr "Argument online moet een boolean zijn"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:54
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:46
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "No Akonadi resource %1 found"
-msgstr "Geen Akonadi-hulpbron gevonden"
+msgstr "Geen Akonadi-hulpbron %1 gevonden"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server is already running."
+#, kde-format
 msgid "Akonadi resource %1 is already online"
-msgstr "Akonadi MCP-server is al actief."
+msgstr "Akonadi hulpbron %1 is al online"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server is already running."
+#, kde-format
 msgid "Akonadi resource %1 is already offline"
-msgstr "Akonadi MCP-server is al actief."
+msgstr "Akonadi hulpbron %1 is al offline"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 switched online"
-msgstr "Geen Akonadi-hulpbron gevonden"
+msgstr "Akonadi-hulpbron %1 omgeschakeld naar online"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 switched offline"
-msgstr "Geen Akonadi-hulpbron gevonden"
+msgstr "Akonadi-hulpbron %1 omgeschakeld naar offline"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:21
 #, kde-format
 msgid "Akonadi Sync Collection"
-msgstr ""
+msgstr "Akonadi Verzameling synchroniseren"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:51
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument recursive must be a boolean"
-msgstr "Argument read(gelezen) moet een boolean zijn"
+msgstr "Argument recursief moet een boolean zijn"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:61
 #, kde-format
 msgid "Collection %1 cannot be synchronized"
-msgstr ""
+msgstr "Verzameling %1 kan niet gesynchroniseerd worden"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:65
 #, kde-format
 msgid "Akonadi resource %1 of collection %2 is offline"
-msgstr ""
+msgstr "Akonadi-hulpbron %1 van verzameling %2 is offline"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:69
 #, kde-format
 msgid "Synchronization of collection %1 started"
-msgstr ""
+msgstr "Synchronisatie van verzameling %1 is gestart"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Sync Resource"
-msgstr "Status van Akonadi-hulpbronnen"
+msgstr "Akonadi Synchronisatie-hulpbron"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:50
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 is offline"
-msgstr "Geen Akonadi-hulpbron gevonden"
+msgstr "Akonadi hulpbron %1 is offline"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:54
 #, kde-format
 msgid "Synchronization of Akonadi resource %1 started"
-msgstr ""
+msgstr "Synchronisatie van Akonadi-hulpbron %1 is gestart"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
@@ -948,6 +922,7 @@ msgstr "Contactpersoon verwijderen"
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
 #: src/tools/forwardmailtool/forwardmailtool.cpp:49
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:58
 #: src/tools/markmailtool/markmailtool.cpp:62
 #: src/tools/movemailtool/movemailtool.cpp:49
 #: src/tools/openmailtool/openmailtool.cpp:40
@@ -1036,27 +1011,30 @@ msgstr "E-mail bewerken"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:39
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:134
 #: src/tools/markmailtool/markmailtooljob.cpp:58
 #: src/tools/movemailtool/movemailtooljob.cpp:50
 #: src/tools/openmailtool/openmailtooljob.cpp:32
-#: src/tools/readmailtool/readmailtooljob.cpp:107
+#: src/tools/readmailtool/readmailtooljob.cpp:93
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "Mail-id moet een positief geheel getal zijn"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:53
 #: src/tools/listmails/listmailstooljob.cpp:125
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:165
 #: src/tools/markmailtool/markmailtooljob.cpp:71
 #: src/tools/movemailtool/movemailtooljob.cpp:65
-#: src/tools/readmailtool/readmailtooljob.cpp:151
+#: src/tools/readmailtool/readmailtooljob.cpp:137
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "Ophalen e-mail is mislukt: %1"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:58
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:170
 #: src/tools/markmailtool/markmailtooljob.cpp:76
 #: src/tools/movemailtool/movemailtooljob.cpp:70
-#: src/tools/readmailtool/readmailtooljob.cpp:156
+#: src/tools/readmailtool/readmailtooljob.cpp:142
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "E-mail %1 niet gevonden"
@@ -1171,16 +1149,14 @@ msgstr "Geen e-mailmap gevonden"
 
 #: src/tools/listmails/listmailstool.cpp:28
 #: src/tools/mailsearch/searchmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument %1 must be a boolean"
-msgstr "Argument read(gelezen) moet een boolean zijn"
+msgstr "Argument %1 moet een boolean zijn"
 
 #: src/tools/listmails/listmailstool.cpp:41
-#, fuzzy, kde-format
-#| msgid "List Mail Folders"
+#, kde-format
 msgid "List Mails"
-msgstr "E-mailmappen weergegeven"
+msgstr "E-mails weergegeven"
 
 #: src/tools/listmails/listmailstool.cpp:61
 #: src/tools/movemailtool/movemailtool.cpp:73
@@ -1201,26 +1177,24 @@ msgid "Argument limit must be an integer"
 msgstr "Limiet van argument moet een geheel getal"
 
 #: src/tools/listmails/listmailstool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Argument due must be an ISO 8601 date or date-time"
+#, kde-format
 msgid "Argument since must be an ISO 8601 date or date-time"
-msgstr "Argument gereed(due) moet een ISO 8601-datum of -datum/tijd zijn"
+msgstr "Argument sinds moet een ISO 8601-datum of -datum/tijd zijn"
 
 #: src/tools/listmails/listmailstooljob.cpp:58
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Folder id must be a positive integer"
-msgstr "Mail-id moet een positief geheel getal zijn"
+msgstr "Map-id moet een positief geheel getal zijn"
 
 #: src/tools/listmails/listmailstooljob.cpp:63
 #, kde-format
 msgid "No matching mail in folder %1 (%2 mails, %3 unread)"
-msgstr ""
+msgstr "Geen overeenkomende e-mail in map %1 (%2 e-mails, %3 ongelezen)"
 
 #: src/tools/listmails/listmailstooljob.cpp:149
 #, kde-format
 msgid "Folder %1: %2 mails, %3 unread, %4 matching, %5 shown"
-msgstr ""
+msgstr "Map %1: %2 e-mails, %3 ongelezen, %4 overeenkomend, %5 getoond"
 
 #: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
 #, kde-format
@@ -1232,11 +1206,63 @@ msgstr "E-mailadrestransporten weergeven"
 msgid "No Mail Transport found"
 msgstr "Geen e-mailtransport gevonden"
 
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
+#, kde-format
+msgid "Mail Attachments"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
+#, fuzzy, kde-format
+#| msgid "Argument days must be an integer between 1 and %1"
+msgid "Argument index must be an integer greater than or equal to 1"
+msgstr "Argument days moet een geheel getal zijn tussen 1 en %1"
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
+#: src/tools/readmailtool/readmailtool.cpp:64
+#, kde-format
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr "Argument maximale_lengte moet een geheel getal zijn tussen %1 en %2"
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:186
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
+#, kde-format
+msgid "Mail %1 has no attachment"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
+#, kde-format
+msgid "Mail %2 has only one attachment"
+msgid_plural "Mail %2 has only %1 attachments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
+#, kde-format
+msgid ""
+"Attachment %1 (%2) is not a text attachment, its text can't be extracted"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:225
+#, kde-format
+msgid "(Empty attachment)"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:228
+#, fuzzy, kde-format
+#| msgid "[Body truncated, %1 of %2 characters shown]"
+msgid "[Text truncated, %1 of %2 characters shown]"
+msgstr "[Inhoud ingekort, %1 van %2 tekens getoond]"
+
 #: src/tools/mailcommon/mailtoolutils.cpp:26
-#: src/tools/readmailtool/readmailtooljob.cpp:193
+#: src/tools/readmailtool/readmailtooljob.cpp:179
 #, kde-format
 msgid "(No subject)"
 msgstr "(Geen onderwerp)"
+
+#: src/tools/mailcommon/mailtoolutils.cpp:89
+#, kde-format
+msgid "(Unnamed)"
+msgstr "(Naamloos)"
 
 #: src/tools/mailsearch/searchmailtool.cpp:62
 #, kde-format
@@ -1254,10 +1280,9 @@ msgid "Argument field must be a string"
 msgstr "Argumentveld moeten een tekenreeks zijn"
 
 #: src/tools/mailsearch/searchmailtool.cpp:132
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument folder_ids must be an array of positive integers"
-msgstr "Argument contact-ids moet een array van positieve gehele getallen zijn"
+msgstr "Argument map-id's moet een array van positieve gehele getallen zijn"
 
 #: src/tools/mailsearch/searchmailtooljob.cpp:119
 #, kde-format
@@ -1285,29 +1310,26 @@ msgid "Argument important must be a boolean"
 msgstr "Argument important(belangrijk) moet een boolean zijn"
 
 #: src/tools/markmailtool/markmailtool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument ignored must be a boolean"
-msgstr "Argument read(gelezen) moet een boolean zijn"
+msgstr "Argument genegeerd moet een boolean zijn"
 
 #: src/tools/markmailtool/markmailtool.cpp:91
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument spam must be a boolean"
-msgstr "Argument read(gelezen) moet een boolean zijn"
+msgstr "Argument spam moet een boolean zijn"
 
 #: src/tools/markmailtool/markmailtool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument toact must be a boolean"
-msgstr "Argument read(gelezen) moet een boolean zijn"
+msgstr "Argument te-reageren moet een boolean zijn"
 
 #: src/tools/markmailtool/markmailtool.cpp:101
-#, fuzzy, kde-format
-#| msgid "At least one of read or important must be given"
+#, kde-format
 msgid "At least one of read, important, ignored, spam or toact must be given"
 msgstr ""
-"Tenminste één van read(gelezen) of important(belangrijk) moet gegeven worden"
+"Tenminste één van read(gelezen), important (belangrijk), spam of toact (te-"
+"reageren) moet gegeven worden"
 
 #: src/tools/markmailtool/markmailtooljob.cpp:97
 #, kde-format
@@ -1462,22 +1484,12 @@ msgstr ""
 msgid "Read Mail"
 msgstr "E-mail lezen"
 
-#: src/tools/readmailtool/readmailtool.cpp:64
-#, kde-format
-msgid "Argument max_length must be an integer between %1 and %2"
-msgstr "Argument maximale_lengte moet een geheel getal zijn tussen %1 en %2"
-
-#: src/tools/readmailtool/readmailtooljob.cpp:79
-#, kde-format
-msgid "(Unnamed)"
-msgstr "(Naamloos)"
-
-#: src/tools/readmailtool/readmailtooljob.cpp:239
+#: src/tools/readmailtool/readmailtooljob.cpp:225
 #, kde-format
 msgid "(No text body)"
 msgstr "(Geen tekstinhoud)"
 
-#: src/tools/readmailtool/readmailtooljob.cpp:242
+#: src/tools/readmailtool/readmailtooljob.cpp:228
 #, kde-format
 msgid "[Body truncated, %1 of %2 characters shown]"
 msgstr "[Inhoud ingekort, %1 van %2 tekens getoond]"

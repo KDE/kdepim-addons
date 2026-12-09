@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 05:56+0000\n"
-"PO-Revision-Date: 2025-10-29 04:06+0100\n"
+"PO-Revision-Date: 2026-12-08 06:17+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kaichataddressbookplugin.cpp:22
 msgid "AddressBook info"
@@ -46,7 +46,7 @@ msgstr "მისამართების წიგნის ხელსა�
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
 msgid "Searching address book…"
-msgstr ""
+msgstr "ძებნა მისამართების წიგნში…"
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
-"PO-Revision-Date: 2026-12-07 08:57+0100\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"PO-Revision-Date: 2026-12-08 06:37+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -69,7 +69,7 @@ msgstr "არსებული გაშვებული ასლის ჩ
 msgid "List of Tools:"
 msgstr "ხელსაწყოების ჩამონათვალი:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:69
+#: src/apps/akonadimcpprotocolmanager.cpp:70
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Akonadi-დან მიღებული ინფორმაციის მართვა"
@@ -103,102 +103,90 @@ msgstr "Akonadi-ის MCP სერვერი უკვე გაშვებ
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:21
 #, kde-format
 msgid "Akonadi Create Collection"
-msgstr ""
+msgstr "Akonadi კოლექციის შექმნა"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
-#, fuzzy, kde-format
-#| msgid "Argument id must be a positive integer"
+#, kde-format
 msgid "Argument parent_id must be a positive integer"
-msgstr "არგუმენტი id დადებითი მთელი რიცხვი უნდა იყოს"
+msgstr "არგუმენტი parent_id დადებითი მთელი რიცხვი უნდა იყოს"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Argument note must be a string"
+#, kde-format
 msgid "Argument name must be a string"
-msgstr "არგუმენტი note სტრიქონი უნდა იყოს"
+msgstr "არგუმენტი name სტრიქონი უნდა იყოს"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
-#, fuzzy, kde-format
-#| msgid "Argument folder must not be empty"
+#, kde-format
 msgid "Argument name must not be empty"
-msgstr "არგუმენტი folder ცარიელი არ უნდა იყოს"
+msgstr "არგუმენტი name ცარიელი არ უნდა იყოს"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:53
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:57
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument name must not contain '/'"
-msgstr "არგუმენტი name არაცარიელი სტრიქონი უნდა იყოს"
+msgstr "არგუმენტი name არ უნდა შეიცავდეს სიმბოლოს '/'"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Parent collection id must be a positive integer"
-msgstr "კონტაქტის id მთელი დადებითი რიცხვი უნდა იყოს"
+msgstr "მშობელი კოლექციის id მთელი დადებითი რიცხვი უნდა იყოს"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:40
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Argument folder must not be empty"
+#, kde-format
 msgid "Collection name must not be empty"
-msgstr "არგუმენტი folder ცარიელი არ უნდა იყოს"
+msgstr "კოლექციის სახელი ცარიელი არ უნდა იყოს"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
-#, fuzzy, kde-format
-#| msgid "Contact fetch failed: %1"
+#, kde-format
 msgid "Collection fetch failed: %1"
-msgstr "კონტაქტის გამოთხოვა ჩავარდა: %1"
+msgstr "კოლექციის გამოთხოვა ჩავარდა: %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Collection %1 not found"
-msgstr "კონტაქტი %1 აღმოჩენილი არაა"
+msgstr "კოლექცია %1 აღმოჩენილი არაა"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
 #, kde-format
 msgid "Collection %1 does not allow creating sub-collections"
-msgstr ""
+msgstr "კოლექციას %1 ქვეკოლექციების ქონა არ შეუძლია"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:78
-#, fuzzy, kde-format
-#| msgid "Contact creation failed: %1"
+#, kde-format
 msgid "Collection creation failed: %1"
-msgstr "კონტაქტის შექმნა ჩავარდა: %1"
+msgstr "კოლექციის შექმნა ჩავარდა: %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Collection “%1” created (id: %2) in collection %3"
-msgstr "იდენტიფიკატორი \"%1\" შეიქმნა (uoid %2)"
+msgstr "კოლექცია \"%1\" შეიქმნა (id: %2) კოლექციაში %3"
 
 #: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
 #, kde-format
 msgid "Akonadi List Tags"
-msgstr ""
+msgstr "Akonadi ჭდეების ჩამოთვლა"
 
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
-#, fuzzy, kde-format
-#| msgid "Mail fetch failed: %1"
+#, kde-format
 msgid "Tag fetch failed: %1"
-msgstr "ელფოსტის გამოთხოვა ჩავარდა: %1"
+msgstr "ჭდის გამოთხოვა ჩავარდა: %1"
 
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
-#, fuzzy, kde-format
-#| msgid "No to-do found"
+#, kde-format
 msgid "No tag found"
-msgstr "გასაკეთებლები აღმოჩენილი არაა"
+msgstr "ჭდეები აღმოჩენილი არაა"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
 msgid "Akonadi Rename Collection"
-msgstr ""
+msgstr "Akonadi კოლექციის სახელის გადარქმევა"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
@@ -206,6 +194,7 @@ msgstr ""
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
 #: src/tools/editmailtool/editmailtool.cpp:46
 #: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:63
 #: src/tools/markmailtool/markmailtool.cpp:67
 #: src/tools/movemailtool/movemailtool.cpp:54
 #: src/tools/openmailtool/openmailtool.cpp:45
@@ -219,38 +208,34 @@ msgstr "არგუმენტი id დადებითი მთელი 
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Collection id must be a positive integer"
-msgstr "კონტაქტის id მთელი დადებითი რიცხვი უნდა იყოს"
+msgstr "კოლექციის id მთელი დადებითი რიცხვი უნდა იყოს"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
 #, kde-format
 msgid "Collection %1 cannot be renamed"
-msgstr ""
+msgstr "კოლექციის %1 სახელის გადარქმევა შეუძლებელია"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
-#, fuzzy, kde-format
-#| msgid "Mail folder “%1” is read-only"
+#, kde-format
 msgid "Collection %1 is read-only"
-msgstr "ელფოსტის საქაღალდე \"%1\" მხოლოდ-წაკითხვადია"
+msgstr "კოლექცია %1 მხოლოდ-წაკითხვადია"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
-#, fuzzy, kde-format
-#| msgid "Mail %1 is already in folder “%2”"
+#, kde-format
 msgid "Collection %1 is already named “%2”"
-msgstr "ელფოსტა %1 უკვე \"%2\" საქაღალდეშია"
+msgstr "კოლექციას %1 უკვე ჰქვია \"%2\""
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:89
-#, fuzzy, kde-format
-#| msgid "Creation failed: %1"
+#, kde-format
 msgid "Collection rename failed: %1"
-msgstr "შექმნა ჩავარდა: %1"
+msgstr "კოლექციის სახელის გადარქმევა ჩავარდა: %1"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
 #, kde-format
 msgid "Collection %1 renamed from “%2” to “%3”"
-msgstr ""
+msgstr "კოლექციის %1 სახელი შეიცვალა \"%2\"-დან \"%3\"-ზე"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -263,97 +248,86 @@ msgid "No Akonadi resource found"
 msgstr "Akonadi-ის რესურსი აღმოჩენილი არაა"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Set Resource Online"
-msgstr "Akonadi-ის რესურსების სტატუსი"
+msgstr "Akonadi-ის რესურსის დაყენება, როგორც ხაზზე"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
-#, fuzzy, kde-format
-#| msgid "Argument email must be a non-empty string"
+#, kde-format
 msgid "Argument id must be a non-empty string"
-msgstr "არგუმენტი email არაცარიელი სტრიქონი უნდა იყოს"
+msgstr "არგუმენტი id არაცარიელი სტრიქონი უნდა იყოს"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:48
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument online must be a boolean"
-msgstr "არგუმენტი read ლოგიკური მნიშვნელობა უნდა იყოს"
+msgstr "არგუმენტი online ლოგიკური მნიშვნელობა უნდა იყოს"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:54
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:46
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "No Akonadi resource %1 found"
-msgstr "Akonadi-ის რესურსი აღმოჩენილი არაა"
+msgstr "Akonadi-ის რესურსი %1 აღმოჩენილი არაა"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server is already running."
+#, kde-format
 msgid "Akonadi resource %1 is already online"
-msgstr "Akonadi-ის MCP სერვერი უკვე გაშვებულია."
+msgstr "Akonadi-ის რესურსი %1 უკვე ხაზზეა"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server is already running."
+#, kde-format
 msgid "Akonadi resource %1 is already offline"
-msgstr "Akonadi-ის MCP სერვერი უკვე გაშვებულია."
+msgstr "Akonadi-ის %1 უკვე ხაზგარეშეა"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 switched online"
-msgstr "Akonadi-ის რესურსი აღმოჩენილი არაა"
+msgstr "Akonadi-ის რესურსი %1 გადაირთო მდგომარეობაზე 'ხაზზე'"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 switched offline"
-msgstr "Akonadi-ის რესურსი აღმოჩენილი არაა"
+msgstr "Akonadi-ის რესურსი %1 გადაირთო მდგომარეობაზე 'ხაზგარეშე'"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:21
 #, kde-format
 msgid "Akonadi Sync Collection"
-msgstr ""
+msgstr "Akonadi კოლექციის სინქრონიზაცია"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:51
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument recursive must be a boolean"
-msgstr "არგუმენტი read ლოგიკური მნიშვნელობა უნდა იყოს"
+msgstr "არგუმენტი recursive ლოგიკური მნიშვნელობა უნდა იყოს"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:61
 #, kde-format
 msgid "Collection %1 cannot be synchronized"
-msgstr ""
+msgstr "კოლექციის %1 სინქრონიზაცია შეუძლებელია"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:65
 #, kde-format
 msgid "Akonadi resource %1 of collection %2 is offline"
-msgstr ""
+msgstr "Akonadi რესურსი %1 კოლექციისთვის %2 ხაზგარეშეა"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:69
 #, kde-format
 msgid "Synchronization of collection %1 started"
-msgstr ""
+msgstr "კოლექციის %1 სინქრონიზაცია გაეშვა"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Sync Resource"
-msgstr "Akonadi-ის რესურსების სტატუსი"
+msgstr "Akonadi-ის რესურსების სინქრონიზაცია"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:50
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 is offline"
-msgstr "Akonadi-ის რესურსი აღმოჩენილი არაა"
+msgstr "Akonadi-ის რესურსი %1 ხაზგარეშეა"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:54
 #, kde-format
 msgid "Synchronization of Akonadi resource %1 started"
-msgstr ""
+msgstr "Akonadi-ის რესურსის, %1-ის, სინქრონიზაცია დაიწყო"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
@@ -949,6 +923,7 @@ msgstr "კონტაქტის წაშლა"
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
 #: src/tools/forwardmailtool/forwardmailtool.cpp:49
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:58
 #: src/tools/markmailtool/markmailtool.cpp:62
 #: src/tools/movemailtool/movemailtool.cpp:49
 #: src/tools/openmailtool/openmailtool.cpp:40
@@ -1038,27 +1013,30 @@ msgstr "ელფოსტის ჩასწორება"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:39
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:134
 #: src/tools/markmailtool/markmailtooljob.cpp:58
 #: src/tools/movemailtool/movemailtooljob.cpp:50
 #: src/tools/openmailtool/openmailtooljob.cpp:32
-#: src/tools/readmailtool/readmailtooljob.cpp:107
+#: src/tools/readmailtool/readmailtooljob.cpp:93
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "ფოსტის id მთელი დადებითი რიცხვი უნდა იყოს"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:53
 #: src/tools/listmails/listmailstooljob.cpp:125
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:165
 #: src/tools/markmailtool/markmailtooljob.cpp:71
 #: src/tools/movemailtool/movemailtooljob.cpp:65
-#: src/tools/readmailtool/readmailtooljob.cpp:151
+#: src/tools/readmailtool/readmailtooljob.cpp:137
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "ელფოსტის გამოთხოვა ჩავარდა: %1"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:58
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:170
 #: src/tools/markmailtool/markmailtooljob.cpp:76
 #: src/tools/movemailtool/movemailtooljob.cpp:70
-#: src/tools/readmailtool/readmailtooljob.cpp:156
+#: src/tools/readmailtool/readmailtooljob.cpp:142
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "ელფოსტა %1 აღმოჩენილი არაა"
@@ -1175,16 +1153,14 @@ msgstr "ელფოსტის საქაღალდე აღმოჩე�
 
 #: src/tools/listmails/listmailstool.cpp:28
 #: src/tools/mailsearch/searchmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument %1 must be a boolean"
-msgstr "არგუმენტი read ლოგიკური მნიშვნელობა უნდა იყოს"
+msgstr "არგუმენტი %1 ლოგიკური მნიშვნელობა უნდა იყოს"
 
 #: src/tools/listmails/listmailstool.cpp:41
-#, fuzzy, kde-format
-#| msgid "List Mail Folders"
+#, kde-format
 msgid "List Mails"
-msgstr "ელფოსტის საქაღალდეების ჩამონათვალი"
+msgstr "ელფოსტის ჩამონათვალი"
 
 #: src/tools/listmails/listmailstool.cpp:61
 #: src/tools/movemailtool/movemailtool.cpp:73
@@ -1205,26 +1181,25 @@ msgid "Argument limit must be an integer"
 msgstr "არგუმენტი limit მთელი რიცხვი უნდა იყოს"
 
 #: src/tools/listmails/listmailstool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Argument due must be an ISO 8601 date or date-time"
+#, kde-format
 msgid "Argument since must be an ISO 8601 date or date-time"
-msgstr "არგუმენტი due უნდა იყოს თარიღი, ან თარიღი-დრო ISO 8601 სტანდარტში"
+msgstr "არგუმენტი since უნდა იყოს თარიღი, ან თარიღი-დრო ISO 8601 სტანდარტში"
 
 #: src/tools/listmails/listmailstooljob.cpp:58
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Folder id must be a positive integer"
-msgstr "ფოსტის id მთელი დადებითი რიცხვი უნდა იყოს"
+msgstr "საქაღალდის id მთელი დადებითი რიცხვი უნდა იყოს"
 
 #: src/tools/listmails/listmailstooljob.cpp:63
 #, kde-format
 msgid "No matching mail in folder %1 (%2 mails, %3 unread)"
 msgstr ""
+"შესაბამისი ელფოსტა აღმოჩენილი არაა საქაღალდეში %1 (%2 ელფოსტა, %3 წაუკითხავი)"
 
 #: src/tools/listmails/listmailstooljob.cpp:149
 #, kde-format
 msgid "Folder %1: %2 mails, %3 unread, %4 matching, %5 shown"
-msgstr ""
+msgstr "საქაღალდე %1: %2 ელფოსტა, %3 წაუკითხავი, %4 დამთხვევა, %5 ნაჩვენებია"
 
 #: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
 #, kde-format
@@ -1236,11 +1211,63 @@ msgstr "ელფოსტის ტრანსპორტის ჩამო�
 msgid "No Mail Transport found"
 msgstr "ელფოსტის ტრანსპორტები აღმოჩენილი არაა"
 
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
+#, kde-format
+msgid "Mail Attachments"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
+#, fuzzy, kde-format
+#| msgid "Argument days must be an integer between 1 and %1"
+msgid "Argument index must be an integer greater than or equal to 1"
+msgstr "არგუმენტი days უნდა იყოს მთელი რიცხვი შუალედიდან 1 - %1"
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
+#: src/tools/readmailtool/readmailtool.cpp:64
+#, kde-format
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr "არგუმენტი max_length უნდა იყოს მთელი რიცხვი შუალედიდან %1 - %2"
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:186
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
+#, kde-format
+msgid "Mail %1 has no attachment"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
+#, kde-format
+msgid "Mail %2 has only one attachment"
+msgid_plural "Mail %2 has only %1 attachments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
+#, kde-format
+msgid ""
+"Attachment %1 (%2) is not a text attachment, its text can't be extracted"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:225
+#, kde-format
+msgid "(Empty attachment)"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:228
+#, fuzzy, kde-format
+#| msgid "[Body truncated, %1 of %2 characters shown]"
+msgid "[Text truncated, %1 of %2 characters shown]"
+msgstr "[სხეული წაკვეთილია. ნაჩვენებია %1 სიმბოლო %2-დან]"
+
 #: src/tools/mailcommon/mailtoolutils.cpp:26
-#: src/tools/readmailtool/readmailtooljob.cpp:193
+#: src/tools/readmailtool/readmailtooljob.cpp:179
 #, kde-format
 msgid "(No subject)"
 msgstr "(სათაურის გარეშე)"
+
+#: src/tools/mailcommon/mailtoolutils.cpp:89
+#, kde-format
+msgid "(Unnamed)"
+msgstr "(უსახელო)"
 
 #: src/tools/mailsearch/searchmailtool.cpp:62
 #, kde-format
@@ -1258,10 +1285,9 @@ msgid "Argument field must be a string"
 msgstr "არგუმენტი field სტრიქონი უნდა იყოს"
 
 #: src/tools/mailsearch/searchmailtool.cpp:132
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument folder_ids must be an array of positive integers"
-msgstr "არგუმენტი contact_ids დადებითი მთელი რიცხვების მასივი უნდა იყოს"
+msgstr "არგუმენტი folder_ids დადებითი მთელი რიცხვების მასივი უნდა იყოს"
 
 #: src/tools/mailsearch/searchmailtooljob.cpp:119
 #, kde-format
@@ -1289,28 +1315,25 @@ msgid "Argument important must be a boolean"
 msgstr "არგუმენტი important ლოგიკური მნიშვნელობა უნდა იყოს"
 
 #: src/tools/markmailtool/markmailtool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument ignored must be a boolean"
-msgstr "არგუმენტი read ლოგიკური მნიშვნელობა უნდა იყოს"
+msgstr "არგუმენტი ignored ლოგიკური მნიშვნელობა უნდა იყოს"
 
 #: src/tools/markmailtool/markmailtool.cpp:91
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument spam must be a boolean"
-msgstr "არგუმენტი read ლოგიკური მნიშვნელობა უნდა იყოს"
+msgstr "არგუმენტი spam ლოგიკური მნიშვნელობა უნდა იყოს"
 
 #: src/tools/markmailtool/markmailtool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument toact must be a boolean"
-msgstr "არგუმენტი read ლოგიკური მნიშვნელობა უნდა იყოს"
+msgstr "არგუმენტი toact ლოგიკური მნიშვნელობა უნდა იყოს"
 
 #: src/tools/markmailtool/markmailtool.cpp:101
-#, fuzzy, kde-format
-#| msgid "At least one of read or important must be given"
+#, kde-format
 msgid "At least one of read, important, ignored, spam or toact must be given"
-msgstr "საჭიროა, სულ ცოტა, ერთი წაკითხულის, ან მნიშვნელოვნის გადაცემა"
+msgstr ""
+"საჭიროა, სულ ცოტა, ერთი: read, important, ignored, spam ან toact-ის გადაცემა"
 
 #: src/tools/markmailtool/markmailtooljob.cpp:97
 #, kde-format
@@ -1466,22 +1489,12 @@ msgstr ""
 msgid "Read Mail"
 msgstr "ელფოსტის წაკითხვა"
 
-#: src/tools/readmailtool/readmailtool.cpp:64
-#, kde-format
-msgid "Argument max_length must be an integer between %1 and %2"
-msgstr "არგუმენტი max_length უნდა იყოს მთელი რიცხვი შუალედიდან %1 - %2"
-
-#: src/tools/readmailtool/readmailtooljob.cpp:79
-#, kde-format
-msgid "(Unnamed)"
-msgstr "(უსახელო)"
-
-#: src/tools/readmailtool/readmailtooljob.cpp:239
+#: src/tools/readmailtool/readmailtooljob.cpp:225
 #, kde-format
 msgid "(No text body)"
 msgstr "(ტექსტის სხეულის გარეშე)"
 
-#: src/tools/readmailtool/readmailtooljob.cpp:242
+#: src/tools/readmailtool/readmailtooljob.cpp:228
 #, kde-format
 msgid "[Body truncated, %1 of %2 characters shown]"
 msgstr "[სხეული წაკვეთილია. ნაჩვენებია %1 სიმბოლო %2-დან]"

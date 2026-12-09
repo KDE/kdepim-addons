@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:01+0000\n"
-"PO-Revision-Date: 2026-12-07 17:31+0300\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"PO-Revision-Date: 2026-12-08 17:17+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -68,7 +68,7 @@ msgstr "Var olan bir örneği başkasıyla değiştir."
 msgid "List of Tools:"
 msgstr "Araçlar listesi:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:69
+#: src/apps/akonadimcpprotocolmanager.cpp:70
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Akonadi’den gelen bilgiyi yönetin"
@@ -102,102 +102,90 @@ msgstr "Akonadi MCP Sunucusu hâlihazırda çalışıyor."
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:21
 #, kde-format
 msgid "Akonadi Create Collection"
-msgstr ""
+msgstr "Akonadi Koleksiyon Oluştur"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
-#, fuzzy, kde-format
-#| msgid "Argument id must be a positive integer"
+#, kde-format
 msgid "Argument parent_id must be a positive integer"
-msgstr "id argümanı, pozitif bir tam sayı olmalıdır"
+msgstr "parent_id argümanı, pozitif bir tam sayı olmalıdır"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Argument note must be a string"
+#, kde-format
 msgid "Argument name must be a string"
-msgstr "note argümanı, bir dizge olmalıdır"
+msgstr "name argümanı, bir dizge olmalıdır"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
-#, fuzzy, kde-format
-#| msgid "Argument folder must not be empty"
+#, kde-format
 msgid "Argument name must not be empty"
-msgstr "folder argümanı, boş olmamalıdır"
+msgstr "name argümanı, boş olmamalıdır"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:53
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:57
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument name must not contain '/'"
-msgstr "name argümanı, boş olmayan bir dizge olmalıdır"
+msgstr "name argümanı, “/” içermemelidir"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Parent collection id must be a positive integer"
-msgstr "Kişi kimliği, pozitif bir tam sayı olmalıdır"
+msgstr "Üst koleksiyon, pozitif bir tam sayı olmalıdır"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:40
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Argument folder must not be empty"
+#, kde-format
 msgid "Collection name must not be empty"
-msgstr "folder argümanı, boş olmamalıdır"
+msgstr "Koleksiyon adı boş olmamalıdır"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
-#, fuzzy, kde-format
-#| msgid "Contact fetch failed: %1"
+#, kde-format
 msgid "Collection fetch failed: %1"
-msgstr "Kişi getirilemedi: %1"
+msgstr "Koleksiyon getirilemedi: %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Collection %1 not found"
-msgstr "%1 kişisi bulunamadı"
+msgstr "%1 koleksiyonu bulunamadı"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
 #, kde-format
 msgid "Collection %1 does not allow creating sub-collections"
-msgstr ""
+msgstr "%1 koleksiyonu, alt koleksiyonların oluşturulmasına izin vermiyor"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:78
-#, fuzzy, kde-format
-#| msgid "Contact creation failed: %1"
+#, kde-format
 msgid "Collection creation failed: %1"
-msgstr "Kişi oluşturulamadı: %1"
+msgstr "Koleksiyon oluşturulamadı: %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Collection “%1” created (id: %2) in collection %3"
-msgstr "“%1” kimliği oluşturuldu (uoid: %2)"
+msgstr "%3 koleksiyonu içinde “%1” koleksiyonu oluşturuldu (kimlik: %2)"
 
 #: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
 #, kde-format
 msgid "Akonadi List Tags"
-msgstr ""
+msgstr "Akonadi Künyeleri Listele"
 
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
-#, fuzzy, kde-format
-#| msgid "Mail fetch failed: %1"
+#, kde-format
 msgid "Tag fetch failed: %1"
-msgstr "Posta getirilemedi: %1"
+msgstr "Künye getirilemedi: %1"
 
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
-#, fuzzy, kde-format
-#| msgid "No to-do found"
+#, kde-format
 msgid "No tag found"
-msgstr "Bulunan yapılacak iş yok"
+msgstr "Bulunan künye yok"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
 msgid "Akonadi Rename Collection"
-msgstr ""
+msgstr "Akonadi Koleksiyonu Yeniden Adlandır"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
@@ -205,6 +193,7 @@ msgstr ""
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
 #: src/tools/editmailtool/editmailtool.cpp:46
 #: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:63
 #: src/tools/markmailtool/markmailtool.cpp:67
 #: src/tools/movemailtool/movemailtool.cpp:54
 #: src/tools/openmailtool/openmailtool.cpp:45
@@ -218,38 +207,34 @@ msgstr "id argümanı, pozitif bir tam sayı olmalıdır"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Collection id must be a positive integer"
-msgstr "Kişi kimliği, pozitif bir tam sayı olmalıdır"
+msgstr "Koleksiyon kimliği, pozitif bir tam sayı olmalıdır"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
 #, kde-format
 msgid "Collection %1 cannot be renamed"
-msgstr ""
+msgstr "%1 koleksiyonu yeniden adlandırılamıyor"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
-#, fuzzy, kde-format
-#| msgid "Mail folder “%1” is read-only"
+#, kde-format
 msgid "Collection %1 is read-only"
-msgstr "“%1” posta klasörü salt okunur"
+msgstr "%1 koleksiyonu salt okunur"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
-#, fuzzy, kde-format
-#| msgid "Mail %1 is already in folder “%2”"
+#, kde-format
 msgid "Collection %1 is already named “%2”"
-msgstr "%1 postası, hâlihazırda “%2” klasörünün içinde"
+msgstr "%1 koleksiyonu, hâlihazırda “%2” olarak adlandırılmış"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:89
-#, fuzzy, kde-format
-#| msgid "Creation failed: %1"
+#, kde-format
 msgid "Collection rename failed: %1"
-msgstr "Oluşturulamadı: %1"
+msgstr "Koleksiyon yeniden adlandırılamadı: %1"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
 #, kde-format
 msgid "Collection %1 renamed from “%2” to “%3”"
-msgstr ""
+msgstr "%1 koleksiyonunun adı, “%2” iken “%3” olarak değiştirildi"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -262,97 +247,86 @@ msgid "No Akonadi resource found"
 msgstr "Bulunan Akonadi özkaynağı yok"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Set Resource Online"
-msgstr "Akonadi Özkaynakları Durumu"
+msgstr "Akonadi Çevrim İçi Özkaynak Ayarla"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
-#, fuzzy, kde-format
-#| msgid "Argument email must be a non-empty string"
+#, kde-format
 msgid "Argument id must be a non-empty string"
-msgstr "email argümanı, boş olmayan bir dizge olmalıdır"
+msgstr "id argümanı, boş olmayan bir dizge olmalıdır"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:48
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument online must be a boolean"
-msgstr "read argümanı bir Boole olmalıdır"
+msgstr "online argümanı, bir Boole olmalıdır"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:54
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:46
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "No Akonadi resource %1 found"
-msgstr "Bulunan Akonadi özkaynağı yok"
+msgstr "Bulunan Akonadi özkaynağı %1 yok"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server is already running."
+#, kde-format
 msgid "Akonadi resource %1 is already online"
-msgstr "Akonadi MCP Sunucusu hâlihazırda çalışıyor."
+msgstr "Akonadi özkaynağı %1, hâlihazırda çevrim içi"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server is already running."
+#, kde-format
 msgid "Akonadi resource %1 is already offline"
-msgstr "Akonadi MCP Sunucusu hâlihazırda çalışıyor."
+msgstr "Akonadi özkaynağı %1, hâlihazırda çevrim dışı"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 switched online"
-msgstr "Bulunan Akonadi özkaynağı yok"
+msgstr "Akonadi özkaynağı %1, çevrim içi oldu"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 switched offline"
-msgstr "Bulunan Akonadi özkaynağı yok"
+msgstr "Akonadi özkaynağı %1, çevrim dışı oldu"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:21
 #, kde-format
 msgid "Akonadi Sync Collection"
-msgstr ""
+msgstr "Akonadi Koleksiyonu Eşzamanla"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:51
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument recursive must be a boolean"
-msgstr "read argümanı bir Boole olmalıdır"
+msgstr "recursive argümanı, bir Boole olmalıdır"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:61
 #, kde-format
 msgid "Collection %1 cannot be synchronized"
-msgstr ""
+msgstr "%1 koleksiyonu eşzamanlanamadı"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:65
 #, kde-format
 msgid "Akonadi resource %1 of collection %2 is offline"
-msgstr ""
+msgstr "%2 koleksiyonunun %1 Akonadi özkaynağı çevrim dışı"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:69
 #, kde-format
 msgid "Synchronization of collection %1 started"
-msgstr ""
+msgstr "%1 koleksiyonunun eşzamanlanması başlatıldı"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Sync Resource"
-msgstr "Akonadi Özkaynakları Durumu"
+msgstr "Akonadi Özkaynakları Eşzamanla"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:50
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 is offline"
-msgstr "Bulunan Akonadi özkaynağı yok"
+msgstr "Akonadi özkaynağı %1 çevrim dışı"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:54
 #, kde-format
 msgid "Synchronization of Akonadi resource %1 started"
-msgstr ""
+msgstr "%1 Akonadi özkaynağının eşzamanlanması başlatıldı"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57
@@ -783,7 +757,7 @@ msgstr "transport_id argümanı, bir tam sayı olmalıdır"
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
 #, kde-format
 msgid "Argument set_as_default must be a boolean"
-msgstr "set_as_default argümanı bir Boole olmalıdır"
+msgstr "set_as_default argümanı, bir Boole olmalıdır"
 
 #: src/tools/createidentitytool/createidentitytool.cpp:136
 #, kde-format
@@ -947,6 +921,7 @@ msgstr "Kişiyi Sil"
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
 #: src/tools/forwardmailtool/forwardmailtool.cpp:49
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:58
 #: src/tools/markmailtool/markmailtool.cpp:62
 #: src/tools/movemailtool/movemailtool.cpp:49
 #: src/tools/openmailtool/openmailtool.cpp:40
@@ -1035,27 +1010,30 @@ msgstr "Postayı Düzenle"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:39
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:134
 #: src/tools/markmailtool/markmailtooljob.cpp:58
 #: src/tools/movemailtool/movemailtooljob.cpp:50
 #: src/tools/openmailtool/openmailtooljob.cpp:32
-#: src/tools/readmailtool/readmailtooljob.cpp:107
+#: src/tools/readmailtool/readmailtooljob.cpp:93
 #, kde-format
 msgid "Mail id must be a positive integer"
 msgstr "Posta kimliği, pozitif bir tam sayı olmalıdır"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:53
 #: src/tools/listmails/listmailstooljob.cpp:125
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:165
 #: src/tools/markmailtool/markmailtooljob.cpp:71
 #: src/tools/movemailtool/movemailtooljob.cpp:65
-#: src/tools/readmailtool/readmailtooljob.cpp:151
+#: src/tools/readmailtool/readmailtooljob.cpp:137
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "Posta getirilemedi: %1"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:58
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:170
 #: src/tools/markmailtool/markmailtooljob.cpp:76
 #: src/tools/movemailtool/movemailtooljob.cpp:70
-#: src/tools/readmailtool/readmailtooljob.cpp:156
+#: src/tools/readmailtool/readmailtooljob.cpp:142
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "%1 postası bulunamadı"
@@ -1168,16 +1146,14 @@ msgstr "Bulunan posta klasörü yok"
 
 #: src/tools/listmails/listmailstool.cpp:28
 #: src/tools/mailsearch/searchmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument %1 must be a boolean"
-msgstr "read argümanı bir Boole olmalıdır"
+msgstr "%1 argümanı, bir Boole olmalıdır"
 
 #: src/tools/listmails/listmailstool.cpp:41
-#, fuzzy, kde-format
-#| msgid "List Mail Folders"
+#, kde-format
 msgid "List Mails"
-msgstr "Posta Klasörlerini Listele"
+msgstr "Postaları Listele"
 
 #: src/tools/listmails/listmailstool.cpp:61
 #: src/tools/movemailtool/movemailtool.cpp:73
@@ -1198,26 +1174,24 @@ msgid "Argument limit must be an integer"
 msgstr "limit argümanı, bir tam sayı olmalıdır"
 
 #: src/tools/listmails/listmailstool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Argument due must be an ISO 8601 date or date-time"
+#, kde-format
 msgid "Argument since must be an ISO 8601 date or date-time"
-msgstr "due argümanı, bir ISO 8601 biçimli tarih veya tarih–zaman olmalıdır"
+msgstr "since argümanı, bir ISO 8601 biçimli tarih veya tarih–zaman olmalıdır"
 
 #: src/tools/listmails/listmailstooljob.cpp:58
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Folder id must be a positive integer"
-msgstr "Posta kimliği, pozitif bir tam sayı olmalıdır"
+msgstr "Klasör kimliği, pozitif bir tam sayı olmalıdır"
 
 #: src/tools/listmails/listmailstooljob.cpp:63
 #, kde-format
 msgid "No matching mail in folder %1 (%2 mails, %3 unread)"
-msgstr ""
+msgstr "%1 klasöründe eşleşen posta yok (%2 ileti, %3 okunmamış)"
 
 #: src/tools/listmails/listmailstooljob.cpp:149
 #, kde-format
 msgid "Folder %1: %2 mails, %3 unread, %4 matching, %5 shown"
-msgstr ""
+msgstr "%1 klasörü: %2 ileti, %3 okunmamış, %4 eşleşen, %5 gösterilen"
 
 #: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
 #, kde-format
@@ -1229,11 +1203,63 @@ msgstr "Posta Taşımalarını Listele"
 msgid "No Mail Transport found"
 msgstr "Bulunan posta taşıması yok"
 
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
+#, kde-format
+msgid "Mail Attachments"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
+#, fuzzy, kde-format
+#| msgid "Argument days must be an integer between 1 and %1"
+msgid "Argument index must be an integer greater than or equal to 1"
+msgstr "days argümanı, 1 ile %1 arasında bir tam sayı olmalıdır"
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
+#: src/tools/readmailtool/readmailtool.cpp:64
+#, kde-format
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr "max_length argümanı, %1 ile %2 arasında bir tam sayı olmalıdır"
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:186
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
+#, kde-format
+msgid "Mail %1 has no attachment"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
+#, kde-format
+msgid "Mail %2 has only one attachment"
+msgid_plural "Mail %2 has only %1 attachments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
+#, kde-format
+msgid ""
+"Attachment %1 (%2) is not a text attachment, its text can't be extracted"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:225
+#, kde-format
+msgid "(Empty attachment)"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:228
+#, fuzzy, kde-format
+#| msgid "[Body truncated, %1 of %2 characters shown]"
+msgid "[Text truncated, %1 of %2 characters shown]"
+msgstr "(Gövde kısaltıldı; %1/%2 karakter gösteriliyor)"
+
 #: src/tools/mailcommon/mailtoolutils.cpp:26
-#: src/tools/readmailtool/readmailtooljob.cpp:193
+#: src/tools/readmailtool/readmailtooljob.cpp:179
 #, kde-format
 msgid "(No subject)"
 msgstr "(Konu yok)"
+
+#: src/tools/mailcommon/mailtoolutils.cpp:89
+#, kde-format
+msgid "(Unnamed)"
+msgstr "(Adsız)"
 
 #: src/tools/mailsearch/searchmailtool.cpp:62
 #, kde-format
@@ -1248,13 +1274,12 @@ msgstr "Bilinmeyen posta alanı: %1"
 #: src/tools/mailsearch/searchmailtool.cpp:113
 #, kde-format
 msgid "Argument field must be a string"
-msgstr "field argümanı bir dizge olmalıdır"
+msgstr "field argümanı, bir dizge olmalıdır"
 
 #: src/tools/mailsearch/searchmailtool.cpp:132
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument folder_ids must be an array of positive integers"
-msgstr "contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
+msgstr "folder_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
 
 #: src/tools/mailsearch/searchmailtooljob.cpp:119
 #, kde-format
@@ -1274,36 +1299,34 @@ msgstr "Postayı İmle"
 #: src/tools/markmailtool/markmailtool.cpp:73
 #, kde-format
 msgid "Argument read must be a boolean"
-msgstr "read argümanı bir Boole olmalıdır"
+msgstr "read argümanı, bir Boole olmalıdır"
 
 #: src/tools/markmailtool/markmailtool.cpp:79
 #, kde-format
 msgid "Argument important must be a boolean"
-msgstr "important argümanı bir Boole olmalıdır"
+msgstr "important argümanı, bir Boole olmalıdır"
 
 #: src/tools/markmailtool/markmailtool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument ignored must be a boolean"
-msgstr "read argümanı bir Boole olmalıdır"
+msgstr "ignored argümanı, bir Boole olmalıdır"
 
 #: src/tools/markmailtool/markmailtool.cpp:91
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument spam must be a boolean"
-msgstr "read argümanı bir Boole olmalıdır"
+msgstr "spam argümanı, bir Boole olmalıdır"
 
 #: src/tools/markmailtool/markmailtool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument toact must be a boolean"
-msgstr "read argümanı bir Boole olmalıdır"
+msgstr "toact argümanı, bir Boole olmalıdır"
 
 #: src/tools/markmailtool/markmailtool.cpp:101
-#, fuzzy, kde-format
-#| msgid "At least one of read or important must be given"
+#, kde-format
 msgid "At least one of read, important, ignored, spam or toact must be given"
-msgstr "Ya read ya da important arasından biri kullanılmalıdır"
+msgstr ""
+"read, important, ignored, spam veya toact arasından en az biri "
+"belirtilmelidir"
 
 #: src/tools/markmailtool/markmailtooljob.cpp:97
 #, kde-format
@@ -1372,7 +1395,7 @@ msgstr "Postayı Taşı"
 #: src/tools/movemailtool/movemailtool.cpp:60
 #, kde-format
 msgid "Argument folder must be a string"
-msgstr "folder argümanı bir dizge olmalıdır"
+msgstr "folder argümanı, bir dizge olmalıdır"
 
 #: src/tools/movemailtool/movemailtool.cpp:64
 #, kde-format
@@ -1458,22 +1481,12 @@ msgstr ""
 msgid "Read Mail"
 msgstr "Posta Oku"
 
-#: src/tools/readmailtool/readmailtool.cpp:64
-#, kde-format
-msgid "Argument max_length must be an integer between %1 and %2"
-msgstr "max_length argümanı, %1 ile %2 arasında bir tam sayı olmalıdır"
-
-#: src/tools/readmailtool/readmailtooljob.cpp:79
-#, kde-format
-msgid "(Unnamed)"
-msgstr "(Adsız)"
-
-#: src/tools/readmailtool/readmailtooljob.cpp:239
+#: src/tools/readmailtool/readmailtooljob.cpp:225
 #, kde-format
 msgid "(No text body)"
 msgstr "(Metin gövdesi yok)"
 
-#: src/tools/readmailtool/readmailtooljob.cpp:242
+#: src/tools/readmailtool/readmailtooljob.cpp:228
 #, kde-format
 msgid "[Body truncated, %1 of %2 characters shown]"
 msgstr "(Gövde kısaltıldı; %1/%2 karakter gösteriliyor)"
@@ -1520,7 +1533,7 @@ msgstr "Yapılacaklar Listesi"
 #: src/tools/todolisttool/todolisttool.cpp:48
 #, kde-format
 msgid "Argument include_completed must be a boolean"
-msgstr "include_completed argümanı bir Boole olmalıdır"
+msgstr "include_completed argümanı, bir Boole olmalıdır"
 
 #: src/tools/todolisttool/todolisttool.cpp:56
 #, kde-format
@@ -1631,7 +1644,7 @@ msgstr ""
 #: src/tools/updateincidencetool/updateincidencetool.cpp:153
 #, kde-format
 msgid "Argument completed must be a boolean"
-msgstr "completed argümanı bir Boole olmalıdır"
+msgstr "completed argümanı, bir Boole olmalıdır"
 
 #: src/tools/updateincidencetool/updateincidencetooljob.cpp:95
 #, kde-format

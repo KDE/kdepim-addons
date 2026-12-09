@@ -1,20 +1,20 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# SPDX-FileCopyrightText: 2023, 2024 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2023-2024, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 21:36+0000\n"
-"PO-Revision-Date: 2024-07-05 15:41+0900\n"
+"PO-Revision-Date: 2026-12-08 22:01+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: Traditional Chinese\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.04.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: checkgravatar/checkgravatarplugininterface.cpp:37
@@ -237,7 +237,7 @@ msgstr "部落格 Feed"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:76
 #, kde-format
 msgid "HomePage"
-msgstr ""
+msgstr "個人首頁"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:82
 #, kde-format
@@ -262,7 +262,7 @@ msgstr "助理"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:100
 #, kde-format
 msgid "FreeBusy"
-msgstr ""
+msgstr "行程資訊"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:106
 #, kde-format
@@ -272,7 +272,7 @@ msgstr "配偶"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:109
 #, kde-format
 msgid "Keys"
-msgstr ""
+msgstr "鍵"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format

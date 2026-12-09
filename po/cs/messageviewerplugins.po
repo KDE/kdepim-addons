@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 21:23+0000\n"
-"PO-Revision-Date: 2026-10-17 00:54+0200\n"
+"PO-Revision-Date: 2026-12-08 01:08+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: common/expandurlplugin/viewerpluginexpandurlinterface.cpp:42
 #, kde-format
@@ -280,14 +280,7 @@ msgid "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"
 msgstr "<qt><a href=\"whatsthis1\">Informace o formátu argumentu…</a></qt>"
 
 #: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:49
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt><p><strong>These expressions may be used for the arguments:</strong></"
-#| "p><ul><li>%s - the subject of message</li><li>%from - the from email "
-#| "address</li><li>%cc - the list of cc email address</li><li>%bcc - the "
-#| "list of bcc email address</li><li>%body - the body of message</li><li>"
-#| "%inreplyto - the reply email address</li><li>%akonadiUrl - the akonadi "
-#| "url (as akonadi:?item=187020)</li></ul></qt>"
+#, kde-format
 msgid ""
 "<qt><p><strong>These expressions may be used for the arguments:</strong></"
 "p><ul><li>%s - the subject of message</li><li>%from - the from email "
@@ -296,12 +289,13 @@ msgid ""
 "the body of message</li><li>%inreplyto - the reply email address</li><li>"
 "%akonadiUrl - the akonadi url (as akonadi:?item=187020)</li></ul></qt>"
 msgstr ""
-"<qt><p><strong>Tyto výrazy lze použít pro argumenty:</strong></p> <ul><li>%s "
-"- předmět zprávy</li> <li>%from - e-mailová adresa odesílatele</li> <li>%cc "
-"- seznam e-mailových adres v kopii</li> <li>%bcc - seznam e-mailových adres "
-"v skryté kopii</li> <li>%body - tělo zprávy</li> <li>%inreplyto - e-mailová "
-"adresa pro odpověď</li> <li>%akonadiUrl - adresa URL akonadi (např. akonadi:?"
-"item=187020)</li> </ul></qt>"
+"<qt><p><strong>Pro argumenty lze použít tyto výrazy:</strong></p><ul><li>%s "
+"– předmět zprávy</li><li>%from – e-mailová adresa odesílatele</li><li>%to – "
+"e-mailová adresa příjemce</li><li>%cc – seznam e-mailových adres v kopii</"
+"li><li>%bcc – seznam e-mailových adres ve skryté kopii (bcc)</li><li>%body – "
+"tělo zprávy</li><li>%inreplyto – e-mailová adresa pro odpověď</li><li>"
+"%akonadiUrl – URL adresa Akonadi (ve formátu akonadi:?item=187020)</li></"
+"ul></qt>"
 
 #: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:72
 #, kde-format

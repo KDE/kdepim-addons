@@ -1,15 +1,15 @@
 # Spanish translations for kaichat_addressbook.po package.
-# Copyright (C) 2025 This file is copyright:
+# Copyright (C) 2025-2026 This file is copyright:
 # This file is distributed under the same license as the kdepim-addons package.
 # Automatically generated, 2025.
 #
-# SPDX-FileCopyrightText: 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2025-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaichat_addressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 05:56+0000\n"
-"PO-Revision-Date: 2025-10-30 12:22+0100\n"
+"PO-Revision-Date: 2026-12-08 13:14+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kaichataddressbookplugin.cpp:22
 msgid "AddressBook info"
@@ -47,7 +47,7 @@ msgstr "Configurar el complemento de la herramienta de libreta de direcciones"
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
 msgid "Searching address book…"
-msgstr ""
+msgstr "Buscando en la libreta de direcciones…"
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
@@ -85,6 +85,3 @@ msgstr "No se ha encontrado ninguna dirección para %1"
 #, kde-format
 msgid "Address found for %1 is %2"
 msgstr "La dirección encontrada para %1 es %2"
-
-#~ msgid "Get Email..."
-#~ msgstr "Obtener dirección de correo electrónico…"

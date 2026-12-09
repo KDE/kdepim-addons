@@ -1,0 +1,1681 @@
+# Czech translations for kdepim-addons package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kdepim-addons package.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdepim-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"PO-Revision-Date: 2026-12-09 00:04+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Libor Filípek"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "libor.filipek@gmail.com"
+
+#: kcm/kcm_akonadimcpserver.cpp:74
+#, kde-format
+msgid "Enabled"
+msgstr "Povoleno"
+
+#: kcm/kcm_akonadimcpserver.cpp:75
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask confirmation before running tools which modify data"
+msgstr "Zeptat se na potvrzení před spuštěním nástrojů, které mění data"
+
+#: src/apps/akonadimcpcommandlineparser.cpp:27
+#, kde-format
+msgctxt "@info:shell"
+msgid "Url where server listens."
+msgstr "URL adresa, na které server naslouchá."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:29
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools and exit."
+msgstr "Zobrazit seznam podporovaných nástrojů MCP a ukončit."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:32
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr ""
+"Zobrazit seznam podporovaných nástrojů MCP spolu s jejich argumenty a "
+"ukončit."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:34
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr "Nahradit existující instanci."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:62
+#, kde-format
+msgid "List of Tools:"
+msgstr "Seznam nástrojů:"
+
+#: src/apps/akonadimcpprotocolmanager.cpp:70
+#, kde-format
+msgid "Manage information from Akonadi"
+msgstr "Správa informací z Akonadi"
+
+#: src/apps/main.cpp:35 src/apps/main.cpp:37
+#, kde-format
+msgid "Akonadi MCP Server"
+msgstr "Akonadi MCP server"
+
+#: src/apps/main.cpp:39
+#, kde-format
+msgid "Copyright © 2026 Laurent Montel"
+msgstr "Autorská práva © 2026 Laurent Montel"
+
+#: src/apps/main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: src/apps/main.cpp:40
+#, kde-format
+msgid "Maintainer"
+msgstr "Správce"
+
+#: src/apps/main.cpp:70
+#, kde-format
+msgid "Akonadi MCP Server is already running."
+msgstr "Server Akonadi MCP již běží."
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:21
+#, kde-format
+msgid "Akonadi Create Collection"
+msgstr "Vytvořit sbírku Akonadi"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
+#, kde-format
+msgid "Argument parent_id must be a positive integer"
+msgstr "Argument parent_id musí být kladné celé číslo"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
+#, kde-format
+msgid "Argument name must be a string"
+msgstr "Název argumentu musí být řetězec"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
+#, kde-format
+msgid "Argument name must not be empty"
+msgstr "Název argumentu nesmí být prázdný"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:53
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:57
+#, kde-format
+msgid "Argument name must not contain '/'"
+msgstr "Název argumentu nesmí obsahovat znak '/'"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
+#, kde-format
+msgid "Parent collection id must be a positive integer"
+msgstr "ID nadřazené kolekce musí být kladné celé číslo"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:40
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
+#, kde-format
+msgid "Collection name must not be empty"
+msgstr "Název sbírky nesmí být prázdný"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
+#, kde-format
+msgid "Collection fetch failed: %1"
+msgstr "Načtení sbírky se nezdařilo: %1"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
+#, kde-format
+msgid "Collection %1 not found"
+msgstr "Sbírka %1 nenalezena"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
+#, kde-format
+msgid "Collection %1 does not allow creating sub-collections"
+msgstr "Sbírka %1 neumožňuje vytváření podsbírek"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:78
+#, kde-format
+msgid "Collection creation failed: %1"
+msgstr "Vytvoření sbírky se nezdařilo: %1"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:82
+#, kde-format
+msgid "Collection “%1” created (id: %2) in collection %3"
+msgstr "Sbírka \"%1\" byla vytvořena (ID: %2) ve sbírce %3"
+
+#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
+#, kde-format
+msgid "Akonadi List Tags"
+msgstr "Seznam značek Akonadi"
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
+#, kde-format
+msgid "Tag fetch failed: %1"
+msgstr "Načtení značky se nezdařilo: %1"
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
+#, kde-format
+msgid "No tag found"
+msgstr "Žádná značka nenalezena"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Rename Collection"
+msgstr "Přejmenování sbírky Akonadi"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
+#: src/tools/deletecontacttool/deletecontacttool.cpp:47
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
+#: src/tools/editmailtool/editmailtool.cpp:46
+#: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:63
+#: src/tools/markmailtool/markmailtool.cpp:67
+#: src/tools/movemailtool/movemailtool.cpp:54
+#: src/tools/openmailtool/openmailtool.cpp:45
+#: src/tools/readmailtool/readmailtool.cpp:56
+#: src/tools/replymailtool/replymailtool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:61
+#: src/tools/updateincidencetool/updateincidencetool.cpp:70
+#, kde-format
+msgid "Argument id must be a positive integer"
+msgstr "ID argumentu musí být kladné celé číslo"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
+#, kde-format
+msgid "Collection id must be a positive integer"
+msgstr "ID sbírky musí být kladné celé číslo"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
+#, kde-format
+msgid "Collection %1 cannot be renamed"
+msgstr "Sbírku %1 nelze přejmenovat"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
+#, kde-format
+msgid "Collection %1 is read-only"
+msgstr "Sbírka %1 je jen pro čtení"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
+#, kde-format
+msgid "Collection %1 is already named “%2”"
+msgstr "Sbírka %1 se již jmenuje \"%2\""
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:89
+#, kde-format
+msgid "Collection rename failed: %1"
+msgstr "Přejmenování sbírky se nezdařilo: %1"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
+#, kde-format
+msgid "Collection %1 renamed from “%2” to “%3”"
+msgstr "Sbírka %1 byla přejmenována z \"%2\" na \"%3\""
+
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
+#, kde-format
+msgid "Akonadi Resources Status"
+msgstr "Stav zdrojů Akonadi"
+
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
+#, kde-format
+msgid "No Akonadi resource found"
+msgstr "Nebyly nalezeny žádné zdroje Akonadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
+#, kde-format
+msgid "Akonadi Set Resource Online"
+msgstr "Nastavení online zdrojů Akonadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
+#, kde-format
+msgid "Argument id must be a non-empty string"
+msgstr "ID argumentu musí být neprázdný řetězec"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:48
+#, kde-format
+msgid "Argument online must be a boolean"
+msgstr "Argument online musí být logická hodnota"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:54
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:46
+#, kde-format
+msgid "No Akonadi resource %1 found"
+msgstr "Nebyl nalezen žádný zdroj Akonadi %1"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
+#, kde-format
+msgid "Akonadi resource %1 is already online"
+msgstr "Zdroj Akonadi %1 je již online"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
+#, kde-format
+msgid "Akonadi resource %1 is already offline"
+msgstr "Zdroj Akonadi %1 je již offline"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
+#, kde-format
+msgid "Akonadi resource %1 switched online"
+msgstr "Zdroj Akonadi %1 se přepnul do stavu online"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
+#, kde-format
+msgid "Akonadi resource %1 switched offline"
+msgstr "Zdroj Akonadi %1 se přepnul do stavu offline"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:21
+#, kde-format
+msgid "Akonadi Sync Collection"
+msgstr "Synchronizace sbírky Akonadi"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:51
+#, kde-format
+msgid "Argument recursive must be a boolean"
+msgstr "Rekurzivní argument musí být logická hodnota"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:61
+#, kde-format
+msgid "Collection %1 cannot be synchronized"
+msgstr "Sbírku %1 nelze synchronizovat"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:65
+#, kde-format
+msgid "Akonadi resource %1 of collection %2 is offline"
+msgstr ""
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:69
+#, kde-format
+msgid "Synchronization of collection %1 started"
+msgstr ""
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:22
+#, kde-format
+msgid "Akonadi Sync Resource"
+msgstr ""
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:50
+#, kde-format
+msgid "Akonadi resource %1 is offline"
+msgstr ""
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:54
+#, kde-format
+msgid "Synchronization of Akonadi resource %1 started"
+msgstr ""
+
+#: src/tools/calendarcommon/calendartooljobbase.cpp:34
+#: src/tools/calendarcommon/createincidencetooljob.cpp:57
+#: src/tools/listcalendars/listcalendarstooljob.cpp:59
+#, kde-format
+msgid "Calendar fetch failed: %1"
+msgstr ""
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:38
+#, kde-format
+msgid "Summary must be a non-empty string"
+msgstr ""
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:70
+#, kde-format
+msgid "Calendar %1 does not exist or does not accept new items"
+msgstr ""
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:72
+#, kde-format
+msgid "No writable calendar found"
+msgstr ""
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:90
+#, kde-format
+msgid "Creation failed: %1"
+msgstr "Vytvoření se nezdařilo: %1"
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:98
+#, kde-format
+msgid "Event “%1” created in calendar “%2” (item id: %3)"
+msgstr ""
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:101
+#, kde-format
+msgid "To-do “%1” created in calendar “%2” (item id: %3)"
+msgstr ""
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:104
+#, kde-format
+msgid "Journal entry “%1” created in calendar “%2” (item id: %3)"
+msgstr ""
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:107
+#, kde-format
+msgid "“%1” created in calendar “%2” (item id: %3)"
+msgstr ""
+
+#: src/tools/calendareventstool/calendareventstool.cpp:29
+#, kde-format
+msgid "Calendar Events"
+msgstr "Události kalendáře"
+
+#: src/tools/calendareventstool/calendareventstool.cpp:52
+#: src/tools/createeventtool/createeventtool.cpp:63
+#: src/tools/freebusytool/freebusytool.cpp:49
+#: src/tools/updateincidencetool/updateincidencetool.cpp:100
+#, kde-format
+msgid "Argument start must be an ISO 8601 date or date-time"
+msgstr ""
+
+#: src/tools/calendareventstool/calendareventstool.cpp:62
+#: src/tools/createeventtool/createeventtool.cpp:71
+#: src/tools/freebusytool/freebusytool.cpp:54
+#: src/tools/updateincidencetool/updateincidencetool.cpp:108
+#, kde-format
+msgid "Argument end must be an ISO 8601 date or date-time"
+msgstr ""
+
+#: src/tools/calendareventstool/calendareventstool.cpp:68
+#: src/tools/freebusytool/freebusytool.cpp:58
+#, kde-format
+msgid "Argument end must be after start"
+msgstr ""
+
+#: src/tools/calendareventstool/calendareventstool.cpp:72
+#: src/tools/freebusytool/freebusytool.cpp:62
+#, kde-format
+msgid "Period must not exceed %1 day"
+msgid_plural "Period must not exceed %1 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/tools/calendareventstool/calendareventstooljob.cpp:50
+#, kde-format
+msgid "No event between %1 and %2"
+msgstr ""
+
+#: src/tools/common/kmaildbustooljobbase.cpp:51
+#, kde-format
+msgid "Unable to start KMail: %1"
+msgstr ""
+
+#: src/tools/common/toolbase.cpp:96
+#, kde-format
+msgid "Another confirmation is pending"
+msgstr ""
+
+#: src/tools/common/toolbase.cpp:102
+#, kde-format
+msgid "MCP tool asks confirmation"
+msgstr "Nástroj MCP žádá o potvrzení"
+
+#: src/tools/common/toolbase.cpp:103
+#, kde-format
+msgid ""
+"Run “%1”?\n"
+"%2"
+msgstr ""
+"Spustit \"%1\"?\n"
+"%2"
+
+#: src/tools/common/toolbase.cpp:117
+#, kde-format
+msgid "Action refused by user"
+msgstr "Činnost odmítnuta uživatelem"
+
+#: src/tools/common/toolbase.cpp:120
+#, kde-format
+msgid "Accept"
+msgstr "Přijmout"
+
+#: src/tools/common/toolbase.cpp:128
+#, kde-format
+msgid "Reject"
+msgstr "Odmítnout"
+
+#: src/tools/common/tooljobbase.cpp:37
+#, kde-format
+msgid "Invalid arguments"
+msgstr "Neplatné argumenty"
+
+#: src/tools/common/toolutils.cpp:16
+#, kde-format
+msgid "Mail"
+msgstr "Pošta"
+
+#: src/tools/common/toolutils.cpp:18
+#, kde-format
+msgid "Contact"
+msgstr "Kontakt"
+
+#: src/tools/common/toolutils.cpp:20
+#, kde-format
+msgid "Calendar"
+msgstr "Kalendář"
+
+#: src/tools/common/toolutils.cpp:22
+#, kde-format
+msgid "Akonadi"
+msgstr "Akonadi"
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
+#, kde-format
+msgid "Search Contact Group"
+msgstr ""
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
+#: src/tools/contactsearchtool/contactsearchtool.cpp:41
+#: src/tools/mailsearch/searchmailtool.cpp:90
+#, kde-format
+msgid "Argument query must be a non-empty string"
+msgstr ""
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:38
+#: src/tools/mailsearch/searchmailtooljob.cpp:63
+#, kde-format
+msgid "Search string must be a non-empty string"
+msgstr ""
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:47
+#, kde-format
+msgid "Contact group search failed: %1"
+msgstr ""
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
+#, kde-format
+msgid "No contact group found for “%1”"
+msgstr ""
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:80
+#, kde-format
+msgid "%1: expand failed: %2"
+msgstr ""
+
+#: src/tools/contactsearchtool/contactsearchtool.cpp:24
+#, kde-format
+msgid "Search Contacts"
+msgstr "Hledat kontakty"
+
+#: src/tools/contactsearchtool/contactsearchtool.cpp:60
+#, kde-format
+msgid "Unknown contact field: %1"
+msgstr ""
+
+#: src/tools/contactsearchtool/contactsearchtool.cpp:65
+#, kde-format
+msgid "Argument fields must be an array"
+msgstr ""
+
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:51
+#, kde-format
+msgid "Contact search failed: %1"
+msgstr ""
+
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:56
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:101
+#, kde-format
+msgid "No contact found for “%1”"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
+#, kde-format
+msgid "Create Contact Group"
+msgstr "Vytvořit skupinu kontaktů"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
+#: src/tools/createcontacttool/createcontacttool.cpp:52
+#: src/tools/updatecontacttool/updatecontacttool.cpp:70
+#, kde-format
+msgid "Argument name must be a non-empty string"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:79
+#, kde-format
+msgid "Argument contact_ids must be an array of positive integers"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:85
+#: src/tools/createcontacttool/createcontacttool.cpp:62
+#: src/tools/updatecontacttool/updatecontacttool.cpp:80
+#, kde-format
+msgid "Argument emails must be an array of strings"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:94
+#: src/tools/createcontacttool/createcontacttool.cpp:96
+#, kde-format
+msgid "Argument address_book_id must be a positive integer"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:50
+#, kde-format
+msgid "Contact group name is empty"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
+#: src/tools/createidentitytool/createidentitytool.cpp:59
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
+#, kde-format
+msgid "Invalid email address “%1”"
+msgstr "Neplatná e-mailová adresa \"%1\""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
+#, kde-format
+msgid "Contact fetch failed: %1"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
+#, kde-format
+msgid "Contact %1 not found"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
+#, kde-format
+msgid "Item %1 is not a contact"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:123
+#: src/tools/createcontacttool/createcontacttooljob.cpp:59
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
+#, kde-format
+msgid "Address book fetch failed: %1"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:136
+#, kde-format
+msgid "Address book %1 does not exist or does not accept new contact groups"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:138
+#: src/tools/createcontacttool/createcontacttooljob.cpp:74
+#, kde-format
+msgid "No writable address book found"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:156
+#, kde-format
+msgid "Contact group creation failed: %1"
+msgstr ""
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:160
+#, kde-format
+msgid ""
+"Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
+msgid_plural ""
+"Contact group “%2” with %1 members created in address book “%3” (item id: %4)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/tools/createcontacttool/createcontacttool.cpp:26
+#, kde-format
+msgid "Create Contact"
+msgstr ""
+
+#: src/tools/createcontacttool/createcontacttool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:90
+#, kde-format
+msgid "Argument phone_numbers must be an array of strings"
+msgstr ""
+
+#: src/tools/createcontacttool/createcontacttool.cpp:85
+#: src/tools/updatecontacttool/updatecontacttool.cpp:115
+#, kde-format
+msgid "Invalid birthday “%1”, expected format is YYYY-MM-DD"
+msgstr ""
+
+#: src/tools/createcontacttool/createcontacttool.cpp:100
+#, kde-format
+msgid "Argument address_book_id must be an integer"
+msgstr ""
+
+#: src/tools/createcontacttool/createcontacttooljob.cpp:40
+#, kde-format
+msgid "Contact is empty"
+msgstr ""
+
+#: src/tools/createcontacttool/createcontacttooljob.cpp:72
+#, kde-format
+msgid "Address book %1 does not exist or does not accept new contacts"
+msgstr ""
+
+#: src/tools/createcontacttool/createcontacttooljob.cpp:92
+#, kde-format
+msgid "Contact creation failed: %1"
+msgstr ""
+
+#: src/tools/createcontacttool/createcontacttooljob.cpp:96
+#, kde-format
+msgid "Contact “%1” created in address book “%2” (item id: %3)"
+msgstr ""
+
+#: src/tools/createeventtool/createeventtool.cpp:29
+#, kde-format
+msgid "Create Event"
+msgstr "Vytvořit událost"
+
+#: src/tools/createeventtool/createeventtool.cpp:57
+#: src/tools/createjournaltool/createjournaltool.cpp:50
+#: src/tools/createtodotool/createtodotool.cpp:53
+#: src/tools/updateincidencetool/updateincidencetool.cpp:80
+#, kde-format
+msgid "Argument summary must be a non-empty string"
+msgstr ""
+
+#: src/tools/createeventtool/createeventtool.cpp:75
+#: src/tools/updateincidencetool/updateincidencetool.cpp:112
+#, kde-format
+msgid "Arguments start and end must both be dates or both be date-times"
+msgstr ""
+
+#: src/tools/createeventtool/createeventtool.cpp:81
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:173
+#, kde-format
+msgid "Argument end must not be before start"
+msgstr ""
+
+#: src/tools/createeventtool/createeventtool.cpp:102
+#: src/tools/createjournaltool/createjournaltool.cpp:76
+#: src/tools/createtodotool/createtodotool.cpp:91
+#, kde-format
+msgid "Argument calendar_id must be a positive integer"
+msgstr ""
+
+#: src/tools/createeventtool/createeventtool.cpp:106
+#: src/tools/createjournaltool/createjournaltool.cpp:80
+#: src/tools/createtodotool/createtodotool.cpp:95
+#, kde-format
+msgid "Argument calendar_id must be an integer"
+msgstr ""
+
+#: src/tools/createidentitytool/createidentitytool.cpp:28
+#, kde-format
+msgid "Create Identity"
+msgstr ""
+
+#: src/tools/createidentitytool/createidentitytool.cpp:55
+#, kde-format
+msgid "Argument email must be a non-empty string"
+msgstr ""
+
+#: src/tools/createidentitytool/createidentitytool.cpp:65
+#, kde-format
+msgid "Argument email_aliases must be an array of strings"
+msgstr ""
+
+#: src/tools/createidentitytool/createidentitytool.cpp:70
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:78
+#, kde-format
+msgid "Invalid email alias “%1”"
+msgstr "Neplatná e-mailový alias \"%1\""
+
+#: src/tools/createidentitytool/createidentitytool.cpp:79
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:159
+#, kde-format
+msgid "No mail transport found with id %1"
+msgstr ""
+
+#: src/tools/createidentitytool/createidentitytool.cpp:84
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:164
+#, kde-format
+msgid "Argument transport_id must be an integer"
+msgstr ""
+
+#: src/tools/createidentitytool/createidentitytool.cpp:93
+#: src/tools/createtransporttool/createtransporttool.cpp:137
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
+#, kde-format
+msgid "Argument set_as_default must be a boolean"
+msgstr ""
+
+#: src/tools/createidentitytool/createidentitytool.cpp:136
+#, kde-format
+msgid "Identity “%1” created (uoid %2)"
+msgstr ""
+
+#: src/tools/createjournaltool/createjournaltool.cpp:27
+#, kde-format
+msgid "Create Journal Entry"
+msgstr ""
+
+#: src/tools/createjournaltool/createjournaltool.cpp:58
+#, kde-format
+msgid "Argument date must be an ISO 8601 date or date-time"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtool.cpp:24
+#, kde-format
+msgid "Create Mail"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtool.cpp:46
+#, kde-format
+msgid "Argument subject must be a non-empty string"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtool.cpp:52
+#, kde-format
+msgid "Argument to must be an array of strings"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtool.cpp:57
+#, kde-format
+msgid "Argument cc must be an array of strings"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtool.cpp:62
+#, kde-format
+msgid "Argument bcc must be an array of strings"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtool.cpp:68
+#, kde-format
+msgid "Argument body must be a string"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtool.cpp:77
+#, kde-format
+msgid "Argument identity must be a positive integer"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtool.cpp:82
+#, kde-format
+msgid "Argument identity must be an integer"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtooljob.cpp:66
+#, kde-format
+msgid "Subject must be a non-empty string"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtooljob.cpp:79
+#: src/tools/editmailtool/editmailtooljob.cpp:81
+#, kde-format
+msgid "Drafts folder fetch failed: %1"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtooljob.cpp:84
+#, kde-format
+msgid "No Drafts folder found"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtooljob.cpp:142
+#, kde-format
+msgid "Mail creation failed: %1"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtooljob.cpp:148
+#, kde-format
+msgid ""
+"Identity %1 not found, the default identity was used. Mail “%2” created in "
+"folder “%3” (item id: %4). It can be edited in KMail with mail_edit"
+msgstr ""
+
+#: src/tools/createmailtool/createmailtooljob.cpp:155
+#, kde-format
+msgid ""
+"Mail “%1” created in folder “%2” (item id: %3). It can be edited in KMail "
+"with mail_edit"
+msgstr ""
+
+#: src/tools/createtodotool/createtodotool.cpp:30
+#, kde-format
+msgid "Create To-do"
+msgstr "Vytvořit úkol"
+
+#: src/tools/createtodotool/createtodotool.cpp:63
+#: src/tools/updateincidencetool/updateincidencetool.cpp:129
+#, kde-format
+msgid "Argument due must be an ISO 8601 date or date-time"
+msgstr ""
+
+#: src/tools/createtodotool/createtodotool.cpp:73
+#: src/tools/updateincidencetool/updateincidencetool.cpp:143
+#, kde-format
+msgid "Argument priority must be an integer between %1 and %2"
+msgstr ""
+
+#: src/tools/createtodotool/createtodotool.cpp:78
+#, kde-format
+msgid "Argument priority must be an integer"
+msgstr ""
+
+#: src/tools/createtransporttool/createtransporttool.cpp:60
+#, kde-format
+msgid "Create Mail Transport"
+msgstr ""
+
+#: src/tools/createtransporttool/createtransporttool.cpp:85
+#, kde-format
+msgid "Argument host must be a non-empty string"
+msgstr ""
+
+#: src/tools/createtransporttool/createtransporttool.cpp:96
+#, kde-format
+msgid "Invalid encryption “%1”, expected none, ssl or starttls"
+msgstr ""
+
+#: src/tools/createtransporttool/createtransporttool.cpp:109
+#, kde-format
+msgid "Argument port must be between 1 and 65535"
+msgstr ""
+
+#: src/tools/createtransporttool/createtransporttool.cpp:114
+#, kde-format
+msgid "Argument port must be an integer"
+msgstr ""
+
+#: src/tools/createtransporttool/createtransporttool.cpp:125
+#, kde-format
+msgid "Invalid authentication_type “%1”, expected one of: %2"
+msgstr ""
+
+#: src/tools/createtransporttool/createtransporttool.cpp:171
+#, kde-format
+msgid "Transport “%1” created (id %2)"
+msgstr ""
+
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
+#, kde-format
+msgid "Delete Contact"
+msgstr "Smazat kontakt"
+
+#: src/tools/deletecontacttool/deletecontacttool.cpp:42
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
+#: src/tools/editmailtool/editmailtool.cpp:41
+#: src/tools/forwardmailtool/forwardmailtool.cpp:49
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:58
+#: src/tools/markmailtool/markmailtool.cpp:62
+#: src/tools/movemailtool/movemailtool.cpp:49
+#: src/tools/openmailtool/openmailtool.cpp:40
+#: src/tools/readmailtool/readmailtool.cpp:51
+#: src/tools/replymailtool/replymailtool.cpp:64
+#: src/tools/updatecontacttool/updatecontacttool.cpp:56
+#: src/tools/updateincidencetool/updateincidencetool.cpp:65
+#, kde-format
+msgid "Argument id must be an integer"
+msgstr ""
+
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
+#, kde-format
+msgid "Contact id must be a positive integer"
+msgstr ""
+
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:69
+#, kde-format
+msgid "Contact deletion failed: %1"
+msgstr "Smazání kontaktu selhalo: %1"
+
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:72
+#, kde-format
+msgid "Contact “%1” deleted (item id: %2)"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
+#, kde-format
+msgid "Delete Incidence"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:34
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:51
+#, kde-format
+msgid "Incidence id must be a positive integer"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:48
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:66
+#, kde-format
+msgid "Incidence fetch failed: %1"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:53
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:71
+#, kde-format
+msgid "Incidence %1 not found"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:59
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:77
+#, kde-format
+msgid "Item %1 is not an event, a to-do or a journal entry"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:72
+#, kde-format
+msgid "Incidence deletion failed: %1"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:79
+#, kde-format
+msgid "Event “%1” deleted (item id: %2)"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:82
+#, kde-format
+msgid "To-do “%1” deleted (item id: %2)"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:85
+#, kde-format
+msgid "Journal entry “%1” deleted (item id: %2)"
+msgstr ""
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:88
+#, kde-format
+msgid "“%1” deleted (item id: %2)"
+msgstr ""
+
+#: src/tools/editmailtool/editmailtool.cpp:24
+#, kde-format
+msgid "Edit Mail"
+msgstr "Upravit e-mail"
+
+#: src/tools/editmailtool/editmailtooljob.cpp:39
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:134
+#: src/tools/markmailtool/markmailtooljob.cpp:58
+#: src/tools/movemailtool/movemailtooljob.cpp:50
+#: src/tools/openmailtool/openmailtooljob.cpp:32
+#: src/tools/readmailtool/readmailtooljob.cpp:93
+#, kde-format
+msgid "Mail id must be a positive integer"
+msgstr ""
+
+#: src/tools/editmailtool/editmailtooljob.cpp:53
+#: src/tools/listmails/listmailstooljob.cpp:125
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:165
+#: src/tools/markmailtool/markmailtooljob.cpp:71
+#: src/tools/movemailtool/movemailtooljob.cpp:65
+#: src/tools/readmailtool/readmailtooljob.cpp:137
+#, kde-format
+msgid "Mail fetch failed: %1"
+msgstr ""
+
+#: src/tools/editmailtool/editmailtooljob.cpp:58
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:170
+#: src/tools/markmailtool/markmailtooljob.cpp:76
+#: src/tools/movemailtool/movemailtooljob.cpp:70
+#: src/tools/readmailtool/readmailtooljob.cpp:142
+#, kde-format
+msgid "Mail %1 not found"
+msgstr ""
+
+#: src/tools/editmailtool/editmailtooljob.cpp:86
+#, kde-format
+msgid ""
+"Mail %1 is not stored in a Drafts folder, it can't be edited. Use mail_open "
+"or mail_reply instead"
+msgstr ""
+
+#: src/tools/editmailtool/editmailtooljob.cpp:101
+#, kde-format
+msgid "Unable to edit mail %1: %2"
+msgstr ""
+
+#: src/tools/editmailtool/editmailtooljob.cpp:108
+#, kde-format
+msgid "Unable to edit mail %1: KMail main window is not available"
+msgstr ""
+
+#: src/tools/editmailtool/editmailtooljob.cpp:111
+#, kde-format
+msgid "Draft mail %1 opened in a KMail composer"
+msgstr ""
+
+#: src/tools/forwardmailtool/forwardmailtool.cpp:30
+#, kde-format
+msgid "Forward Mail"
+msgstr ""
+
+#: src/tools/forwardmailtool/forwardmailtool.cpp:64
+#, kde-format
+msgid "Argument mode must be one of: inline, attachment"
+msgstr ""
+
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:49
+#, kde-format
+msgid "Unable to forward mail %1: %2"
+msgstr ""
+
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:56
+#, kde-format
+msgid "Unable to forward mail %1: KMail main window is not available"
+msgstr ""
+
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:59
+#, kde-format
+msgid "Forward composer opened in KMail for mail %1"
+msgstr ""
+
+#: src/tools/freebusytool/freebusytool.cpp:27
+#, kde-format
+msgid "Free/Busy"
+msgstr "Zaneprázdněnost"
+
+#: src/tools/freebusytool/freebusytooljob.cpp:73
+#, kde-format
+msgid "Free for the whole period from %1 to %2"
+msgstr ""
+
+#: src/tools/listaddressbooks/listaddressbookstool.cpp:21
+#, kde-format
+msgid "List Address Books"
+msgstr ""
+
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:54
+#, kde-format
+msgid "No address book found"
+msgstr ""
+
+#: src/tools/listcalendars/listcalendarstool.cpp:21
+#, kde-format
+msgid "List Calendars"
+msgstr ""
+
+#: src/tools/listcalendars/listcalendarstooljob.cpp:82
+#, kde-format
+msgid "No calendar found"
+msgstr ""
+
+#: src/tools/listidentities/listidentitiestool.cpp:22
+#, kde-format
+msgid "List Identities"
+msgstr ""
+
+#: src/tools/listidentities/listidentitiestool.cpp:42
+#, kde-format
+msgid "No Identity found"
+msgstr ""
+
+#: src/tools/listmailfolders/listmailfolderstool.cpp:21
+#, kde-format
+msgid "List Mail Folders"
+msgstr ""
+
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
+#: src/tools/listmails/listmailstooljob.cpp:77
+#: src/tools/movemailtool/movemailtooljob.cpp:88
+#, kde-format
+msgid "Mail folder fetch failed: %1"
+msgstr ""
+
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:64
+#, kde-format
+msgid "No mail folder found"
+msgstr ""
+
+#: src/tools/listmails/listmailstool.cpp:28
+#: src/tools/mailsearch/searchmailtool.cpp:49
+#, kde-format
+msgid "Argument %1 must be a boolean"
+msgstr ""
+
+#: src/tools/listmails/listmailstool.cpp:41
+#, kde-format
+msgid "List Mails"
+msgstr ""
+
+#: src/tools/listmails/listmailstool.cpp:61
+#: src/tools/movemailtool/movemailtool.cpp:73
+#, kde-format
+msgid "Argument folder_id must be a positive integer"
+msgstr ""
+
+#: src/tools/listmails/listmailstool.cpp:78
+#: src/tools/mailsearch/searchmailtool.cpp:121
+#, kde-format
+msgid "Argument limit must be an integer between 1 and %1"
+msgstr ""
+
+#: src/tools/listmails/listmailstool.cpp:83
+#: src/tools/mailsearch/searchmailtool.cpp:126
+#, kde-format
+msgid "Argument limit must be an integer"
+msgstr ""
+
+#: src/tools/listmails/listmailstool.cpp:92
+#, kde-format
+msgid "Argument since must be an ISO 8601 date or date-time"
+msgstr ""
+
+#: src/tools/listmails/listmailstooljob.cpp:58
+#, kde-format
+msgid "Folder id must be a positive integer"
+msgstr ""
+
+#: src/tools/listmails/listmailstooljob.cpp:63
+#, kde-format
+msgid "No matching mail in folder %1 (%2 mails, %3 unread)"
+msgstr ""
+
+#: src/tools/listmails/listmailstooljob.cpp:149
+#, kde-format
+msgid "Folder %1: %2 mails, %3 unread, %4 matching, %5 shown"
+msgstr ""
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
+#, kde-format
+msgid "List Mail Transports"
+msgstr ""
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
+#, kde-format
+msgid "No Mail Transport found"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
+#, kde-format
+msgid "Mail Attachments"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
+#, kde-format
+msgid "Argument index must be an integer greater than or equal to 1"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
+#: src/tools/readmailtool/readmailtool.cpp:64
+#, kde-format
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:186
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
+#, kde-format
+msgid "Mail %1 has no attachment"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
+#, kde-format
+msgid "Mail %2 has only one attachment"
+msgid_plural "Mail %2 has only %1 attachments"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
+#, kde-format
+msgid ""
+"Attachment %1 (%2) is not a text attachment, its text can't be extracted"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:225
+#, kde-format
+msgid "(Empty attachment)"
+msgstr ""
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:228
+#, kde-format
+msgid "[Text truncated, %1 of %2 characters shown]"
+msgstr ""
+
+#: src/tools/mailcommon/mailtoolutils.cpp:26
+#: src/tools/readmailtool/readmailtooljob.cpp:179
+#, kde-format
+msgid "(No subject)"
+msgstr "(Žádný předmět)"
+
+#: src/tools/mailcommon/mailtoolutils.cpp:89
+#, kde-format
+msgid "(Unnamed)"
+msgstr "(Nepojmenované)"
+
+#: src/tools/mailsearch/searchmailtool.cpp:62
+#, kde-format
+msgid "Search Mail"
+msgstr ""
+
+#: src/tools/mailsearch/searchmailtool.cpp:109
+#, kde-format
+msgid "Unknown mail field: %1"
+msgstr ""
+
+#: src/tools/mailsearch/searchmailtool.cpp:113
+#, kde-format
+msgid "Argument field must be a string"
+msgstr ""
+
+#: src/tools/mailsearch/searchmailtool.cpp:132
+#, kde-format
+msgid "Argument folder_ids must be an array of positive integers"
+msgstr ""
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:119
+#, kde-format
+msgid "Mail search failed: %1"
+msgstr ""
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:131
+#, kde-format
+msgid "No mail found for “%1”"
+msgstr ""
+
+#: src/tools/markmailtool/markmailtool.cpp:39
+#, kde-format
+msgid "Mark Mail"
+msgstr ""
+
+#: src/tools/markmailtool/markmailtool.cpp:73
+#, kde-format
+msgid "Argument read must be a boolean"
+msgstr ""
+
+#: src/tools/markmailtool/markmailtool.cpp:79
+#, kde-format
+msgid "Argument important must be a boolean"
+msgstr ""
+
+#: src/tools/markmailtool/markmailtool.cpp:85
+#, kde-format
+msgid "Argument ignored must be a boolean"
+msgstr ""
+
+#: src/tools/markmailtool/markmailtool.cpp:91
+#, kde-format
+msgid "Argument spam must be a boolean"
+msgstr ""
+
+#: src/tools/markmailtool/markmailtool.cpp:97
+#, kde-format
+msgid "Argument toact must be a boolean"
+msgstr ""
+
+#: src/tools/markmailtool/markmailtool.cpp:101
+#, kde-format
+msgid "At least one of read, important, ignored, spam or toact must be given"
+msgstr ""
+
+#: src/tools/markmailtool/markmailtooljob.cpp:97
+#, kde-format
+msgid "Mail modification failed: %1"
+msgstr ""
+
+#: src/tools/markmailtool/markmailtooljob.cpp:100
+#, kde-format
+msgid "Mail %1 modified"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
+#, kde-format
+msgid "Modify Identity"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:72
+#, kde-format
+msgid "Argument %1 must be an array of strings"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
+#, kde-format
+msgid "Argument identity_id must be a non-negative integer"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
+#, kde-format
+msgid "No identity found with id %1"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
+#, kde-format
+msgid "Argument %1 must be a string"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:130
+#, kde-format
+msgid "Argument identity_name must be a non-empty string"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:134
+#, kde-format
+msgid "An identity named “%1” already exists"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:151
+#, kde-format
+msgid ""
+"Argument email_aliases cannot be combined with add_email_aliases or "
+"remove_email_aliases"
+msgstr ""
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:229
+#, kde-format
+msgid "Identity “%1” modified (uoid %2)"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtool.cpp:25
+#, kde-format
+msgid "Move Mail"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtool.cpp:60
+#, kde-format
+msgid "Argument folder must be a string"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtool.cpp:64
+#, kde-format
+msgid "Argument folder must not be empty"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtool.cpp:80
+#: src/tools/movemailtool/movemailtooljob.cpp:52
+#, kde-format
+msgid "Exactly one of folder or folder_id must be given"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtooljob.cpp:75
+#, kde-format
+msgid "Item %1 is not a mail"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtooljob.cpp:105
+#, kde-format
+msgid "Mail folder %1 not found"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtooljob.cpp:128
+#, kde-format
+msgid "Mail folder “%1” not found"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtooljob.cpp:137
+#, kde-format
+msgid ""
+"Several mail folders match “%1”, use the full path or folder_id:\n"
+"%2"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtooljob.cpp:146
+#, kde-format
+msgid "Mail %1 is already in folder “%2”"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtooljob.cpp:150
+#, kde-format
+msgid "Mail folder “%1” is read-only"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtooljob.cpp:161
+#, kde-format
+msgid "Mail move failed: %1"
+msgstr ""
+
+#: src/tools/movemailtool/movemailtooljob.cpp:164
+#, kde-format
+msgid "Mail %1 moved to folder “%2”"
+msgstr ""
+
+#: src/tools/openmailtool/openmailtool.cpp:24
+#, kde-format
+msgid "Open Mail"
+msgstr ""
+
+#: src/tools/openmailtool/openmailtooljob.cpp:44
+#, kde-format
+msgid "Unable to open mail %1: %2"
+msgstr ""
+
+#: src/tools/openmailtool/openmailtooljob.cpp:51
+#, kde-format
+msgid "Mail %1 not found or KMail main window is not available"
+msgstr ""
+
+#: src/tools/openmailtool/openmailtooljob.cpp:54
+#, kde-format
+msgid ""
+"Mail %1 displayed in a read-only KMail viewer, it can't be modified there"
+msgstr ""
+
+#: src/tools/readmailtool/readmailtool.cpp:31
+#, kde-format
+msgid "Read Mail"
+msgstr ""
+
+#: src/tools/readmailtool/readmailtooljob.cpp:225
+#, kde-format
+msgid "(No text body)"
+msgstr ""
+
+#: src/tools/readmailtool/readmailtooljob.cpp:228
+#, kde-format
+msgid "[Body truncated, %1 of %2 characters shown]"
+msgstr ""
+
+#: src/tools/replymailtool/replymailtool.cpp:44
+#, kde-format
+msgid "Reply to Mail"
+msgstr ""
+
+#: src/tools/replymailtool/replymailtool.cpp:81
+#, kde-format
+msgid "Argument strategy must be one of: smart, author, list, all"
+msgstr ""
+
+#: src/tools/replymailtool/replymailtooljob.cpp:38
+#, kde-format
+msgid ""
+"Mail id must be a positive integer and reply strategy must be smart, author, "
+"list or all"
+msgstr ""
+
+#: src/tools/replymailtool/replymailtooljob.cpp:50
+#, kde-format
+msgid "Unable to reply to mail %1: %2"
+msgstr ""
+
+#: src/tools/replymailtool/replymailtooljob.cpp:57
+#, kde-format
+msgid "Unable to reply to mail %1: KMail main window is not available"
+msgstr ""
+
+#: src/tools/replymailtool/replymailtooljob.cpp:60
+#, kde-format
+msgid "Reply composer opened in KMail for mail %1"
+msgstr ""
+
+#: src/tools/todolisttool/todolisttool.cpp:27
+#, kde-format
+msgid "To-do List"
+msgstr "Seznam úloh"
+
+#: src/tools/todolisttool/todolisttool.cpp:48
+#, kde-format
+msgid "Argument include_completed must be a boolean"
+msgstr ""
+
+#: src/tools/todolisttool/todolisttool.cpp:56
+#, kde-format
+msgid "Argument due_within_days must be an integer between 1 and %1"
+msgstr ""
+
+#: src/tools/todolisttool/todolisttool.cpp:61
+#, kde-format
+msgid "Argument due_within_days must be an integer"
+msgstr ""
+
+#: src/tools/todolisttool/todolisttooljob.cpp:96
+#, kde-format
+msgid "No to-do found"
+msgstr ""
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:28
+#, kde-format
+msgid "Upcoming Birthdays"
+msgstr ""
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:45
+#, kde-format
+msgid "Argument days must be an integer between 1 and %1"
+msgstr ""
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:50
+#, kde-format
+msgid "Argument days must be an integer"
+msgstr ""
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:54
+#, kde-format
+msgid "Number of days must be a positive integer"
+msgstr ""
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
+#, kde-format
+msgid "No birthday in the next day"
+msgid_plural "No birthday in the next %1 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/tools/updatecontacttool/updatecontacttool.cpp:26
+#, kde-format
+msgid "Update Contact"
+msgstr ""
+
+#: src/tools/updatecontacttool/updatecontacttool.cpp:97
+#, kde-format
+msgid "Argument organization must be a string"
+msgstr ""
+
+#: src/tools/updatecontacttool/updatecontacttool.cpp:102
+#, kde-format
+msgid "Argument note must be a string"
+msgstr ""
+
+#: src/tools/updatecontacttool/updatecontacttool.cpp:108
+#, kde-format
+msgid "Argument birthday must be a string"
+msgstr ""
+
+#: src/tools/updatecontacttool/updatecontacttool.cpp:122
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
+#: src/tools/updateincidencetool/updateincidencetool.cpp:160
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
+#, kde-format
+msgid "No field to update"
+msgstr ""
+
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:84
+#, kde-format
+msgid "Contact modification failed: %1"
+msgstr ""
+
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:87
+#, kde-format
+msgid "Contact “%1” updated (item id: %2)"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:31
+#, kde-format
+msgid "Update Incidence"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:87
+#, kde-format
+msgid "Argument description must be a string"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:92
+#, kde-format
+msgid "Argument location must be a string"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:119
+#, kde-format
+msgid "Argument due must be a string"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:133
+#, kde-format
+msgid "Arguments start and due must both be dates or both be date-times"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:153
+#, kde-format
+msgid "Argument completed must be a boolean"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:95
+#, kde-format
+msgid "Incidence modification failed: %1"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:102
+#, kde-format
+msgid "Event “%1” updated (item id: %2)"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:105
+#, kde-format
+msgid "To-do “%1” updated (item id: %2)"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:108
+#, kde-format
+msgid "Journal entry “%1” updated (item id: %2)"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:111
+#, kde-format
+msgid "“%1” updated (item id: %2)"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:120
+#, kde-format
+msgid "Argument end is only valid for events"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:123
+#, kde-format
+msgid "Arguments due, priority and completed are only valid for to-dos"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
+#, kde-format
+msgid "Argument end must be a date for an all-day event"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
+#, kde-format
+msgid "Argument end must be a date-time for a timed event"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:201
+#, kde-format
+msgid "Start and due dates of a to-do must both be dates or both be date-times"
+msgstr ""
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:204
+#, kde-format
+msgid "Due date must not be before start"
+msgstr ""
