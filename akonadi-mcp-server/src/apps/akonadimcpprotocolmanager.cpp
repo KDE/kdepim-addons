@@ -45,6 +45,7 @@
 #include "tagmailtool/tagmailtool.h"
 #include "todolisttool/todolisttool.h"
 #include "upcomingbirthdaystool/upcomingbirthdaystool.h"
+#include "updatecontactgrouptool/updatecontactgrouptool.h"
 #include "updatecontacttool/updatecontacttool.h"
 #include "updateincidencetool/updateincidencetool.h"
 #include <KConfigGroup>
@@ -113,6 +114,7 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<ListMailsTool>());
     addTool(std::make_unique<AkonadiListTagsTool>());
     addTool(std::make_unique<TagMailTool>());
+    addTool(std::make_unique<UpdateContactGroupTool>());
 }
 
 AkonadiMcpProtocolManager::~AkonadiMcpProtocolManager() = default;
