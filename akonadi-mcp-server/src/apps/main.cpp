@@ -19,7 +19,9 @@
 #include <QDBusConnectionInterface>
 #include <cstdio>
 
-#if HAVE_MCP_TOOL_LIST
+#if HAVE_MCP_COMMAND_LINE_PARSER
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerCommandLineParser>
+#elif HAVE_MCP_TOOL_LIST
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerUtils>
 #endif
 
@@ -44,10 +46,26 @@ int main(int argc, char **argv)
     KCrash::initialize();
 
     QCommandLineParser parser;
+#if HAVE_MCP_COMMAND_LINE_PARSER
+    using TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser;
+    const McpProtocolServerCommandLineParser commandLineParser(&parser,
+                                                               McpProtocolServerCommandLineParser::Option::Url
+                                                                   | McpProtocolServerCommandLineParser::Option::Replace);
+#else
     const AkonadiMcpCommandLineParser commandLineParser(&parser);
+#endif
     aboutData.setupCommandLine(&parser);
     parser.process(app);
     aboutData.processCommandLine(&parser);
+#if HAVE_MCP_COMMAND_LINE_PARSER
+    if (commandLineParser.toolsOptionRequested()) {
+        const AkonadiMcpProtocolManager manager;
+        commandLineParser.printRequestedTools(manager.tools());
+        return 0;
+    }
+    const bool replace = commandLineParser.replace();
+    const QString url = commandLineParser.url();
+#else
     if (parser.isSet(AkonadiMcpCommandLineParser::optionParserFromEnum(AkonadiMcpCommandLineParser::OptionParser::ListTools))) {
         const AkonadiMcpProtocolManager manager;
 #if HAVE_MCP_TOOL_LIST
@@ -73,6 +91,8 @@ int main(int argc, char **argv)
     }
 #endif
     const bool replace = parser.isSet(AkonadiMcpCommandLineParser::optionParserFromEnum(AkonadiMcpCommandLineParser::OptionParser::Replace));
+    const QString url = parser.value(AkonadiMcpCommandLineParser::optionParserFromEnum(AkonadiMcpCommandLineParser::OptionParser::Url));
+#endif
 
     if (!replace && QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.akonadimcpprotocol"_s)) {
         fprintf(stderr, "%s\n", qPrintable(i18n("Akonadi MCP Server is already running.")));
@@ -85,7 +105,7 @@ int main(int argc, char **argv)
     });
 
     AkonadiMcpProtocolManager manager;
-    if (!manager.start(parser.value(AkonadiMcpCommandLineParser::optionParserFromEnum(AkonadiMcpCommandLineParser::OptionParser::Url)))) {
+    if (!manager.start(url)) {
         return 0;
     }
     QDBusConnection::sessionBus().registerObject(u"/"_s, &manager, QDBusConnection::ExportScriptableSlots);
