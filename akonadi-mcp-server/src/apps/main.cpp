@@ -48,9 +48,11 @@ int main(int argc, char **argv)
     QCommandLineParser parser;
 #if HAVE_MCP_COMMAND_LINE_PARSER
     using TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser;
-    const McpProtocolServerCommandLineParser commandLineParser(&parser,
-                                                               McpProtocolServerCommandLineParser::Option::Url
-                                                                   | McpProtocolServerCommandLineParser::Option::Replace);
+    McpProtocolServerCommandLineParser::Options options = McpProtocolServerCommandLineParser::Option::Url | McpProtocolServerCommandLineParser::Option::Replace;
+#if HAVE_MCP_NO_STATELESS
+    options |= McpProtocolServerCommandLineParser::Option::NoStateless;
+#endif
+    const McpProtocolServerCommandLineParser commandLineParser(&parser, options);
 #else
     const AkonadiMcpCommandLineParser commandLineParser(&parser);
 #endif
@@ -105,6 +107,9 @@ int main(int argc, char **argv)
     });
 
     AkonadiMcpProtocolManager manager;
+#if HAVE_MCP_NO_STATELESS
+    manager.setStatelessProtocolEnabled(!commandLineParser.noStateless());
+#endif
     if (!manager.start(url)) {
         return 0;
     }
