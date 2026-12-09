@@ -42,6 +42,7 @@
 #include "openmailtool/openmailtool.h"
 #include "readmailtool/readmailtool.h"
 #include "replymailtool/replymailtool.h"
+#include "tagmailtool/tagmailtool.h"
 #include "todolisttool/todolisttool.h"
 #include "upcomingbirthdaystool/upcomingbirthdaystool.h"
 #include "updatecontacttool/updatecontacttool.h"
@@ -111,6 +112,7 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<AkonadiSetResourceOnlineTool>());
     addTool(std::make_unique<ListMailsTool>());
     addTool(std::make_unique<AkonadiListTagsTool>());
+    addTool(std::make_unique<TagMailTool>());
 }
 
 AkonadiMcpProtocolManager::~AkonadiMcpProtocolManager() = default;

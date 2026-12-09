@@ -115,6 +115,10 @@ target_sources(
         markmailtool/markmailtool.cpp
         markmailtool/markmailtooljob.h
         markmailtool/markmailtooljob.cpp
+        tagmailtool/tagmailtool.h
+        tagmailtool/tagmailtool.cpp
+        tagmailtool/tagmailtooljob.h
+        tagmailtool/tagmailtooljob.cpp
         movemailtool/movemailtool.h
         movemailtool/movemailtool.cpp
         movemailtool/movemailtooljob.h
