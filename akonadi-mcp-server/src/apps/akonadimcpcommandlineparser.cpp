@@ -31,6 +31,11 @@ void AkonadiMcpCommandLineParser::initializeCommandLine(QCommandLineParser *pars
     parser->addOption(QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::ListToolsWithArguments),
                                          i18nc("@info:shell", "List supported MCP tools with their arguments and exit.")));
 #endif
+#if HAVE_MCP_TOOL_INFO
+    parser->addOption(QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::ToolInfo),
+                                         i18nc("@info:shell", "Show the description and arguments of the given MCP tool and exit."),
+                                         u"tool"_s));
+#endif
     parser->addOption(QCommandLineOption(QStringList() << optionParserFromEnum(OptionParser::Replace), i18nc("@info:shell", "Replace an existing instance.")));
 }
 
@@ -46,6 +51,10 @@ QString AkonadiMcpCommandLineParser::optionParserFromEnum(OptionParser e)
 #if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
     case OptionParser::ListToolsWithArguments:
         return u"list-tools-with-arguments"_s;
+#endif
+#if HAVE_MCP_TOOL_INFO
+    case OptionParser::ToolInfo:
+        return u"tool-info"_s;
 #endif
     }
     return {};

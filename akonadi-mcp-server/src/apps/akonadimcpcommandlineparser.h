@@ -25,6 +25,9 @@ public:
 #if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
         ListToolsWithArguments,
 #endif
+#if HAVE_MCP_TOOL_INFO
+        ToolInfo,
+#endif
     };
 
     explicit AkonadiMcpCommandLineParser(QCommandLineParser *parser);

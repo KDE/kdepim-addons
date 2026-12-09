@@ -64,6 +64,14 @@ int main(int argc, char **argv)
         return 0;
     }
 #endif
+#if HAVE_MCP_TOOL_INFO
+    if (const QString toolInfoOption = AkonadiMcpCommandLineParser::optionParserFromEnum(AkonadiMcpCommandLineParser::OptionParser::ToolInfo);
+        parser.isSet(toolInfoOption)) {
+        const AkonadiMcpProtocolManager manager;
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerUtils::printToolWithArguments(manager.tools(), parser.value(toolInfoOption));
+        return 0;
+    }
+#endif
     const bool replace = parser.isSet(AkonadiMcpCommandLineParser::optionParserFromEnum(AkonadiMcpCommandLineParser::OptionParser::Replace));
 
     if (!replace && QDBusConnection::sessionBus().interface()->isServiceRegistered(u"org.kde.akonadimcpprotocol"_s)) {
