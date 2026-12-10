@@ -27,7 +27,6 @@ macro(add_kmail_converttext_unittest _source _additional)
         KF6::I18n
         Qt::WebEngineWidgets
         discount::Lib
-        KF6::SyntaxHighlighting
         kmailmarkdown
     )
 endmacro()

@@ -21,10 +21,8 @@ ecm_qt_declare_logging_category(messageviewer_bodypartformatter_text_vcard HEADE
 target_link_libraries(
     messageviewer_bodypartformatter_text_vcard
     KF6::Contacts
-    KPim6::PimCommonAkonadi
     KPim6::MessageViewer
     KF6::IconThemes
-    KF6::JobWidgets
     KF6::I18n
     KPim6::AkonadiContactWidgets
 )

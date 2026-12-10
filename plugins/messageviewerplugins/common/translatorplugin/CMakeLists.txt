@@ -23,7 +23,6 @@ target_link_libraries(
     messageviewer_translatorplugin
     KPim6::MessageViewer
     KF6::XmlGui
-    KPim6::PimTextEdit
     KF6::I18n
     KF6::TextTranslator
 )

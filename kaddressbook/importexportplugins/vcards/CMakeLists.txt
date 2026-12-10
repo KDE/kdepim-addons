@@ -32,8 +32,6 @@ target_link_libraries(
     KF6::I18n
     KF6::XmlGui
     KF6::Contacts
-    KF6::JobWidgets
-    KPim6::AkonadiContactCore
     KPim6::AkonadiContactWidgets
     Gpgmepp
     KF6::TextAddonsWidgets

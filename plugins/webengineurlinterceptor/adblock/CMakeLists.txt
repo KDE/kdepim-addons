@@ -98,7 +98,6 @@ generate_export_header(adblockplugin BASE_NAME libadblockplugin)
 target_link_libraries(
     adblockplugin
     KF6::I18n
-    Qt::WebEngineWidgets
     KPim6::WebEngineViewer
     KF6::TextCustomEditor
     KF6::TextAddonsWidgets
@@ -147,9 +146,7 @@ ecm_qt_declare_logging_category(webengineviewer_adblockplugin HEADER adblockinte
 
 target_link_libraries(
     webengineviewer_adblockplugin
-    KPim6::MessageViewer
     KF6::I18n
-    Qt::WebEngineWidgets
     KPim6::WebEngineViewer
     adblockplugin
 )

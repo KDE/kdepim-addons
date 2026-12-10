@@ -8,9 +8,4 @@ target_sources(
         selectimapwidgettest.cpp
 )
 
-target_link_libraries(
-    sieveeditorimapfoldercompletion_gui
-    KPim6::PimCommon
-    KF6::Completion
-    KPim6::KSieveUi
-)
+target_link_libraries(sieveeditorimapfoldercompletion_gui KPim6::KSieveUi)

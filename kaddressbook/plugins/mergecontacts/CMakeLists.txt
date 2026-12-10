@@ -23,7 +23,6 @@ endif()
 target_link_libraries(
     kaddressbook_mergecontactsplugin
     KPim6::PimCommon
-    KF6::Completion
     KPim6::PimCommonAkonadi
     KF6::XmlGui
     kaddressbookmergelibprivate

@@ -28,12 +28,8 @@ macro(add_messageviewer_header_unittest _source _additional)
     target_link_libraries(
         ${_name}
         KPim6::MessageViewer
-        KPim6::Libkleo
         Qt::Test
-        KF6::KIOCore
         KF6::Mime
-        KPim6::AkonadiCore
-        KF6::CalendarCore
         KPim6::GrantleeTheme
         KF6::XmlGui
         KF6::I18n
@@ -60,12 +56,8 @@ macro(add_messageviewer_header_class_unittest _source)
     target_link_libraries(
         ${_name}
         KPim6::MessageViewer
-        KPim6::Libkleo
         Qt::Test
-        KF6::KIOCore
         KF6::Mime
-        KPim6::AkonadiCore
-        KF6::CalendarCore
         KPim6::GrantleeTheme
         KF6::XmlGui
     )

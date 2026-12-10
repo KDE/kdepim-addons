@@ -25,7 +25,6 @@ macro(add_kmail_confirmaddress_unittest _source _additional)
         KPim6::MessageComposer
         KF6::I18n
         KPim6::PimCommon
-        KPim6::Libkdepim
         KF6::Completion
         KF6::Codecs
     )

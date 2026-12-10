@@ -48,7 +48,6 @@ target_link_libraries(
     KF6::CalendarCore
     KF6::CalendarEvents
     KF6::ConfigCore
-    KF6::KIOCore
 )
 
 ######################### NEXT TARGET #######################33
@@ -69,7 +68,6 @@ target_link_libraries(
     pimcalendarsplugin
     PRIVATE
         Qt::Core
-        Qt::Qml
         KPim6::AkonadiCore
         KF6::CalendarCore
         KF6::ConfigCore

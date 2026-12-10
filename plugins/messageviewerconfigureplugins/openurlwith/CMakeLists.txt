@@ -52,8 +52,6 @@ target_link_libraries(
     KF6::I18n
     KPim6::MessageViewer
     KF6::KIOWidgets
-    KF6::ItemViews
-    KPim6::Libkdepim
     KF6::TextAddonsWidgets
 )
 

@@ -10,11 +10,5 @@ kcoreaddons_add_plugin(oeimporterplugin SOURCES
 target_link_libraries(
     oeimporterplugin
     KPim6::ImportWizard
-    KF6::XmlGui
     KF6::I18n
-    KF6::Contacts
-    KPim6::MailImporterAkonadi
-    KPim6::MailTransport
-    KPim6::IdentityManagementCore
-    KPim6::MailCommon
 )

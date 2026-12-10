@@ -31,12 +31,10 @@ endif()
 target_link_libraries(
     kaddressbook_sendvcardsplugin
     KPim6::PimCommon
-    KF6::Completion
     KPim6::PimCommonAkonadi
     KF6::XmlGui
     KPim6::MimeTreeParser
     KF6::I18n
-    KF6::Service
     KF6::KIOGui
 )
 

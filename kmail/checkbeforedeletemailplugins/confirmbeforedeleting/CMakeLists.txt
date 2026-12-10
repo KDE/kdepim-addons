@@ -97,7 +97,5 @@ target_link_libraries(
     kmail_confirmbeforedeletingplugin
     KPim6::MessageViewer
     KF6::I18n
-    KPim6::PimCommon
-    KPim6::Libkdepim
     kmailconfirmbeforedeleting
 )

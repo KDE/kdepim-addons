@@ -32,7 +32,6 @@ target_link_libraries(
     KPim6::PimCommon
     KPim6::PimCommonAkonadi
     KF6::XmlGui
-    KPim6::Libkdepim
 )
 if(BUILD_TESTING)
     add_subdirectory(autotests)

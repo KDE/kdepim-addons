@@ -50,7 +50,6 @@ target_link_libraries(
     KF6::I18n
     KPim6::PimCommon
     KF6::KIOWidgets
-    KPim6::Libkdepim
     KF6::TextAddonsWidgets
 )
 
