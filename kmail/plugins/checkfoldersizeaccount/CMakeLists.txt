@@ -54,7 +54,6 @@ target_link_libraries(
     KPim6::PimCommon
     KPim6::PimCommonAkonadi
     KF6::XmlGui
-    KPim6::Libkdepim
     KF6::I18n
     KF6::TextAddonsWidgets
 )

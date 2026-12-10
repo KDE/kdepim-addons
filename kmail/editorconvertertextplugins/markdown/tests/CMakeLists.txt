@@ -10,10 +10,6 @@ set(markdown_gui_SRCS
 add_executable(markdown_gui ${markdown_gui_SRCS})
 target_link_libraries(
     markdown_gui
-    KPim6::MessageComposer
-    KF6::XmlGui
-    Qt::WebEngineWidgets
     discount::Lib
-    KF6::SyntaxHighlighting
     kmailmarkdown
 )

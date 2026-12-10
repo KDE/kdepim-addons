@@ -11,7 +11,6 @@ kcoreaddons_add_plugin(pimcommon_tinyurlengineplugin SOURCES
 
 target_link_libraries(
     pimcommon_tinyurlengineplugin
-    KF6::Service
     KF6::I18n
     Qt::Network
     KF6::CoreAddons

@@ -17,5 +17,4 @@ target_link_libraries(
     KPim6::MessageViewer
     KF6::XmlGui
     KF6::I18n
-    KPim6::GrantleeTheme
 )

@@ -14,8 +14,6 @@ macro(add_kmail_checkbeforedeleting_unittest _source)
     target_link_libraries(
         ${_name}
         Qt::Test
-        KF6::XmlGui
-        KPim6::MessageViewer
         kmailconfirmbeforedeleting
     )
 endmacro()

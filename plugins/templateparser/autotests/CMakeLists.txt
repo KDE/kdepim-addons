@@ -18,7 +18,6 @@ macro(add_templateparserplugin_unittest _source _extrasources)
         KPim6::TemplateParser
         KPim6::AkonadiContactWidgets
         Qt::Test
-        KF6::Service
     )
 endmacro()
 

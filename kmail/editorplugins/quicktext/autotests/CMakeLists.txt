@@ -11,9 +11,7 @@ macro(add_kmail_editorpluginquicktext_unittest _source)
     target_link_libraries(
         ${_name}
         Qt::Test
-        KF6::XmlGui
         KPim6::MessageComposer
-        KPim6::PimTextEdit
         kmailquicktextpluginprivate
         KPim6::MailCommon
     )

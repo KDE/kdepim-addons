@@ -25,7 +25,6 @@ macro(add_kmail_editorplugin_unittest _source _additional)
         KF6::XmlGui
         KPim6::MessageComposer
         KF6::I18n
-        KPim6::PimTextEdit
     )
 endmacro()
 

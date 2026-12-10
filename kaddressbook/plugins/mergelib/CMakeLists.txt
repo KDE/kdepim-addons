@@ -59,7 +59,6 @@ endif()
 target_link_libraries(
     kaddressbookmergelibprivate
     PRIVATE
-        Qt::Network
         KF6::I18n
         KF6::Contacts
         KPim6::AkonadiContactWidgets

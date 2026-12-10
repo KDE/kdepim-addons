@@ -16,7 +16,6 @@ target_sources(
 target_link_libraries(
     kmail_antispamplugin
     KPim6::PimCommonAkonadi
-    KF6::Completion
     KPim6::MailCommon
     KF6::XmlGui
     KF6::I18n

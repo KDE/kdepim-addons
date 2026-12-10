@@ -15,7 +15,6 @@ macro(add_kmail_mailmergeunittest _source)
         ${_name}
         KPim6::PimCommon
         Qt::Test
-        KF6::KIOCore
         KF6::KIOWidgets
         mailmerge
     )

@@ -23,9 +23,7 @@ endif()
 target_link_libraries(
     kaddressbook_importexportldapplugin
     KPim6::AddressbookImportExport
-    KPim6::AkonadiCore
     KF6::I18n
     KF6::XmlGui
-    KF6::Contacts
     KPim6::PimCommonAkonadi
 )

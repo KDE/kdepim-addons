@@ -16,7 +16,6 @@ ecm_qt_declare_logging_category(messageviewer_bodypartformatter_pkpass HEADER pk
 
 target_link_libraries(
     messageviewer_bodypartformatter_pkpass
-    KF6::Archive
     KF6::Prison
     KPim6::MessageViewer
     KF6::TextTemplate

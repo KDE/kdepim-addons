@@ -34,7 +34,6 @@ endif()
 target_link_libraries(
     kaddressbook_sendmailplugin
     KPim6::PimCommon
-    KF6::Completion
     KPim6::PimCommonAkonadi
     KF6::XmlGui
     KF6::I18n

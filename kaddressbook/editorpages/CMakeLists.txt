@@ -19,7 +19,6 @@ target_link_libraries(
     KPim6::Libkleo
     KF6::IconThemes
     KF6::I18n
-    KF6::Completion
     Gpgmepp
 )
 

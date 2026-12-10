@@ -22,7 +22,6 @@ endif()
 target_link_libraries(
     pimcommon_translatorplugin
     KPim6::PimCommon
-    KPim6::PimTextEdit
     KF6::XmlGui
     KF6::I18n
     KF6::TextTranslator

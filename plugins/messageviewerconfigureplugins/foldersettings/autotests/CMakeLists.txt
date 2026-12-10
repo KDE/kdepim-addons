@@ -9,9 +9,7 @@ macro(add_foldersettings_plugin_unittest _source)
     ecm_mark_as_test(${_name})
     target_link_libraries(
         ${_name}
-        KPim6::PimCommon
         Qt::Test
-        KPim6::MessageViewer
         folderconfiguresettings
     )
 endmacro()

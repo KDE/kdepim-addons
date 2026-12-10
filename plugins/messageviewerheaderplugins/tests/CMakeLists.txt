@@ -5,5 +5,4 @@ target_link_libraries(
     headerstylemenu_gui
     KPim6::MessageViewer
     KF6::XmlGui
-    KPim6::GrantleeTheme
 )

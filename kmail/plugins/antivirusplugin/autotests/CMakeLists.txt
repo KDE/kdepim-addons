@@ -19,10 +19,7 @@ macro(add_kmail_antivirusplugin_unittest _source _additional)
         KPim6::PimCommon
         Qt::Test
         KF6::XmlGui
-        KF6::Completion
-        KPim6::AkonadiWidgets
         KPim6::MailCommon
-        KPim6::Libkdepim
         KF6::I18n
         KF6::GuiAddons
     )

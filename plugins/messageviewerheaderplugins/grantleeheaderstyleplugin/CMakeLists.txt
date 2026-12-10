@@ -16,5 +16,4 @@ target_link_libraries(
     messageviewer_grantleeheaderstyleplugin
     KPim6::MessageViewer
     KPim6::GrantleeTheme
-    KF6::XmlGui
 )
