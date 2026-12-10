@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:07+0000\n"
-"PO-Revision-Date: 2026-12-08 06:09-0300\n"
+"POT-Creation-Date: 2026-12-10 01:03+0000\n"
+"PO-Revision-Date: 2026-12-09 05:36-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -57,44 +57,50 @@ msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
 msgstr "Lista as ferramentas MCP suportadas com seus argumentos e sai."
 
-#: src/apps/akonadimcpcommandlineparser.cpp:34
+#: src/apps/akonadimcpcommandlineparser.cpp:36
+#, kde-format
+msgctxt "@info:shell"
+msgid "Show the description and arguments of the given MCP tool and exit."
+msgstr ""
+
+#: src/apps/akonadimcpcommandlineparser.cpp:39
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
 msgstr "Substituir uma instância existente."
 
-#: src/apps/akonadimcpcommandlineparser.cpp:62
+#: src/apps/akonadimcpcommandlineparser.cpp:71
 #, kde-format
 msgid "List of Tools:"
 msgstr "Lista de ferramentas:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:70
+#: src/apps/akonadimcpprotocolmanager.cpp:72
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Gerenciar informações do Akonadi"
 
-#: src/apps/main.cpp:35 src/apps/main.cpp:37
+#: src/apps/main.cpp:37 src/apps/main.cpp:39
 #, kde-format
 msgid "Akonadi MCP Server"
 msgstr "Servidor MCP do Akonadi"
 
-#: src/apps/main.cpp:39
+#: src/apps/main.cpp:41
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
 msgstr "Copyright © 2026 Laurent Montel"
 
-#: src/apps/main.cpp:40
+#: src/apps/main.cpp:42
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: src/apps/main.cpp:40
+#: src/apps/main.cpp:42
 #, kde-format
 msgid "Maintainer"
 msgstr "Mantenedor"
 
-#: src/apps/main.cpp:70
+#: src/apps/main.cpp:100
 #, kde-format
 msgid "Akonadi MCP Server is already running."
 msgstr "O servidor MCP do Akonadi já está em execução."
@@ -199,6 +205,8 @@ msgstr "Renomear coleção no Akonadi"
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
+#: src/tools/tagmailtool/tagmailtool.cpp:77
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
 #: src/tools/updatecontacttool/updatecontacttool.cpp:61
 #: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -546,6 +554,7 @@ msgstr "Criar grupo de contatos"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
 #: src/tools/createcontacttool/createcontacttool.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
 #: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
@@ -577,6 +586,7 @@ msgstr "Nome do grupo de contatos está vazio"
 #: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
 #: src/tools/createidentitytool/createidentitytool.cpp:59
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:92
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "Endereço de e-mail “%1“ inválido"
@@ -584,6 +594,7 @@ msgstr "Endereço de e-mail “%1“ inválido"
 #: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
 #: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:115
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
 #, kde-format
 msgid "Contact fetch failed: %1"
@@ -591,6 +602,7 @@ msgstr "Falha ao buscar contato: %1"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:124
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
@@ -598,6 +610,7 @@ msgstr "Contato %1 não encontrado"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:128
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
@@ -929,6 +942,8 @@ msgstr "Excluir contato"
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
+#: src/tools/tagmailtool/tagmailtool.cpp:72
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:80
 #: src/tools/updatecontacttool/updatecontacttool.cpp:56
 #: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -1027,6 +1042,7 @@ msgstr "O “id“ do e-mail deve ser um número inteiro positivo"
 #: src/tools/markmailtool/markmailtooljob.cpp:71
 #: src/tools/movemailtool/movemailtooljob.cpp:65
 #: src/tools/readmailtool/readmailtooljob.cpp:137
+#: src/tools/tagmailtool/tagmailtooljob.cpp:56
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "Falha ao buscar e-mails: %1"
@@ -1036,6 +1052,7 @@ msgstr "Falha ao buscar e-mails: %1"
 #: src/tools/markmailtool/markmailtooljob.cpp:76
 #: src/tools/movemailtool/movemailtooljob.cpp:70
 #: src/tools/readmailtool/readmailtooljob.cpp:142
+#: src/tools/tagmailtool/tagmailtooljob.cpp:61
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "E-mail %1 não encontrado"
@@ -1212,13 +1229,12 @@ msgstr "Nenhum transporte de e-mail encontrado"
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
 #, kde-format
 msgid "Mail Attachments"
-msgstr ""
+msgstr "Anexos de e-mail"
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Argument days must be an integer between 1 and %1"
+#, kde-format
 msgid "Argument index must be an integer greater than or equal to 1"
-msgstr "O argumento “days“ deve ser um número inteiro entre 1 e %1"
+msgstr "O argumento \"index\" deve ser um número inteiro maior ou igual a 1."
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
 #: src/tools/readmailtool/readmailtool.cpp:64
@@ -1230,31 +1246,32 @@ msgstr "O argumento “max_length“ deve ser um número inteiro entre %1 e %2"
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
 #, kde-format
 msgid "Mail %1 has no attachment"
-msgstr ""
+msgstr "E-mail %1 não possui anexo"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
 #, kde-format
 msgid "Mail %2 has only one attachment"
 msgid_plural "Mail %2 has only %1 attachments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "E-mail %2 possui somente um anexo"
+msgstr[1] "E-mail %2 possui somente %1 anexos"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
 #, kde-format
 msgid ""
 "Attachment %1 (%2) is not a text attachment, its text can't be extracted"
 msgstr ""
+"O anexo %1 (%2) não é um anexo de texto; seu conteúdo textual não pode ser "
+"extraído"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:225
 #, kde-format
 msgid "(Empty attachment)"
-msgstr ""
+msgstr "(Anexo vazio)"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:228
-#, fuzzy, kde-format
-#| msgid "[Body truncated, %1 of %2 characters shown]"
+#, kde-format
 msgid "[Text truncated, %1 of %2 characters shown]"
-msgstr "[Corpo truncado, %1 de %2 caracteres exibidos]"
+msgstr "[Texto truncado, %1 de %2 caracteres exibidos]"
 
 #: src/tools/mailcommon/mailtoolutils.cpp:26
 #: src/tools/readmailtool/readmailtooljob.cpp:179
@@ -1536,6 +1553,60 @@ msgstr ""
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "Editor de resposta aberto no KMail para o e-mail %1"
 
+#: src/tools/tagmailtool/tagmailtool.cpp:49
+#, fuzzy, kde-format
+#| msgid "Mark Mail"
+msgid "Tag Mail"
+msgstr "Marcar e-mail"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:83
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument add_tag_ids must be an array of positive integers"
+msgstr "O argumento “contact_ids“ deve ser uma matriz de números inteiros"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:89
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument remove_tag_ids must be an array of positive integers"
+msgstr "O argumento “contact_ids“ deve ser uma matriz de números inteiros"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:94
+#, fuzzy, kde-format
+#| msgid ""
+#| "At least one of read, important, ignored, spam or toact must be given"
+msgid "At least one of add_tag_ids or remove_tag_ids must be given"
+msgstr ""
+"É necessário fornecer pelo menos um “read“, “important“, “ignored“, “spam“ "
+"ou “toact“"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:100
+#, kde-format
+msgid "Tag %1 cannot be both added and removed"
+msgstr ""
+
+#: src/tools/tagmailtool/tagmailtooljob.cpp:42
+#, fuzzy, kde-format
+#| msgid ""
+#| "Mail id must be a positive integer and reply strategy must be smart, "
+#| "author, list or all"
+msgid "Mail id must be a positive integer and at least one tag must be given"
+msgstr ""
+"O “id“ do e-mail deve ser um número inteiro positivo, e a estratégia de "
+"resposta deve ser “smart“, “author“, “list“ ou “all“."
+
+#: src/tools/tagmailtool/tagmailtooljob.cpp:79
+#, fuzzy, kde-format
+#| msgid "Mail modification failed: %1"
+msgid "Mail tag modification failed: %1"
+msgstr "Falha ao modificar e-mail: %1"
+
+#: src/tools/tagmailtool/tagmailtooljob.cpp:82
+#, fuzzy, kde-format
+#| msgid "Mail %1 modified"
+msgid "Tags of mail %1 modified"
+msgstr "E-mail %1 modificado"
+
 #: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
 msgid "To-do List"
@@ -1588,6 +1659,103 @@ msgid_plural "No birthday in the next %1 days"
 msgstr[0] "Nenhum aniversário no próximo dia"
 msgstr[1] "Nenhum aniversário nos próximos %1 dias"
 
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
+#, fuzzy, kde-format
+#| msgid "Create Contact Group"
+msgid "Update Contact Group"
+msgstr "Criar grupo de contatos"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument add_contact_ids must be an array of positive integers"
+msgstr "O argumento “contact_ids“ deve ser uma matriz de números inteiros"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument remove_contact_ids must be an array of positive integers"
+msgstr "O argumento “contact_ids“ deve ser uma matriz de números inteiros"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
+#, fuzzy, kde-format
+#| msgid "Argument emails must be an array of strings"
+msgid "Argument add_emails must be an array of strings"
+msgstr "O argumento “emails“ deve ser um array de strings"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
+#, fuzzy, kde-format
+#| msgid "Argument emails must be an array of strings"
+msgid "Argument remove_emails must be an array of strings"
+msgstr "O argumento “emails“ deve ser um array de strings"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
+#: src/tools/updatecontacttool/updatecontacttool.cpp:122
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
+#: src/tools/updateincidencetool/updateincidencetool.cpp:160
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
+#, kde-format
+msgid "No field to update"
+msgstr "Nenhum campo para atualizar"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
+#, fuzzy, kde-format
+#| msgid "Contact id must be a positive integer"
+msgid "Contact group id must be a positive integer"
+msgstr "O “id“ do contato deve ser um número inteiro positivo"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
+#, fuzzy, kde-format
+#| msgid "Contact group search failed: %1"
+msgid "Contact group fetch failed: %1"
+msgstr "Falha ao pesquisar grupo de contatos: %1"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
+#, fuzzy, kde-format
+#| msgid "Contact %1 not found"
+msgid "Contact group %1 not found"
+msgstr "Contato %1 não encontrado"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
+#, fuzzy, kde-format
+#| msgid "Item %1 is not a contact"
+msgid "Item %1 is not a contact group"
+msgstr "Item %1 não é um contato"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
+#, fuzzy, kde-format
+#| msgid "Contact modification failed: %1"
+msgid "Contact group modification failed: %1"
+msgstr "Falha ao modificar contato: %1"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:176
+#, fuzzy, kde-format
+#| msgid ""
+#| "Contact group “%2” with %1 member created in address book “%3” (item id: "
+#| "%4)"
+#| msgid_plural ""
+#| "Contact group “%2” with %1 members created in address book “%3” (item id: "
+#| "%4)"
+msgid "Contact group “%2” with %1 member updated (item id: %3)"
+msgid_plural "Contact group “%2” with %1 members updated (item id: %3)"
+msgstr[0] ""
+"Grupo de contato “%2“ com %1 membro criado no livro de endereços “%3“ (ID do "
+"item: %4)"
+msgstr[1] ""
+"Grupo de contato “%2“ com %1 membros criado no livro de endereços “%3“ (ID "
+"do item: %4)"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:192
+#, kde-format
+msgid "Contact %1 is not a member of the contact group"
+msgstr ""
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:200
+#, kde-format
+msgid "Email address “%1” is not a member of the contact group"
+msgstr ""
+
 #: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format
 msgid "Update Contact"
@@ -1607,14 +1775,6 @@ msgstr "O argumento “note“ deve ser uma string"
 #, kde-format
 msgid "Argument birthday must be a string"
 msgstr "O argumento “birthday“ deve ser uma string"
-
-#: src/tools/updatecontacttool/updatecontacttool.cpp:122
-#: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
-#: src/tools/updateincidencetool/updateincidencetool.cpp:160
-#: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
-#, kde-format
-msgid "No field to update"
-msgstr "Nenhum campo para atualizar"
 
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:84
 #, kde-format

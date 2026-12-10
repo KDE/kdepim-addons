@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:07+0000\n"
-"PO-Revision-Date: 2026-12-08 17:17+0300\n"
+"POT-Creation-Date: 2026-12-10 01:03+0000\n"
+"PO-Revision-Date: 2026-12-09 21:15+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -57,44 +57,50 @@ msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
 msgstr "Desteklenen MCP araçlarını argümanlarıyla listele ve çık."
 
-#: src/apps/akonadimcpcommandlineparser.cpp:34
+#: src/apps/akonadimcpcommandlineparser.cpp:36
+#, kde-format
+msgctxt "@info:shell"
+msgid "Show the description and arguments of the given MCP tool and exit."
+msgstr ""
+
+#: src/apps/akonadimcpcommandlineparser.cpp:39
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
 msgstr "Var olan bir örneği başkasıyla değiştir."
 
-#: src/apps/akonadimcpcommandlineparser.cpp:62
+#: src/apps/akonadimcpcommandlineparser.cpp:71
 #, kde-format
 msgid "List of Tools:"
 msgstr "Araçlar listesi:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:70
+#: src/apps/akonadimcpprotocolmanager.cpp:72
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Akonadi’den gelen bilgiyi yönetin"
 
-#: src/apps/main.cpp:35 src/apps/main.cpp:37
+#: src/apps/main.cpp:37 src/apps/main.cpp:39
 #, kde-format
 msgid "Akonadi MCP Server"
 msgstr "Akonadi MCP Sunucusu"
 
-#: src/apps/main.cpp:39
+#: src/apps/main.cpp:41
 #, kde-format
 msgid "Copyright © 2026 Laurent Montel"
 msgstr "© 2026 Laurent Montel"
 
-#: src/apps/main.cpp:40
+#: src/apps/main.cpp:42
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: src/apps/main.cpp:40
+#: src/apps/main.cpp:42
 #, kde-format
 msgid "Maintainer"
 msgstr "Bakımcı"
 
-#: src/apps/main.cpp:70
+#: src/apps/main.cpp:100
 #, kde-format
 msgid "Akonadi MCP Server is already running."
 msgstr "Akonadi MCP Sunucusu hâlihazırda çalışıyor."
@@ -199,6 +205,8 @@ msgstr "Akonadi Koleksiyonu Yeniden Adlandır"
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
+#: src/tools/tagmailtool/tagmailtool.cpp:77
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
 #: src/tools/updatecontacttool/updatecontacttool.cpp:61
 #: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -546,6 +554,7 @@ msgstr "Kişi Grubu Oluştur"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
 #: src/tools/createcontacttool/createcontacttool.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
 #: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
@@ -577,6 +586,7 @@ msgstr "Kişi grubu adı boş"
 #: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
 #: src/tools/createidentitytool/createidentitytool.cpp:59
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:92
 #, kde-format
 msgid "Invalid email address “%1”"
 msgstr "Geçersiz e-posta adresi “%1”"
@@ -584,6 +594,7 @@ msgstr "Geçersiz e-posta adresi “%1”"
 #: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
 #: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:115
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
 #, kde-format
 msgid "Contact fetch failed: %1"
@@ -591,6 +602,7 @@ msgstr "Kişi getirilemedi: %1"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:124
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
 #, kde-format
 msgid "Contact %1 not found"
@@ -598,6 +610,7 @@ msgstr "%1 kişisi bulunamadı"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:128
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
 #, kde-format
 msgid "Item %1 is not a contact"
@@ -927,6 +940,8 @@ msgstr "Kişiyi Sil"
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
+#: src/tools/tagmailtool/tagmailtool.cpp:72
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:80
 #: src/tools/updatecontacttool/updatecontacttool.cpp:56
 #: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -1025,6 +1040,7 @@ msgstr "Posta kimliği, pozitif bir tam sayı olmalıdır"
 #: src/tools/markmailtool/markmailtooljob.cpp:71
 #: src/tools/movemailtool/movemailtooljob.cpp:65
 #: src/tools/readmailtool/readmailtooljob.cpp:137
+#: src/tools/tagmailtool/tagmailtooljob.cpp:56
 #, kde-format
 msgid "Mail fetch failed: %1"
 msgstr "Posta getirilemedi: %1"
@@ -1034,6 +1050,7 @@ msgstr "Posta getirilemedi: %1"
 #: src/tools/markmailtool/markmailtooljob.cpp:76
 #: src/tools/movemailtool/movemailtooljob.cpp:70
 #: src/tools/readmailtool/readmailtooljob.cpp:142
+#: src/tools/tagmailtool/tagmailtooljob.cpp:61
 #, kde-format
 msgid "Mail %1 not found"
 msgstr "%1 postası bulunamadı"
@@ -1206,13 +1223,12 @@ msgstr "Bulunan posta taşıması yok"
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
 #, kde-format
 msgid "Mail Attachments"
-msgstr ""
+msgstr "Posta Ekleri"
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Argument days must be an integer between 1 and %1"
+#, kde-format
 msgid "Argument index must be an integer greater than or equal to 1"
-msgstr "days argümanı, 1 ile %1 arasında bir tam sayı olmalıdır"
+msgstr "index argümanı, 1’e eşit veya 1’den büyük bir tam sayı olmalıdır"
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
 #: src/tools/readmailtool/readmailtool.cpp:64
@@ -1224,31 +1240,30 @@ msgstr "max_length argümanı, %1 ile %2 arasında bir tam sayı olmalıdır"
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
 #, kde-format
 msgid "Mail %1 has no attachment"
-msgstr ""
+msgstr "%1 postasında ek yok"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
 #, kde-format
 msgid "Mail %2 has only one attachment"
 msgid_plural "Mail %2 has only %1 attachments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2 postasında yalnızca 1 ek var"
+msgstr[1] "%2 postasında yalnızca %1 ek var"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
 #, kde-format
 msgid ""
 "Attachment %1 (%2) is not a text attachment, its text can't be extracted"
-msgstr ""
+msgstr "Ek %1 (%2), bir metin eki değil, metni çıkarılamaz"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:225
 #, kde-format
 msgid "(Empty attachment)"
-msgstr ""
+msgstr "(Boş ek)"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:228
-#, fuzzy, kde-format
-#| msgid "[Body truncated, %1 of %2 characters shown]"
+#, kde-format
 msgid "[Text truncated, %1 of %2 characters shown]"
-msgstr "(Gövde kısaltıldı; %1/%2 karakter gösteriliyor)"
+msgstr "(Metin kısaltıldı; %1/%2 karakter gösteriliyor)"
 
 #: src/tools/mailcommon/mailtoolutils.cpp:26
 #: src/tools/readmailtool/readmailtooljob.cpp:179
@@ -1525,6 +1540,60 @@ msgstr "%1 postası yanıtlanamıyor: KMail ana penceresi kullanılabilir değil
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "%1 postası için KMail içinde yanıt oluşturucusu açıldı"
 
+#: src/tools/tagmailtool/tagmailtool.cpp:49
+#, fuzzy, kde-format
+#| msgid "Mark Mail"
+msgid "Tag Mail"
+msgstr "Postayı İmle"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:83
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument add_tag_ids must be an array of positive integers"
+msgstr "contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:89
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument remove_tag_ids must be an array of positive integers"
+msgstr "contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:94
+#, fuzzy, kde-format
+#| msgid ""
+#| "At least one of read, important, ignored, spam or toact must be given"
+msgid "At least one of add_tag_ids or remove_tag_ids must be given"
+msgstr ""
+"read, important, ignored, spam veya toact arasından en az biri "
+"belirtilmelidir"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:100
+#, kde-format
+msgid "Tag %1 cannot be both added and removed"
+msgstr ""
+
+#: src/tools/tagmailtool/tagmailtooljob.cpp:42
+#, fuzzy, kde-format
+#| msgid ""
+#| "Mail id must be a positive integer and reply strategy must be smart, "
+#| "author, list or all"
+msgid "Mail id must be a positive integer and at least one tag must be given"
+msgstr ""
+"Posta kimliği bir pozitif tam sayı ve yanıtlama stratejisi smart, author, "
+"list veya all içinden biri olmalıdır"
+
+#: src/tools/tagmailtool/tagmailtooljob.cpp:79
+#, fuzzy, kde-format
+#| msgid "Mail modification failed: %1"
+msgid "Mail tag modification failed: %1"
+msgstr "Postada değişiklik yapılamadı: %1"
+
+#: src/tools/tagmailtool/tagmailtooljob.cpp:82
+#, fuzzy, kde-format
+#| msgid "Mail %1 modified"
+msgid "Tags of mail %1 modified"
+msgstr "%1 postasında değişiklik yapıldı"
+
 #: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
 msgid "To-do List"
@@ -1577,6 +1646,101 @@ msgid_plural "No birthday in the next %1 days"
 msgstr[0] "Yarın bir yaş günü yok"
 msgstr[1] "Sonraki %1 günde bir yaş günü yok"
 
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
+#, fuzzy, kde-format
+#| msgid "Create Contact Group"
+msgid "Update Contact Group"
+msgstr "Kişi Grubu Oluştur"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument add_contact_ids must be an array of positive integers"
+msgstr "contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
+#, fuzzy, kde-format
+#| msgid "Argument contact_ids must be an array of positive integers"
+msgid "Argument remove_contact_ids must be an array of positive integers"
+msgstr "contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
+#, fuzzy, kde-format
+#| msgid "Argument emails must be an array of strings"
+msgid "Argument add_emails must be an array of strings"
+msgstr "emails argümanı, bir dizgeler dizisi olmalıdır"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
+#, fuzzy, kde-format
+#| msgid "Argument emails must be an array of strings"
+msgid "Argument remove_emails must be an array of strings"
+msgstr "emails argümanı, bir dizgeler dizisi olmalıdır"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
+#: src/tools/updatecontacttool/updatecontacttool.cpp:122
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
+#: src/tools/updateincidencetool/updateincidencetool.cpp:160
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
+#, kde-format
+msgid "No field to update"
+msgstr "Güncellenecek alan yok"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
+#, fuzzy, kde-format
+#| msgid "Contact id must be a positive integer"
+msgid "Contact group id must be a positive integer"
+msgstr "Kişi kimliği, pozitif bir tam sayı olmalıdır"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
+#, fuzzy, kde-format
+#| msgid "Contact group search failed: %1"
+msgid "Contact group fetch failed: %1"
+msgstr "Kişi grubu araması yapılamadı: %1"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
+#, fuzzy, kde-format
+#| msgid "Contact %1 not found"
+msgid "Contact group %1 not found"
+msgstr "%1 kişisi bulunamadı"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
+#, fuzzy, kde-format
+#| msgid "Item %1 is not a contact"
+msgid "Item %1 is not a contact group"
+msgstr "%1 ögesi bir kişi değil"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
+#, fuzzy, kde-format
+#| msgid "Contact modification failed: %1"
+msgid "Contact group modification failed: %1"
+msgstr "Kişide değişiklik yapılamadı: %1"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:176
+#, fuzzy, kde-format
+#| msgid ""
+#| "Contact group “%2” with %1 member created in address book “%3” (item id: "
+#| "%4)"
+#| msgid_plural ""
+#| "Contact group “%2” with %1 members created in address book “%3” (item id: "
+#| "%4)"
+msgid "Contact group “%2” with %1 member updated (item id: %3)"
+msgid_plural "Contact group “%2” with %1 members updated (item id: %3)"
+msgstr[0] ""
+"“%3” adres defterinde %1 üyeli “%2” kişi grubu oluşturuldu (öge kimliği: %4)"
+msgstr[1] ""
+"“%3” adres defterinde %1 üyeli “%2” kişi grubu oluşturuldu (öge kimliği: %4)"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:192
+#, kde-format
+msgid "Contact %1 is not a member of the contact group"
+msgstr ""
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:200
+#, kde-format
+msgid "Email address “%1” is not a member of the contact group"
+msgstr ""
+
 #: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format
 msgid "Update Contact"
@@ -1596,14 +1760,6 @@ msgstr "note argümanı, bir dizge olmalıdır"
 #, kde-format
 msgid "Argument birthday must be a string"
 msgstr "birthday argümanı, bir dizge olmalıdır"
-
-#: src/tools/updatecontacttool/updatecontacttool.cpp:122
-#: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
-#: src/tools/updateincidencetool/updateincidencetool.cpp:160
-#: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
-#, kde-format
-msgid "No field to update"
-msgstr "Güncellenecek alan yok"
 
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:84
 #, kde-format

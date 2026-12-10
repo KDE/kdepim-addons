@@ -1,13 +1,13 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the kdepim-addons package.
-# SPDX-FileCopyrightText: 2025 Vincenzo Reale <smart2128vr@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Vincenzo Reale <smart2128vr@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 05:56+0000\n"
-"PO-Revision-Date: 2025-10-29 14:11+0100\n"
+"PO-Revision-Date: 2026-12-09 07:11+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kaichataddressbookplugin.cpp:22
 msgid "AddressBook info"
@@ -45,7 +45,7 @@ msgstr "Configura l'estensione dello strumento Rubrica"
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
 msgid "Searching address book…"
-msgstr ""
+msgstr "Ricerca nella rubrica…"
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
