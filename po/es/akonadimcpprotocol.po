@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: akonadimcpprotocol\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:03+0000\n"
-"PO-Revision-Date: 2026-12-08 13:27+0100\n"
+"PO-Revision-Date: 2026-12-10 01:14+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -1242,13 +1242,12 @@ msgstr "No se han encontrado transportes de correo"
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
 #, kde-format
 msgid "Mail Attachments"
-msgstr ""
+msgstr "Adjuntos de correo"
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Argument days must be an integer between 1 and %1"
+#, kde-format
 msgid "Argument index must be an integer greater than or equal to 1"
-msgstr "El parámetro «days» del argumento debe ser un entero entre 1 y %1"
+msgstr "El argumento «index» debe ser un entero mayor o igual a 1"
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
 #: src/tools/readmailtool/readmailtool.cpp:64
@@ -1260,31 +1259,30 @@ msgstr "El argumento «max_length» debe ser un entero entre %1 y %2"
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
 #, kde-format
 msgid "Mail %1 has no attachment"
-msgstr ""
+msgstr "El mensaje de correo %1 no tiene adjuntos"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
 #, kde-format
 msgid "Mail %2 has only one attachment"
 msgid_plural "Mail %2 has only %1 attachments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "El mensaje de correo %2 solo tiene 1 adjunto"
+msgstr[1] "El mensaje de correo %2 solo tiene %1 adjuntos"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
 #, kde-format
 msgid ""
 "Attachment %1 (%2) is not a text attachment, its text can't be extracted"
-msgstr ""
+msgstr "El adjunto %1 (%2) no contiene texto: su texto no se puede extraer"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:225
 #, kde-format
 msgid "(Empty attachment)"
-msgstr ""
+msgstr "(adjunto vacío)"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:228
-#, fuzzy, kde-format
-#| msgid "[Body truncated, %1 of %2 characters shown]"
+#, kde-format
 msgid "[Text truncated, %1 of %2 characters shown]"
-msgstr "[Cuerpo truncado; se muestran %1 de %2 caracteres]"
+msgstr "[Texto truncado; se muestran %1 de %2 caracteres]"
 
 #: src/tools/mailcommon/mailtoolutils.cpp:26
 #: src/tools/readmailtool/readmailtooljob.cpp:179

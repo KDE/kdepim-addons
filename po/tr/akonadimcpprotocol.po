@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:03+0000\n"
-"PO-Revision-Date: 2026-12-09 21:15+0300\n"
+"PO-Revision-Date: 2026-12-10 17:42+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -61,7 +61,7 @@ msgstr "Desteklenen MCP araçlarını argümanlarıyla listele ve çık."
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the description and arguments of the given MCP tool and exit."
-msgstr ""
+msgstr "Verilen MCP aracının açıklamasını ve argümanlarını göster ve çık."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:39
 #, kde-format
@@ -1541,58 +1541,46 @@ msgid "Reply composer opened in KMail for mail %1"
 msgstr "%1 postası için KMail içinde yanıt oluşturucusu açıldı"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Mark Mail"
+#, kde-format
 msgid "Tag Mail"
-msgstr "Postayı İmle"
+msgstr "Postayı Künyele"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
-msgstr "contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
+msgstr "add_tag_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:89
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
-msgstr "contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
+msgstr "remove_tag_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:94
-#, fuzzy, kde-format
-#| msgid ""
-#| "At least one of read, important, ignored, spam or toact must be given"
+#, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
-msgstr ""
-"read, important, ignored, spam veya toact arasından en az biri "
-"belirtilmelidir"
+msgstr "add_tag_ids veya remove_tag_ids arasından en az biri belirtilmelidir"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:100
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
-msgstr ""
+msgstr "%1 künyesi hem eklenip hem kaldırılamaz"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:42
-#, fuzzy, kde-format
-#| msgid ""
-#| "Mail id must be a positive integer and reply strategy must be smart, "
-#| "author, list or all"
+#, kde-format
 msgid "Mail id must be a positive integer and at least one tag must be given"
 msgstr ""
-"Posta kimliği bir pozitif tam sayı ve yanıtlama stratejisi smart, author, "
-"list veya all içinden biri olmalıdır"
+"Posta kimliği bir pozitif tam sayı olmalıdır ve en azından bir künye "
+"verilmelidir"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:79
-#, fuzzy, kde-format
-#| msgid "Mail modification failed: %1"
+#, kde-format
 msgid "Mail tag modification failed: %1"
-msgstr "Postada değişiklik yapılamadı: %1"
+msgstr "Posta künyesinde değişiklik yapılamadı: %1"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Mail %1 modified"
+#, kde-format
 msgid "Tags of mail %1 modified"
-msgstr "%1 postasında değişiklik yapıldı"
+msgstr "%1 postasının künyelerinde değişiklik yapıldı"
 
 #: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
@@ -1647,34 +1635,29 @@ msgstr[0] "Yarın bir yaş günü yok"
 msgstr[1] "Sonraki %1 günde bir yaş günü yok"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Update Contact Group"
-msgstr "Kişi Grubu Oluştur"
+msgstr "Kişi Grubunu Güncelle"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
-msgstr "contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
+msgstr "add_contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
-msgstr "contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
+msgstr "remove_contact_ids argümanı, bir pozitif tam sayılar dizisi olmalıdır"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument add_emails must be an array of strings"
-msgstr "emails argümanı, bir dizgeler dizisi olmalıdır"
+msgstr "add_emails argümanı, bir dizgeler dizisi olmalıdır"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument remove_emails must be an array of strings"
-msgstr "emails argümanı, bir dizgeler dizisi olmalıdır"
+msgstr "remove_emails argümanı, bir dizgeler dizisi olmalıdır"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
@@ -1687,59 +1670,46 @@ msgid "No field to update"
 msgstr "Güncellenecek alan yok"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Contact group id must be a positive integer"
-msgstr "Kişi kimliği, pozitif bir tam sayı olmalıdır"
+msgstr "Kişi grubu kimliği, pozitif bir tam sayı olmalıdır"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, fuzzy, kde-format
-#| msgid "Contact group search failed: %1"
+#, kde-format
 msgid "Contact group fetch failed: %1"
-msgstr "Kişi grubu araması yapılamadı: %1"
+msgstr "Kişi grubu getirilemedi: %1"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Contact group %1 not found"
-msgstr "%1 kişisi bulunamadı"
+msgstr "%1 kişi grubu bulunamadı"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, fuzzy, kde-format
-#| msgid "Item %1 is not a contact"
+#, kde-format
 msgid "Item %1 is not a contact group"
-msgstr "%1 ögesi bir kişi değil"
+msgstr "%1 ögesi bir kişi grubu değil"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
-#, fuzzy, kde-format
-#| msgid "Contact modification failed: %1"
+#, kde-format
 msgid "Contact group modification failed: %1"
-msgstr "Kişide değişiklik yapılamadı: %1"
+msgstr "Kişi grubunda değişiklik yapılamadı: %1"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:176
-#, fuzzy, kde-format
-#| msgid ""
-#| "Contact group “%2” with %1 member created in address book “%3” (item id: "
-#| "%4)"
-#| msgid_plural ""
-#| "Contact group “%2” with %1 members created in address book “%3” (item id: "
-#| "%4)"
+#, kde-format
 msgid "Contact group “%2” with %1 member updated (item id: %3)"
 msgid_plural "Contact group “%2” with %1 members updated (item id: %3)"
-msgstr[0] ""
-"“%3” adres defterinde %1 üyeli “%2” kişi grubu oluşturuldu (öge kimliği: %4)"
-msgstr[1] ""
-"“%3” adres defterinde %1 üyeli “%2” kişi grubu oluşturuldu (öge kimliği: %4)"
+msgstr[0] "%1 üyeli “%2” kişi grubu güncellendi (öge kimliği: %3)"
+msgstr[1] "%1 üyeli “%2” kişi grubu güncellendi (öge kimliği: %3)"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:192
 #, kde-format
 msgid "Contact %1 is not a member of the contact group"
-msgstr ""
+msgstr "%1 kişisi, bu kişi grubunun bir üyesi değil"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:200
 #, kde-format
 msgid "Email address “%1” is not a member of the contact group"
-msgstr ""
+msgstr "E-posta adresi “%1”, kişi grubunun bir üyesi değil"
 
 #: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:03+0000\n"
-"PO-Revision-Date: 2026-12-09 11:33+0100\n"
+"PO-Revision-Date: 2026-12-10 10:24+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -63,7 +63,7 @@ msgstr "Llista les eines MCP admeses amb els seus arguments i surt."
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the description and arguments of the given MCP tool and exit."
-msgstr ""
+msgstr "Mostra la descripció i els arguments de l'eina MCP indicada i surt."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:39
 #, kde-format
@@ -1559,57 +1559,46 @@ msgid "Reply composer opened in KMail for mail %1"
 msgstr "L'editor de respostes s'ha obert al KMail per al correu %1"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Mark Mail"
+#, kde-format
 msgid "Tag Mail"
-msgstr "Marca el correu"
+msgstr "Etiqueta el correu"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
-msgstr "L'argument «contact_ids» ha de ser una matriu d'enters positius"
+msgstr "L'argument «add_tag_ids» ha de ser una matriu d'enters positius"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:89
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
-msgstr "L'argument «contact_ids» ha de ser una matriu d'enters positius"
+msgstr "L'argument «remove_tags_ids» ha de ser una matriu d'enters positius"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:94
-#, fuzzy, kde-format
-#| msgid ""
-#| "At least one of read, important, ignored, spam or toact must be given"
+#, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
-msgstr ""
-"Com a mínim s'ha d'indicar «read», «important», «ignored», «spam» o «toact»"
+msgstr "Com a mínim s'ha d'indicar «add_tags_ids» o «remove_tags_ids»"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:100
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
-msgstr ""
+msgstr "No es pot afegir ni eliminar l'etiqueta %1"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:42
-#, fuzzy, kde-format
-#| msgid ""
-#| "Mail id must be a positive integer and reply strategy must be smart, "
-#| "author, list or all"
+#, kde-format
 msgid "Mail id must be a positive integer and at least one tag must be given"
 msgstr ""
-"L'«id del correu» ha de ser un enter positiu i l'estratègia de resposta cal "
-"que sigui «smart», «author», «list» o «all»"
+"L'«id del correu» ha de ser un enter positiu i cal indicar una etiqueta com "
+"a mínim"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:79
-#, fuzzy, kde-format
-#| msgid "Mail modification failed: %1"
+#, kde-format
 msgid "Mail tag modification failed: %1"
-msgstr "Ha fallat la modificació del correu: %1"
+msgstr "Ha fallat la modificació de l'etiqueta de correu: %1"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Mail %1 modified"
+#, kde-format
 msgid "Tags of mail %1 modified"
-msgstr "S'ha modificat el correu %1"
+msgstr "S'ha modificat l'etiqueta de correu %1"
 
 #: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
@@ -1664,34 +1653,29 @@ msgstr[0] "Cap aniversari demà"
 msgstr[1] "No hi ha cap aniversari en els %1 dies vinents"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Update Contact Group"
-msgstr "Creació de grup de contactes"
+msgstr "Actualitza un grup de contactes"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
-msgstr "L'argument «contact_ids» ha de ser una matriu d'enters positius"
+msgstr "L'argument «add_contact_ids» ha de ser una matriu d'enters positius"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
-msgstr "L'argument «contact_ids» ha de ser una matriu d'enters positius"
+msgstr "L'argument «remove_contact_ids» ha de ser una matriu d'enters positius"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument add_emails must be an array of strings"
-msgstr "L'argument «emails» ha de ser una matriu de cadenes"
+msgstr "L'argument «add_emails» ha de ser una matriu de cadenes"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument remove_emails must be an array of strings"
-msgstr "L'argument «emails» ha de ser una matriu de cadenes"
+msgstr "L'argument «remove_emails» ha de ser una matriu de cadenes"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
@@ -1704,61 +1688,48 @@ msgid "No field to update"
 msgstr "No hi ha cap camp a actualitzar"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Contact group id must be a positive integer"
-msgstr "L'«id del contacte» ha de ser un enter positiu"
+msgstr "L'«id del grup» ha de ser un enter positiu"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, fuzzy, kde-format
-#| msgid "Contact group search failed: %1"
+#, kde-format
 msgid "Contact group fetch failed: %1"
-msgstr "Ha fallat la cerca del grup de contactes: %1"
+msgstr "Ha fallat la recuperació del grup de contactes: %1"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Contact group %1 not found"
-msgstr "No s'ha trobat el contacte %1"
+msgstr "No s'ha trobat el grup de contactes %1"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, fuzzy, kde-format
-#| msgid "Item %1 is not a contact"
+#, kde-format
 msgid "Item %1 is not a contact group"
-msgstr "L'element %1 no és cap contacte"
+msgstr "L'element %1 no és un grup de contactes"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
-#, fuzzy, kde-format
-#| msgid "Contact modification failed: %1"
+#, kde-format
 msgid "Contact group modification failed: %1"
-msgstr "Ha fallat la modificació del contacte: %1"
+msgstr "Ha fallat la modificació del grup de contactes: %1"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:176
-#, fuzzy, kde-format
-#| msgid ""
-#| "Contact group “%2” with %1 member created in address book “%3” (item id: "
-#| "%4)"
-#| msgid_plural ""
-#| "Contact group “%2” with %1 members created in address book “%3” (item id: "
-#| "%4)"
+#, kde-format
 msgid "Contact group “%2” with %1 member updated (item id: %3)"
 msgid_plural "Contact group “%2” with %1 members updated (item id: %3)"
 msgstr[0] ""
-"El grup de contactes «%2» amb %1 membre s'ha creat a la llibreta d'adreces "
-"«%3» (ID d'element: %4)"
+"El grup de contactes «%2» amb %1 membre s'ha actualitzat (ID d'element: %3)"
 msgstr[1] ""
-"El grup de contactes «%2» amb %1 membres s'ha creat a la llibreta d'adreces "
-"«%3» (ID d'element: %4)"
+"El grup de contactes «%2» amb %1 membres s'ha actualitzat (ID d'element: %3)"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:192
 #, kde-format
 msgid "Contact %1 is not a member of the contact group"
-msgstr ""
+msgstr "El contacte %1 no és membre del grup de contactes"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:200
 #, kde-format
 msgid "Email address “%1” is not a member of the contact group"
-msgstr ""
+msgstr "L'adreça de correu «%1» no és membre del grup de contactes"
 
 #: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format
