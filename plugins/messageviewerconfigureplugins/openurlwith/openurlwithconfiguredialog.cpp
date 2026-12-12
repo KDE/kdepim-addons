@@ -18,7 +18,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myOpenUrlWithConfigureConfigGroupName[] = "OpenUrlWithConfigureDialog";
+constexpr auto myOpenUrlWithConfigureConfigGroupName = "OpenUrlWithConfigureDialog"_L1;
 }
 
 OpenUrlWithConfigureDialog::OpenUrlWithConfigureDialog(QWidget *parent)
@@ -56,12 +56,12 @@ void OpenUrlWithConfigureDialog::slotAccepted()
 void OpenUrlWithConfigureDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myOpenUrlWithConfigureConfigGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myOpenUrlWithConfigureConfigGroupName, 300, 200);
 }
 
 void OpenUrlWithConfigureDialog::writeConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myOpenUrlWithConfigureConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myOpenUrlWithConfigureConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), grp);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     grp.syncNow();

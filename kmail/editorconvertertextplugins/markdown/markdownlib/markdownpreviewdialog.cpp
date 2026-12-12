@@ -18,7 +18,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myMarkdownPreviewDialogGroupName[] = "MarkdownPreviewDialog";
+constexpr auto myMarkdownPreviewDialogGroupName = "MarkdownPreviewDialog"_L1;
 }
 MarkdownPreviewDialog::MarkdownPreviewDialog(QWidget *parent)
     : QDialog(parent)
@@ -47,14 +47,14 @@ MarkdownPreviewDialog::~MarkdownPreviewDialog()
 
 void MarkdownPreviewDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myMarkdownPreviewDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myMarkdownPreviewDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
 void MarkdownPreviewDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myMarkdownPreviewDialogGroupName), 500, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myMarkdownPreviewDialogGroupName, 500, 300);
 }
 
 void MarkdownPreviewDialog::setText(const QString &str)

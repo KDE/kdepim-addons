@@ -15,12 +15,12 @@
 #include <QVBoxLayout>
 #include <QWindow>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "AkonadiDatabaseToolsDialog";
+constexpr auto myConfigGroupName = "AkonadiDatabaseToolsDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 AkonadiDatabaseToolsDialog::AkonadiDatabaseToolsDialog(QWidget *parent)
     : QDialog(parent)
     , mAkonadiDatabaseToolsWidget(new AkonadiDatabaseToolsWidget(this))
@@ -58,14 +58,14 @@ void AkonadiDatabaseToolsDialog::appendErrorText(const QString &text)
 
 void AkonadiDatabaseToolsDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
 void AkonadiDatabaseToolsDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 500, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 500, 300);
 }
 
 #include "moc_akonadidatabasetoolsdialog.cpp"

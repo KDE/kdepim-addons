@@ -18,7 +18,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "ExpireAccountTrashFolderConfigDialog";
+constexpr auto myConfigGroupName = "ExpireAccountTrashFolderConfigDialog"_L1;
 }
 
 ExpireAccountTrashFolderConfigDialog::ExpireAccountTrashFolderConfigDialog(QWidget *parent)
@@ -54,12 +54,12 @@ void ExpireAccountTrashFolderConfigDialog::slotAccepted()
 void ExpireAccountTrashFolderConfigDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 300, 200);
 }
 
 void ExpireAccountTrashFolderConfigDialog::writeConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), grp);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     grp.syncNow();

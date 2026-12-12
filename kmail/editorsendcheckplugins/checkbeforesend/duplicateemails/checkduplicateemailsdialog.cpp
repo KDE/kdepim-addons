@@ -20,7 +20,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigCheckDuplicateEmailsDialog[] = "CheckDuplicateEmailsDialog";
+constexpr auto myConfigCheckDuplicateEmailsDialog = "CheckDuplicateEmailsDialog"_L1;
 }
 CheckDuplicateEmailsDialog::CheckDuplicateEmailsDialog(QWidget *parent)
     : QDialog(parent)
@@ -58,14 +58,14 @@ void CheckDuplicateEmailsDialog::setDuplicatedEmails(const QMap<QString, int> &e
 
 void CheckDuplicateEmailsDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigCheckDuplicateEmailsDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigCheckDuplicateEmailsDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
 void CheckDuplicateEmailsDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigCheckDuplicateEmailsDialog), 500, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigCheckDuplicateEmailsDialog, 500, 300);
 }
 
 #include "moc_checkduplicateemailsdialog.cpp"

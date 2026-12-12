@@ -15,12 +15,12 @@
 #include <QVBoxLayout>
 #include <QWindow>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "CheckFolderSizeAccountPluginDialog";
+constexpr auto myConfigGroupName = "CheckFolderSizeAccountPluginDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 CheckFolderSizeAccountPluginDialog::CheckFolderSizeAccountPluginDialog(QWidget *parent)
     : QDialog(parent)
     , mCheckFolderSizeAccountPluginWidget(new CheckFolderSizeAccountPluginWidget(this))
@@ -46,14 +46,14 @@ CheckFolderSizeAccountPluginDialog::~CheckFolderSizeAccountPluginDialog()
 
 void CheckFolderSizeAccountPluginDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
 void CheckFolderSizeAccountPluginDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 500, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 500, 300);
 }
 
 #include "moc_checkfoldersizeaccountplugindialog.cpp"

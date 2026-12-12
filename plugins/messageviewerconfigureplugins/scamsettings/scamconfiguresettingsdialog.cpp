@@ -18,7 +18,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myScamConfigureSettingsDialogConfigGroupName[] = "ScamConfigureSettingsDialog";
+constexpr auto myScamConfigureSettingsDialogConfigGroupName = "ScamConfigureSettingsDialog"_L1;
 }
 ScamConfigureSettingsDialog::ScamConfigureSettingsDialog(QWidget *parent)
     : QDialog(parent)
@@ -56,12 +56,12 @@ void ScamConfigureSettingsDialog::slotAccepted()
 void ScamConfigureSettingsDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myScamConfigureSettingsDialogConfigGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myScamConfigureSettingsDialogConfigGroupName, 300, 200);
 }
 
 void ScamConfigureSettingsDialog::writeConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myScamConfigureSettingsDialogConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myScamConfigureSettingsDialogConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), grp);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     grp.syncNow();

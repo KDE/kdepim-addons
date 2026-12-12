@@ -17,7 +17,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigCheckAttachmentDialog[] = "CheckAttachmentDialog";
+constexpr auto myConfigCheckAttachmentDialog = "CheckAttachmentDialog"_L1;
 }
 CheckAttachmentDialog::CheckAttachmentDialog(QWidget *parent)
     : QDialog(parent)
@@ -54,14 +54,14 @@ void CheckAttachmentDialog::setEmails(const QStringList &emails)
 
 void CheckAttachmentDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigCheckAttachmentDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigCheckAttachmentDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
 void CheckAttachmentDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigCheckAttachmentDialog), 500, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigCheckAttachmentDialog, 500, 300);
 }
 
 #include "moc_checkattachmentdialog.cpp"

@@ -17,7 +17,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myAutoGenerateAnswersEditorDialogGroupName[] = "AutoGenerateAnswersEditorDialog";
+constexpr auto myAutoGenerateAnswersEditorDialogGroupName = "AutoGenerateAnswersEditorDialog"_L1;
 }
 AutoGenerateAnswersEditorDialog::AutoGenerateAnswersEditorDialog(QWidget *parent)
     : QDialog(parent)
@@ -46,12 +46,12 @@ AutoGenerateAnswersEditorDialog::~AutoGenerateAnswersEditorDialog()
 void AutoGenerateAnswersEditorDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myAutoGenerateAnswersEditorDialogGroupName), 400, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myAutoGenerateAnswersEditorDialogGroupName, 400, 300);
 }
 
 void AutoGenerateAnswersEditorDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myAutoGenerateAnswersEditorDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myAutoGenerateAnswersEditorDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 

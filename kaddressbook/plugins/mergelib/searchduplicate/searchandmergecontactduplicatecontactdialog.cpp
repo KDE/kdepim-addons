@@ -28,7 +28,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace KABMergeContacts;
 namespace
 {
-const char mySearchAndMergeContactDuplicateContactDialogGroupName[] = "SearchAndMergeContactDuplicateContactDialog";
+constexpr auto mySearchAndMergeContactDuplicateContactDialogGroupName = "SearchAndMergeContactDuplicateContactDialog"_L1;
 }
 SearchAndMergeContactDuplicateContactDialog::SearchAndMergeContactDuplicateContactDialog(QWidget *parent)
     : QDialog(parent)
@@ -97,12 +97,12 @@ void SearchAndMergeContactDuplicateContactDialog::searchPotentialDuplicateContac
 void SearchAndMergeContactDuplicateContactDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(mySearchAndMergeContactDuplicateContactDialogGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, mySearchAndMergeContactDuplicateContactDialogGroupName, 300, 200);
 }
 
 void SearchAndMergeContactDuplicateContactDialog::writeConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(mySearchAndMergeContactDuplicateContactDialogGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), mySearchAndMergeContactDuplicateContactDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), grp);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     grp.syncNow();

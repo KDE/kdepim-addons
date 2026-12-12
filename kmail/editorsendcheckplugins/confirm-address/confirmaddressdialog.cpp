@@ -21,7 +21,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigConfirmAddressDialog[] = "ConfirmAddressDialog";
+constexpr auto myConfigConfirmAddressDialog = "ConfirmAddressDialog"_L1;
 }
 ConfirmAddressDialog::ConfirmAddressDialog(QWidget *parent)
     : QDialog(parent)
@@ -57,7 +57,7 @@ ConfirmAddressDialog::~ConfirmAddressDialog()
 
 void ConfirmAddressDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigConfirmAddressDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigConfirmAddressDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();
@@ -69,7 +69,7 @@ void ConfirmAddressDialog::writeConfig()
 void ConfirmAddressDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigConfirmAddressDialog), 500, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigConfirmAddressDialog, 500, 300);
 }
 
 void ConfirmAddressDialog::setValidAddresses(const QStringList &addresses)

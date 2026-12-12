@@ -19,10 +19,11 @@
 #include <QWindow>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 #include <kconfig_version.h>
+using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigVCardViewerDialog[] = "VCardViewerDialog";
+constexpr auto myConfigVCardViewerDialog = "VCardViewerDialog"_L1;
 }
 VCardViewerDialog::VCardViewerDialog(const KContacts::Addressee::List &list, QWidget *parent)
     : QDialog(parent)
@@ -82,12 +83,12 @@ VCardViewerDialog::~VCardViewerDialog()
 void VCardViewerDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigVCardViewerDialog), 600, 400);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigVCardViewerDialog, 600, 400);
 }
 
 void VCardViewerDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigVCardViewerDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigVCardViewerDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

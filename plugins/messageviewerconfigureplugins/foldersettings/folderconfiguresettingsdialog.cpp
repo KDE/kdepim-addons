@@ -18,7 +18,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "FolderConfigureSettingsDialog";
+constexpr auto myConfigGroupName = "FolderConfigureSettingsDialog"_L1;
 }
 
 FolderConfigureSettingsDialog::FolderConfigureSettingsDialog(QWidget *parent)
@@ -54,12 +54,12 @@ void FolderConfigureSettingsDialog::slotSave()
 void FolderConfigureSettingsDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 300, 200);
 }
 
 void FolderConfigureSettingsDialog::writeConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), grp);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     grp.syncNow();

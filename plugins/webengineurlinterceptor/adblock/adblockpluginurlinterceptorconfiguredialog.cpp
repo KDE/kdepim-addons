@@ -18,7 +18,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigGroupName[] = "AdblockPluginUrlInterceptorConfigureDialog";
+constexpr auto myConfigGroupName = "AdblockPluginUrlInterceptorConfigureDialog"_L1;
 }
 AdblockPluginUrlInterceptorConfigureDialog::AdblockPluginUrlInterceptorConfigureDialog(QWidget *parent)
     : PimCommon::ConfigurePluginDialog(parent)
@@ -63,12 +63,12 @@ void AdblockPluginUrlInterceptorConfigureDialog::help()
 void AdblockPluginUrlInterceptorConfigureDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 600, 400);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 600, 400);
 }
 
 void AdblockPluginUrlInterceptorConfigureDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();
