@@ -21,7 +21,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigReactionToInvitationDialog[] = "ReactionToInvitationDialog";
+constexpr auto myConfigReactionToInvitationDialog = "ReactionToInvitationDialog"_L1;
 }
 ReactionToInvitationDialog::ReactionToInvitationDialog(QWidget *parent)
     : QDialog(parent)
@@ -67,12 +67,12 @@ QString ReactionToInvitationDialog::comment() const
 void ReactionToInvitationDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigReactionToInvitationDialog), 600, 400);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigReactionToInvitationDialog, 600, 400);
 }
 
 void ReactionToInvitationDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigReactionToInvitationDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigReactionToInvitationDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

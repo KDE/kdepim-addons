@@ -19,7 +19,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myMarkdownCreateImageDialogGroupName[] = "MarkdownCreateImageDialog";
+constexpr auto myMarkdownCreateImageDialogGroupName = "MarkdownCreateImageDialog"_L1;
 }
 
 MarkdownCreateImageDialog::MarkdownCreateImageDialog(QWidget *parent)
@@ -63,14 +63,14 @@ QString MarkdownCreateImageDialog::linkStr() const
 
 void MarkdownCreateImageDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myMarkdownCreateImageDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myMarkdownCreateImageDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
 void MarkdownCreateImageDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myMarkdownCreateImageDialogGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myMarkdownCreateImageDialogGroupName, 300, 200);
 }
 
 #include "moc_markdowncreateimagedialog.cpp"

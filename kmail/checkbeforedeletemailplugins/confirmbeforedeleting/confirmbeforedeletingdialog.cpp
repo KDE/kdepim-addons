@@ -19,7 +19,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfirmBeforeDeletingConfigGroupName[] = "ConfirmBeforeDeletingDialog";
+constexpr auto myConfirmBeforeDeletingConfigGroupName = "ConfirmBeforeDeletingDialog"_L1;
 }
 ConfirmBeforeDeletingDialog::ConfirmBeforeDeletingDialog(QWidget *parent)
     : QDialog(parent)
@@ -53,7 +53,7 @@ void ConfirmBeforeDeletingDialog::slotSave()
 
 void ConfirmBeforeDeletingDialog::writeConfig() const
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfirmBeforeDeletingConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfirmBeforeDeletingConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();
@@ -65,7 +65,7 @@ void ConfirmBeforeDeletingDialog::writeConfig() const
 void ConfirmBeforeDeletingDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfirmBeforeDeletingConfigGroupName), 500, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfirmBeforeDeletingConfigGroupName, 500, 300);
 }
 
 #include "moc_confirmbeforedeletingdialog.cpp"

@@ -19,7 +19,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "DKIMConfigureDialog";
+constexpr auto myConfigGroupName = "DKIMConfigureDialog"_L1;
 }
 
 DKIMConfigureDialog::DKIMConfigureDialog(QWidget *parent)
@@ -63,12 +63,12 @@ void DKIMConfigureDialog::slotReset()
 void DKIMConfigureDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 600, 400);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 600, 400);
 }
 
 void DKIMConfigureDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

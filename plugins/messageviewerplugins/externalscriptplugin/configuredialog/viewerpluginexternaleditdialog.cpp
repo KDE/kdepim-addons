@@ -20,7 +20,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myViewerPluginExternalEditDialog[] = "ViewerPluginExternalEditDialog";
+constexpr auto myViewerPluginExternalEditDialog = "ViewerPluginExternalEditDialog"_L1;
 }
 ViewerPluginExternalEditDialog::ViewerPluginExternalEditDialog(QWidget *parent)
     : QDialog(parent)
@@ -55,7 +55,7 @@ void ViewerPluginExternalEditDialog::slotScriptIsValid(bool valid)
 
 void ViewerPluginExternalEditDialog::saveConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myViewerPluginExternalEditDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myViewerPluginExternalEditDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();
@@ -67,7 +67,7 @@ void ViewerPluginExternalEditDialog::saveConfig()
 void ViewerPluginExternalEditDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myViewerPluginExternalEditDialog), 350, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myViewerPluginExternalEditDialog, 350, 200);
 }
 
 void ViewerPluginExternalEditDialog::slotAccepted()

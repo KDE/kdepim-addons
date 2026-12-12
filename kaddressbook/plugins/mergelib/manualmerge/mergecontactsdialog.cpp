@@ -27,7 +27,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace KABMergeContacts;
 namespace
 {
-const char myConfigGroupName[] = "MergeContactsDialog";
+constexpr auto myConfigGroupName = "MergeContactsDialog"_L1;
 }
 MergeContactsDialog::MergeContactsDialog(QWidget *parent)
     : QDialog(parent)
@@ -98,12 +98,12 @@ void MergeContactsDialog::slotCustomizeMergeContact(const Akonadi::Item::List &l
 void MergeContactsDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 300, 200);
 }
 
 void MergeContactsDialog::writeConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), grp);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     grp.syncNow();

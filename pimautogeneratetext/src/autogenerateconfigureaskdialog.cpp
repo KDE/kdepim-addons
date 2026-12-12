@@ -18,7 +18,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myAutogenerateConfigureAskDialogGroupName[] = "AutogenerateConfigureAskDialog";
+constexpr auto myAutogenerateConfigureAskDialogGroupName = "AutogenerateConfigureAskDialog"_L1;
 }
 AutogenerateConfigureAskDialog::AutogenerateConfigureAskDialog(QWidget *parent)
     : QDialog(parent)
@@ -58,12 +58,12 @@ void AutogenerateConfigureAskDialog::setAskInfos(const QList<AutogenerateConfigu
 void AutogenerateConfigureAskDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myAutogenerateConfigureAskDialogGroupName), 400, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myAutogenerateConfigureAskDialogGroupName, 400, 300);
 }
 
 void AutogenerateConfigureAskDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myAutogenerateConfigureAskDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myAutogenerateConfigureAskDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 

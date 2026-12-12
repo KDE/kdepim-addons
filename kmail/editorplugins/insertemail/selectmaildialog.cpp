@@ -21,7 +21,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigGroupName[] = "SelectMailDialog";
+constexpr auto myConfigGroupName = "SelectMailDialog"_L1;
 }
 SelectMailDialog::SelectMailDialog(QWidget *parent)
     : QDialog(parent)
@@ -64,12 +64,12 @@ void SelectMailDialog::accept()
 void SelectMailDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 300, 200);
 }
 
 void SelectMailDialog::writeConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), grp);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     grp.syncNow();

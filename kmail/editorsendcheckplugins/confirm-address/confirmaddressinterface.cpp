@@ -22,7 +22,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigGroupName[] = "Confirm Address";
+constexpr auto myConfigGroupName = "Confirm Address"_L1;
 }
 ConfirmAddressInterface::ConfirmAddressInterface(QObject *parent)
     : MessageComposer::PluginEditorCheckBeforeSendInterface(parent)
@@ -86,7 +86,7 @@ bool ConfirmAddressInterface::exec(const MessageComposer::PluginEditorCheckBefor
 
 void ConfirmAddressInterface::slotAddWhiteListEmails(const QStringList &lst, uint currentIdentity)
 {
-    KConfigGroup grp(KSharedConfig::openConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openConfig(), myConfigGroupName);
     KConfigGroup identityGroup = grp.group(u"Confirm Address %1"_s.arg(currentIdentity));
     QStringList oldWhiteList = identityGroup.readEntry("Emails", QStringList());
     for (const QString &email : lst) {
@@ -105,7 +105,7 @@ void ConfirmAddressInterface::slotAddWhiteListEmails(const QStringList &lst, uin
 
 void ConfirmAddressInterface::reloadConfig()
 {
-    KConfigGroup grp(KSharedConfig::openConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openConfig(), myConfigGroupName);
     mHashSettings.clear();
 
     KIdentityManagementCore::IdentityManager *im = KIdentityManagementCore::IdentityManager::self();

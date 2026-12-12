@@ -22,7 +22,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigEmailAddressSelectionLdapDialog[] = "EmailAddressSelectionLdapDialog";
+constexpr auto myConfigEmailAddressSelectionLdapDialog = "EmailAddressSelectionLdapDialog"_L1;
 }
 K_PLUGIN_CLASS_WITH_JSON(EmailAddressSelectionLdapDialog, "emailaddressselectionldapdialog.json")
 
@@ -59,12 +59,12 @@ EmailAddressSelectionLdapDialog::EmailAddressSelectionLdapDialog(QWidget *parent
 void EmailAddressSelectionLdapDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigEmailAddressSelectionLdapDialog), 500, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigEmailAddressSelectionLdapDialog, 500, 300);
 }
 
 void EmailAddressSelectionLdapDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigEmailAddressSelectionLdapDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigEmailAddressSelectionLdapDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 

@@ -21,7 +21,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigSelectImapFolderDialog[] = "SelectImapFolderDialog";
+constexpr auto myConfigSelectImapFolderDialog = "SelectImapFolderDialog"_L1;
 }
 
 SelectImapFolderDialog::SelectImapFolderDialog(const KSieveCore::SieveImapAccountSettings &account, QWidget *parent)
@@ -64,12 +64,12 @@ QString SelectImapFolderDialog::selectedFolderName() const
 void SelectImapFolderDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigSelectImapFolderDialog), 500, 300);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigSelectImapFolderDialog, 500, 300);
 }
 
 void SelectImapFolderDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigSelectImapFolderDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigSelectImapFolderDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

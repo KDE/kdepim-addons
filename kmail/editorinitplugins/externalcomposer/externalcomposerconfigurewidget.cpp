@@ -18,7 +18,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myExternalComposerGroupName[] = "External Composer";
+constexpr auto myExternalComposerGroupName = "External Composer"_L1;
 }
 ExternalComposerConfigureWidget::ExternalComposerConfigureWidget(QWidget *parent)
     : MessageComposer::PluginEditorConfigureBaseWidget(parent)
@@ -70,7 +70,7 @@ ExternalComposerConfigureWidget::~ExternalComposerConfigureWidget() = default;
 void ExternalComposerConfigureWidget::loadSettings()
 {
     const KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    const KConfigGroup group = config->group(QLatin1StringView(myExternalComposerGroupName));
+    const KConfigGroup group = config->group(myExternalComposerGroupName);
     mExternalEditorCheck->setChecked(group.readEntry("Enabled", false));
     mEditorRequester->setText(group.readEntry("ComposerPath", u"kwrite %f"_s));
 }
@@ -78,7 +78,7 @@ void ExternalComposerConfigureWidget::loadSettings()
 void ExternalComposerConfigureWidget::saveSettings()
 {
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    KConfigGroup group = config->group(QLatin1StringView(myExternalComposerGroupName));
+    KConfigGroup group = config->group(myExternalComposerGroupName);
     group.writeEntry("Enabled", mExternalEditorCheck->isChecked());
     group.writeEntry("ComposerPath", mEditorRequester->text());
 }

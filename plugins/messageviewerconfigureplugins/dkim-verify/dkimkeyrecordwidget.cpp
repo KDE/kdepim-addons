@@ -14,7 +14,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myDKIMKeyRecordWidgetGroupName[] = "DKIMKeyRecordWidget";
+constexpr auto myDKIMKeyRecordWidgetGroupName = "DKIMKeyRecordWidget"_L1;
 }
 
 DKIMKeyRecordWidget::DKIMKeyRecordWidget(QWidget *parent)
@@ -36,13 +36,13 @@ DKIMKeyRecordWidget::~DKIMKeyRecordWidget()
 
 void DKIMKeyRecordWidget::readConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myDKIMKeyRecordWidgetGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myDKIMKeyRecordWidgetGroupName);
     mManagerKeyWidget->restoreHeaders(group.readEntry("Header", QByteArray()));
 }
 
 void DKIMKeyRecordWidget::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myDKIMKeyRecordWidgetGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myDKIMKeyRecordWidgetGroupName);
     group.writeEntry("Header", mManagerKeyWidget->saveHeaders());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

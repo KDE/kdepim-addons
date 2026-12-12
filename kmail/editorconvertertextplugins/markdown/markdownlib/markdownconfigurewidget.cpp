@@ -13,7 +13,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "Markdown";
+constexpr auto myConfigGroupName = "Markdown"_L1;
 }
 MarkdownConfigureWidget::MarkdownConfigureWidget(QWidget *parent)
     : MessageComposer::PluginEditorConfigureBaseWidget(parent)
@@ -36,14 +36,14 @@ MarkdownConfigureWidget::~MarkdownConfigureWidget() = default;
 
 void MarkdownConfigureWidget::loadSettings()
 {
-    const KConfigGroup grp(KSharedConfig::openConfig(), QLatin1StringView(myConfigGroupName));
+    const KConfigGroup grp(KSharedConfig::openConfig(), myConfigGroupName);
     mLatexSupport->setChecked(grp.readEntry("Enable Embedded Latex", false));
     mExtraDefinitionLists->setChecked(grp.readEntry("Enable Extra Definition Lists", false));
 }
 
 void MarkdownConfigureWidget::saveSettings()
 {
-    KConfigGroup grp(KSharedConfig::openConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openConfig(), myConfigGroupName);
     grp.writeEntry("Enable Embedded Latex", mLatexSupport->isChecked());
     grp.writeEntry("Enable Extra Definition Lists", mExtraDefinitionLists->isChecked());
 }

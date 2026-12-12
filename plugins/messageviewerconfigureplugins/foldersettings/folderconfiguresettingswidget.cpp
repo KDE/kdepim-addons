@@ -14,7 +14,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myFolderConfigureSettingsWidgetGroupName[] = "FolderConfigureSettingsWidget";
+constexpr auto myFolderConfigureSettingsWidgetGroupName = "FolderConfigureSettingsWidget"_L1;
 }
 FolderConfigureSettingsWidget::FolderConfigureSettingsWidget(QWidget *parent)
     : QWidget(parent)
@@ -53,7 +53,7 @@ void FolderConfigureSettingsWidget::save()
 
 void FolderConfigureSettingsWidget::readConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myFolderConfigureSettingsWidgetGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myFolderConfigureSettingsWidgetGroupName);
     const QList<int> defaultSizes{200, 400};
     const QList<int> sizes = grp.readEntry("SplitterSize", defaultSizes);
     mSplitter->setSizes(sizes);
@@ -62,7 +62,7 @@ void FolderConfigureSettingsWidget::readConfig()
 void FolderConfigureSettingsWidget::saveConfig()
 {
     const QList<int> sizes = mSplitter->sizes();
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myFolderConfigureSettingsWidgetGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myFolderConfigureSettingsWidgetGroupName);
     grp.writeEntry("SplitterSize", sizes);
 }
 

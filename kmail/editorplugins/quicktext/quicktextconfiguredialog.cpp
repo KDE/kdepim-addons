@@ -20,7 +20,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigGroupName[] = "QuickTextConfigureDialog";
+constexpr auto myConfigGroupName = "QuickTextConfigureDialog"_L1;
 }
 QuickTextConfigureDialog::QuickTextConfigureDialog(QWidget *parent)
     : QDialog(parent)
@@ -55,14 +55,14 @@ QuickTextConfigureDialog::~QuickTextConfigureDialog()
 
 void QuickTextConfigureDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
 void QuickTextConfigureDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 300, 350);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 300, 350);
 }
 
 void QuickTextConfigureDialog::slotImport()

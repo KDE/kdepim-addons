@@ -21,7 +21,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myAdblockViewFilterDialogGroupName[] = "AdblockViewFilterDialog";
+constexpr auto myAdblockViewFilterDialogGroupName = "AdblockViewFilterDialog"_L1;
 }
 AdblockViewFilterDialog::AdblockViewFilterDialog(QWidget *parent)
     : QDialog(parent)
@@ -55,12 +55,12 @@ void AdblockViewFilterDialog::setFilterText(const QString &str)
 void AdblockViewFilterDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myAdblockViewFilterDialogGroupName), 600, 400);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myAdblockViewFilterDialogGroupName, 600, 400);
 }
 
 void AdblockViewFilterDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myAdblockViewFilterDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myAdblockViewFilterDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

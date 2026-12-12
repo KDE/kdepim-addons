@@ -19,7 +19,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myMarkdownCreateLinkDialogGroupName[] = "MarkdownCreateLinkDialog";
+constexpr auto myMarkdownCreateLinkDialogGroupName = "MarkdownCreateLinkDialog"_L1;
 }
 MarkdownCreateLinkDialog::MarkdownCreateLinkDialog(QWidget *parent)
     : QDialog(parent)
@@ -63,14 +63,14 @@ QString MarkdownCreateLinkDialog::linkStr() const
 
 void MarkdownCreateLinkDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myMarkdownCreateLinkDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myMarkdownCreateLinkDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
 void MarkdownCreateLinkDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myMarkdownCreateLinkDialogGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myMarkdownCreateLinkDialogGroupName, 300, 200);
 }
 
 #include "moc_markdowncreatelinkdialog.cpp"

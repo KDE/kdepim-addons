@@ -21,7 +21,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace KABGravatar;
 namespace
 {
-const char myConfigGroupName[] = "GravatarUpdateDialog";
+constexpr auto myConfigGroupName = "GravatarUpdateDialog"_L1;
 }
 GravatarUpdateDialog::GravatarUpdateDialog(QWidget *parent)
     : QDialog(parent)
@@ -105,12 +105,12 @@ void GravatarUpdateDialog::setOriginalPixmap(const QPixmap &pix)
 void GravatarUpdateDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigGroupName, 300, 200);
 }
 
 void GravatarUpdateDialog::writeConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), grp);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     grp.syncNow();
