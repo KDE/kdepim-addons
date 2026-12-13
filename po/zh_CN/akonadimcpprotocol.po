@@ -146,6 +146,8 @@ msgid ""
 "Run \"%1\"?\n"
 "%2"
 msgstr ""
+"运行“%1”？\n"
+"%2"
 
 #: common/toolbase.cpp:103
 #, kde-format
@@ -441,7 +443,7 @@ msgstr ""
 #: createidentitytool/createidentitytool.cpp:70
 #, kde-format
 msgid "Invalid email alias \"%1\""
-msgstr ""
+msgstr "无效的电子邮件别名“%1”"
 
 #: createidentitytool/createidentitytool.cpp:79
 #, kde-format
@@ -462,7 +464,7 @@ msgstr ""
 #: createidentitytool/createidentitytool.cpp:136
 #, kde-format
 msgid "Identity \"%1\" created (uoid %2)"
-msgstr ""
+msgstr "身份“%1”已创建 (UOID %2)"
 
 #: createjournaltool/createjournaltool.cpp:27
 #, kde-format
@@ -578,7 +580,7 @@ msgstr ""
 #: createtransporttool/createtransporttool.cpp:95
 #, kde-format
 msgid "Invalid encryption \"%1\", expected none, ssl or starttls"
-msgstr ""
+msgstr "无效的加密“%1”，预期值为不加密、ssl 或 starttls"
 
 #: createtransporttool/createtransporttool.cpp:108
 #, kde-format
@@ -593,12 +595,12 @@ msgstr ""
 #: createtransporttool/createtransporttool.cpp:124
 #, kde-format
 msgid "Invalid authentication_type \"%1\", expected one of: %2"
-msgstr ""
+msgstr "无效的身份验证类型“%1”，需要这些类型的其中之一：%2"
 
 #: createtransporttool/createtransporttool.cpp:170
 #, kde-format
 msgid "Transport \"%1\" created (id %2)"
-msgstr ""
+msgstr "传输“%1”已创建 (ID %2)"
 
 #: deletecontacttool/deletecontacttool.cpp:25
 #, kde-format
