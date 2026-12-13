@@ -239,7 +239,7 @@ msgstr "Kanál blogu"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:76
 #, kde-format
 msgid "HomePage"
-msgstr ""
+msgstr "Domovská stránka"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:82
 #, kde-format
@@ -264,7 +264,7 @@ msgstr "Asistent"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:100
 #, kde-format
 msgid "FreeBusy"
-msgstr ""
+msgstr "Voľný/obsadený"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:106
 #, kde-format
@@ -274,7 +274,7 @@ msgstr "Partner"
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:109
 #, kde-format
 msgid "Keys"
-msgstr ""
+msgstr "Klávesy"
 
 #: mergelib/widgets/mergecontactselectlistwidget.cpp:121
 #, kde-format

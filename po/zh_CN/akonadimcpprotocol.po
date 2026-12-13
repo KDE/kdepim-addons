@@ -100,10 +100,9 @@ msgid "Maintainer"
 msgstr "维护者"
 
 #: src/apps/main.cpp:100
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server"
+#, kde-format
 msgid "Akonadi MCP Server is already running."
-msgstr "Akonadi MCP 服务器"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:21
 #, kde-format
@@ -111,60 +110,52 @@ msgid "Akonadi Create Collection"
 msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
-#, fuzzy, kde-format
-#| msgid "Argument id must be a positive integer"
+#, kde-format
 msgid "Argument parent_id must be a positive integer"
-msgstr "参数 id 必须是正整数"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Argument note must be a string"
+#, kde-format
 msgid "Argument name must be a string"
-msgstr "参数 note 必须是字符串"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
-#, fuzzy, kde-format
-#| msgid "Argument folder must not be empty"
+#, kde-format
 msgid "Argument name must not be empty"
-msgstr "参数 folder 不能为空"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:53
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:57
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument name must not contain '/'"
-msgstr "参数 name 必须是非空字符串"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Parent collection id must be a positive integer"
-msgstr "联系人 ID 必须是正整数"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:40
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Argument folder must not be empty"
+#, kde-format
 msgid "Collection name must not be empty"
-msgstr "参数 folder 不能为空"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
-#, fuzzy, kde-format
-#| msgid "Contact fetch failed: %1"
+#, kde-format
 msgid "Collection fetch failed: %1"
-msgstr "联系人获取失败：%1"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Collection %1 not found"
-msgstr "联系人 %1 无法找到"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
 #, kde-format
@@ -172,10 +163,9 @@ msgid "Collection %1 does not allow creating sub-collections"
 msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:78
-#, fuzzy, kde-format
-#| msgid "Contact creation failed: %1"
+#, kde-format
 msgid "Collection creation failed: %1"
-msgstr "联系人创建失败：%1"
+msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:82
 #, kde-format
@@ -188,16 +178,14 @@ msgid "Akonadi List Tags"
 msgstr ""
 
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
-#, fuzzy, kde-format
-#| msgid "Mail fetch failed: %1"
+#, kde-format
 msgid "Tag fetch failed: %1"
-msgstr "邮件获取失败：%1"
+msgstr ""
 
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
-#, fuzzy, kde-format
-#| msgid "No to-do found"
+#, kde-format
 msgid "No tag found"
-msgstr "没有找到待办事项"
+msgstr ""
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -226,10 +214,9 @@ msgstr "参数 id 必须是正整数"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Collection id must be a positive integer"
-msgstr "联系人 ID 必须是正整数"
+msgstr ""
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
 #, kde-format
@@ -247,10 +234,9 @@ msgid "Collection %1 is already named “%2”"
 msgstr ""
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:89
-#, fuzzy, kde-format
-#| msgid "Creation failed: %1"
+#, kde-format
 msgid "Collection rename failed: %1"
-msgstr "创建失败：%1"
+msgstr ""
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
 #, kde-format
@@ -268,54 +254,46 @@ msgid "No Akonadi resource found"
 msgstr "没有找到 Akonadi 资源"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Set Resource Online"
-msgstr "Akonadi 资源状态"
+msgstr ""
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument id must be a non-empty string"
-msgstr "参数 name 必须是非空字符串"
+msgstr ""
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:48
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument online must be a boolean"
-msgstr "参数 read 必须是布尔值"
+msgstr ""
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:54
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:46
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "No Akonadi resource %1 found"
-msgstr "没有找到 Akonadi 资源"
+msgstr ""
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server"
+#, kde-format
 msgid "Akonadi resource %1 is already online"
-msgstr "Akonadi MCP 服务器"
+msgstr ""
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server"
+#, kde-format
 msgid "Akonadi resource %1 is already offline"
-msgstr "Akonadi MCP 服务器"
+msgstr ""
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 switched online"
-msgstr "没有找到 Akonadi 资源"
+msgstr ""
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 switched offline"
-msgstr "没有找到 Akonadi 资源"
+msgstr ""
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:21
 #, kde-format
@@ -323,10 +301,9 @@ msgid "Akonadi Sync Collection"
 msgstr ""
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:51
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument recursive must be a boolean"
-msgstr "参数 read 必须是布尔值"
+msgstr ""
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:61
 #, kde-format
@@ -344,16 +321,14 @@ msgid "Synchronization of collection %1 started"
 msgstr ""
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Sync Resource"
-msgstr "Akonadi 资源状态"
+msgstr ""
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:50
-#, fuzzy, kde-format
-#| msgid "No Akonadi resource found"
+#, kde-format
 msgid "Akonadi resource %1 is offline"
-msgstr "没有找到 Akonadi 资源"
+msgstr ""
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:54
 #, kde-format
@@ -1156,10 +1131,9 @@ msgid "No Identity found"
 msgstr "没有找到身份信息"
 
 #: src/tools/listmailfolders/listmailfolderstool.cpp:21
-#, fuzzy, kde-format
-#| msgid "List Calendars"
+#, kde-format
 msgid "List Mail Folders"
-msgstr "列出日历"
+msgstr ""
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
 #: src/tools/listmails/listmailstooljob.cpp:77
@@ -1169,23 +1143,20 @@ msgid "Mail folder fetch failed: %1"
 msgstr "邮件文件夹获取失败：%1"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:64
-#, fuzzy, kde-format
-#| msgid "No Drafts folder found"
+#, kde-format
 msgid "No mail folder found"
-msgstr "没有找到草稿文件夹"
+msgstr ""
 
 #: src/tools/listmails/listmailstool.cpp:28
 #: src/tools/mailsearch/searchmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument %1 must be a boolean"
-msgstr "参数 read 必须是布尔值"
+msgstr ""
 
 #: src/tools/listmails/listmailstool.cpp:41
-#, fuzzy, kde-format
-#| msgid "List Calendars"
+#, kde-format
 msgid "List Mails"
-msgstr "列出日历"
+msgstr ""
 
 #: src/tools/listmails/listmailstool.cpp:61
 #: src/tools/movemailtool/movemailtool.cpp:73
@@ -1206,16 +1177,14 @@ msgid "Argument limit must be an integer"
 msgstr "参数 limit 必须是整数"
 
 #: src/tools/listmails/listmailstool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Argument due must be an ISO 8601 date or date-time"
+#, kde-format
 msgid "Argument since must be an ISO 8601 date or date-time"
-msgstr "参数 due 必须是 ISO 8601 格式的日期或日期时间"
+msgstr ""
 
 #: src/tools/listmails/listmailstooljob.cpp:58
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Folder id must be a positive integer"
-msgstr "邮件 ID 必须是正整数"
+msgstr ""
 
 #: src/tools/listmails/listmailstooljob.cpp:63
 #, kde-format
@@ -1233,10 +1202,9 @@ msgid "List Mail Transports"
 msgstr ""
 
 #: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
-#, fuzzy, kde-format
-#| msgid "Mail %1 not found"
+#, kde-format
 msgid "No Mail Transport found"
-msgstr "邮件 %1 无法找到"
+msgstr ""
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
 #, kde-format
@@ -1244,17 +1212,15 @@ msgid "Mail Attachments"
 msgstr ""
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Argument days must be an integer between 1 and %1"
+#, kde-format
 msgid "Argument index must be an integer greater than or equal to 1"
-msgstr "参数 days 必须是介于 1 和 %1 之间的整数"
+msgstr ""
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
 #: src/tools/readmailtool/readmailtool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Argument limit must be an integer between 1 and %1"
+#, kde-format
 msgid "Argument max_length must be an integer between %1 and %2"
-msgstr "参数 limit 必须是介于 1 和 %1 之间的整数"
+msgstr ""
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:186
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
@@ -1311,10 +1277,9 @@ msgid "Argument field must be a string"
 msgstr "参数 field 必须是字符串"
 
 #: src/tools/mailsearch/searchmailtool.cpp:132
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument folder_ids must be an array of positive integers"
-msgstr "参数 contact_ids 必须是正整数的数组"
+msgstr ""
 
 #: src/tools/mailsearch/searchmailtooljob.cpp:119
 #, kde-format
@@ -1342,28 +1307,24 @@ msgid "Argument important must be a boolean"
 msgstr "参数 important 必须是布尔值"
 
 #: src/tools/markmailtool/markmailtool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument ignored must be a boolean"
-msgstr "参数 read 必须是布尔值"
+msgstr ""
 
 #: src/tools/markmailtool/markmailtool.cpp:91
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument spam must be a boolean"
-msgstr "参数 read 必须是布尔值"
+msgstr ""
 
 #: src/tools/markmailtool/markmailtool.cpp:97
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
+#, kde-format
 msgid "Argument toact must be a boolean"
-msgstr "参数 read 必须是布尔值"
+msgstr ""
 
 #: src/tools/markmailtool/markmailtool.cpp:101
-#, fuzzy, kde-format
-#| msgid "At least one of read or important must be given"
+#, kde-format
 msgid "At least one of read, important, ignored, spam or toact must be given"
-msgstr "必须至少提供 read 或 important 中的其中之一"
+msgstr ""
 
 #: src/tools/markmailtool/markmailtooljob.cpp:97
 #, kde-format
@@ -1376,40 +1337,34 @@ msgid "Mail %1 modified"
 msgstr "邮件 %1 已修改"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
-#, fuzzy, kde-format
-#| msgid "No Identity found"
+#, kde-format
 msgid "Modify Identity"
-msgstr "没有找到身份信息"
+msgstr ""
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Argument to must be an array of strings"
+#, kde-format
 msgid "Argument %1 must be an array of strings"
-msgstr "参数 to 必须是字符串数组"
+msgstr ""
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
-#, fuzzy, kde-format
-#| msgid "Argument identity must be a positive integer"
+#, kde-format
 msgid "Argument identity_id must be a non-negative integer"
-msgstr "参数 identity 必须是正整数"
+msgstr ""
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
-#, fuzzy, kde-format
-#| msgid "No Identity found"
+#, kde-format
 msgid "No identity found with id %1"
-msgstr "没有找到身份信息"
+msgstr ""
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
-#, fuzzy, kde-format
-#| msgid "Argument due must be a string"
+#, kde-format
 msgid "Argument %1 must be a string"
-msgstr "参数 due 必须是字符串"
+msgstr ""
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:130
-#, fuzzy, kde-format
-#| msgid "Argument name must be a non-empty string"
+#, kde-format
 msgid "Argument identity_name must be a non-empty string"
-msgstr "参数 name 必须是非空字符串"
+msgstr ""
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:134
 #, kde-format
@@ -1513,10 +1468,9 @@ msgid ""
 msgstr "邮件 %1 显示在 KMail 查看器中，查看器为只读工具，无法修改邮件"
 
 #: src/tools/readmailtool/readmailtool.cpp:31
-#, fuzzy, kde-format
-#| msgid "Create Mail"
+#, kde-format
 msgid "Read Mail"
-msgstr "创建邮件"
+msgstr ""
 
 #: src/tools/readmailtool/readmailtooljob.cpp:225
 #, kde-format
@@ -1561,28 +1515,24 @@ msgid "Reply composer opened in KMail for mail %1"
 msgstr "邮件 %1 的回复撰写器已在 KMail 中打开"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Mark Mail"
+#, kde-format
 msgid "Tag Mail"
-msgstr "标记邮件"
+msgstr ""
 
 #: src/tools/tagmailtool/tagmailtool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
-msgstr "参数 contact_ids 必须是正整数的数组"
+msgstr ""
 
 #: src/tools/tagmailtool/tagmailtool.cpp:89
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
-msgstr "参数 contact_ids 必须是正整数的数组"
+msgstr ""
 
 #: src/tools/tagmailtool/tagmailtool.cpp:94
-#, fuzzy, kde-format
-#| msgid "At least one of read or important must be given"
+#, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
-msgstr "必须至少提供 read 或 important 中的其中之一"
+msgstr ""
 
 #: src/tools/tagmailtool/tagmailtool.cpp:100
 #, kde-format
@@ -1590,24 +1540,19 @@ msgid "Tag %1 cannot be both added and removed"
 msgstr ""
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:42
-#, fuzzy, kde-format
-#| msgid ""
-#| "Mail id must be a positive integer and reply strategy must be smart, "
-#| "author, list or all"
+#, kde-format
 msgid "Mail id must be a positive integer and at least one tag must be given"
-msgstr "邮件 ID 必须是正整数，回复策略必须是 smart、author、list、all 其中之一"
+msgstr ""
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:79
-#, fuzzy, kde-format
-#| msgid "Mail modification failed: %1"
+#, kde-format
 msgid "Mail tag modification failed: %1"
-msgstr "邮件修改失败：%1"
+msgstr ""
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Mail %1 modified"
+#, kde-format
 msgid "Tags of mail %1 modified"
-msgstr "邮件 %1 已修改"
+msgstr ""
 
 #: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
@@ -1661,34 +1606,29 @@ msgid_plural "No birthday in the next %1 days"
 msgstr[0] "接下来的 %1 天内没有生日"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Update Contact Group"
-msgstr "创建联系人组"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
-msgstr "参数 contact_ids 必须是正整数的数组"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
-msgstr "参数 contact_ids 必须是正整数的数组"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument add_emails must be an array of strings"
-msgstr "参数 emails 必须是字符串数组"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument remove_emails must be an array of strings"
-msgstr "参数 emails 必须是字符串数组"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
@@ -1701,34 +1641,29 @@ msgid "No field to update"
 msgstr "没有要更新的字段"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Contact group id must be a positive integer"
-msgstr "联系人 ID 必须是正整数"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, fuzzy, kde-format
-#| msgid "Contact group search failed: %1"
+#, kde-format
 msgid "Contact group fetch failed: %1"
-msgstr "联系人组查找失败：%1"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Contact group %1 not found"
-msgstr "联系人 %1 无法找到"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, fuzzy, kde-format
-#| msgid "Item %1 is not a contact"
+#, kde-format
 msgid "Item %1 is not a contact group"
-msgstr "项目 %1 不是联系人"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
-#, fuzzy, kde-format
-#| msgid "Contact modification failed: %1"
+#, kde-format
 msgid "Contact group modification failed: %1"
-msgstr "联系人修改失败：%1"
+msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:176
 #, kde-format

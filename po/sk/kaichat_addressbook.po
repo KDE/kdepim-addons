@@ -45,7 +45,7 @@ msgstr "Nastaviť modul nástroja adresára"
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
 msgid "Searching address book…"
-msgstr ""
+msgstr "Prehľadáva sa adresár…"
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format
