@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:03+0000\n"
-"PO-Revision-Date: 2026-12-09 17:01+0100\n"
+"PO-Revision-Date: 2026-12-13 23:06+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -64,7 +64,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the description and arguments of the given MCP tool and exit."
-msgstr ""
+msgstr "Zobrazit popis a argumenty daného nástroje MCP a ukončit program."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:39
 #, kde-format
@@ -1559,58 +1559,46 @@ msgid "Reply composer opened in KMail for mail %1"
 msgstr "V aplikaci KMail se otevřel editor odpovědí pro e-mail %1"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Mark Mail"
+#, kde-format
 msgid "Tag Mail"
 msgstr "Označit e-mail"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
-msgstr "Argument contact_ids musí být pole kladných celých čísel"
+msgstr "Argument add_tag_ids musí být pole kladných celých čísel"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:89
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
-msgstr "Argument contact_ids musí být pole kladných celých čísel"
+msgstr "Argument remove_tag_ids musí být pole kladných celých čísel"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:94
-#, fuzzy, kde-format
-#| msgid ""
-#| "At least one of read, important, ignored, spam or toact must be given"
+#, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
 msgstr ""
-"Je nutné zadat alespoň jednu z následujících hodnot: read, important, "
-"ignored, spam nebo toact"
+"Je nutné zadat alespoň jeden z argumentů add_tag_ids nebo remove_tag_ids"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:100
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
-msgstr ""
+msgstr "Značku %1 nelze současně přidat i odstranit"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:42
-#, fuzzy, kde-format
-#| msgid ""
-#| "Mail id must be a positive integer and reply strategy must be smart, "
-#| "author, list or all"
+#, kde-format
 msgid "Mail id must be a positive integer and at least one tag must be given"
 msgstr ""
-"ID e-mailu musí být kladné celé číslo a strategie odpovědi musí být smart, "
-"author, list nebo all"
+"ID e-mailu musí být kladné celé číslo a musí být zadána alespoň jedna značka"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:79
-#, fuzzy, kde-format
-#| msgid "Mail modification failed: %1"
+#, kde-format
 msgid "Mail tag modification failed: %1"
-msgstr "Úprava e-mailu se nezdařila: %1"
+msgstr "Úprava značky e-mailu se nezdařila: %1"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Mail %1 modified"
+#, kde-format
 msgid "Tags of mail %1 modified"
-msgstr "E-mail %1 byl upraven"
+msgstr "Změněny značky e-mailu %1"
 
 #: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
@@ -1666,34 +1654,29 @@ msgstr[1] "V příštích %1 dnech nejsou žádné narozeniny"
 msgstr[2] "V příštích %1 dnech nejsou žádné narozeniny"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Update Contact Group"
-msgstr "Vytvořit skupinu kontaktů"
+msgstr "Aktualizovat skupinu kontaktů"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
-msgstr "Argument contact_ids musí být pole kladných celých čísel"
+msgstr "Argument add_contact_ids musí být pole kladných celých čísel"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
-msgstr "Argument contact_ids musí být pole kladných celých čísel"
+msgstr "Argument remove_contact_ids musí být pole kladných celých čísel"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument add_emails must be an array of strings"
-msgstr "Argumenty e-mailů musí být pole řetězců"
+msgstr "Argument add_emails musí být pole řetězců"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument remove_emails must be an array of strings"
-msgstr "Argumenty e-mailů musí být pole řetězců"
+msgstr "Argument remove_emails musí být pole řetězců"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
@@ -1706,64 +1689,50 @@ msgid "No field to update"
 msgstr "Není žádné pole k aktualizaci"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Contact group id must be a positive integer"
-msgstr "ID kontaktu musí být kladné celé číslo"
+msgstr "ID skupiny kontaktů musí být kladné celé číslo"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, fuzzy, kde-format
-#| msgid "Contact group search failed: %1"
+#, kde-format
 msgid "Contact group fetch failed: %1"
-msgstr "Vyhledávání skupiny kontaktů se nezdařilo: %1"
+msgstr "Načtení skupiny kontaktů se nezdařilo: %1"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Contact group %1 not found"
-msgstr "Kontakt %1 nebyl nalezen"
+msgstr "Skupina kontaktů %1 nebyla nalezena"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, fuzzy, kde-format
-#| msgid "Item %1 is not a contact"
+#, kde-format
 msgid "Item %1 is not a contact group"
-msgstr "Položka %1 není kontakt"
+msgstr "Položka %1 není skupina kontaktů"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
-#, fuzzy, kde-format
-#| msgid "Contact modification failed: %1"
+#, kde-format
 msgid "Contact group modification failed: %1"
-msgstr "Změna kontaktu se nezdařila: %1"
+msgstr "Úprava skupiny kontaktů se nezdařila: %1"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:176
-#, fuzzy, kde-format
-#| msgid ""
-#| "Contact group “%2” with %1 member created in address book “%3” (item id: "
-#| "%4)"
-#| msgid_plural ""
-#| "Contact group “%2” with %1 members created in address book “%3” (item id: "
-#| "%4)"
+#, kde-format
 msgid "Contact group “%2” with %1 member updated (item id: %3)"
 msgid_plural "Contact group “%2” with %1 members updated (item id: %3)"
 msgstr[0] ""
-"V knize adres \"%3\" byla vytvořena skupina kontaktů \"%2\" s %1 členem (ID "
-"položky: %4)"
+"Skupina kontaktů \"%2\" s %1 členem byla aktualizována (ID položky: %3)"
 msgstr[1] ""
-"V knize adres \"%3\" byla vytvořena skupina kontaktů \"%2\" se %1 členy (ID "
-"položky: %4)"
+"Skupina kontaktů \"%2\" s %1 členy byla aktualizována (ID položky: %3)"
 msgstr[2] ""
-"V knize adres \"%3\" byla vytvořena skupina kontaktů \"%2\" s %1 členy (ID "
-"položky: %4)"
+"Skupina kontaktů \"%2\" s %1 členy byla aktualizována (ID položky: %3)"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:192
 #, kde-format
 msgid "Contact %1 is not a member of the contact group"
-msgstr ""
+msgstr "Kontakt %1 není členem skupiny kontaktů"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:200
 #, kde-format
 msgid "Email address “%1” is not a member of the contact group"
-msgstr ""
+msgstr "E-mailová adresa \"%1\" není členem skupiny kontaktů"
 
 #: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format
