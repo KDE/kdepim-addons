@@ -14,4 +14,5 @@ target_link_libraries(
     KPim6::ImportWizard
     KF6::I18n
     KPim6::IdentityManagementCore
+    KPim6::MailCommon
 )
