@@ -167,6 +167,18 @@ target_sources(
         akonadilisttags/akonadilisttagstool.cpp
         akonadilisttags/akonadilisttagstooljob.h
         akonadilisttags/akonadilisttagstooljob.cpp
+        akonadicreatetag/akonadicreatetagtool.h
+        akonadicreatetag/akonadicreatetagtool.cpp
+        akonadicreatetag/akonadicreatetagtooljob.h
+        akonadicreatetag/akonadicreatetagtooljob.cpp
+        akonadirenametag/akonadirenametagtool.h
+        akonadirenametag/akonadirenametagtool.cpp
+        akonadirenametag/akonadirenametagtooljob.h
+        akonadirenametag/akonadirenametagtooljob.cpp
+        akonadideletetag/akonadideletetagtool.h
+        akonadideletetag/akonadideletetagtool.cpp
+        akonadideletetag/akonadideletetagtooljob.h
+        akonadideletetag/akonadideletetagtooljob.cpp
         akonadisetresourceonline/akonadisetresourceonlinetool.h
         akonadisetresourceonline/akonadisetresourceonlinetool.cpp
         mailcommon/mailtoolutils.h

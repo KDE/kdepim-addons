@@ -6,8 +6,11 @@
 
 #include "akonadimcpprotocolmanager.h"
 #include "akonadicreatecollection/akonadicreatecollectiontool.h"
+#include "akonadicreatetag/akonadicreatetagtool.h"
+#include "akonadideletetag/akonadideletetagtool.h"
 #include "akonadilisttags/akonadilisttagstool.h"
 #include "akonadirenamecollection/akonadirenamecollectiontool.h"
+#include "akonadirenametag/akonadirenametagtool.h"
 #include "akonadiresourcesstatus/akonadiresourcesstatustool.h"
 #include "akonadisetresourceonline/akonadisetresourceonlinetool.h"
 #include "akonadisynccollection/akonadisynccollectiontool.h"
@@ -113,6 +116,9 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<AkonadiSetResourceOnlineTool>());
     addTool(std::make_unique<ListMailsTool>());
     addTool(std::make_unique<AkonadiListTagsTool>());
+    addTool(std::make_unique<AkonadiCreateTagTool>());
+    addTool(std::make_unique<AkonadiRenameTagTool>());
+    addTool(std::make_unique<AkonadiDeleteTagTool>());
     addTool(std::make_unique<TagMailTool>());
     addTool(std::make_unique<UpdateContactGroupTool>());
 }
