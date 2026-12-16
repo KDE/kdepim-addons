@@ -41,6 +41,7 @@ ViewerPluginExternalEditWidget::ViewerPluginExternalEditWidget(QWidget *parent)
     KLineEditEventHandler::catchReturnKey(mCommandLine);
 
     auto formatHelp = new QLabel(i18nc("@label:textbox", "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"), this);
+    formatHelp->setTextFormat(Qt::RichText);
     formatHelp->setObjectName("formatHelp"_L1);
     formatHelp->setContextMenuPolicy(Qt::NoContextMenu);
     connect(formatHelp, &QLabel::linkActivated, this, &ViewerPluginExternalEditWidget::slotLinkClicked);

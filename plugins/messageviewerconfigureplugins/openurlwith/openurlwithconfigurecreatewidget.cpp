@@ -36,6 +36,7 @@ OpenUrlWithConfigureCreateWidget::OpenUrlWithConfigureCreateWidget(QWidget *pare
     KLineEditEventHandler::catchReturnKey(mServerName);
 
     auto formatHelp = new QLabel(i18nc("@label:textbox", "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"), this);
+    formatHelp->setTextFormat(Qt::RichText);
     formatHelp->setObjectName("formatHelp"_L1);
     formatHelp->setContextMenuPolicy(Qt::NoContextMenu);
     connect(formatHelp, &QLabel::linkActivated, this, &OpenUrlWithConfigureCreateWidget::slotLinkClicked);

@@ -55,6 +55,7 @@ ExternalComposerConfigureWidget::ExternalComposerConfigureWidget(QWidget *parent
                              "<b>%w</b> will be replaced with the window id.<br />"
                              "<b>%l</b> will be replaced with the line number."),
                        this);
+    label->setTextFormat(Qt::RichText);
     label->setObjectName("explanationlabel"_L1);
     label->setEnabled(false); // see above
     mainLayout->addWidget(label);

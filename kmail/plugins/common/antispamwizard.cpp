@@ -1013,6 +1013,7 @@ ASWizInfoPage::ASWizInfoPage(AntiSpamWizard::WizardMode mode, QWidget *parent, c
     connect(mToolsList->selectionModel(), &QItemSelectionModel::selectionChanged, this, &ASWizInfoPage::processSelectionChange);
 
     mSelectionHint = new QLabel(this);
+    mSelectionHint->setTextFormat(Qt::RichText);
     mSelectionHint->clear();
     mSelectionHint->setWordWrap(true);
     layout->addWidget(mSelectionHint);
