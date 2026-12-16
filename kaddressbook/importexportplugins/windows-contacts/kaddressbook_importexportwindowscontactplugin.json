@@ -32,6 +32,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att importera och exportera Windows-kontakter.",
         "Description[tr]": "Bu eklenti, Windows kişilerini içe/dışa aktarmanıza olanak tanır.",
         "Description[uk]": "За допомогою цього додатка можна імпортувати та експортувати дані у форматі записів контактів Windows.",
+        "Description[uz]": "Uşbu plagin Windows kontaktlarini import/eksport qiliş imkonini beradi.",
         "Description[zh_CN]": "此插件能让您导入或导出 Windows 联系人。",
         "Description[zh_TW]": "這個外掛程式讓您匯入/匯出 Windows 聯絡人。",
         "EnabledByDefault": false,
@@ -67,6 +68,7 @@
         "Name[sv]": "Importera och exportera Windows-kontakter",
         "Name[tr]": "Windows Kişilerini İçe/Dışa Aktar",
         "Name[uk]": "Імпортування та експортування записів контактів Windows",
+        "Name[uz]": "Windows kontaktini import/eksport qiliş",
         "Name[zh_CN]": "导入或导出 Windows 联系人",
         "Name[zh_TW]": "匯入/匯出 Windows 聯絡人",
         "Version": "1.0"

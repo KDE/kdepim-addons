@@ -25,6 +25,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att generera snabbsvar.",
         "Description[tr]": "Bu eklenti, tez bir yanıt üretmenize olanak tanır.",
         "Description[uk]": "За допомогою цього додатка можна автоматично створювати короткі відповіді.",
+        "Description[uz]": "Uşbu plagin tezkor javob yaratiş imkonini beradi.",
         "Description[zh_CN]": "此插件允许您生成快速回复。",
         "Description[zh_TW]": "這個外掛程式讓您產生快速回答。",
         "EnabledByDefault": false,
@@ -53,6 +54,7 @@
         "Name[sv]": "Generera snabbsvar automatiskt",
         "Name[tr]": "Tez Yanıtı Kendiliğinden Üret",
         "Name[uk]": "Автоматичне створення короткої відповіді",
+        "Name[uz]": "Tezkor javobni avtomatik yaratiş",
         "Name[zh_CN]": "自动生成快速回复",
         "Name[zh_TW]": "自動產生快速回答",
         "Version": "1.0"

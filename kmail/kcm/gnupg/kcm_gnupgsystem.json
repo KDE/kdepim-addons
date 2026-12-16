@@ -28,6 +28,7 @@
         "Description[sv]": "Inställning av GnuPG-systemalternativ",
         "Description[tr]": "GnuPG Sistemi seçeneklerinin yapılandırması",
         "Description[uk]": "Налаштування параметрів системи GnuPG",
+        "Description[uz]": "GnuPG tizimi parametrlarini sozlaş",
         "Description[zh_CN]": "GnuPG 系统选项的配置",
         "Description[zh_TW]": "設定 GnuPG 系統選項",
         "Icon": "document-encrypt",
@@ -59,6 +60,7 @@
         "Name[sv]": "GnuPG-system",
         "Name[tr]": "GnuPG Sistemi",
         "Name[uk]": "Система GnuPG",
+        "Name[uz]": "GnuPG tizimi",
         "Name[zh_CN]": "GnuPG 系统",
         "Name[zh_TW]": "GnuPG 系統"
     },

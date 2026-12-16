@@ -37,6 +37,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att markera brev och infoga i brevfönstret.",
         "Description[tr]": "Bu eklenti, bir e-posta seçmenizi ve onu oluşturucuya eklemenize olanak verir.",
         "Description[uk]": "За допомогою цього додатка можна вибрати адресу електронної пошти і вставити її до вікна редактора.",
+        "Description[uz]": "Uşbu plagin elektron poçtani tanlab muharrirga qöyiş imkonini beradi.",
         "Description[zh_CN]": "此插件允许您选择邮件地址并插入到邮件编辑器中。",
         "Description[zh_TW]": "這個外掛程式讓您選擇郵件並將其插入至撰寫工具中。",
         "EnabledByDefault": false,
@@ -78,6 +79,7 @@
         "Name[ta]": "மின்னஞ்சலை நுழை",
         "Name[tr]": "E-posta Ekle",
         "Name[uk]": "Вставлення адреси ел. пошти",
+        "Name[uz]": "Elektron poçtani qöyiş",
         "Name[zh_CN]": "插入电子邮件",
         "Name[zh_TW]": "插入郵件",
         "Version": "1.0"

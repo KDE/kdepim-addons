@@ -37,6 +37,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att automatiskt lägga till e-postadresser i adressboken.",
         "Description[tr]": "Bu eklenti, eposta adreslerini kendiliğinden adres defterine eklemenize olanak tanır.",
         "Description[uk]": "Цей додаток надає вам змогу автоматично додавати адресу електронної пошти до адресної книги.",
+        "Description[uz]": "Uşbu plagin elektron poçta manzilini manzillar daftariga avtomatik qöşiş imkonini beradi.",
         "Description[zh_CN]": "此插件允许您自动添加电子邮件地址到地址簿。",
         "Description[zh_TW]": "這個外掛程式讓您自動將電子郵件地址加入至通訊錄。",
         "EnabledByDefault": false,
@@ -79,6 +80,7 @@
         "Name[tr]": "Kişileri Otomatik Ekle",
         "Name[ug]": "ئۆزلۈكىدىن ئالاقەداش قوش",
         "Name[uk]": "Автоматичне додавання контактів",
+        "Name[uz]": "Kontaktlarni avtomatik qöşiş",
         "Name[zh_CN]": "自动添加联系人",
         "Name[zh_TW]": "自動新增聯絡人",
         "Version": "1.0"

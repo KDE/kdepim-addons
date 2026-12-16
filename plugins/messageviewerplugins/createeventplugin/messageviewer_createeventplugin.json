@@ -37,6 +37,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att skapa en händelse från ett brev.",
         "Description[tr]": "Bu eklenti, bir iletiden etkinlik oluşturmanıza olanak tanır.",
         "Description[uk]": "За допомогою цього додатка можна створювати записи подій на основі повідомлення.",
+        "Description[uz]": "Uşbu plagin xabardan tadbir yaratiş imkonini beradi.",
         "Description[zh_CN]": "此插件允许您从信件创建日历事件。",
         "Description[zh_TW]": "這個外掛程式讓您從信件建立事件。",
         "EnabledByDefault": false,
@@ -79,6 +80,7 @@
         "Name[tr]": "Etkinlik Oluştur",
         "Name[ug]": "پائالىيەت قۇر",
         "Name[uk]": "Створення запису події",
+        "Name[uz]": "Tadbir yaratiş",
         "Name[zh_CN]": "创建事件",
         "Name[zh_TW]": "建立事件",
         "Version": "2.0"

@@ -37,6 +37,7 @@
         "Description[sv]": "Insticksprogrammet reducerar brevhuvuden till absolut minimum.",
         "Description[tr]": "Bu eklenti, posta üst bilgisini olabildiğince ufak hale getirir.",
         "Description[uk]": "За допомогою цього додатка можна строго мінімізувати заголовок повідомлення.",
+        "Description[uz]": "Uşbu plagin xat sarlavhasini eng minimal darajaga qisqartiradi.",
         "Description[zh_CN]": "此插件将邮件头部精简到最小。",
         "Description[zh_TW]": "這個外掛程式會將郵件標頭縮減到只有完全必要的。",
         "EnabledByDefault": false,
@@ -77,6 +78,7 @@
         "Name[sv]": "Kortfattad rubrikstil",
         "Name[tr]": "Kısa Üst Bilgi Biçimi",
         "Name[uk]": "Короткий стиль заголовків",
+        "Name[uz]": "Qisqa sarlavha uslubi",
         "Name[zh_CN]": "简要信头风格",
         "Name[zh_TW]": "簡要標頭風格",
         "Version": "1.0"

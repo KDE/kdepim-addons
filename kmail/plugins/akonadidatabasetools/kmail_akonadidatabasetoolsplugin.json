@@ -32,6 +32,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att hantera Akonadi-databasen.",
         "Description[tr]": "Bu eklenti, Akonadi veri tabanını yönetmenize izin verir.",
         "Description[uk]": "За допомогою цього додатка можна керувати базою даних Akonadi.",
+        "Description[uz]": "Uşbu plagin Akonadi maʼlumotlar bazasini boşqariş imkonini beradi.",
         "Description[zh_CN]": "此插件允许管理 Akonadi 数据库。",
         "Description[zh_TW]": "這個外掛程式讓您管理 Akonadi 資料庫。",
         "EnabledByDefault": false,
@@ -67,6 +68,7 @@
         "Name[sv]": "Akonadi databashantering",
         "Name[tr]": "Akonadi Veri Tabanı Yöneticisi",
         "Name[uk]": "Керування базою даних Akonadi",
+        "Name[uz]": "Akonadi maʼlumotlar bazasi boşqaruvçisi",
         "Name[zh_CN]": "Akonadi 数据库管理器",
         "Name[zh_TW]": "Akonadi 資料庫管理器",
         "Version": "1.0"

@@ -37,6 +37,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att automatiskt korrigera all text, eller markerad text, i brevfönstret.",
         "Description[tr]": "Bu eklenti, seçili metinde veya düzenleyicideki tüm metni kendiliğinden düzeltmenize olanak tanır.",
         "Description[uk]": "За допомогою цього додатка можна автоматично виправляти текст у редакторі повідомлень або позначений фрагмент тексту.",
+        "Description[uz]": "Uşbu plagin muharrirdagi barça matnni yoki tanlangan matnni avtomatik tuzatiş imkonini beradi.",
         "Description[zh_CN]": "此插件允许您自动更正编辑器中的所有文本或者选中文本。",
         "Description[zh_TW]": "這個外掛程式讓您自動修正撰寫工具內的所有文字或是所選文字。",
         "EnabledByDefault": false,
@@ -79,6 +80,7 @@
         "Name[tr]": "Otomatik Düzeltme",
         "Name[ug]": "ئۆزلۈكىدىن تۈزەت",
         "Name[uk]": "Автовиправлення",
+        "Name[uz]": "Avtotuzatiş",
         "Name[zh_CN]": "自动更正",
         "Name[zh_TW]": "自動修正",
         "Version": "1.0"

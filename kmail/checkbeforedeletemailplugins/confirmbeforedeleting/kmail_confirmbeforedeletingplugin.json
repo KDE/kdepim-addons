@@ -32,6 +32,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att kontrollera om vi vill ta bort specifika brev",
         "Description[tr]": "Bu eklenti, belirli bir e-postayı silmek isteyip istemediğinizi denetlemenize olanak tanır.",
         "Description[uk]": "За допомогою цього додатка можна наказати програмі просити підтвердження щодо вилучення певних повідомлень",
+        "Description[uz]": "Uşbu plagin muayyan xatni öçirişdan oldin tasdiqlaş imkonini beradi",
         "Description[zh_CN]": "此插件能让您确认删除特定邮件。",
         "Description[zh_TW]": "這個外掛程式讓您檢查我們是否要刪除某個郵件",
         "EnabledByDefault": false,
@@ -68,6 +69,7 @@
         "Name[ta]": "அஞ்சல்களை நீக்குமுன் உறுதி செய்வது",
         "Name[tr]": "E-postaları Silmeden Önce Onayla",
         "Name[uk]": "Підтвердження перед вилученням повідомлень",
+        "Name[uz]": "Xatlarni öçirişdan oldin tasdiqlaş",
         "Name[zh_CN]": "删前确认",
         "Name[zh_TW]": "刪除郵件前進行確認",
         "Version": "1.0"
