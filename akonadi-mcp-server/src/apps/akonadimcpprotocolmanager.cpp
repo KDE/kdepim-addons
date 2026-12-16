@@ -28,6 +28,7 @@
 #include "createmailtool/createmailtool.h"
 #include "createtodotool/createtodotool.h"
 #include "createtransporttool/createtransporttool.h"
+#include "deletecontactgrouptool/deletecontactgrouptool.h"
 #include "deletecontacttool/deletecontacttool.h"
 #include "deleteincidencetool/deleteincidencetool.h"
 #include "editmailtool/editmailtool.h"
@@ -125,6 +126,7 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<AkonadiDeleteTagTool>());
     addTool(std::make_unique<TagMailTool>());
     addTool(std::make_unique<UpdateContactGroupTool>());
+    addTool(std::make_unique<DeleteContactGroupTool>());
 }
 
 AkonadiMcpProtocolManager::~AkonadiMcpProtocolManager() = default;

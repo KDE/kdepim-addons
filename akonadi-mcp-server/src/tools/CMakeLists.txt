@@ -65,6 +65,10 @@ target_sources(
         updatecontactgrouptool/updatecontactgrouptool.cpp
         updatecontactgrouptool/updatecontactgrouptooljob.h
         updatecontactgrouptool/updatecontactgrouptooljob.cpp
+        deletecontactgrouptool/deletecontactgrouptool.h
+        deletecontactgrouptool/deletecontactgrouptool.cpp
+        deletecontactgrouptool/deletecontactgrouptooljob.h
+        deletecontactgrouptool/deletecontactgrouptooljob.cpp
         mailsearch/searchmailtool.h
         mailsearch/searchmailtool.cpp
         mailsearch/searchmailtooljob.h
