@@ -11,4 +11,6 @@ target_link_libraries(
     thebatimporterplugin
     KPim6::ImportWizard
     KF6::I18n
+    KPim6::MailCommon
+    KPim6::MailImporterAkonadi
 )
