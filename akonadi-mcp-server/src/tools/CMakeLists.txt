@@ -163,6 +163,14 @@ target_sources(
         akonadirenamecollection/akonadirenamecollectiontool.cpp
         akonadirenamecollection/akonadirenamecollectiontooljob.h
         akonadirenamecollection/akonadirenamecollectiontooljob.cpp
+        akonadideletecollection/akonadideletecollectiontool.h
+        akonadideletecollection/akonadideletecollectiontool.cpp
+        akonadideletecollection/akonadideletecollectiontooljob.h
+        akonadideletecollection/akonadideletecollectiontooljob.cpp
+        akonadimovecollection/akonadimovecollectiontool.h
+        akonadimovecollection/akonadimovecollectiontool.cpp
+        akonadimovecollection/akonadimovecollectiontooljob.h
+        akonadimovecollection/akonadimovecollectiontooljob.cpp
         akonadilisttags/akonadilisttagstool.h
         akonadilisttags/akonadilisttagstool.cpp
         akonadilisttags/akonadilisttagstooljob.h
