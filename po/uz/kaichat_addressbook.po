@@ -1,0 +1,83 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: kdepim-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-07 05:56+0000\n"
+"PO-Revision-Date: 2026-12-15 09:05+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kaichataddressbookplugin.cpp:22
+msgid "AddressBook info"
+msgstr "Manzillar daftari maʼlumoti"
+
+#: kaichataddressbookplugin.cpp:32
+msgid "Name of user"
+msgstr "Foydalanuvçi ismi"
+
+#: kaichataddressbookplugin.cpp:46
+#, kde-format
+msgid "Get Info From AddressBook"
+msgstr "Manzillar daftaridan maʼlumot oliş"
+
+#: kaichataddressbookplugin.cpp:51
+#, kde-format
+msgid "Use this tool to get user info from akonadi database"
+msgstr ""
+"Akonadi maʼlumotlar bazasidan foydalanuvçi maʼlumotini oliş uçun uşbu "
+"vositadan foydalaning"
+
+#: kaichataddressbookplugindialog.cpp:17
+#, kde-format
+msgid "Configure Addressbook Tool Plugin"
+msgstr "Manzillar daftari vositasi plaginini sozlaş"
+
+#: kaichataddressbookpluginjob.cpp:30
+#, kde-format
+msgid "Searching address book…"
+msgstr "Manzillar daftari qidirilmoqda…"
+
+#: kaichataddressbookpluginjob.cpp:65
+#, kde-format
+msgid "No Contact found in addressbook for %1"
+msgstr "Manzillar daftarida %1 uçun kontakt topilmadi"
+
+#: kaichataddressbookpluginjob.cpp:73
+#, kde-format
+msgid "No preferred email found for %1"
+msgstr "%1 uçun afzal körilgan elektron poçta topilmadi"
+
+#: kaichataddressbookpluginjob.cpp:75
+#, kde-format
+msgid "The preferred email for %1 is %2"
+msgstr "%1 uçun afzal körilgan elektron poçta: %2"
+
+#: kaichataddressbookpluginjob.cpp:82
+#, kde-format
+msgid "No Birthday found for %1"
+msgstr "%1 uçun tuğilgan kun topilmadi"
+
+#: kaichataddressbookpluginjob.cpp:84
+#, kde-format
+msgid "Birthday for %1 is %2"
+msgstr "%1 ning tuğilgan kuni: %2"
+
+#: kaichataddressbookpluginjob.cpp:95
+#, kde-format
+msgid "No Address found for %1"
+msgstr "%1 uçun manzil topilmadi"
+
+#: kaichataddressbookpluginjob.cpp:97
+#, kde-format
+msgid "Address found for %1 is %2"
+msgstr "%1 uçun topilgan manzil: %2"

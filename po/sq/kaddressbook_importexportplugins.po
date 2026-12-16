@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-15 12:23+0000\n"
 "PO-Revision-Date: 2009-04-19 00:56+0000\n"
 "Last-Translator: Vilson Gjeci <vilsongjeci@gmail.com>\n"
 "Language-Team: Albanian <sq@li.org>\n"
@@ -636,19 +636,19 @@ msgid ""
 "correctly in GMail or Android."
 msgstr ""
 
-#: vcards/engine/vcardviewerdialog.cpp:31
+#: vcards/engine/vcardviewerdialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr ""
 
-#: vcards/engine/vcardviewerdialog.cpp:54
+#: vcards/engine/vcardviewerdialog.cpp:55
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr ""
 
-#: vcards/engine/vcardviewerdialog.cpp:64
+#: vcards/engine/vcardviewerdialog.cpp:65
 #, kde-format
 msgctxt "@action:button"
 msgid "Import All…"

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-15 12:23+0000\n"
 "PO-Revision-Date: 2002-10-12 14:50+0200\n"
 "Last-Translator: Thelma Lungcuzo <thelma@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -648,13 +648,13 @@ msgid ""
 "correctly in GMail or Android."
 msgstr ""
 
-#: vcards/engine/vcardviewerdialog.cpp:31
+#: vcards/engine/vcardviewerdialog.cpp:32
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "Rhweba i vCard..."
 
-#: vcards/engine/vcardviewerdialog.cpp:54
+#: vcards/engine/vcardviewerdialog.cpp:55
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
@@ -662,7 +662,7 @@ msgstr ""
 "Rhweba ngaphakathi isiqhagamishelwano esinye kwincwadi yedilesi?\n"
 "Rhweba ngaphakathi %n iziqhagamshelwano kwincwadi yakho yedilesi?"
 
-#: vcards/engine/vcardviewerdialog.cpp:64
+#: vcards/engine/vcardviewerdialog.cpp:65
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Import All…"

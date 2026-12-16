@@ -62,7 +62,7 @@ msgstr "Vakil:"
 #: itipformatter.cpp:131
 #, kde-format
 msgid "Organizer Unknown"
-msgstr "Taşkilotçi noma‘lum"
+msgstr "Taşkilotçi nomaʼlum"
 
 #: itipformatter.cpp:153 itipformatter.cpp:814
 #, kde-format
@@ -124,7 +124,7 @@ msgstr "%1%"
 #: itipformatter.cpp:713
 #, kde-format
 msgid "This invitation has been published."
-msgstr "Uşbu taklifnoma e‘lon qilindi."
+msgstr "Uşbu taklifnoma eʼlon qilindi."
 
 #: itipformatter.cpp:718
 #, kde-format
@@ -239,7 +239,7 @@ msgstr "%1 hali ham taklifnomani körib çiqmoqda."
 #: itipformatter.cpp:809
 #, kde-format
 msgid "Unknown response to this invitation."
-msgstr "Uşbu taklifnomaga noma‘lum javob."
+msgstr "Uşbu taklifnomaga nomaʼlum javob."
 
 #: itipformatter.cpp:814 itipformatter.cpp:951
 #, kde-format
@@ -259,12 +259,12 @@ msgstr "%1 %2 nomidan sizning qarşi taklifingizni rad etdi."
 #: itipformatter.cpp:826
 #, kde-format
 msgid "Error: Event iTIP message with unknown method."
-msgstr "Xato: Noma‘lum usulga ega tadbir iTIP xabari."
+msgstr "Xato: Nomaʼlum usulga ega tadbir iTIP xabari."
 
 #: itipformatter.cpp:841
 #, kde-format
 msgid "This to-do has been published."
-msgstr "Uşbu vazifa e‘lon qilindi."
+msgstr "Uşbu vazifa eʼlon qilindi."
 
 #: itipformatter.cpp:846
 #, kde-format
@@ -390,7 +390,7 @@ msgstr "%1 hali ham vazifani körib çiqmoqda."
 #: itipformatter.cpp:946
 #, kde-format
 msgid "Unknown response to this to-do."
-msgstr "Uşbu vazifaga noma‘lum javob."
+msgstr "Uşbu vazifaga nomaʼlum javob."
 
 #: itipformatter.cpp:956
 #, kde-format
@@ -405,12 +405,12 @@ msgstr "%1 %2 nomidan qarşi taklifni rad etdi."
 #: itipformatter.cpp:963
 #, kde-format
 msgid "Error: To-do iTIP message with unknown method."
-msgstr "Xato: Noma‘lum usulga ega vazifa iTIP xabari."
+msgstr "Xato: Nomaʼlum usulga ega vazifa iTIP xabari."
 
 #: itipformatter.cpp:977
 #, kde-format
 msgid "This journal has been published."
-msgstr "Uşbu jurnal e‘lon qilindi."
+msgstr "Uşbu jurnal eʼlon qilindi."
 
 #: itipformatter.cpp:979
 #, kde-format
@@ -472,7 +472,7 @@ msgstr "Yuboruvçi hali ham taklifnomani körib çiqmoqda."
 #: itipformatter.cpp:1013
 #, kde-format
 msgid "Unknown response to this journal."
-msgstr "Uşbu jurnalga noma‘lum javob."
+msgstr "Uşbu jurnalga nomaʼlum javob."
 
 #: itipformatter.cpp:1018 itipformatter.cpp:1048
 #, kde-format
@@ -487,12 +487,12 @@ msgstr "Yuboruvçi qarşi taklifni rad etdi."
 #: itipformatter.cpp:1022
 #, kde-format
 msgid "Error: Journal iTIP message with unknown method."
-msgstr "Xato: Noma‘lum usulga ega jurnal iTIP xabari."
+msgstr "Xato: Nomaʼlum usulga ega jurnal iTIP xabari."
 
 #: itipformatter.cpp:1036
 #, kde-format
 msgid "This free/busy list has been published."
-msgstr "Uşbu böş/band röyxati e‘lon qilindi."
+msgstr "Uşbu böş/band röyxati eʼlon qilindi."
 
 #: itipformatter.cpp:1038
 #, kde-format
@@ -522,7 +522,7 @@ msgstr "Böş/band röyxatiga javob beriş."
 #: itipformatter.cpp:1052
 #, kde-format
 msgid "Error: Free/Busy iTIP message with unknown method."
-msgstr "Xato: Noma‘lum usulga ega Böş/Band iTIP xabari."
+msgstr "Xato: Nomaʼlum usulga ega Böş/Band iTIP xabari."
 
 #: itipformatter.cpp:1108
 #, kde-format

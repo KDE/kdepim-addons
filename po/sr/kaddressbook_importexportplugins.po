@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook_importexportplugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-15 12:23+0000\n"
 "PO-Revision-Date: 2017-09-29 18:09+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -703,19 +703,19 @@ msgstr ""
 "поље пуног имена. Ово може бити неопходно да би се име исправно приказало на "
 "Г‑мејлу или Андроиду."
 
-#: vcards/engine/vcardviewerdialog.cpp:31
+#: vcards/engine/vcardviewerdialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "Увоз в‑карда"
 
-#: vcards/engine/vcardviewerdialog.cpp:54
+#: vcards/engine/vcardviewerdialog.cpp:55
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr "Желите ли да увезете овај контакт у свој адресар?"
 
-#: vcards/engine/vcardviewerdialog.cpp:64
+#: vcards/engine/vcardviewerdialog.cpp:65
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Import All..."

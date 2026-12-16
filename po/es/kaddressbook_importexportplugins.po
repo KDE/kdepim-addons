@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook_importexportplugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-15 12:23+0000\n"
 "PO-Revision-Date: 2026-08-26 23:52+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -687,19 +687,19 @@ msgstr ""
 "en el campo de nombre completo de la vCard. Esto puede ser necesario para "
 "que el nombre se muestre correctamente en GMail o Android."
 
-#: vcards/engine/vcardviewerdialog.cpp:31
+#: vcards/engine/vcardviewerdialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "Importar vCard"
 
-#: vcards/engine/vcardviewerdialog.cpp:54
+#: vcards/engine/vcardviewerdialog.cpp:55
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr "¿Quiere importar este contacto en su libreta de direcciones?"
 
-#: vcards/engine/vcardviewerdialog.cpp:64
+#: vcards/engine/vcardviewerdialog.cpp:65
 #, kde-format
 msgctxt "@action:button"
 msgid "Import All…"

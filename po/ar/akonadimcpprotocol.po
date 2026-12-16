@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:03+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-12-10 09:55+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -74,7 +74,7 @@ msgstr "استبدل نسخة موجودة."
 msgid "List of Tools:"
 msgstr "قائمة الأدوات:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:72
+#: src/apps/akonadimcpprotocolmanager.cpp:75
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "أدر المعلومات من أكونادي"
@@ -111,18 +111,23 @@ msgid "Akonadi Create Collection"
 msgstr "إنشاء مجموعة أكونادي"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
 #, kde-format
 msgid "Argument parent_id must be a positive integer"
 msgstr "يجب أن تكون الوسيطة parent_id عددًا صحيحًا موجبًا"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:38
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:47
 #, kde-format
 msgid "Argument name must be a string"
 msgstr "يجب أن تكون الوسيطة name سلسلة نصية"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:42
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:51
 #, kde-format
 msgid "Argument name must not be empty"
 msgstr "يجب ألا تكون الوسيطة name فارغة"
@@ -173,27 +178,61 @@ msgstr "فشل إنشاء المجموعة: %1"
 msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "أُنشئت المجموعة «%1» (المعرّف: %2) في المجموعة %3"
 
-#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
-#, kde-format
-msgid "Akonadi List Tags"
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Create Tag"
 msgstr "سرد وسوم أكونادي"
 
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
+#, fuzzy, kde-format
+#| msgid "Argument name must not be empty"
+msgid "Tag name must not be empty"
+msgstr "يجب ألا تكون الوسيطة name فارغة"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:57
 #, kde-format
 msgid "Tag fetch failed: %1"
 msgstr "فشل جلب الوسم: %1"
 
-#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
-#, kde-format
-msgid "No tag found"
-msgstr "لم يُعثر على أي وسم"
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
+#, fuzzy, kde-format
+#| msgid "“%1” deleted (item id: %2)"
+msgid "Tag “%1” already exists (id: %2)"
+msgstr "حُذف ”%1“ (معرّف العنصر: %2)"
 
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
-#, kde-format
-msgid "Akonadi Rename Collection"
-msgstr "إعادة تسمية مجموعة أكونادي"
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
+#, fuzzy, kde-format
+#| msgid "Contact %1 not found"
+msgid "Parent tag %1 not found"
+msgstr "المتراسل %1 غير موجود"
 
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
+#, fuzzy, kde-format
+#| msgid "Mail creation failed: %1"
+msgid "Tag creation failed: %1"
+msgstr "فشل إنشاء البريد: %1"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
+#, fuzzy, kde-format
+#| msgid "Transport “%1” created (id %2)"
+msgid "Tag “%1” created (id: %2)"
+msgstr "أُنشئ النقل ”%1“ (المعرّف %2)"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Delete Tag"
+msgstr "سرد وسوم أكونادي"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
 #: src/tools/deletecontacttool/deletecontacttool.cpp:47
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
@@ -212,6 +251,47 @@ msgstr "إعادة تسمية مجموعة أكونادي"
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "يجب أن تكون الوسيطة id عددًا صحيحًا موجبًا"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
+#, fuzzy, kde-format
+#| msgid "Mail id must be a positive integer"
+msgid "Tag id must be a positive integer"
+msgstr "يجب أن يكون معرّف البريد عددًا صحيحًا موجبًا"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
+#, fuzzy, kde-format
+#| msgid "Mail %1 not found"
+msgid "Tag %1 not found"
+msgstr "لم يُعثر على البريد %1"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
+#, fuzzy, kde-format
+#| msgid "Contact deletion failed: %1"
+msgid "Tag deletion failed: %1"
+msgstr "فشل حذف المتراسل: %1"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
+#, fuzzy, kde-format
+#| msgid "Transport “%1” created (id %2)"
+msgid "Tag “%1” (id: %2) deleted"
+msgstr "أُنشئ النقل ”%1“ (المعرّف %2)"
+
+#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
+#, kde-format
+msgid "Akonadi List Tags"
+msgstr "سرد وسوم أكونادي"
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
+#, kde-format
+msgid "No tag found"
+msgstr "لم يُعثر على أي وسم"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Rename Collection"
+msgstr "إعادة تسمية مجموعة أكونادي"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
@@ -242,6 +322,30 @@ msgstr "فشلت إعادة تسمية المجموعة: %1"
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
 #, kde-format
 msgid "Collection %1 renamed from “%2” to “%3”"
+msgstr "أُعيدت تسمية المجموعة %1 من «%2» إلى «%3»"
+
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi Rename Collection"
+msgid "Akonadi Rename Tag"
+msgstr "إعادة تسمية مجموعة أكونادي"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
+#, fuzzy, kde-format
+#| msgid "Collection %1 is already named “%2”"
+msgid "Tag %1 is already named “%2”"
+msgstr "المجموعة %1 مسماة بالفعل «%2»"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
+#, fuzzy, kde-format
+#| msgid "Tag fetch failed: %1"
+msgid "Tag rename failed: %1"
+msgstr "فشل جلب الوسم: %1"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
+#, fuzzy, kde-format
+#| msgid "Collection %1 renamed from “%2” to “%3”"
+msgid "Tag %1 renamed from “%2” to “%3”"
 msgstr "أُعيدت تسمية المجموعة %1 من «%2» إلى «%3»"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39

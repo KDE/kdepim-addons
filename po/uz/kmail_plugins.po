@@ -1,0 +1,525 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: kdepim-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"PO-Revision-Date: 2026-12-15 09:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: akonadidatabasetools/akonadidatabasetoolsdialog.cpp:29
+#, kde-format
+msgctxt "@title:window"
+msgid "Akonadi Database Tool"
+msgstr "Akonadi maʼlumotlar bazasi vositasi"
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:28
+#, kde-format
+msgctxt "@action"
+msgid "&Akonadi Vacuum…"
+msgstr "&Akonadi Vacuum…"
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:32
+#, kde-format
+msgid "Do you want to vacuum akonadi database?"
+msgstr "Akonadi maʼlumotlar bazasini siqiş (vacuum) ni xohlaysizmi?"
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:33
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:80
+#, kde-format
+msgctxt "@title:window"
+msgid "Akonadi Vacuum"
+msgstr "Akonadi Vacuum"
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:34
+#, kde-format
+msgctxt "@action:button"
+msgid "Vacuum"
+msgstr "Siqiş (Vacuum)"
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:46
+#, kde-format
+msgctxt "@action"
+msgid "&Akonadi Fsck…"
+msgstr "&Akonadi Fsck…"
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:52
+#, kde-format
+msgid "Do you want to fsck akonadi database?"
+msgstr "Akonadi maʼlumotlar bazasini tekşiriş (fsck) ni xohlaysizmi?"
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:53
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:77
+#, kde-format
+msgctxt "@title:window"
+msgid "Akonadi Fsck"
+msgstr "Akonadi Fsck"
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Fsck"
+msgstr "Tekşiriş (Fsck)"
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:94
+#, kde-format
+msgid "Finished."
+msgstr "Yakunlandi."
+
+#: akonadidatabasetools/akonadidatabasetoolsplugininterface.cpp:96
+#, kde-format
+msgid "Start…"
+msgstr "Boşlaş…"
+
+#: antispamplugin/antispamplugininterface.cpp:25
+#, kde-format
+msgctxt "@action"
+msgid "&Anti-Spam Wizard…"
+msgstr "&Antispam ustasi…"
+
+#: antivirusplugin/antivirusplugininterface.cpp:25
+#, kde-format
+msgctxt "@action"
+msgid "&Anti-Virus Wizard…"
+msgstr "&Antivirus ustasi…"
+
+#: checkfoldersizeaccount/checkfoldersizeaccountcombobox.cpp:19
+#, kde-format
+msgctxt "@label:combobox, All folders"
+msgid "All"
+msgstr "Barçasi"
+
+#: checkfoldersizeaccount/checkfoldersizeaccountcombobox.cpp:20
+#, kde-format
+msgctxt "@label:combobox, Folders bigger than the specified size"
+msgid "More Than 100 kB"
+msgstr "100 KB dan katta"
+
+#: checkfoldersizeaccount/checkfoldersizeaccountcombobox.cpp:22
+#, kde-format
+msgctxt "@label:combobox, Folders bigger than the specified size"
+msgid "More Than 1 MB"
+msgstr "1 MB dan katta"
+
+#: checkfoldersizeaccount/checkfoldersizeaccountcombobox.cpp:23
+#, kde-format
+msgctxt "@label:combobox, Folders bigger than the specified size"
+msgid "More Than 10 MB"
+msgstr "10 MB dan katta"
+
+#: checkfoldersizeaccount/checkfoldersizeaccountpluginconfiguredialog.cpp:20
+#: checkfoldersizeaccount/checkfoldersizeaccountplugindialog.cpp:31
+#, kde-format
+msgctxt "@title:window"
+msgid "Check Folder Size"
+msgstr "Jild hajmini tekşiriş"
+
+#: checkfoldersizeaccount/checkfoldersizeaccountpluginconfigurewidget.cpp:23
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Display Colored Folder when size is too expensive."
+msgstr "Hajmi haddan taşqari katta bölganda jildni rangli körsatiş."
+
+#: checkfoldersizeaccount/checkfoldersizeaccountpluginconfigurewidget.cpp:29
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Size:"
+msgstr "Hajmi:"
+
+#: checkfoldersizeaccount/checkfoldersizeaccountplugininterface.cpp:35
+#, kde-format
+msgctxt "@action"
+msgid "&Show Folders Size…"
+msgstr "&Jildlar hajmini körsatiş…"
+
+#: checkfoldersizeaccount/checkfoldersizeaccountpluginopenfolderjob.cpp:37
+#, kde-format
+msgid "Unable to start KMail application."
+msgstr "KMail ilovasini işga tüşirib bölmadi."
+
+#: checkfoldersizeaccount/checkfoldersizeaccountpluginwidget.cpp:57
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search…"
+msgstr "Qidiriş…"
+
+#: checkfoldersizeaccount/checkfoldersizeaccounttreeview.cpp:26
+#, kde-format
+msgctxt "@action"
+msgid "Open Folder"
+msgstr "Jildni oçiş"
+
+#: common/antispamwizard.cpp:90
+#, kde-format
+msgctxt "@title:window"
+msgid "Anti-Spam Wizard"
+msgstr "Antispam ustasi"
+
+#: common/antispamwizard.cpp:90
+#, kde-format
+msgctxt "@title:window"
+msgid "Anti-Virus Wizard"
+msgstr "Antivirus ustasi"
+
+#: common/antispamwizard.cpp:92
+#, kde-format
+msgid "Welcome to the KMail Anti-Spam Wizard"
+msgstr "KMail antispam ustasiga xuş kelibsiz"
+
+#: common/antispamwizard.cpp:92
+#, kde-format
+msgid "Welcome to the KMail Anti-Virus Wizard"
+msgstr "KMail antivirus ustasiga xuş kelibsiz"
+
+#: common/antispamwizard.cpp:97
+#, kde-format
+msgid "Options to fine-tune the handling of spam messages"
+msgstr "Spam xabarlarni qayta işlaşni nozik sozlaş parametrlari"
+
+#: common/antispamwizard.cpp:101
+#, kde-format
+msgid "Summary of changes to be made by this wizard"
+msgstr "Uşbu usta tomonidan kiritiladigan özgarişlar xulosasi"
+
+#: common/antispamwizard.cpp:104
+#, kde-format
+msgid "Options to fine-tune the handling of virus messages"
+msgstr "Virusli xabarlarni qayta işlaşni nozik sozlaş parametrlari"
+
+#: common/antispamwizard.cpp:171
+#, kde-format
+msgid "Virus handling"
+msgstr "Viruslarni qayta işlaş"
+
+#: common/antispamwizard.cpp:250 common/antispamwizard.cpp:252
+#: common/antispamwizard.cpp:555
+#, kde-format
+msgid "Spam Handling"
+msgstr "Spamni qayta işlaş"
+
+#: common/antispamwizard.cpp:286 common/antispamwizard.cpp:288
+#: common/antispamwizard.cpp:570
+#, kde-format
+msgid "Semi spam (unsure) handling"
+msgstr "Şubhali (noaniq) spamni qayta işlaş"
+
+#: common/antispamwizard.cpp:342 common/antispamwizard.cpp:344
+#: common/antispamwizard.cpp:577
+#, kde-format
+msgid "Classify as Spam"
+msgstr "Spam deb tasniflaş"
+
+#: common/antispamwizard.cpp:353
+#, kde-format
+msgid "Spam"
+msgstr "Spam"
+
+#: common/antispamwizard.cpp:381 common/antispamwizard.cpp:383
+#: common/antispamwizard.cpp:578
+#, kde-format
+msgid "Classify as NOT Spam"
+msgstr "Spam EMAS deb tasniflaş"
+
+#: common/antispamwizard.cpp:392
+#, kde-format
+msgid "Ham"
+msgstr "Spam emas (Ham)"
+
+#: common/antispamwizard.cpp:458
+#, kde-format
+msgid "Scanning for %1…"
+msgstr "%1 qidirilmoqda…"
+
+#: common/antispamwizard.cpp:502
+#, kde-format
+msgid "Scanning for anti-spam tools finished."
+msgstr "Antispam vositalarini qidiriş yakunlandi."
+
+#: common/antispamwizard.cpp:502
+#, kde-format
+msgid "Scanning for anti-virus tools finished."
+msgstr "Antivirus vositalarini qidiriş yakunlandi."
+
+#: common/antispamwizard.cpp:504
+#, kde-format
+msgid ""
+"<p>Sorry, no spam detection tools have been found. Install your spam "
+"detection software and re-run this wizard.</p>"
+msgstr ""
+"<p>Afsuski, spamni aniqlovçi vositalar topilmadi. Spamni aniqlovçi dasturni "
+"örnating va uşbu ustani qayta işga tüşiring.</p>"
+
+#: common/antispamwizard.cpp:507
+#, kde-format
+msgid "Scanning complete. No anti-virus tools found."
+msgstr "Skanerlaş yakunlandi. Antivirus vositalari topilmadi."
+
+#: common/antispamwizard.cpp:529
+#, kde-format
+msgid ""
+"<p>Messages classified as spam are marked as read.<br />Spam messages are "
+"moved into the folder named <i>%1</i>.</p>"
+msgstr ""
+"<p>Spam deb tasniflangan xabarlar öqilgan deb belgilanadi.<br />Spam "
+"xabarlar <i>%1</i> nomli jildga köçiriladi.</p>"
+
+#: common/antispamwizard.cpp:534
+#, kde-format
+msgid ""
+"<p>Messages classified as spam are marked as read.<br />Spam messages are "
+"not moved into a certain folder.</p>"
+msgstr ""
+"<p>Spam deb tasniflangan xabarlar öqilgan deb belgilanadi.<br />Spam "
+"xabarlar biror muayyan jildga köçirilmaydi.</p>"
+
+#: common/antispamwizard.cpp:540
+#, kde-format
+msgid ""
+"<p>Messages classified as spam are not marked as read.<br />Spam messages "
+"are moved into the folder named <i>%1</i>.</p>"
+msgstr ""
+"<p>Spam deb tasniflangan xabarlar öqilgan deb belgilanmaydi.<br />Spam "
+"xabarlar <i>%1</i> nomli jildga köçiriladi.</p>"
+
+#: common/antispamwizard.cpp:545
+#, kde-format
+msgid ""
+"<p>Messages classified as spam are not marked as read.<br />Spam messages "
+"are not moved into a certain folder.</p>"
+msgstr ""
+"<p>Spam deb tasniflangan xabarlar öqilgan deb belgilanmaydi.<br />Spam "
+"xabarlar biror muayyan jildga köçirilmaydi.</p>"
+
+#: common/antispamwizard.cpp:572
+#, kde-format
+msgid ""
+"<p>The folder for messages classified as unsure (probably spam) is <i>%1</i>."
+"</p>"
+msgstr ""
+"<p>Noaniq (ehtimoliy spam) deb tasniflangan xabarlar uçun jild: <i>%1</i>.</"
+"p>"
+
+#: common/antispamwizard.cpp:582
+#, kde-format
+msgid "<p>The wizard will create the following filters:<ul>%1</ul></p>"
+msgstr "<p>Usta quyidagi filtrlarni yaratadi:<ul>%1</ul></p>"
+
+#: common/antispamwizard.cpp:585
+#, kde-format
+msgid "<p>The wizard will replace the following filters:<ul>%1</ul></p>"
+msgstr "<p>Usta quyidagi filtrlarni almaştiradi:<ul>%1</ul></p>"
+
+#: common/antispamwizard.cpp:982
+#, kde-format
+msgid ""
+"The wizard will search for any tools to do spam detection\n"
+"and setup KMail to work with them."
+msgstr ""
+"Usta spamni aniqlovçi har qanday vositalarni qidiradi\n"
+"va KMail’ni ular bilan işlaşga sozlaydi."
+
+#: common/antispamwizard.cpp:984
+#, kde-format
+msgid ""
+"<p>Here you can get some assistance in setting up KMail's filter rules to "
+"use some commonly-known anti-virus tools.</p><p>The wizard can detect those "
+"tools on your computer as well as create filter rules to classify messages "
+"using these tools and to separate messages containing viruses. The wizard "
+"will not take any existing filter rules into consideration: it will always "
+"append the new rules.</p><p><b>Warning:</b> As KMail appears to be frozen "
+"during the scan of the messages for viruses, you may encounter problems with "
+"the responsiveness of KMail because anti-virus tool operations are usually "
+"time consuming; please consider deleting the filter rules created by the "
+"wizard to get back to the former behavior.</p>"
+msgstr ""
+"<p>Bu yerda keng tarqalgan antivirus vositalaridan foydalaniş uçun KMail "
+"filtr qoidalarini sozlaşda yordam olişingiz mumkin.</p><p>Usta "
+"kompyuteringizdagi öşa vositalarni aniqlaydi hamda ular yordamida xabarlarni "
+"tasniflaş va virusli xabarlarni ajratiş uçun filtr qoidalarini yaratadi. "
+"Usta mavjud filtr qoidalarini hisobga olmaydi: u doimo yangi qoidalarni "
+"oxiriga qöşadi.</p><p><b>Ogohlantiriş:</b> Xabarlarni virusga tekşiriş "
+"vaqtida KMail qotib qolgandek körinişi mumkin, çunki antivirus "
+"vositalarining amallari odatda köp vaqt oladi; avvalgi holatga qaytiş uçun "
+"usta yaratgan filtr qoidalarini öçirişni öylab köring.</p>"
+
+#: common/antispamwizard.cpp:1034
+#, kde-format
+msgid ""
+"<p>Please select the tools to be used for the detection and go to the next "
+"page.</p>"
+msgstr ""
+"<p>Iltimos, aniqlaş uçun işlatiladigan vositalarni tanlang va keyingi "
+"sahifaga öting.</p>"
+
+#: common/antispamwizard.cpp:1058
+#, kde-format
+msgctxt "@option:check"
+msgid "&Mark detected spam messages as read"
+msgstr "Aniqlangan spam xabarlarni öqilgan deb &belgilaş"
+
+#: common/antispamwizard.cpp:1059
+#, kde-format
+msgid "Mark messages which have been classified as spam as read."
+msgstr "Spam deb tasniflangan xabarlarni öqilgan deb belgilaş."
+
+#: common/antispamwizard.cpp:1062
+#, kde-format
+msgctxt "@option:check"
+msgid "Move &known spam to:"
+msgstr "&Maʼlum spamni şu yerga köçiriş:"
+
+#: common/antispamwizard.cpp:1064
+#, kde-format
+msgid ""
+"The default folder for spam messages is the trash folder, but you may change "
+"that in the folder view below."
+msgstr ""
+"Spam xabarlar uçun andoza jild — çiqindilar jildi, ammo buni quyidagi "
+"jildlar körinişida özgartirişingiz mumkin."
+
+#: common/antispamwizard.cpp:1077
+#, kde-format
+msgctxt "@option:check"
+msgid "Move &probable spam to:"
+msgstr "&Ehtimoliy spamni şu yerga köçiriş:"
+
+#: common/antispamwizard.cpp:1079
+#, kde-format
+msgid ""
+"The default folder is the inbox folder, but you may change that in the "
+"folder view below.<p>Not all tools support a classification as unsure. If "
+"you have not selected a capable tool, you cannot select a folder as well.</p>"
+msgstr ""
+"Andoza jild — kiruvçi xabarlar jildi, ammo buni quyidagi jildlar körinişida "
+"özgartirişingiz mumkin.<p>Hamma vositalar ham noaniq deb tasniflaşni qöllab-"
+"quvvatlamaydi. Agar bunga qodir vositani tanlamagan bölsangiz, jildni ham "
+"tanlay olmaysiz.</p>"
+
+#: common/antispamwizard.cpp:1189
+#, kde-format
+msgctxt "@option:check"
+msgid "Check messages using the anti-virus tools"
+msgstr "Xabarlarni antivirus vositalari yordamida tekşiriş"
+
+#: common/antispamwizard.cpp:1191
+#, kde-format
+msgid ""
+"Let the anti-virus tools check your messages. The wizard will create "
+"appropriate filters. The messages are usually marked by the tools so that "
+"following filters can react on this and, for example, move virus messages to "
+"a special folder."
+msgstr ""
+"Antivirus vositalariga xabarlaringizni tekşirişga ruxsat bering. Usta "
+"tegişli filtrlarni yaratadi. Odatda xabarlar vositalar tomonidan "
+"belgilanadi, şunda keyingi filtrlar bunga javoban, masalan, virusli "
+"xabarlarni maxsus jildga köçirişi mumkin."
+
+#: common/antispamwizard.cpp:1197
+#, kde-format
+msgctxt "@option:check"
+msgid "Move detected viral messages to the selected folder"
+msgstr "Aniqlangan virusli xabarlarni tanlangan jildga köçiriş"
+
+#: common/antispamwizard.cpp:1199
+#, kde-format
+msgid ""
+"A filter to detect messages classified as virus-infected and to move those "
+"messages into a predefined folder is created. The default folder is the "
+"trash folder, but you may change that in the folder view."
+msgstr ""
+"Virus bilan zararlangan deb tasniflangan xabarlarni aniqlovçi va ularni "
+"oldindan belgilangan jildga köçiruvçi filtr yaratiladi. Andoza jild — "
+"çiqindilar jildi, ammo buni jildlar körinişida özgartirişingiz mumkin."
+
+#: common/antispamwizard.cpp:1205
+#, kde-format
+msgctxt "@option:check"
+msgid "Additionally, mark detected viral messages as read"
+msgstr "Qöşimça ravişda, aniqlangan virusli xabarlarni öqilgan deb belgilaş"
+
+#: common/antispamwizard.cpp:1208
+#, kde-format
+msgid ""
+"Mark messages which have been classified as virus-infected as read, as well "
+"as moving them to the selected folder."
+msgstr ""
+"Virus bilan zararlangan deb tasniflangan xabarlarni tanlangan jildga köçiriş "
+"bilan birga öqilgan deb ham belgilaş."
+
+#: mailmergeplugin/mailmergedialog.cpp:20
+#, kde-format
+msgctxt "@action:button"
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#: mailmergeplugin/mailmergedialog.cpp:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Mail Merge"
+msgstr "Xatlarni birlaştiriş"
+
+#: mailmergeplugin/widgets/csvwidget.cpp:25
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Path:"
+msgstr "Yöl:"
+
+#: mailmergeplugin/widgets/mailmergepreviewdialog.cpp:17
+#: mailmergeplugin/widgets/selectattachmentdialog.cpp:22
+#, kde-format
+msgctxt "@title:window"
+msgid "Attachment"
+msgstr "Ilova"
+
+#: mailmergeplugin/widgets/mailmergewidget.cpp:37
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Source:"
+msgstr "Manba:"
+
+#: mailmergeplugin/widgets/mailmergewidget.cpp:42
+#, kde-format
+msgid "Address Book"
+msgstr "Manzillar daftari"
+
+#: mailmergeplugin/widgets/mailmergewidget.cpp:43
+#, kde-format
+msgid "CSV"
+msgstr "CSV"
+
+#: mailmergeplugin/widgets/mailmergewidget.cpp:59
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Attachment:"
+msgstr "Ilova:"
+
+#: mailmergeplugin/widgets/mailmergewidget.cpp:64
+#, kde-format
+msgid "A&dd…"
+msgstr "Qö&şiş…"
+
+#: mailmergeplugin/widgets/mailmergewidget.cpp:64
+#, kde-format
+msgid "Re&move"
+msgstr "&Olib taşlaş"
+
+#: mailmergeplugin/widgets/mailmergewidget.cpp:64
+#, kde-format
+msgid "Mod&ify..."
+msgstr "Öz&gartiriş..."
+
+#: mailmergeplugin/widgets/selectattachmentdialog.cpp:34
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Select attachment:"
+msgstr "Ilovani tanlang:"

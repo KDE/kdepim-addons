@@ -1,0 +1,55 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: kdepim-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:47+0000\n"
+"PO-Revision-Date: 2026-12-15 09:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: grammalecte/grammalecteinterface.cpp:83
+#, kde-format
+msgid "&Check Grammar (Grammalecte)"
+msgstr "&Grammatikani tekşiriş (Grammalecte)"
+
+#: grammalecte/grammalecteplugin.cpp:38
+#, kde-format
+msgid "Grammalecte Plugin"
+msgstr "Grammalecte plagini"
+
+#: languagetool/languagetoolinterface.cpp:84
+#, kde-format
+msgid "&Check Grammar (LanguageTool)"
+msgstr "&Grammatikani tekşiriş (LanguageTool)"
+
+#: languagetool/languagetoolinterface.cpp:97
+#, kde-format
+msgid ""
+"You do not use local instance.\n"
+"Your text will be sent to an external web site (https://languagetool.org/).\n"
+"Do you want to continue?"
+msgstr ""
+"Siz mahalliy nusxadan foydalanmayapsiz.\n"
+"Matningiz taşqi veb-saytga (https://languagetool.org/) yuboriladi.\n"
+"Davom etmoqçimisiz?"
+
+#: languagetool/languagetoolinterface.cpp:99
+#, kde-format
+msgctxt "@title:window"
+msgid "Check Grammar with LanguageTool"
+msgstr "LanguageTool bilan grammatikani tekşiriş"
+
+#: languagetool/languagetoolplugin.cpp:36
+#, kde-format
+msgid "LanguageTool Plugin"
+msgstr "LanguageTool plagini"

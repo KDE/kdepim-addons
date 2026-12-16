@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:03+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-12-10 09:58+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -78,7 +78,7 @@ msgstr "Замінити поточний екземпляр."
 msgid "List of Tools:"
 msgstr "Список інструментів:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:72
+#: src/apps/akonadimcpprotocolmanager.cpp:75
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Керування даними від Akonadi"
@@ -115,18 +115,23 @@ msgid "Akonadi Create Collection"
 msgstr "Створення збірок Akonadi"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
 #, kde-format
 msgid "Argument parent_id must be a positive integer"
 msgstr "Аргумент parent_id має бути додатним цілим числом"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:38
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:47
 #, kde-format
 msgid "Argument name must be a string"
 msgstr "Аргумент назви має бути рядком"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:42
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:51
 #, kde-format
 msgid "Argument name must not be empty"
 msgstr "Аргумент назви має бути непорожнім"
@@ -177,27 +182,61 @@ msgstr "Не вдалося створити збірку: %1"
 msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "Збірку «%1» створено (ідентифікатор: %2) у збірці %3"
 
-#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
-#, kde-format
-msgid "Akonadi List Tags"
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Create Tag"
 msgstr "Список міток Akonadi"
 
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
+#, fuzzy, kde-format
+#| msgid "Argument name must not be empty"
+msgid "Tag name must not be empty"
+msgstr "Аргумент назви має бути непорожнім"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:57
 #, kde-format
 msgid "Tag fetch failed: %1"
 msgstr "Не вдалося отримати мітку: %1"
 
-#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
-#, kde-format
-msgid "No tag found"
-msgstr "Тег не знайдено"
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
+#, fuzzy, kde-format
+#| msgid "“%1” deleted (item id: %2)"
+msgid "Tag “%1” already exists (id: %2)"
+msgstr "«%1» вилучено (ідентифікатор запису: %2)"
 
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
-#, kde-format
-msgid "Akonadi Rename Collection"
-msgstr "Перейменування збірки Akonadi"
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
+#, fuzzy, kde-format
+#| msgid "Contact %1 not found"
+msgid "Parent tag %1 not found"
+msgstr "Контакту %1 не знайдено"
 
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
+#, fuzzy, kde-format
+#| msgid "Mail creation failed: %1"
+msgid "Tag creation failed: %1"
+msgstr "Не вдалося створити поштове повідомлення: %1"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
+#, fuzzy, kde-format
+#| msgid "Transport “%1” created (id %2)"
+msgid "Tag “%1” created (id: %2)"
+msgstr "Створено шлях передавання «%1» (ідентифікатор %2)"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Delete Tag"
+msgstr "Список міток Akonadi"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
 #: src/tools/deletecontacttool/deletecontacttool.cpp:47
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
@@ -216,6 +255,47 @@ msgstr "Перейменування збірки Akonadi"
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "Аргумент ідентифікатора має бути додатним цілим числом"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
+#, fuzzy, kde-format
+#| msgid "Mail id must be a positive integer"
+msgid "Tag id must be a positive integer"
+msgstr "Ідентифікатор повідомлення має бути додатним цілим числом"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
+#, fuzzy, kde-format
+#| msgid "Mail %1 not found"
+msgid "Tag %1 not found"
+msgstr "Поштового повідомлення %1 не знайдено"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
+#, fuzzy, kde-format
+#| msgid "Contact deletion failed: %1"
+msgid "Tag deletion failed: %1"
+msgstr "Не вдалося вилучити запис контакту: %1"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
+#, fuzzy, kde-format
+#| msgid "Transport “%1” created (id %2)"
+msgid "Tag “%1” (id: %2) deleted"
+msgstr "Створено шлях передавання «%1» (ідентифікатор %2)"
+
+#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
+#, kde-format
+msgid "Akonadi List Tags"
+msgstr "Список міток Akonadi"
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
+#, kde-format
+msgid "No tag found"
+msgstr "Тег не знайдено"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Rename Collection"
+msgstr "Перейменування збірки Akonadi"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
@@ -246,6 +326,30 @@ msgstr "Не вдалося перейменувати збірку: %1"
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
 #, kde-format
 msgid "Collection %1 renamed from “%2” to “%3”"
+msgstr "Збірку %1 перейменовано з «%2» на «%3»"
+
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi Rename Collection"
+msgid "Akonadi Rename Tag"
+msgstr "Перейменування збірки Akonadi"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
+#, fuzzy, kde-format
+#| msgid "Collection %1 is already named “%2”"
+msgid "Tag %1 is already named “%2”"
+msgstr "Збірку %1 вже названо «%2»"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
+#, fuzzy, kde-format
+#| msgid "Tag fetch failed: %1"
+msgid "Tag rename failed: %1"
+msgstr "Не вдалося отримати мітку: %1"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
+#, fuzzy, kde-format
+#| msgid "Collection %1 renamed from “%2” to “%3”"
+msgid "Tag %1 renamed from “%2” to “%3”"
 msgstr "Збірку %1 перейменовано з «%2» на «%3»"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39

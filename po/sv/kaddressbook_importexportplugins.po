@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-15 12:23+0000\n"
 "PO-Revision-Date: 2026-08-31 18:46+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -673,19 +673,19 @@ msgstr ""
 "utdatafilen. Det kan vara nödvändigt för att få namnet att visas riktigt i "
 "GMail eller Android."
 
-#: vcards/engine/vcardviewerdialog.cpp:31
+#: vcards/engine/vcardviewerdialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
 msgstr "Importera visitkort"
 
-#: vcards/engine/vcardviewerdialog.cpp:54
+#: vcards/engine/vcardviewerdialog.cpp:55
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
 msgstr "Vill du importera kontakten till din adressbok?"
 
-#: vcards/engine/vcardviewerdialog.cpp:64
+#: vcards/engine/vcardviewerdialog.cpp:65
 #, kde-format
 msgctxt "@action:button"
 msgid "Import All…"

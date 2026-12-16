@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:03+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-12-09 07:29+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -75,7 +75,7 @@ msgstr "Sostituisci un'istanza esistente."
 msgid "List of Tools:"
 msgstr "Elenco degli strumenti:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:72
+#: src/apps/akonadimcpprotocolmanager.cpp:75
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Gestisci le informazioni da Akonadi"
@@ -112,18 +112,23 @@ msgid "Akonadi Create Collection"
 msgstr "Crea raccolta di Akonadi"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
 #, kde-format
 msgid "Argument parent_id must be a positive integer"
 msgstr "L'argomento «parent_id» deve essere un intero positivo"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:38
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:47
 #, kde-format
 msgid "Argument name must be a string"
 msgstr "L'argomento «nome» deve essere una stringa"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:42
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:51
 #, kde-format
 msgid "Argument name must not be empty"
 msgstr "L'argomento «nome» non deve essere vuoto"
@@ -175,27 +180,61 @@ msgstr "Creazione della raccolta non riuscita: %1"
 msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "Raccolta «%1» creata (id: %2) nella raccolta %3"
 
-#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
-#, kde-format
-msgid "Akonadi List Tags"
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Create Tag"
 msgstr "Elenco delle etichette di Akonadi"
 
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
+#, fuzzy, kde-format
+#| msgid "Argument name must not be empty"
+msgid "Tag name must not be empty"
+msgstr "L'argomento «nome» non deve essere vuoto"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:57
 #, kde-format
 msgid "Tag fetch failed: %1"
 msgstr "Recupero delle etichette non riuscito: %1"
 
-#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
-#, kde-format
-msgid "No tag found"
-msgstr "Nessuna etichetta trovata"
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
+#, fuzzy, kde-format
+#| msgid "“%1” deleted (item id: %2)"
+msgid "Tag “%1” already exists (id: %2)"
+msgstr "«%1» eliminato (ID elemento: %2)"
 
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
-#, kde-format
-msgid "Akonadi Rename Collection"
-msgstr "Rinomina raccolta di Akonadi"
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
+#, fuzzy, kde-format
+#| msgid "Contact %1 not found"
+msgid "Parent tag %1 not found"
+msgstr "Contatto %1 non trovato"
 
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
+#, fuzzy, kde-format
+#| msgid "Mail creation failed: %1"
+msgid "Tag creation failed: %1"
+msgstr "Creazione del messaggio non riuscita: %1"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
+#, fuzzy, kde-format
+#| msgid "Transport “%1” created (id %2)"
+msgid "Tag “%1” created (id: %2)"
+msgstr "Trasporto «%1» creato (id %2)"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Delete Tag"
+msgstr "Elenco delle etichette di Akonadi"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
 #: src/tools/deletecontacttool/deletecontacttool.cpp:47
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
@@ -214,6 +253,47 @@ msgstr "Rinomina raccolta di Akonadi"
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "L'argomento «id» deve essere un intero positivo"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
+#, fuzzy, kde-format
+#| msgid "Mail id must be a positive integer"
+msgid "Tag id must be a positive integer"
+msgstr "L'ID del messaggio deve essere un intero positivo"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
+#, fuzzy, kde-format
+#| msgid "Mail %1 not found"
+msgid "Tag %1 not found"
+msgstr "Messaggio %1 non trovato"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
+#, fuzzy, kde-format
+#| msgid "Contact deletion failed: %1"
+msgid "Tag deletion failed: %1"
+msgstr "Eliminazione del contatto non riuscita: %1"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
+#, fuzzy, kde-format
+#| msgid "Transport “%1” created (id %2)"
+msgid "Tag “%1” (id: %2) deleted"
+msgstr "Trasporto «%1» creato (id %2)"
+
+#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
+#, kde-format
+msgid "Akonadi List Tags"
+msgstr "Elenco delle etichette di Akonadi"
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
+#, kde-format
+msgid "No tag found"
+msgstr "Nessuna etichetta trovata"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Rename Collection"
+msgstr "Rinomina raccolta di Akonadi"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
@@ -244,6 +324,30 @@ msgstr "Rinomina della raccolta non riuscita: %1"
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
 #, kde-format
 msgid "Collection %1 renamed from “%2” to “%3”"
+msgstr "Raccolta %1 rinominata da «%2» a «%3»"
+
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi Rename Collection"
+msgid "Akonadi Rename Tag"
+msgstr "Rinomina raccolta di Akonadi"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
+#, fuzzy, kde-format
+#| msgid "Collection %1 is already named “%2”"
+msgid "Tag %1 is already named “%2”"
+msgstr "La raccolta %1 è già denominata «%2»"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
+#, fuzzy, kde-format
+#| msgid "Tag fetch failed: %1"
+msgid "Tag rename failed: %1"
+msgstr "Recupero delle etichette non riuscito: %1"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
+#, fuzzy, kde-format
+#| msgid "Collection %1 renamed from “%2” to “%3”"
+msgid "Tag %1 renamed from “%2” to “%3”"
 msgstr "Raccolta %1 rinominata da «%2» a «%3»"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39

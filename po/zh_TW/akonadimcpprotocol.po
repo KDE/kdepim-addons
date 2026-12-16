@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:03+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-12-08 22:18+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -73,7 +73,7 @@ msgstr "取代現存實體。"
 msgid "List of Tools:"
 msgstr "工具列表："
 
-#: src/apps/akonadimcpprotocolmanager.cpp:72
+#: src/apps/akonadimcpprotocolmanager.cpp:75
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "管理來自 Akonadi 的資訊"
@@ -110,18 +110,23 @@ msgid "Akonadi Create Collection"
 msgstr "Akonadi 建立收藏"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
 #, kde-format
 msgid "Argument parent_id must be a positive integer"
 msgstr "參數 parent_id 必須是正整數"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:38
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:47
 #, kde-format
 msgid "Argument name must be a string"
 msgstr "參數 name 必須是字串"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:42
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:51
 #, kde-format
 msgid "Argument name must not be empty"
 msgstr "參數 name 不能是空的"
@@ -172,27 +177,60 @@ msgstr "收藏建立失敗：%1"
 msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "收藏「%1」已建立 (ID: %2) 於收藏 %3 內"
 
-#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
-#, kde-format
-msgid "Akonadi List Tags"
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Create Tag"
 msgstr "Akonadi 列出標籤"
 
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
+#, fuzzy, kde-format
+#| msgid "Argument name must not be empty"
+msgid "Tag name must not be empty"
+msgstr "參數 name 不能是空的"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
 #: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:57
 #, kde-format
 msgid "Tag fetch failed: %1"
 msgstr "標籤抓取失敗：%1"
 
-#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
 #, kde-format
-msgid "No tag found"
-msgstr "找不到標籤"
+msgid "Tag “%1” already exists (id: %2)"
+msgstr ""
 
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
-#, kde-format
-msgid "Akonadi Rename Collection"
-msgstr "Akonadi 重新命名收藏"
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
+#, fuzzy, kde-format
+#| msgid "Collection %1 not found"
+msgid "Parent tag %1 not found"
+msgstr "找不到收藏 %1"
 
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
+#, fuzzy, kde-format
+#| msgid "Tag fetch failed: %1"
+msgid "Tag creation failed: %1"
+msgstr "標籤抓取失敗：%1"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
+#, fuzzy, kde-format
+#| msgid "Collection “%1” created (id: %2) in collection %3"
+msgid "Tag “%1” created (id: %2)"
+msgstr "收藏「%1」已建立 (ID: %2) 於收藏 %3 內"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Delete Tag"
+msgstr "Akonadi 列出標籤"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
 #: src/tools/deletecontacttool/deletecontacttool.cpp:47
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
@@ -211,6 +249,46 @@ msgstr "Akonadi 重新命名收藏"
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "參數 id 必須是正整數"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
+#, fuzzy, kde-format
+#| msgid "Argument id must be a positive integer"
+msgid "Tag id must be a positive integer"
+msgstr "參數 id 必須是正整數"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
+#, fuzzy, kde-format
+#| msgid "Collection %1 not found"
+msgid "Tag %1 not found"
+msgstr "找不到收藏 %1"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
+#, fuzzy, kde-format
+#| msgid "Tag fetch failed: %1"
+msgid "Tag deletion failed: %1"
+msgstr "標籤抓取失敗：%1"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
+#, kde-format
+msgid "Tag “%1” (id: %2) deleted"
+msgstr ""
+
+#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
+#, kde-format
+msgid "Akonadi List Tags"
+msgstr "Akonadi 列出標籤"
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
+#, kde-format
+msgid "No tag found"
+msgstr "找不到標籤"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Rename Collection"
+msgstr "Akonadi 重新命名收藏"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
@@ -241,6 +319,30 @@ msgstr "收藏重新命名失敗：%1"
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
 #, kde-format
 msgid "Collection %1 renamed from “%2” to “%3”"
+msgstr "收藏 %1 已從「%2」重新命名為「%3」"
+
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi Rename Collection"
+msgid "Akonadi Rename Tag"
+msgstr "Akonadi 重新命名收藏"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
+#, fuzzy, kde-format
+#| msgid "Collection %1 is already named “%2”"
+msgid "Tag %1 is already named “%2”"
+msgstr "收藏 %1 已使用名稱「%2」"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
+#, fuzzy, kde-format
+#| msgid "Tag fetch failed: %1"
+msgid "Tag rename failed: %1"
+msgstr "標籤抓取失敗：%1"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
+#, fuzzy, kde-format
+#| msgid "Collection %1 renamed from “%2” to “%3”"
+msgid "Tag %1 renamed from “%2” to “%3”"
 msgstr "收藏 %1 已從「%2」重新命名為「%3」"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
