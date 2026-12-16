@@ -19,4 +19,5 @@ target_link_libraries(
     KPim6::AkonadiCore
     KF6::Contacts
     KF6::ConfigGui
+    KF6::KIOCore
 )

@@ -25,6 +25,7 @@ target_link_libraries(
     KF6::IconThemes
     KF6::I18n
     KPim6::AkonadiContactWidgets
+    KF6::KIOCore
 )
 install(
     TARGETS

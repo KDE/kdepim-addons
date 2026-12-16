@@ -20,6 +20,7 @@ macro(add_kmail_editorplugin_unittest _source _additional)
         Qt::Test
         KF6::XmlGui
         KPim6::MessageComposer
+        KPim6::AkonadiContactWidgets
         KF6::I18n
     )
 endmacro()

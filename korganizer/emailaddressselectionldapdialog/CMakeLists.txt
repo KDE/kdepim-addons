@@ -19,5 +19,6 @@ target_link_libraries(
     emailaddressselectionldapdialogplugin
     KF6::I18n
     KPim6::PimCommonAkonadi
+    KPim6::AkonadiContactWidgets
     KF6::TextAddonsWidgets
 )

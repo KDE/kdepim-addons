@@ -36,6 +36,7 @@ target_link_libraries(
     KPim6::MimeTreeParser
     KF6::I18n
     KF6::KIOGui
+    KPim6::AkonadiContactCore
 )
 
 if(BUILD_TESTING)

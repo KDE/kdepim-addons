@@ -33,6 +33,7 @@ target_link_libraries(
     KF6::XmlGui
     KF6::Contacts
     KPim6::AkonadiContactWidgets
+    KF6::KIOCore
     Gpgmepp
     KF6::TextAddonsWidgets
     QGpgmeQt6

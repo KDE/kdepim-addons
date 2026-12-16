@@ -32,5 +32,6 @@ target_link_libraries(
     KF6::XmlGui
     KF6::Contacts
     KF6::JobWidgets
+    KF6::KIOCore
     KPim6::AkonadiCore
 )

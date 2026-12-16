@@ -18,6 +18,7 @@ target_sources(
 target_link_libraries(
     kmail_insertemaileditorplugin
     KPim6::MessageComposer
+    KPim6::AkonadiContactWidgets
     KF6::XmlGui
     KF6::I18n
     KF6::TextAddonsWidgets
