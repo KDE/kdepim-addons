@@ -5,7 +5,6 @@ Dependencies:
  - 'on': ['Linux', 'FreeBSD', 'Windows']
    'require':
     'frameworks/extra-cmake-modules': '@latest-kf6'
-    'frameworks/kholidays': '@latest-kf6'
     'frameworks/kio': '@latest-kf6'
     'frameworks/kconfig': '@latest-kf6'
     'frameworks/kconfigwidgets': '@latest-kf6'
@@ -14,7 +13,6 @@ Dependencies:
     'frameworks/kxmlgui': '@latest-kf6'
     'frameworks/kiconthemes': '@latest-kf6'
     'frameworks/kguiaddons': '@latest-kf6'
-    'frameworks/kparts': '@latest-kf6'
     'frameworks/kcalendarcore': '@latest-kf6'
     'frameworks/kcontacts': '@latest-kf6'
     'frameworks/prison': '@latest-kf6'
