@@ -67,5 +67,12 @@ QString KAIChatCalendarPlugin::iconName() const
     return u"office-calendar"_s;
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory KAIChatCalendarPlugin::toolCategory() const
+{
+    return TextToolCategory::Pim;
+}
+#endif
+
 #include "kaichatcalendarplugin.moc"
 #include "moc_kaichatcalendarplugin.cpp"

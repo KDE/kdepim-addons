@@ -72,5 +72,12 @@ TextAutoGenerateText::TextAutoGenerateTextToolPluginJob *KAIChatAddressBookPlugi
     return new KAIChatAddressBookPluginJob(this);
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory KAIChatAddressBookPlugin::toolCategory() const
+{
+    return TextToolCategory::Pim;
+}
+#endif
+
 #include "kaichataddressbookplugin.moc"
 #include "moc_kaichataddressbookplugin.cpp"
