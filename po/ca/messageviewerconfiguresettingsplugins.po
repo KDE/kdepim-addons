@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2026-10-16 09:37+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -310,7 +310,7 @@ msgid "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"
 msgstr ""
 "<qt><a href=\"whatsthis\">Informació sobre el format dels arguments…</a></qt>"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:44
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:45
 #, kde-format
 msgid ""
 "<qt><p><strong>These expressions may be used for the arguments:</strong></"
@@ -319,12 +319,12 @@ msgstr ""
 "<qt><p><strong>Aquestes expressions es poden usar per als arguments:</"
 "strong></p><ul><li>%u - URL emprat per l'ordre</li></ul></qt>"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:55
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:56
 #, kde-format
 msgid "Command line:"
 msgstr "Línia d'ordres:"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:64
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:65
 #, kde-format
 msgid "Executable:"
 msgstr "Executable:"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2022-10-19 09:34+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -362,7 +362,7 @@ msgstr ""
 "apagar as regras de filtragem criadas pelo assistente para voltar ao "
 "comportamento anterior.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -371,26 +371,26 @@ msgstr ""
 "<p>Seleccione por favor as ferramentas a usar na detecção e vá para a página "
 "seguinte.</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, fuzzy, kde-format
 #| msgid "&Mark detected spam messages as read"
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "&Marcar as mensagens de lixo detectadas como lidas"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "Marca as mensagens que foram classificadas como lixo como lidas."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, fuzzy, kde-format
 #| msgid "Move &known spam to:"
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "Mover o lixo &conhecido para:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -399,14 +399,14 @@ msgstr ""
 "A pasta por omissão para as mensagens de lixo é a pasta do lixo, mas poderá "
 "alterar isso na área de pastas abaixo."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, fuzzy, kde-format
 #| msgid "Move &probable spam to:"
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "Mover o lixo &provável para:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -418,14 +418,14 @@ msgstr ""
 "provável. Se não tiver seleccionado uma ferramenta que o suporte, também não "
 "poderá seleccionar qualquer pasta.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, fuzzy, kde-format
 #| msgid "Check messages using the anti-virus tools"
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Classificar as mensagens com as ferramentas anti-vírus"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -438,14 +438,14 @@ msgstr ""
 "normalmente pelas ferramentas, de modo a que os filtros possam reagir a isto "
 "e, por exemplo, possa mover as mensagens com vírus para uma pasta especial."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, fuzzy, kde-format
 #| msgid "Move detected viral messages to the selected folder"
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "Mover as mensagens detectadas com vírus para a pasta seleccionada"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -456,14 +456,14 @@ msgstr ""
 "pasta predefinida. A pasta por omissão é a do lixo, mas você poderá alterar "
 "isto na área das pastas."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, fuzzy, kde-format
 #| msgid "Additionally, mark detected viral messages as read"
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "Para além disso, marcar as mensagens com vírus como lidas"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

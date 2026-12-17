@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-12-13 23:06+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -77,7 +77,7 @@ msgstr "Nahradit existující instanci."
 msgid "List of Tools:"
 msgstr "Seznam nástrojů:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:75
+#: src/apps/akonadimcpprotocolmanager.cpp:78
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Správa informací z Akonadi"
@@ -115,6 +115,7 @@ msgstr "Vytvořit sbírku Akonadi"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:48
 #, kde-format
 msgid "Argument parent_id must be a positive integer"
 msgstr "Argument parent_id musí být kladné celé číslo"
@@ -142,6 +143,7 @@ msgid "Argument name must not contain '/'"
 msgstr "Název argumentu nesmí obsahovat znak '/'"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:44
 #, kde-format
 msgid "Parent collection id must be a positive integer"
 msgstr "ID nadřazené kolekce musí být kladné celé číslo"
@@ -153,6 +155,8 @@ msgid "Collection name must not be empty"
 msgstr "Název sbírky nesmí být prázdný"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:46
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:62
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
 #, kde-format
@@ -160,6 +164,9 @@ msgid "Collection fetch failed: %1"
 msgstr "Načtení sbírky se nezdařilo: %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:73
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:78
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
 #, kde-format
@@ -167,6 +174,7 @@ msgid "Collection %1 not found"
 msgstr "Sbírka %1 nenalezena"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:99
 #, kde-format
 msgid "Collection %1 does not allow creating sub-collections"
 msgstr "Sbírka %1 neumožňuje vytváření podsbírek"
@@ -227,16 +235,19 @@ msgstr "Vytvoření e-mailu se nezdařilo: %1"
 msgid "Tag “%1” created (id: %2)"
 msgstr "Přenos \"%1\" byl vytvořen (ID %2)"
 
-#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
 #, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
-msgid "Akonadi Delete Tag"
-msgstr "Seznam značek Akonadi"
+#| msgid "Akonadi Create Collection"
+msgid "Akonadi Delete Collection"
+msgstr "Vytvořit sbírku Akonadi"
 
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:43
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:48
 #: src/tools/deletecontacttool/deletecontacttool.cpp:47
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
 #: src/tools/editmailtool/editmailtool.cpp:46
@@ -254,6 +265,51 @@ msgstr "Seznam značek Akonadi"
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "ID argumentu musí být kladné celé číslo"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:33
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:41
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
+#, kde-format
+msgid "Collection id must be a positive integer"
+msgstr "ID sbírky musí být kladné celé číslo"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 cannot be deleted"
+msgstr "Sbírku %1 nelze přejmenovat"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 is a special collection and cannot be deleted"
+msgstr "Sbírku %1 nelze přejmenovat"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
+#, kde-format
+msgid "Collection %1 is read-only"
+msgstr "Sbírka %1 je jen pro čtení"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
+#, fuzzy, kde-format
+#| msgid "Collection creation failed: %1"
+msgid "Collection deletion failed: %1"
+msgstr "Vytvoření sbírky se nezdařilo: %1"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
+#, fuzzy, kde-format
+#| msgid "Transport “%1” created (id %2)"
+msgid "Collection “%1” (id: %2) deleted"
+msgstr "Přenos \"%1\" byl vytvořen (ID %2)"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Delete Tag"
+msgstr "Seznam značek Akonadi"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
@@ -291,26 +347,70 @@ msgstr "Seznam značek Akonadi"
 msgid "No tag found"
 msgstr "Žádná značka nenalezena"
 
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi Create Collection"
+msgid "Akonadi Move Collection"
+msgstr "Vytvořit sbírku Akonadi"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "A collection cannot be moved into itself"
+msgstr "Sbírku %1 nelze přejmenovat"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 cannot be moved"
+msgstr "Sbírku %1 nelze přejmenovat"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 is a special collection and cannot be moved"
+msgstr "Sbírku %1 nelze přejmenovat"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
+#, fuzzy, kde-format
+#| msgid "Collection %1 does not allow creating sub-collections"
+msgid "Collection %1 cannot be moved into its own sub-collection %2"
+msgstr "Sbírka %1 neumožňuje vytváření podsbírek"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
+#, fuzzy, kde-format
+#| msgid "Collection %1 does not allow creating sub-collections"
+msgid "Collection %1 does not accept the content of collection %2"
+msgstr "Sbírka %1 neumožňuje vytváření podsbírek"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
+#, fuzzy, kde-format
+#| msgid "Collection %1 is already named “%2”"
+msgid "Collection “%1” is already in collection “%2”"
+msgstr "Sbírka %1 se již jmenuje \"%2\""
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
+#, fuzzy, kde-format
+#| msgid "Collection rename failed: %1"
+msgid "Collection move failed: %1"
+msgstr "Přejmenování sbírky se nezdařilo: %1"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
+#, fuzzy, kde-format
+#| msgid "Collection “%1” created (id: %2) in collection %3"
+msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
+msgstr "Sbírka \"%1\" byla vytvořena (ID: %2) ve sbírce %3"
+
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
 msgid "Akonadi Rename Collection"
 msgstr "Přejmenování sbírky Akonadi"
 
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
-#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
-#, kde-format
-msgid "Collection id must be a positive integer"
-msgstr "ID sbírky musí být kladné celé číslo"
-
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
 #, kde-format
 msgid "Collection %1 cannot be renamed"
 msgstr "Sbírku %1 nelze přejmenovat"
-
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
-#, kde-format
-msgid "Collection %1 is read-only"
-msgstr "Sbírka %1 je jen pro čtení"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
 #, kde-format
@@ -1040,11 +1140,13 @@ msgstr "Neplatný typ ověření \"%1\", očekáván jeden z následujících: %
 msgid "Transport “%1” created (id %2)"
 msgstr "Přenos \"%1\" byl vytvořen (ID %2)"
 
-#: src/tools/deletecontacttool/deletecontacttool.cpp:25
-#, kde-format
-msgid "Delete Contact"
-msgstr "Smazat kontakt"
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
+#, fuzzy, kde-format
+#| msgid "Create Contact Group"
+msgid "Delete Contact Group"
+msgstr "Vytvořit skupinu kontaktů"
 
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
@@ -1062,6 +1164,47 @@ msgstr "Smazat kontakt"
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "ID argumentu musí být celé číslo"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:33
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
+#, kde-format
+msgid "Contact group id must be a positive integer"
+msgstr "ID skupiny kontaktů musí být kladné celé číslo"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
+#, kde-format
+msgid "Contact group fetch failed: %1"
+msgstr "Načtení skupiny kontaktů se nezdařilo: %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
+#, kde-format
+msgid "Contact group %1 not found"
+msgstr "Skupina kontaktů %1 nebyla nalezena"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:57
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
+#, kde-format
+msgid "Item %1 is not a contact group"
+msgstr "Položka %1 není skupina kontaktů"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
+#, fuzzy, kde-format
+#| msgid "Contact group creation failed: %1"
+msgid "Contact group deletion failed: %1"
+msgstr "Vytvoření skupiny kontaktů se nezdařilo: %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
+#, fuzzy, kde-format
+#| msgid "Contact “%1” deleted (item id: %2)"
+msgid "Contact group “%1” deleted (item id: %2)"
+msgstr "Kontakt \"%1\" byl odstraněn (ID položky: %2)"
+
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
+#, kde-format
+msgid "Delete Contact"
+msgstr "Smazat kontakt"
 
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
@@ -1791,26 +1934,6 @@ msgstr "Argument remove_emails musí být pole řetězců"
 #, kde-format
 msgid "No field to update"
 msgstr "Není žádné pole k aktualizaci"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, kde-format
-msgid "Contact group id must be a positive integer"
-msgstr "ID skupiny kontaktů musí být kladné celé číslo"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, kde-format
-msgid "Contact group fetch failed: %1"
-msgstr "Načtení skupiny kontaktů se nezdařilo: %1"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, kde-format
-msgid "Contact group %1 not found"
-msgstr "Skupina kontaktů %1 nebyla nalezena"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, kde-format
-msgid "Item %1 is not a contact group"
-msgstr "Položka %1 není skupina kontaktů"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
 #, kde-format

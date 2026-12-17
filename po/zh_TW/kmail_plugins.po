@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2025-09-22 03:41+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -345,31 +345,31 @@ msgstr ""
 "花一些時間，KMail 會看起來有當機的情形，而您可能會遇到 KMail 的反應不佳的問"
 "題。要回到原先的行為方式，您可以將精靈所建立的過濾器規則刪除。</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
 "page.</p>"
 msgstr "<p>請選擇用來偵測的工具，然後跳到下一頁。</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "將偵測到的垃圾信標記為已讀(&M)"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "將被分類為垃圾信的信件標記為已讀。"
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "將已知的垃圾信移動到(&K)："
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -378,13 +378,13 @@ msgstr ""
 "垃圾信的預設資料夾是垃圾桶資料夾，但您也可以在以下資料夾檢視中改為另一個資料"
 "夾。"
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "將可能是垃圾信的信件移動到(&P)："
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -394,13 +394,13 @@ msgstr ""
 "預設資料夾是收件匣，但您可以在下方的資料夾檢視變更它。<p>不是所有工具都支援"
 "「不確定」的分類。如果您未選取支援它的工具，您也會沒辦法選擇資料夾。</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "用防毒工具檢查信件"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -411,13 +411,13 @@ msgstr ""
 "讓防毒工具檢查您的信件。本精靈將會建立合適的過濾器。通常防毒工具會標記信件，"
 "讓之後的過濾器可以對其進行反應，例如將有毒的信件移動到特別的資料夾。"
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "將偵測為有毒的信件移動到選取的資料夾"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -427,13 +427,13 @@ msgstr ""
 "已建立過濾器來將分類為中毒的信件移動至預先定義的資料夾。預設資料夾是垃圾桶，"
 "但您可以在資料夾檢視中變更它。"
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "另外，也將偵測為病毒的信件標記為已讀"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

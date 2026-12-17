@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -344,44 +344,44 @@ msgstr ""
 "KMail 失去响应的情况，因为反病毒工具操作比较费时；如果想要返回到先前的行为，"
 "您应该考虑删除向导所创建的某些过滤规则。</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
 "page.</p>"
 msgstr "<p>请选择要用于垃圾邮件检测的工具，然后前进到下一页。</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "将检测到的垃圾信件标为已读(&M)"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "将分类为垃圾邮件的信件标为已读。"
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "将已知垃圾邮件移动到(&K)："
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
 "that in the folder view below."
 msgstr "垃圾邮件的默认文件夹是废件箱，但是您可以在下面的文件夹视图中更改。"
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "将可能的垃圾邮件移动到(&P)："
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -392,13 +392,13 @@ msgstr ""
 "工具都支持“不确定”分类。如果您选择的工具不支持此功能，您将无法选择文件夹。</"
 "p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "使用反病毒工具检查信件"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -409,13 +409,13 @@ msgstr ""
 "让反病毒工具检查您的信件。向导会创建适当的过滤器。信件通常先由这些工具作标"
 "记，再让过滤器起作用，最后采取操作，例如，将感染病毒的信件移到特殊的文件夹。"
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "将检测到的病毒信件移至选中的文件夹"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -425,13 +425,13 @@ msgstr ""
 "过滤器已经创建成功，该过滤器会检测信件，将分类成染毒的信件移至预定的文件夹。"
 "默认的文件夹是废件夹，但您可以在文件夹视图中更改。"
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "另外将检测到的染毒邮件标为已读"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2024-07-16 11:31+0200\n"
 "Last-Translator: rasmus rosendahl-kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -354,33 +354,33 @@ msgstr ""
 "tidskrævende. Overvej at slette filterreglerne, der bliver lavet af guiden "
 "for at komme tilbage til den tidligere opførsel.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
 "page.</p>"
 msgstr "<p>Vælg værktøjerne til detektering, og gå til den næste side.</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, fuzzy, kde-format
 #| msgid "&Mark detected spam messages as read"
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "&Markér detekterede spam-breve som læste"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "Markér breve, klassificeret som spam, som læste."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, fuzzy, kde-format
 #| msgid "Move &known spam to:"
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "Flyt &kendt spam til:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -389,14 +389,14 @@ msgstr ""
 "Standardmappe for spam-breve er mappen Papirkurv, men du kan ændre dette i "
 "mappevisningen nedenfor."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, fuzzy, kde-format
 #| msgid "Move &probable spam to:"
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "Flyt &formodet spam til:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -408,14 +408,14 @@ msgstr ""
 "Hvis du ikke har valgt et værktøj med den funktion, kan du heller ikke vælge "
 "en mappe.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, fuzzy, kde-format
 #| msgid "Check messages using the anti-virus tools"
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Tjek breve med anti-virus værktøjer"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -428,14 +428,14 @@ msgstr ""
 "filtre kan reagere på dette og f.eks. flytte breve med virus til en speciel "
 "mappe."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, fuzzy, kde-format
 #| msgid "Move detected viral messages to the selected folder"
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "Flyt breve med detekteret virus til den valgte mappe"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -446,14 +446,14 @@ msgstr ""
 "virusinficerede, og flytte disse til en foruddefineret mappe. Standardmappen "
 "er mappen Papirkurv, men du kan ændre dette i mappevisningen."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, fuzzy, kde-format
 #| msgid "Additionally, mark detected viral messages as read"
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "Markér endvidere detekteret virus-breve som læst"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

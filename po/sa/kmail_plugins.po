@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2024-12-20 21:52+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -352,31 +352,31 @@ msgstr ""
 "उपकरण-सञ्चालनानि प्रायः समयग्राहिणः भवन्ति कृपया पूर्वव्यवहारं प्रति गन्तुं विजार्ड् द्वारा "
 "निर्मितं फ़िल्टर नियमं विलोपयितुं विचारयन्तु ।</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
 "page.</p>"
 msgstr "<p>कृपया अन्वेषणार्थं प्रयोक्तव्यानि साधनानि चित्वा अग्रिमपृष्ठं गच्छन्तु ।</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "&पठितरूपेण स्पैमसन्देशान् चिह्नितवान्"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "ये सन्देशाः स्पैम् इति वर्गीकृताः सन्ति तेषां पठितरूपेण चिह्नं कुर्वन्तु ।"
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "&known spam इत्येतत् स्थानान्तरयन्तु:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -385,13 +385,13 @@ msgstr ""
 "स्पैम् सन्देशानां कृते पूर्वनिर्धारितं पुटं कचरापुटम् अस्ति, परन्तु भवान् अधोलिखिते पुटदृश्ये तत् "
 "परिवर्तयितुं शक्नोति ।"
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "&संभाव्य स्पैम् इत्येतत् स्थानान्तरयन्तु:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -402,13 +402,13 @@ msgstr ""
 "<p> सर्वाणि साधनानि अनिश्चितत्वेन वर्गीकरणस्य समर्थनं न कुर्वन्ति । यदि भवान् समर्थं साधनं "
 "न चिनोति तर्हि भवान् पुटम् अपि चिन्वितुं न शक्नोति ।</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "एण्टी-वायरस-उपकरणानाम् उपयोगेन सन्देशान् पश्यन्तु"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -420,13 +420,13 @@ msgstr ""
 "। सन्देशाः प्रायः साधनैः चिह्निताः भवन्ति येन निम्नलिखित-छिद्रकाः अस्मिन् प्रतिक्रियां दातुं "
 "शक्नुवन्ति तथा च, उदाहरणार्थं, वायरस-सन्देशान् विशेष-पुटं प्रति स्थानान्तरयितुं शक्नुवन्ति ।"
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "ज्ञातान् वायरल् सन्देशान् चयनितपुटे स्थानान्तरयन्तु"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -437,13 +437,13 @@ msgstr ""
 "फ़िल्टरः निर्मितः भवति । पूर्वनिर्धारितं पुटं कचरापुटम् अस्ति, परन्तु भवान् तत् पुटदृश्ये "
 "परिवर्तयितुं शक्नोति ।"
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "तदतिरिक्तं ज्ञातान् वायरलसन्देशान् पठितरूपेण चिह्नितव्यम्"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

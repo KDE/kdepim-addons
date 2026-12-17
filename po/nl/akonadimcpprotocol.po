@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-12-10 15:55+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"PO-Revision-Date: 2026-12-16 15:36+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -79,7 +79,7 @@ msgstr "Vervang een bestaand exemplaar."
 msgid "List of Tools:"
 msgstr "Lijst met hulpmiddelen:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:75
+#: src/apps/akonadimcpprotocolmanager.cpp:78
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Beheer informatie uit Akonadi"
@@ -117,6 +117,7 @@ msgstr "Akonadi Verzameling aanmaken"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:48
 #, kde-format
 msgid "Argument parent_id must be a positive integer"
 msgstr "Argument parent_id moet een positief geheel getal zijn"
@@ -144,6 +145,7 @@ msgid "Argument name must not contain '/'"
 msgstr "Argument naam mag geen '/' bevatten"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:44
 #, kde-format
 msgid "Parent collection id must be a positive integer"
 msgstr "Ouder-verzameling-id moet een positief geheel getal zijn"
@@ -155,6 +157,8 @@ msgid "Collection name must not be empty"
 msgstr "Verzameling-naam mag niet leeg zijn"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:46
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:62
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
 #, kde-format
@@ -162,6 +166,9 @@ msgid "Collection fetch failed: %1"
 msgstr "Verzameling ophalen is mislukt: %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:73
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:78
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
 #, kde-format
@@ -169,6 +176,7 @@ msgid "Collection %1 not found"
 msgstr "Verzameling %1 niet gevonden"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:99
 #, kde-format
 msgid "Collection %1 does not allow creating sub-collections"
 msgstr "Verzameling %1 staat niet toe sub-verzamelingen aan te maken"
@@ -184,17 +192,15 @@ msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "Verzameling “%1” aangemaakt (id %2) in verzameling %3"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Create Tag"
-msgstr "Akonadi Tags weergeven"
+msgstr "Akonadi tag aanmaken"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
-#, fuzzy, kde-format
-#| msgid "Argument name must not be empty"
+#, kde-format
 msgid "Tag name must not be empty"
-msgstr "Argument naam mag niet leeg zijn"
+msgstr "Tagnaam mag niet leeg zijn"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
@@ -206,39 +212,38 @@ msgstr "Ophalen tag is mislukt: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "“%1” deleted (item id: %2)"
+#, kde-format
 msgid "Tag “%1” already exists (id: %2)"
-msgstr "“%1” verwijderd (item-id: %2)"
+msgstr "Tag “%1” bestaat al (id: %2)"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Parent tag %1 not found"
-msgstr "Contactpersoon %1 niet gevonden"
+msgstr "Ouder-tag %1 niet gevonden"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
-#, fuzzy, kde-format
-#| msgid "Mail creation failed: %1"
+#, kde-format
 msgid "Tag creation failed: %1"
-msgstr "E-mail aanmaken is mislukt: %1"
+msgstr "Tag aanmaken is mislukt: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” created (id: %2)"
-msgstr "Transport “%1” aangemaakt (id %2)"
+msgstr "Tag “%1” aangemaakt (id %2)"
 
-#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
 #, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
-msgid "Akonadi Delete Tag"
-msgstr "Akonadi Tags weergeven"
+#| msgid "Akonadi Create Collection"
+msgid "Akonadi Delete Collection"
+msgstr "Akonadi Verzameling aanmaken"
 
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:43
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:48
 #: src/tools/deletecontacttool/deletecontacttool.cpp:47
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
 #: src/tools/editmailtool/editmailtool.cpp:46
@@ -257,31 +262,71 @@ msgstr "Akonadi Tags weergeven"
 msgid "Argument id must be a positive integer"
 msgstr "Argument id moet een positief geheel getal zijn"
 
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:33
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:41
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
+#, kde-format
+msgid "Collection id must be a positive integer"
+msgstr "Verzameling-id moet een positief geheel getal zijn"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 cannot be deleted"
+msgstr "Verzameling %1 kan niet hernoemd worden"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 is a special collection and cannot be deleted"
+msgstr "Verzameling %1 kan niet hernoemd worden"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
+#, kde-format
+msgid "Collection %1 is read-only"
+msgstr "Verzameling %1 is alleen-lezen"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
+#, fuzzy, kde-format
+#| msgid "Collection creation failed: %1"
+msgid "Collection deletion failed: %1"
+msgstr "Verzameling aanmaken is mislukt: %1"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
+#, fuzzy, kde-format
+#| msgid "Tag “%1” (id: %2) deleted"
+msgid "Collection “%1” (id: %2) deleted"
+msgstr "Tag “%1” (id %2) verwijderd"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, kde-format
+msgid "Akonadi Delete Tag"
+msgstr "Akonadi tag verwijderen"
+
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Tag id must be a positive integer"
-msgstr "Mail-id moet een positief geheel getal zijn"
+msgstr "Tag-id moet een positief geheel getal zijn"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Mail %1 not found"
+#, kde-format
 msgid "Tag %1 not found"
-msgstr "E-mail %1 niet gevonden"
+msgstr "Tag %1 niet gevonden"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Contact deletion failed: %1"
+#, kde-format
 msgid "Tag deletion failed: %1"
-msgstr "Contactpersonen verwijderen is mislukt: %1"
+msgstr "Tag verwijderen is mislukt: %1"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” (id: %2) deleted"
-msgstr "Transport “%1” aangemaakt (id %2)"
+msgstr "Tag “%1” (id %2) verwijderd"
 
 #: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
 #, kde-format
@@ -293,26 +338,70 @@ msgstr "Akonadi Tags weergeven"
 msgid "No tag found"
 msgstr "Geen tag gevonden"
 
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi Create Collection"
+msgid "Akonadi Move Collection"
+msgstr "Akonadi Verzameling aanmaken"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "A collection cannot be moved into itself"
+msgstr "Verzameling %1 kan niet hernoemd worden"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 cannot be moved"
+msgstr "Verzameling %1 kan niet hernoemd worden"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 is a special collection and cannot be moved"
+msgstr "Verzameling %1 kan niet hernoemd worden"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
+#, fuzzy, kde-format
+#| msgid "Collection %1 does not allow creating sub-collections"
+msgid "Collection %1 cannot be moved into its own sub-collection %2"
+msgstr "Verzameling %1 staat niet toe sub-verzamelingen aan te maken"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
+#, fuzzy, kde-format
+#| msgid "Collection %1 does not allow creating sub-collections"
+msgid "Collection %1 does not accept the content of collection %2"
+msgstr "Verzameling %1 staat niet toe sub-verzamelingen aan te maken"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
+#, fuzzy, kde-format
+#| msgid "Collection %1 is already named “%2”"
+msgid "Collection “%1” is already in collection “%2”"
+msgstr "Verzameling %1 heeft al de naam “%2”"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
+#, fuzzy, kde-format
+#| msgid "Collection rename failed: %1"
+msgid "Collection move failed: %1"
+msgstr "Verzameling hernoemen is mislukt: %1"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
+#, fuzzy, kde-format
+#| msgid "Collection “%1” created (id: %2) in collection %3"
+msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
+msgstr "Verzameling “%1” aangemaakt (id %2) in verzameling %3"
+
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
 msgid "Akonadi Rename Collection"
 msgstr "Akonadi Hernoem verzameling"
 
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
-#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
-#, kde-format
-msgid "Collection id must be a positive integer"
-msgstr "Verzameling-id moet een positief geheel getal zijn"
-
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
 #, kde-format
 msgid "Collection %1 cannot be renamed"
 msgstr "Verzameling %1 kan niet hernoemd worden"
-
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
-#, kde-format
-msgid "Collection %1 is read-only"
-msgstr "Verzameling %1 is alleen-lezen"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
 #, kde-format
@@ -330,28 +419,24 @@ msgid "Collection %1 renamed from “%2” to “%3”"
 msgstr "Verzameling %1 hernoemd van “%2” naar “%3”"
 
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Rename Collection"
+#, kde-format
 msgid "Akonadi Rename Tag"
-msgstr "Akonadi Hernoem verzameling"
+msgstr "Akonadi tag hernoemen"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Tag %1 is already named “%2”"
-msgstr "Verzameling %1 heeft al de naam “%2”"
+msgstr "Tag %1 heeft al de naam “%2”"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
-#, fuzzy, kde-format
-#| msgid "Tag fetch failed: %1"
+#, kde-format
 msgid "Tag rename failed: %1"
-msgstr "Ophalen tag is mislukt: %1"
+msgstr "Tag hernoemen is mislukt: %1"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
-#, fuzzy, kde-format
-#| msgid "Collection %1 renamed from “%2” to “%3”"
+#, kde-format
 msgid "Tag %1 renamed from “%2” to “%3”"
-msgstr "Verzameling %1 hernoemd van “%2” naar “%3”"
+msgstr "Tag %1 hernoemd van “%2” naar “%3”"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -1032,11 +1117,13 @@ msgstr "Ongeldig authentication_type “%1”, verwacht één van: %2"
 msgid "Transport “%1” created (id %2)"
 msgstr "Transport “%1” aangemaakt (id %2)"
 
-#: src/tools/deletecontacttool/deletecontacttool.cpp:25
-#, kde-format
-msgid "Delete Contact"
-msgstr "Contactpersoon verwijderen"
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
+#, fuzzy, kde-format
+#| msgid "Create Contact Group"
+msgid "Delete Contact Group"
+msgstr "Contactgroep aanmaken"
 
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
@@ -1054,6 +1141,47 @@ msgstr "Contactpersoon verwijderen"
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "Argument id moet een geheel getal zijn"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:33
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
+#, kde-format
+msgid "Contact group id must be a positive integer"
+msgstr "Contactpersoongroeps-id moet een positief geheel getal zijn"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
+#, kde-format
+msgid "Contact group fetch failed: %1"
+msgstr "Contactpersonengroep ophalen is mislukt: %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
+#, kde-format
+msgid "Contact group %1 not found"
+msgstr "Contactpersonengroep %1 niet gevonden"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:57
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
+#, kde-format
+msgid "Item %1 is not a contact group"
+msgstr "Item %1 is geen contactpersonengroep "
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
+#, fuzzy, kde-format
+#| msgid "Contact group creation failed: %1"
+msgid "Contact group deletion failed: %1"
+msgstr "Contactgroep aanmaken is mislukt: %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
+#, fuzzy, kde-format
+#| msgid "Contact “%1” deleted (item id: %2)"
+msgid "Contact group “%1” deleted (item id: %2)"
+msgstr "Contactpersoon “%1” verwijderd (item-id: %2)"
+
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
+#, kde-format
+msgid "Delete Contact"
+msgstr "Contactpersoon verwijderen"
 
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
@@ -1784,26 +1912,6 @@ msgstr "Argument remove_emails moeten een array van tekenreeksen zijn"
 #, kde-format
 msgid "No field to update"
 msgstr "Geen veld om bij te werken"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, kde-format
-msgid "Contact group id must be a positive integer"
-msgstr "Contactpersoongroeps-id moet een positief geheel getal zijn"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, kde-format
-msgid "Contact group fetch failed: %1"
-msgstr "Contactpersonengroep ophalen is mislukt: %1"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, kde-format
-msgid "Contact group %1 not found"
-msgstr "Contactpersonengroep %1 niet gevonden"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, kde-format
-msgid "Item %1 is not a contact group"
-msgstr "Item %1 is geen contactpersonengroep "
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
 #, kde-format

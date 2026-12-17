@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2022-11-11 11:18+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -360,7 +360,7 @@ msgstr ""
 "yaratdığı filtr qaydalarının silinməsi əvvəlki tənzimləməni və həmçinin "
 "proqramın işləmə sürətini normal vəziyyətinə qaytaracaqdır.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -368,26 +368,26 @@ msgid ""
 msgstr ""
 "<p>Spam aşkarlanması üçün proqramı seçin və növbəti səhifəyə keçin.</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, fuzzy, kde-format
 #| msgid "&Mark detected spam messages as read"
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "Spam məktubları oxunmuş kimi işarələ&mək"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "Məktublar spam və oxunmuş kimi təsnif edilib."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, fuzzy, kde-format
 #| msgid "Move &known spam to:"
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "Məlum spamı buraya &köçürün:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -396,14 +396,14 @@ msgstr ""
 "Spam məktublar üçün standart qovluq səbət qovluğudur, lakin siz onu "
 "aşağıdakı qovluqlardan birinə dəyişə bilərsiniz."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, fuzzy, kde-format
 #| msgid "Move &probable spam to:"
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "&Mümkün spamı buraya köçürün:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -415,14 +415,14 @@ msgstr ""
 "alətlər təsnifatı dəstəkləmir. Əgər lazımi bir vasitəniz yoxdursa bir qovluq "
 "seçə bilməzsiniz.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, fuzzy, kde-format
 #| msgid "Check messages using the anti-virus tools"
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Antivirus vasitələrindən istifadə edərək məktubları yoxlayın"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -435,14 +435,14 @@ msgstr ""
 "aşağıdakı süzgəclər buna görə davranacaqdır, məsələn, virus olan məktubları "
 "xüsusi qovluğa köçürəcəkdir."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, fuzzy, kde-format
 #| msgid "Move detected viral messages to the selected folder"
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "Aşkarlanmış viruslu məktublar seçilmiş qovluğa köçürülsün"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -453,14 +453,14 @@ msgstr ""
 "əvvəlcədən yaradılmış uyğun qovluğa köçürür. Standart qovluq səbət "
 "qovluğudur, lakin siz onu aşağıdakı qovluqlardan birinə dəyişə bilərsiniz."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, fuzzy, kde-format
 #| msgid "Additionally, mark detected viral messages as read"
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "Əlavə olaraq virus aşkarlanmış məktubları oxunmuş kimi işarələyin"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

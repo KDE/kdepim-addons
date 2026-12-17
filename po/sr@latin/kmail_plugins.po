@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2017-02-11 11:14+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -360,7 +360,7 @@ msgstr ""
 "želite da vratite prethodno ponašanje, možete obrisati filterska pravila "
 "koja je čarobnjak napravio.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -369,26 +369,26 @@ msgstr ""
 "<p>Izaberite alatke koji će se koristiti za otkrivanje spama i idite na "
 "sledeću stranicu.</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, fuzzy, kde-format
 #| msgid "&Mark detected spam messages as read"
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "&Označi prepoznate spam poruke kao pročitane"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "Označava kao pročitane poruke zavedene kao spam."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, fuzzy, kde-format
 #| msgid "Move &known spam to:"
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "Premesti &siguran spam u:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -397,14 +397,14 @@ msgstr ""
 "Spam poruke se podrazumevano šalju u fasciklu smeća, ali to možete izmeniti "
 "u prikazu fascikli ispod."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, fuzzy, kde-format
 #| msgid "Move &probable spam to:"
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "Premesti &mogući spam u:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -416,14 +416,14 @@ msgstr ""
 "Ako niste izabrali alatku koja to može, nećete moći ni da izaberete fasciklu."
 "</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, fuzzy, kde-format
 #| msgid "Check messages using the anti-virus tools"
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Proveravaj poruke protivvirusnim alatkama"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -436,14 +436,14 @@ msgstr ""
 "da reaguju na osnovu toga, tako što, na primer, premeste poruke sa virusima "
 "u posebnu fasciklu."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, fuzzy, kde-format
 #| msgid "Move detected viral messages to the selected folder"
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "Premesti poruke prepoznate kao zaražene u izabranu fasciklu"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -454,14 +454,14 @@ msgstr ""
 "u predefinisanu fasciklu. Podrazumevana je fascikla smeća, ali to možete "
 "promeniti u prikazu fascikli."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, fuzzy, kde-format
 #| msgid "Additionally, mark detected viral messages as read"
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "Dodatno, označi pročitanim poruke prepoznate kao zaražene"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

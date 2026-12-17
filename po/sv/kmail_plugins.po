@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2025-09-17 16:58+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -353,7 +353,7 @@ msgstr ""
 "ofta tar lång tid. Överväg då att ta bort filterreglerna som guiden skapat "
 "för att återfå tidigare beteende.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -362,24 +362,24 @@ msgstr ""
 "<p>Välj verktygen som ska användas för detektering och gå till nästa sida.</"
 "p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "&Markera detekterad skräppost som läst"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "Markera brev klassificerade som skräppost som lästa."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "Flytta &känd skräppost till:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -388,13 +388,13 @@ msgstr ""
 "Förvald korg för skräppost är papperskorgen, men du kan ändra det i korgvyn "
 "nedan."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "Flytta trolig skräp&post till:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -405,13 +405,13 @@ msgstr ""
 "verktyg stöder inte klassificering som osäker. Om du inte har valt ett "
 "verktyg med möjligheten, kan du inte heller välja en korg.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Kontrollera brev med verktyg för borttagning av virus"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -424,13 +424,13 @@ msgstr ""
 "filter kan reagera på detta, och t.ex. flytta brev med virus till en "
 "särskild korg."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "Flytta upptäckta brev med virus till vald korg"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -441,13 +441,13 @@ msgstr ""
 "och flytta breven till en fördefinierad korg skapas. Standardkorgen är "
 "papperskorgen, men du kan ändra det i korgvyn."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "Markera dessutom upptäckta brev med virus som lästa"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2026-11-23 17:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -302,7 +302,7 @@ msgctxt "@label:textbox"
 msgid "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"
 msgstr "<qt><a href=\"whatsthis1\">Argüman biçim bilgisi…</a></qt>"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:44
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:45
 #, kde-format
 msgid ""
 "<qt><p><strong>These expressions may be used for the arguments:</strong></"
@@ -311,12 +311,12 @@ msgstr ""
 "<qt><p><strong>Bu ifadeler, şu argümanlar için kullanılabilir::</strong></"
 "p><ul><li>%u - komutun kullandığı url</li></ul></qt>"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:55
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:56
 #, kde-format
 msgid "Command line:"
 msgstr "Komut satırı:"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:64
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:65
 #, kde-format
 msgid "Executable:"
 msgstr "Yürütülebilir:"

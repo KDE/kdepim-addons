@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2025-09-17 08:44+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -366,7 +366,7 @@ msgstr ""
 "règles de filtrage créées par l'assistant pour revenir au comportement "
 "précédent.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -375,25 +375,25 @@ msgstr ""
 "<p>Veuillez sélectionner l'outil à utiliser pour la détection et continuer à "
 "la page suivante.</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "&Marquer les messages indésirables détectés comme lus"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr ""
 "Marque comme « Lu » les messages qui ont été classés comme indésirables."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "Déplacer les messages indésirables identi&fiés vers :"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -402,13 +402,13 @@ msgstr ""
 "Le dossier par défaut pour les indésirables est la corbeille, mais vous "
 "pouvez changer cela dans la vue de dossier ci-dessous."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "Déplacer les messages indésirables &probables vers :"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -420,13 +420,13 @@ msgstr ""
 "en charge la classification comme incertain. Si vous n'avez pas sélectionné "
 "un outil avec cette capacité, vous ne pouvez pas choisir de dossier.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Vérifier les messages en utilisant les outils d'antivirus"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -439,14 +439,14 @@ msgstr ""
 "afin que les filtres ensuite puissent réagir, par exemple en déplaçant les "
 "messages infectés dans un dossier spécial."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr ""
 "Déplacer les messages détectés comme infectés vers le dossier sélectionné"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -457,13 +457,13 @@ msgstr ""
 "messages dans un dossier prédéfini a été créé. Le dossier par défaut est la "
 "corbeille, mais vous pouvez changer cela dans la vue de dossier."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "De plus, marquer les messages détectés comme infectés comme lus"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

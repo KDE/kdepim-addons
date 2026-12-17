@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2025-09-16 19:05+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -352,7 +352,7 @@ msgstr ""
 "استجابة «بريدك» لأنّ عمليّات أداة مضادّ الفيروسات مستهلكة للوقت، فرجاءً خُذ بعين "
 "الاعتبار حذف قواعد التّرشيح التي أنشأها المرشد لتعود إلى السّلوك السّابق.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -360,24 +360,24 @@ msgid ""
 msgstr ""
 "<p>رجاءً اختر الأدوات التي ستُستخدم في الاكتشاف وتابع إلى الصّفحة التّالية.</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "&علّم رسائل السّخام المُكتشفة بمقروءة"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "علّم الرّسائل التي اعتُبرت سخامًا بمقروءة."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "انقل السّ&خام المعروف إلى:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -386,13 +386,13 @@ msgstr ""
 "المجلّد المبدئيّ لرسائل السّخام في مجلّد المهملات، ولكن يمكنك تغييره في عرض "
 "المجلّد أدناه."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "انقل السّخام المُح&تمل إلى:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -403,13 +403,13 @@ msgstr ""
 "<p>لا تدعم كلّ الأدوات اعتبار الرّسائل بأنّها غير موثوقة. إن لم تحدّد أداة قادرة "
 "على ذلك، لن تستطيع تحديد مجلّد أيضًا.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "افحص الرّسائل باستخدام أدوات مضادّات السّخام"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -421,13 +421,13 @@ msgstr ""
 "غالبًا ستعلّم الأدواتُ الرّسائل لتتفاعل معها المرشّحات الآتية ومثلًا تنقل رسائل "
 "الفيروسات إلى مجلّد خاصّ."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "انقل الرّسائل الفيروسيّة إلى المجلّد المحدّد"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -438,13 +438,13 @@ msgstr ""
 "إلى مجلّد معرّف مسبقًا. المجلّد المبدئيّ هو مجلّد المهملات، ولكن يمكنك تغيير ذلك "
 "من منظور المجلّد."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "أيضًا، علّم رسائل السّخام الفيروسيّة المُكتشفة كمقروءة"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

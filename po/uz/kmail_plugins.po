@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2026-12-15 09:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -352,7 +352,7 @@ msgstr ""
 "vositalarining amallari odatda köp vaqt oladi; avvalgi holatga qaytiş uçun "
 "usta yaratgan filtr qoidalarini öçirişni öylab köring.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -361,24 +361,24 @@ msgstr ""
 "<p>Iltimos, aniqlaş uçun işlatiladigan vositalarni tanlang va keyingi "
 "sahifaga öting.</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "Aniqlangan spam xabarlarni öqilgan deb &belgilaş"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "Spam deb tasniflangan xabarlarni öqilgan deb belgilaş."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "&Maʼlum spamni şu yerga köçiriş:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -387,13 +387,13 @@ msgstr ""
 "Spam xabarlar uçun andoza jild — çiqindilar jildi, ammo buni quyidagi "
 "jildlar körinişida özgartirişingiz mumkin."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "&Ehtimoliy spamni şu yerga köçiriş:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -405,13 +405,13 @@ msgstr ""
 "quvvatlamaydi. Agar bunga qodir vositani tanlamagan bölsangiz, jildni ham "
 "tanlay olmaysiz.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Xabarlarni antivirus vositalari yordamida tekşiriş"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -424,13 +424,13 @@ msgstr ""
 "belgilanadi, şunda keyingi filtrlar bunga javoban, masalan, virusli "
 "xabarlarni maxsus jildga köçirişi mumkin."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "Aniqlangan virusli xabarlarni tanlangan jildga köçiriş"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -441,13 +441,13 @@ msgstr ""
 "oldindan belgilangan jildga köçiruvçi filtr yaratiladi. Andoza jild — "
 "çiqindilar jildi, ammo buni jildlar körinişida özgartirişingiz mumkin."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "Qöşimça ravişda, aniqlangan virusli xabarlarni öqilgan deb belgilaş"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

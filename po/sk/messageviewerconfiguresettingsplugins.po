@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messageviewerconfiguresettingsplugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -298,7 +298,7 @@ msgctxt "@label:textbox"
 msgid "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"
 msgstr "<qt><a href=\"whatsthis1\">Informácie o formáte argumentov…</a></qt>"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:44
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:45
 #, kde-format
 msgid ""
 "<qt><p><strong>These expressions may be used for the arguments:</strong></"
@@ -307,12 +307,12 @@ msgstr ""
 "<qt><p><strong>Tieto výrazy sa môžu použiť pre argumenty:</strong></"
 "p><ul><li>%u - url použitá príkazom</li></ul></qt>"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:55
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:56
 #, kde-format
 msgid "Command line:"
 msgstr "Príkazový riadok:"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:64
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:65
 #, kde-format
 msgid "Executable:"
 msgstr "Spustiteľný súbor:"

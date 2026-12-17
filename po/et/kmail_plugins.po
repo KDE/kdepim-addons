@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2019-12-18 19:30+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -355,7 +355,7 @@ msgstr ""
 "töös, sest viirustevastased vahendid nõuavad tavaliselt tööks tublisti aega. "
 "Kui see sind häirib, võid nõustaja loodud filtrireeglid kustutada.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -364,26 +364,26 @@ msgstr ""
 "<p>Palun vali tööriistad, mida soovid kasutada, ning liigu järgmisele "
 "leheküljele.</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, fuzzy, kde-format
 #| msgid "&Mark detected spam messages as read"
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "Tuvastatud rämpspost &märgitakse loetuks"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "Rämpspostiks klassifitseeritud kirjad märgitakse loetuks."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, fuzzy, kde-format
 #| msgid "Move &known spam to:"
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "&Kindel rämpspost liigutatakse kausta:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -392,14 +392,14 @@ msgstr ""
 "Vaikimisi on rämpspostile mõeldud prügikast, kuid sa võid kaustavaates "
 "valida ka mõne muu kausta."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, fuzzy, kde-format
 #| msgid "Move &probable spam to:"
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "Arvatav rämps&post liigutatakse kausta:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -411,14 +411,14 @@ msgstr ""
 "klassifitseerimist arvatavaks rämpspostiks. Kui sa ei ole sellist tööriista "
 "valinud, ei saa sa siin ka kausta valida.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, fuzzy, kde-format
 #| msgid "Check messages using the anti-virus tools"
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Kirjad märgitakse viirusi sisaldavaks vastavate tööriistadega"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -431,14 +431,14 @@ msgstr ""
 "et järgmised filtrid saaks oma töö ära teha ja näiteks suunata viirusi "
 "sisaldavad kirjad mõnda spetsiaalsesse kausta."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, fuzzy, kde-format
 #| msgid "Move detected viral messages to the selected folder"
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "Leitud viirusekirjad liigutatakse valitud kausta"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -449,14 +449,14 @@ msgstr ""
 "need eelnevalt määratud kausta. Vaikimisi on selleks prügikasti-kaust, kuid "
 "sa võid seda vastavalt vajadusele ja soovile muuta."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, fuzzy, kde-format
 #| msgid "Additionally, mark detected viral messages as read"
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "Tuvastatud viirusi sisaldavad kirjad märgitakse loetuks"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2025-09-16 03:55+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -355,31 +355,31 @@ msgstr ""
 "როგორც წესი, შრომატევადია; გთხოვთ, გაითვალისწინოთ ოსტატის მიერ შექმნილი "
 "ფილტრის წესების წაშლა, რომ დაუბრუნდეთ ყოფილ ქცევას.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
 "page.</p>"
 msgstr "<p>აირჩიეთ აღმომჩენი პროგრამები და გადადით შემდეგ გვერდზე.</p>"
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "&აღმოჩენილი სპამ-შეტყობინებების წაკითხულად მონიშვნა"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "სპამად მონიშნული შეტყობინებების წაკითხულად მონიშვნა."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "&ცნობილი სპამის გადატანა საქაღალდეში:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -388,13 +388,13 @@ msgstr ""
 "ნაგულისხმევი საქაღალდე სპამ-შეტყობინებებისთვის ნაგვის ყუთია, მაგრამ მისი "
 "შეცვლა ქვემოთ შეგიძლიათ."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "&დიდი ალბათობით სპამის გადატანა საქაღალდეში:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -405,13 +405,13 @@ msgstr ""
 "შეგიძლიათ.<p>ყველა პროგრამას საეჭვოდ კლასიფიკაციის მხარდაჭერა არ გააჩნია. თუ "
 "შესაბამისი პროგრამა არ აგირჩევიათ, საქაღალდესაც ვერ აირჩევთ.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "შეტყობინების შემოწმება ანტივირუსით"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -424,13 +424,13 @@ msgstr ""
 "ბოლოში არსებულმა პროგრამებმა ზომები მიიღონ, მაგალითად ვირუსიანი შეტყობინების "
 "სპეციალურ საქაღალდეში გადატანით."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "ვირუსიანი შეტყობინებების მითითებულ საქაღალდეში გადატანა"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -441,13 +441,13 @@ msgstr ""
 "წინასწარ მითითებულ საქაღალდეში გადაიტანს. ნაგულისხმევად ეს საქაღალდე ნაგვის "
 "ყუთია, მაგრამ ეს შეგიძლიათ შეცვალოთ."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "დამატებით, ვირუსიანი შეტყობინებების წაკითხულად მონიშვნა"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

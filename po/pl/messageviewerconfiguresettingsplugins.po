@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2024-08-03 11:42+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
@@ -302,7 +302,7 @@ msgctxt "@label:textbox"
 msgid "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"
 msgstr "<qt><a href=\"whatsthis1\">Szczegóły formatu argumentu…</a></qt>"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:44
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:45
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt><p><strong>These expressions may be used for the arguments:</strong></"
@@ -314,12 +314,12 @@ msgstr ""
 "<qt><p><strong>Tych wyrażeń można użyć jako argumentów:</strong></p><ul><li>"
 "%u - adres url używany przez polecenie</li></ul></strong></p></qt>"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:55
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:56
 #, kde-format
 msgid "Command line:"
 msgstr "Polecenie:"
 
-#: openurlwith/openurlwithconfigurecreatewidget.cpp:64
+#: openurlwith/openurlwithconfigurecreatewidget.cpp:65
 #, kde-format
 msgid "Executable:"
 msgstr "Plik wykonywalny:"

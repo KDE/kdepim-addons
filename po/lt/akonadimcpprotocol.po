@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-12-06 01:07+0000\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -74,7 +74,7 @@ msgstr ""
 msgid "List of Tools:"
 msgstr ""
 
-#: src/apps/akonadimcpprotocolmanager.cpp:75
+#: src/apps/akonadimcpprotocolmanager.cpp:78
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr ""
@@ -112,6 +112,7 @@ msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:48
 #, kde-format
 msgid "Argument parent_id must be a positive integer"
 msgstr ""
@@ -139,6 +140,7 @@ msgid "Argument name must not contain '/'"
 msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:44
 #, kde-format
 msgid "Parent collection id must be a positive integer"
 msgstr ""
@@ -150,6 +152,8 @@ msgid "Collection name must not be empty"
 msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:46
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:62
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
 #, kde-format
@@ -157,6 +161,9 @@ msgid "Collection fetch failed: %1"
 msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:73
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:78
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
 #, kde-format
@@ -164,6 +171,7 @@ msgid "Collection %1 not found"
 msgstr ""
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:99
 #, kde-format
 msgid "Collection %1 does not allow creating sub-collections"
 msgstr ""
@@ -218,15 +226,18 @@ msgstr ""
 msgid "Tag “%1” created (id: %2)"
 msgstr ""
 
-#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
 #, kde-format
-msgid "Akonadi Delete Tag"
+msgid "Akonadi Delete Collection"
 msgstr ""
 
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:43
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:48
 #: src/tools/deletecontacttool/deletecontacttool.cpp:47
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
 #: src/tools/editmailtool/editmailtool.cpp:46
@@ -243,6 +254,46 @@ msgstr ""
 #: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
 msgid "Argument id must be a positive integer"
+msgstr ""
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:33
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:41
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
+#, kde-format
+msgid "Collection id must be a positive integer"
+msgstr ""
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
+#, kde-format
+msgid "Collection %1 cannot be deleted"
+msgstr ""
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
+#, kde-format
+msgid "Collection %1 is a special collection and cannot be deleted"
+msgstr ""
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
+#, kde-format
+msgid "Collection %1 is read-only"
+msgstr ""
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
+#, kde-format
+msgid "Collection deletion failed: %1"
+msgstr ""
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
+#, kde-format
+msgid "Collection “%1” (id: %2) deleted"
+msgstr ""
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, kde-format
+msgid "Akonadi Delete Tag"
 msgstr ""
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
@@ -277,25 +328,60 @@ msgstr ""
 msgid "No tag found"
 msgstr ""
 
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Move Collection"
+msgstr ""
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
+#, kde-format
+msgid "A collection cannot be moved into itself"
+msgstr ""
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
+#, kde-format
+msgid "Collection %1 cannot be moved"
+msgstr ""
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
+#, kde-format
+msgid "Collection %1 is a special collection and cannot be moved"
+msgstr ""
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
+#, kde-format
+msgid "Collection %1 cannot be moved into its own sub-collection %2"
+msgstr ""
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
+#, kde-format
+msgid "Collection %1 does not accept the content of collection %2"
+msgstr ""
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
+#, kde-format
+msgid "Collection “%1” is already in collection “%2”"
+msgstr ""
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
+#, kde-format
+msgid "Collection move failed: %1"
+msgstr ""
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
+#, kde-format
+msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
+msgstr ""
+
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
 msgid "Akonadi Rename Collection"
 msgstr ""
 
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
-#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
-#, kde-format
-msgid "Collection id must be a positive integer"
-msgstr ""
-
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
 #, kde-format
 msgid "Collection %1 cannot be renamed"
-msgstr ""
-
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
-#, kde-format
-msgid "Collection %1 is read-only"
 msgstr ""
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
@@ -1005,11 +1091,12 @@ msgstr ""
 msgid "Transport “%1” created (id %2)"
 msgstr ""
 
-#: src/tools/deletecontacttool/deletecontacttool.cpp:25
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
 #, kde-format
-msgid "Delete Contact"
+msgid "Delete Contact Group"
 msgstr ""
 
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
@@ -1026,6 +1113,45 @@ msgstr ""
 #: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
 msgid "Argument id must be an integer"
+msgstr ""
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:33
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
+#, kde-format
+msgid "Contact group id must be a positive integer"
+msgstr ""
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
+#, kde-format
+msgid "Contact group fetch failed: %1"
+msgstr ""
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
+#, kde-format
+msgid "Contact group %1 not found"
+msgstr ""
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:57
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
+#, kde-format
+msgid "Item %1 is not a contact group"
+msgstr ""
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
+#, kde-format
+msgid "Contact group deletion failed: %1"
+msgstr ""
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
+#, kde-format
+msgid "Contact group “%1” deleted (item id: %2)"
+msgstr ""
+
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
+#, kde-format
+msgid "Delete Contact"
 msgstr ""
 
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
@@ -1735,26 +1861,6 @@ msgstr ""
 #: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
 #, kde-format
 msgid "No field to update"
-msgstr ""
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, kde-format
-msgid "Contact group id must be a positive integer"
-msgstr ""
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, kde-format
-msgid "Contact group fetch failed: %1"
-msgstr ""
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, kde-format
-msgid "Contact group %1 not found"
-msgstr ""
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, kde-format
-msgid "Item %1 is not a contact group"
 msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173

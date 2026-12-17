@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-12-08 22:18+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -73,7 +73,7 @@ msgstr "取代現存實體。"
 msgid "List of Tools:"
 msgstr "工具列表："
 
-#: src/apps/akonadimcpprotocolmanager.cpp:75
+#: src/apps/akonadimcpprotocolmanager.cpp:78
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "管理來自 Akonadi 的資訊"
@@ -111,6 +111,7 @@ msgstr "Akonadi 建立收藏"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:48
 #, kde-format
 msgid "Argument parent_id must be a positive integer"
 msgstr "參數 parent_id 必須是正整數"
@@ -138,6 +139,7 @@ msgid "Argument name must not contain '/'"
 msgstr "參數 name 不能包含 '/' 字元"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:44
 #, kde-format
 msgid "Parent collection id must be a positive integer"
 msgstr "上層收藏 ID 必須是正整數"
@@ -149,6 +151,8 @@ msgid "Collection name must not be empty"
 msgstr "收藏名稱不能是空的"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:46
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:62
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
 #, kde-format
@@ -156,6 +160,9 @@ msgid "Collection fetch failed: %1"
 msgstr "收藏抓取失敗：%1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:73
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:78
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
 #, kde-format
@@ -163,6 +170,7 @@ msgid "Collection %1 not found"
 msgstr "找不到收藏 %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:99
 #, kde-format
 msgid "Collection %1 does not allow creating sub-collections"
 msgstr "收藏 %1 不允許建立子收藏"
@@ -222,16 +230,19 @@ msgstr "標籤抓取失敗：%1"
 msgid "Tag “%1” created (id: %2)"
 msgstr "收藏「%1」已建立 (ID: %2) 於收藏 %3 內"
 
-#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
 #, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
-msgid "Akonadi Delete Tag"
-msgstr "Akonadi 列出標籤"
+#| msgid "Akonadi Create Collection"
+msgid "Akonadi Delete Collection"
+msgstr "Akonadi 建立收藏"
 
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:43
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:48
 #: src/tools/deletecontacttool/deletecontacttool.cpp:47
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
 #: src/tools/editmailtool/editmailtool.cpp:46
@@ -249,6 +260,51 @@ msgstr "Akonadi 列出標籤"
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "參數 id 必須是正整數"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:33
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:41
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
+#, kde-format
+msgid "Collection id must be a positive integer"
+msgstr "收藏 ID 必須是正整數"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 cannot be deleted"
+msgstr "收藏 %1 無法被重新命名"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 is a special collection and cannot be deleted"
+msgstr "收藏 %1 無法被重新命名"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
+#, kde-format
+msgid "Collection %1 is read-only"
+msgstr "收藏 %1 是唯讀的"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
+#, fuzzy, kde-format
+#| msgid "Collection creation failed: %1"
+msgid "Collection deletion failed: %1"
+msgstr "收藏建立失敗：%1"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
+#, fuzzy, kde-format
+#| msgid "Collection “%1” created (id: %2) in collection %3"
+msgid "Collection “%1” (id: %2) deleted"
+msgstr "收藏「%1」已建立 (ID: %2) 於收藏 %3 內"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, fuzzy, kde-format
+#| msgid "Akonadi List Tags"
+msgid "Akonadi Delete Tag"
+msgstr "Akonadi 列出標籤"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
@@ -285,26 +341,70 @@ msgstr "Akonadi 列出標籤"
 msgid "No tag found"
 msgstr "找不到標籤"
 
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi Create Collection"
+msgid "Akonadi Move Collection"
+msgstr "Akonadi 建立收藏"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "A collection cannot be moved into itself"
+msgstr "收藏 %1 無法被重新命名"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 cannot be moved"
+msgstr "收藏 %1 無法被重新命名"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 is a special collection and cannot be moved"
+msgstr "收藏 %1 無法被重新命名"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
+#, fuzzy, kde-format
+#| msgid "Collection %1 does not allow creating sub-collections"
+msgid "Collection %1 cannot be moved into its own sub-collection %2"
+msgstr "收藏 %1 不允許建立子收藏"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
+#, fuzzy, kde-format
+#| msgid "Collection %1 does not allow creating sub-collections"
+msgid "Collection %1 does not accept the content of collection %2"
+msgstr "收藏 %1 不允許建立子收藏"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
+#, fuzzy, kde-format
+#| msgid "Collection %1 is already named “%2”"
+msgid "Collection “%1” is already in collection “%2”"
+msgstr "收藏 %1 已使用名稱「%2」"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
+#, fuzzy, kde-format
+#| msgid "Collection rename failed: %1"
+msgid "Collection move failed: %1"
+msgstr "收藏重新命名失敗：%1"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
+#, fuzzy, kde-format
+#| msgid "Collection “%1” created (id: %2) in collection %3"
+msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
+msgstr "收藏「%1」已建立 (ID: %2) 於收藏 %3 內"
+
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
 msgid "Akonadi Rename Collection"
 msgstr "Akonadi 重新命名收藏"
 
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
-#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
-#, kde-format
-msgid "Collection id must be a positive integer"
-msgstr "收藏 ID 必須是正整數"
-
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
 #, kde-format
 msgid "Collection %1 cannot be renamed"
 msgstr "收藏 %1 無法被重新命名"
-
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
-#, kde-format
-msgid "Collection %1 is read-only"
-msgstr "收藏 %1 是唯讀的"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
 #, kde-format
@@ -1013,11 +1113,12 @@ msgstr ""
 msgid "Transport “%1” created (id %2)"
 msgstr ""
 
-#: src/tools/deletecontacttool/deletecontacttool.cpp:25
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
 #, kde-format
-msgid "Delete Contact"
+msgid "Delete Contact Group"
 msgstr ""
 
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
@@ -1034,6 +1135,50 @@ msgstr ""
 #: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
 msgid "Argument id must be an integer"
+msgstr ""
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:33
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
+#, fuzzy, kde-format
+#| msgid "Collection id must be a positive integer"
+msgid "Contact group id must be a positive integer"
+msgstr "收藏 ID 必須是正整數"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
+#, fuzzy, kde-format
+#| msgid "Collection fetch failed: %1"
+msgid "Contact group fetch failed: %1"
+msgstr "收藏抓取失敗：%1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
+#, fuzzy, kde-format
+#| msgid "Collection %1 not found"
+msgid "Contact group %1 not found"
+msgstr "找不到收藏 %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:57
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
+#, kde-format
+msgid "Item %1 is not a contact group"
+msgstr ""
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
+#, fuzzy, kde-format
+#| msgid "Collection creation failed: %1"
+msgid "Contact group deletion failed: %1"
+msgstr "收藏建立失敗：%1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
+#, fuzzy, kde-format
+#| msgid "Collection “%1” created (id: %2) in collection %3"
+msgid "Contact group “%1” deleted (item id: %2)"
+msgstr "收藏「%1」已建立 (ID: %2) 於收藏 %3 內"
+
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
+#, kde-format
+msgid "Delete Contact"
 msgstr ""
 
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
@@ -1745,29 +1890,6 @@ msgstr "參數 name 必須是字串"
 #: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
 #, kde-format
 msgid "No field to update"
-msgstr ""
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Collection id must be a positive integer"
-msgid "Contact group id must be a positive integer"
-msgstr "收藏 ID 必須是正整數"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, fuzzy, kde-format
-#| msgid "Collection fetch failed: %1"
-msgid "Contact group fetch failed: %1"
-msgstr "收藏抓取失敗：%1"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, fuzzy, kde-format
-#| msgid "Collection %1 not found"
-msgid "Contact group %1 not found"
-msgstr "找不到收藏 %1"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, kde-format
-msgid "Item %1 is not a contact group"
 msgstr ""
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173

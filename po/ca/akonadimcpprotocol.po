@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-12-10 10:24+0100\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"PO-Revision-Date: 2026-12-16 16:53+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -76,7 +76,7 @@ msgstr "Substitueix una instància existent."
 msgid "List of Tools:"
 msgstr "Llista d'eines:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:75
+#: src/apps/akonadimcpprotocolmanager.cpp:78
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Gestiona la informació de l'Akonadi"
@@ -114,6 +114,7 @@ msgstr "Creació de col·lecció de l'Akonadi"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:48
 #, kde-format
 msgid "Argument parent_id must be a positive integer"
 msgstr "L'argument «parent_id» ha de ser un enter positiu"
@@ -132,7 +133,7 @@ msgstr "L'argument «name» ha de ser una cadena"
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:51
 #, kde-format
 msgid "Argument name must not be empty"
-msgstr "L'argument «name» no pot ser buit"
+msgstr "L'argument «name» no pot estar buit"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:53
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:57
@@ -141,6 +142,7 @@ msgid "Argument name must not contain '/'"
 msgstr "L'argument «name» no pot contenir «/»"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:44
 #, kde-format
 msgid "Parent collection id must be a positive integer"
 msgstr "L'«id» de la col·lecció pare ha de ser un enter positiu"
@@ -149,9 +151,11 @@ msgstr "L'«id» de la col·lecció pare ha de ser un enter positiu"
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
 #, kde-format
 msgid "Collection name must not be empty"
-msgstr "El nom de la col·lecció no pot ser buit"
+msgstr "El nom de la col·lecció no pot estar buit"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:46
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:62
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
 #, kde-format
@@ -159,6 +163,9 @@ msgid "Collection fetch failed: %1"
 msgstr "Ha fallat la recuperació de la col·lecció: %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:73
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:78
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
 #, kde-format
@@ -166,6 +173,7 @@ msgid "Collection %1 not found"
 msgstr "No s'ha trobat la col·lecció %1"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:99
 #, kde-format
 msgid "Collection %1 does not allow creating sub-collections"
 msgstr "La col·lecció %1 no permet crear subcol·leccions"
@@ -181,17 +189,15 @@ msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "S'ha creat la col·lecció «%1» (ID: %2) en la col·lecció %3"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Create Tag"
-msgstr "Llista d'etiquetes de l'Akonadi"
+msgstr "Creació d'etiqueta de l'Akonadi"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
-#, fuzzy, kde-format
-#| msgid "Argument name must not be empty"
+#, kde-format
 msgid "Tag name must not be empty"
-msgstr "L'argument «name» no pot ser buit"
+msgstr "El nom de l'etiqueta no pot estar buit"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
@@ -203,39 +209,38 @@ msgstr "Ha fallat la recuperació d'etiquetes: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "“%1” deleted (item id: %2)"
+#, kde-format
 msgid "Tag “%1” already exists (id: %2)"
-msgstr "S'ha suprimit «%1» (ID d'element: %2)"
+msgstr "L'etiqueta «%1» ja existeix (ID: %2)"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Parent tag %1 not found"
-msgstr "No s'ha trobat el contacte %1"
+msgstr "No s'ha trobat l'etiqueta pare %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
-#, fuzzy, kde-format
-#| msgid "Mail creation failed: %1"
+#, kde-format
 msgid "Tag creation failed: %1"
-msgstr "Ha fallat la creació del correu: %1"
+msgstr "Ha fallat la creació de l'etiqueta: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” created (id: %2)"
-msgstr "S'ha creat el transport «%1» (ID %2)"
+msgstr "S'ha creat l'etiqueta «%1» (ID: %2)"
 
-#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
 #, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
-msgid "Akonadi Delete Tag"
-msgstr "Llista d'etiquetes de l'Akonadi"
+#| msgid "Akonadi Create Collection"
+msgid "Akonadi Delete Collection"
+msgstr "Creació de col·lecció de l'Akonadi"
 
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:43
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:48
 #: src/tools/deletecontacttool/deletecontacttool.cpp:47
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
 #: src/tools/editmailtool/editmailtool.cpp:46
@@ -254,31 +259,71 @@ msgstr "Llista d'etiquetes de l'Akonadi"
 msgid "Argument id must be a positive integer"
 msgstr "L'argument «id» ha de ser un enter positiu"
 
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:33
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:41
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
+#, kde-format
+msgid "Collection id must be a positive integer"
+msgstr "L'«id» de la col·lecció ha de ser un enter positiu"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 cannot be deleted"
+msgstr "La col·lecció %1 no es pot canviar de nom"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 is a special collection and cannot be deleted"
+msgstr "La col·lecció %1 no es pot canviar de nom"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
+#, kde-format
+msgid "Collection %1 is read-only"
+msgstr "La col·lecció %1 només és de lectura"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
+#, fuzzy, kde-format
+#| msgid "Collection creation failed: %1"
+msgid "Collection deletion failed: %1"
+msgstr "Ha fallat la creació de la col·lecció: %1"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
+#, fuzzy, kde-format
+#| msgid "Tag “%1” (id: %2) deleted"
+msgid "Collection “%1” (id: %2) deleted"
+msgstr "S'ha suprimit l'etiqueta «%1» (ID: %2)"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, kde-format
+msgid "Akonadi Delete Tag"
+msgstr "Supressió d'etiqueta de l'Akonadi"
+
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Tag id must be a positive integer"
-msgstr "L'«id del correu» ha de ser un enter positiu"
+msgstr "L'«id» de l'etiqueta ha de ser un enter positiu"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Mail %1 not found"
+#, kde-format
 msgid "Tag %1 not found"
-msgstr "No s'ha trobat el correu %1"
+msgstr "No s'ha trobat l'etiqueta %1"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Contact deletion failed: %1"
+#, kde-format
 msgid "Tag deletion failed: %1"
-msgstr "Ha fallat la supressió del contacte: %1"
+msgstr "Ha fallat la supressió de l'etiqueta: %1"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” (id: %2) deleted"
-msgstr "S'ha creat el transport «%1» (ID %2)"
+msgstr "S'ha suprimit l'etiqueta «%1» (ID: %2)"
 
 #: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
 #, kde-format
@@ -290,26 +335,70 @@ msgstr "Llista d'etiquetes de l'Akonadi"
 msgid "No tag found"
 msgstr "No s'ha trobat cap etiqueta"
 
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Akonadi Create Collection"
+msgid "Akonadi Move Collection"
+msgstr "Creació de col·lecció de l'Akonadi"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "A collection cannot be moved into itself"
+msgstr "La col·lecció %1 no es pot canviar de nom"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 cannot be moved"
+msgstr "La col·lecció %1 no es pot canviar de nom"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
+#, fuzzy, kde-format
+#| msgid "Collection %1 cannot be renamed"
+msgid "Collection %1 is a special collection and cannot be moved"
+msgstr "La col·lecció %1 no es pot canviar de nom"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
+#, fuzzy, kde-format
+#| msgid "Collection %1 does not allow creating sub-collections"
+msgid "Collection %1 cannot be moved into its own sub-collection %2"
+msgstr "La col·lecció %1 no permet crear subcol·leccions"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
+#, fuzzy, kde-format
+#| msgid "Collection %1 does not allow creating sub-collections"
+msgid "Collection %1 does not accept the content of collection %2"
+msgstr "La col·lecció %1 no permet crear subcol·leccions"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
+#, fuzzy, kde-format
+#| msgid "Collection %1 is already named “%2”"
+msgid "Collection “%1” is already in collection “%2”"
+msgstr "La col·lecció %1 ja té el nom «%2»"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
+#, fuzzy, kde-format
+#| msgid "Collection rename failed: %1"
+msgid "Collection move failed: %1"
+msgstr "Ha fallat el canvi de nom de la col·lecció: %1"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
+#, fuzzy, kde-format
+#| msgid "Collection “%1” created (id: %2) in collection %3"
+msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
+msgstr "S'ha creat la col·lecció «%1» (ID: %2) en la col·lecció %3"
+
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
 msgid "Akonadi Rename Collection"
 msgstr "Canvi de nom de col·lecció de l'Akonadi"
 
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
-#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
-#, kde-format
-msgid "Collection id must be a positive integer"
-msgstr "L'«id» de la col·lecció ha de ser un enter positiu"
-
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
 #, kde-format
 msgid "Collection %1 cannot be renamed"
 msgstr "La col·lecció %1 no es pot canviar de nom"
-
-#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
-#, kde-format
-msgid "Collection %1 is read-only"
-msgstr "La col·lecció %1 només és de lectura"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
 #, kde-format
@@ -327,28 +416,24 @@ msgid "Collection %1 renamed from “%2” to “%3”"
 msgstr "La col·lecció %1 s'ha canviat de nom de «%2» a «%3»"
 
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Rename Collection"
+#, kde-format
 msgid "Akonadi Rename Tag"
-msgstr "Canvi de nom de col·lecció de l'Akonadi"
+msgstr "Canvi de nom d'etiqueta de l'Akonadi"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Tag %1 is already named “%2”"
-msgstr "La col·lecció %1 ja té el nom «%2»"
+msgstr "L'etiqueta %1 ja té el nom «%2»"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
-#, fuzzy, kde-format
-#| msgid "Tag fetch failed: %1"
+#, kde-format
 msgid "Tag rename failed: %1"
-msgstr "Ha fallat la recuperació d'etiquetes: %1"
+msgstr "Ha fallat el canvi de nom de l'etiqueta: %1"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
-#, fuzzy, kde-format
-#| msgid "Collection %1 renamed from “%2” to “%3”"
+#, kde-format
 msgid "Tag %1 renamed from “%2” to “%3”"
-msgstr "La col·lecció %1 s'ha canviat de nom de «%2» a «%3»"
+msgstr "L'etiqueta %1 s'ha canviat de nom de «%2» a «%3»"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -1036,11 +1121,13 @@ msgstr "«authentication_type» «%1» no vàlid, s'esperava un d'entre: %2"
 msgid "Transport “%1” created (id %2)"
 msgstr "S'ha creat el transport «%1» (ID %2)"
 
-#: src/tools/deletecontacttool/deletecontacttool.cpp:25
-#, kde-format
-msgid "Delete Contact"
-msgstr "Suprimeix el contacte"
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
+#, fuzzy, kde-format
+#| msgid "Create Contact Group"
+msgid "Delete Contact Group"
+msgstr "Creació de grup de contactes"
 
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
 #: src/tools/editmailtool/editmailtool.cpp:41
@@ -1058,6 +1145,47 @@ msgstr "Suprimeix el contacte"
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "L'argument «id» ha de ser un enter"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:33
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
+#, kde-format
+msgid "Contact group id must be a positive integer"
+msgstr "L'«id del grup» ha de ser un enter positiu"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
+#, kde-format
+msgid "Contact group fetch failed: %1"
+msgstr "Ha fallat la recuperació del grup de contactes: %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
+#, kde-format
+msgid "Contact group %1 not found"
+msgstr "No s'ha trobat el grup de contactes %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:57
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
+#, kde-format
+msgid "Item %1 is not a contact group"
+msgstr "L'element %1 no és un grup de contactes"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
+#, fuzzy, kde-format
+#| msgid "Contact group creation failed: %1"
+msgid "Contact group deletion failed: %1"
+msgstr "Ha fallat la creació del grup de contactes: %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
+#, fuzzy, kde-format
+#| msgid "Contact “%1” deleted (item id: %2)"
+msgid "Contact group “%1” deleted (item id: %2)"
+msgstr "S'ha suprimit el contacte «%1» (ID d'element: %2)"
+
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
+#, kde-format
+msgid "Delete Contact"
+msgstr "Suprimeix el contacte"
 
 #: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
@@ -1531,7 +1659,7 @@ msgstr "L'argument «carpeta» ha de ser una cadena"
 #: src/tools/movemailtool/movemailtool.cpp:64
 #, kde-format
 msgid "Argument folder must not be empty"
-msgstr "L'argument «carpeta» no pot ser buit"
+msgstr "L'argument «carpeta» no pot estar buit"
 
 #: src/tools/movemailtool/movemailtool.cpp:80
 #: src/tools/movemailtool/movemailtooljob.cpp:52
@@ -1790,26 +1918,6 @@ msgstr "L'argument «remove_emails» ha de ser una matriu de cadenes"
 #, kde-format
 msgid "No field to update"
 msgstr "No hi ha cap camp a actualitzar"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, kde-format
-msgid "Contact group id must be a positive integer"
-msgstr "L'«id del grup» ha de ser un enter positiu"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, kde-format
-msgid "Contact group fetch failed: %1"
-msgstr "Ha fallat la recuperació del grup de contactes: %1"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, kde-format
-msgid "Contact group %1 not found"
-msgstr "No s'ha trobat el grup de contactes %1"
-
-#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, kde-format
-msgid "Item %1 is not a contact group"
-msgstr "L'element %1 no és un grup de contactes"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
 #, kde-format

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 21:23+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2025-09-06 05:55+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -279,7 +279,7 @@ msgctxt "@label:textbox"
 msgid "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"
 msgstr "<qt><a href=\"whatsthis1\">Szczegóły formatu argumentu…</a></qt>"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:49
+#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:50
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt><p><strong>These expressions may be used for the arguments:</strong></"
@@ -303,7 +303,7 @@ msgstr ""
 "- adres pocztowy do odpowiedzi</li><li>%akonadiUrl - adres url akonadi (jako "
 "akonadi:?item=187020)</li></ul></strong></p></qt>"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:72
+#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:73
 #, kde-format
 msgid "Executable:"
 msgstr "Plik wykonywalny:"

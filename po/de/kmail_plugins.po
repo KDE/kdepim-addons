@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail_plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 20:44+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2026-10-18 22:00+0200\n"
 "Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -363,7 +363,7 @@ msgstr ""
 "Löschen der vom Assistenten erstellten Regeln in Erwägung ziehen, um die "
 "normalen Reaktionszeiten wiederherzustellen.</p>"
 
-#: common/antispamwizard.cpp:1034
+#: common/antispamwizard.cpp:1035
 #, kde-format
 msgid ""
 "<p>Please select the tools to be used for the detection and go to the next "
@@ -372,24 +372,24 @@ msgstr ""
 "<p>Bitte wählen Sie die Programme aus, die zur Erkennung verwendet werden "
 "sollen, und gehen Sie dann zur nächsten Seite.</p> "
 
-#: common/antispamwizard.cpp:1058
+#: common/antispamwizard.cpp:1059
 #, kde-format
 msgctxt "@option:check"
 msgid "&Mark detected spam messages as read"
 msgstr "Erkannte unerwünschte Nachrichten als gelesen &markieren"
 
-#: common/antispamwizard.cpp:1059
+#: common/antispamwizard.cpp:1060
 #, kde-format
 msgid "Mark messages which have been classified as spam as read."
 msgstr "Markiert Nachrichten, die als Spam erkannt wurden, als gelesen."
 
-#: common/antispamwizard.cpp:1062
+#: common/antispamwizard.cpp:1063
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &known spam to:"
 msgstr "Erkannte unerwünschte Nachrichten &verschieben nach:"
 
-#: common/antispamwizard.cpp:1064
+#: common/antispamwizard.cpp:1065
 #, kde-format
 msgid ""
 "The default folder for spam messages is the trash folder, but you may change "
@@ -398,13 +398,13 @@ msgstr ""
 "Der Standardordner für unerwünschte Nachrichten ist der Papierkorb. Sie "
 "können unten jedoch auch einen anderen Ordner auswählen."
 
-#: common/antispamwizard.cpp:1077
+#: common/antispamwizard.cpp:1078
 #, kde-format
 msgctxt "@option:check"
 msgid "Move &probable spam to:"
 msgstr "&Eventuell unerwünschte Nachrichten verschieben nach:"
 
-#: common/antispamwizard.cpp:1079
+#: common/antispamwizard.cpp:1080
 #, kde-format
 msgid ""
 "The default folder is the inbox folder, but you may change that in the "
@@ -416,13 +416,13 @@ msgstr ""
 "eine „eventuell“ Markierung. Wenn Sie kein entsprechendes Programm "
 "verwenden, können Sie auch keinen Ordner auswählen.</p>"
 
-#: common/antispamwizard.cpp:1189
+#: common/antispamwizard.cpp:1190
 #, kde-format
 msgctxt "@option:check"
 msgid "Check messages using the anti-virus tools"
 msgstr "Nachrichten mit Anti-Virus-Programmen prüfen"
 
-#: common/antispamwizard.cpp:1191
+#: common/antispamwizard.cpp:1192
 #, kde-format
 msgid ""
 "Let the anti-virus tools check your messages. The wizard will create "
@@ -436,13 +436,13 @@ msgstr ""
 "darauf reagieren und beispielsweise Nachrichten, die Viren enthalten, in "
 "einen besonderen Ordner verschieben können."
 
-#: common/antispamwizard.cpp:1197
+#: common/antispamwizard.cpp:1198
 #, kde-format
 msgctxt "@option:check"
 msgid "Move detected viral messages to the selected folder"
 msgstr "Erkannte Viren-Nachrichten in den ausgewählten Ordner verschieben"
 
-#: common/antispamwizard.cpp:1199
+#: common/antispamwizard.cpp:1200
 #, kde-format
 msgid ""
 "A filter to detect messages classified as virus-infected and to move those "
@@ -453,13 +453,13 @@ msgstr ""
 "wurden, in einen vorgegebenen Ordner verschiebt. Die Standardeinstellung für "
 "den Ordner ist der Papierkorb. Dies können Sie in der Ordneransicht ändern."
 
-#: common/antispamwizard.cpp:1205
+#: common/antispamwizard.cpp:1206
 #, kde-format
 msgctxt "@option:check"
 msgid "Additionally, mark detected viral messages as read"
 msgstr "Erkannte Viren-Nachrichten zusätzlich als gelesen markieren"
 
-#: common/antispamwizard.cpp:1208
+#: common/antispamwizard.cpp:1209
 #, kde-format
 msgid ""
 "Mark messages which have been classified as virus-infected as read, as well "

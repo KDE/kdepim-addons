@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messageviewerplugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 21:23+0000\n"
+"POT-Creation-Date: 2026-12-16 07:02+0000\n"
 "PO-Revision-Date: 2026-12-07 10:31-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -282,7 +282,7 @@ msgid "<qt><a href=\"whatsthis1\">Argument format information…</a></qt>"
 msgstr ""
 "<qt><a href=\"whatsthis1\">Informação do formato do argumento…</a></qt>"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:49
+#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:50
 #, kde-format
 msgid ""
 "<qt><p><strong>These expressions may be used for the arguments:</strong></"
@@ -299,7 +299,7 @@ msgstr ""
 "%inreplyto - o endereço de e-mail de resposta</li><li>%akonadiUrl - a URL do "
 "akonad (ex: akonadi:?item=187020)</li></ul></qt>"
 
-#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:72
+#: externalscriptplugin/configuredialog/viewerpluginexternaleditwidget.cpp:73
 #, kde-format
 msgid "Executable:"
 msgstr "Executável:"
