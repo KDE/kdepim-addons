@@ -20,6 +20,7 @@
 #include "calendareventstool/calendareventstool.h"
 #include "contactgroupexpandtool/contactgroupexpandtool.h"
 #include "contactsearchtool/contactsearchtool.h"
+#include "copymailtool/copymailtool.h"
 #include "createcontactgrouptool/createcontactgrouptool.h"
 #include "createcontacttool/createcontacttool.h"
 #include "createeventtool/createeventtool.h"
@@ -30,6 +31,7 @@
 #include "createtransporttool/createtransporttool.h"
 #include "deletecontactgrouptool/deletecontactgrouptool.h"
 #include "deletecontacttool/deletecontacttool.h"
+#include "deleteidentitytool/deleteidentitytool.h"
 #include "deleteincidencetool/deleteincidencetool.h"
 #include "editmailtool/editmailtool.h"
 #include "forwardmailtool/forwardmailtool.h"
@@ -106,10 +108,12 @@ AkonadiMcpProtocolManager::AkonadiMcpProtocolManager(QObject *parent)
     addTool(std::make_unique<DeleteContactTool>());
     addTool(std::make_unique<DeleteIncidenceTool>());
     addTool(std::make_unique<MoveMailTool>());
+    addTool(std::make_unique<CopyMailTool>());
     addTool(std::make_unique<CreateContactGroupTool>());
     addTool(std::make_unique<CreateTransportTool>());
     addTool(std::make_unique<CreateIdentityTool>());
     addTool(std::make_unique<ModifyIdentityTool>());
+    addTool(std::make_unique<DeleteIdentityTool>());
     addTool(std::make_unique<ListMailTransportTool>());
     addTool(std::make_unique<ListMailFoldersTool>());
     addTool(std::make_unique<AkonadiSyncResourceTool>());

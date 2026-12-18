@@ -8,12 +8,16 @@
 #include "common/toolutils.h"
 #include <Akonadi/CollectionFetchJob>
 #include <Akonadi/CollectionFetchScope>
+#include <Akonadi/ItemCopyJob>
 #include <Akonadi/ItemFetchJob>
 #include <Akonadi/ItemFetchScope>
 #include <Akonadi/ItemMoveJob>
 #include <KLocalizedString>
 #include <KMime/Message>
 #include <QHash>
+#include <QJsonValue>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolArguments>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
 
 using namespace Qt::Literals::StringLiterals;
 
@@ -23,6 +27,55 @@ MoveMailToolJob::MoveMailToolJob(QObject *parent)
 }
 
 MoveMailToolJob::~MoveMailToolJob() = default;
+
+MoveMailToolJob *MoveMailToolJob::createFromArguments(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)
+{
+    const auto arguments = call->arguments();
+    const QJsonValue idValue = arguments.value(u"id"_s);
+    const std::optional<qint64> itemIdArgument = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(idValue);
+    if (!itemIdArgument) {
+        call->finishWithText(i18n("Argument id must be an integer"), true);
+        return nullptr;
+    }
+    const qint64 itemId = *itemIdArgument;
+    if (itemId < 0) {
+        call->finishWithText(i18n("Argument id must be a positive integer"), true);
+        return nullptr;
+    }
+
+    std::optional<QString> folder;
+    if (!TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::readOptionalString(arguments, u"folder"_s, folder)) {
+        call->finishWithText(i18n("Argument folder must be a string"), true);
+        return nullptr;
+    }
+    if (folder && folder->isEmpty()) {
+        call->finishWithText(i18n("Argument folder must not be empty"), true);
+        return nullptr;
+    }
+
+    qint64 folderId = -1;
+    if (const QJsonValue folderIdValue = arguments.value(u"folder_id"_s);
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(folderIdValue)) {
+        const std::optional<qint64> id = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(folderIdValue);
+        if (!id || *id < 0) {
+            call->finishWithText(i18n("Argument folder_id must be a positive integer"), true);
+            return nullptr;
+        }
+        folderId = *id;
+    }
+
+    if (folder.has_value() == (folderId >= 0)) {
+        call->finishWithText(i18n("Exactly one of folder or folder_id must be given"), true);
+        return nullptr;
+    }
+
+    auto job = new MoveMailToolJob(call);
+    job->setMcpProtocolServerToolCall(call);
+    job->setItemId(itemId);
+    job->setFolderId(folderId);
+    job->setFolder(folder.value_or(QString()));
+    return job;
+}
 
 bool MoveMailToolJob::canStart() const
 {
@@ -42,6 +95,11 @@ void MoveMailToolJob::setFolderId(qint64 folderId)
 void MoveMailToolJob::setFolder(const QString &folder)
 {
     mFolder = folder;
+}
+
+void MoveMailToolJob::setCopy(bool copy)
+{
+    mCopy = copy;
 }
 
 QString MoveMailToolJob::invalidArgumentsMessage() const
@@ -105,7 +163,7 @@ void MoveMailToolJob::slotCollectionFetchResult(KJob *job)
             finish(i18n("Mail folder %1 not found", mFolderId), true);
             return;
         }
-        moveItem(*it, ToolUtils::collectionPath(*it, collectionById));
+        transferItem(*it, ToolUtils::collectionPath(*it, collectionById));
         return;
     }
 
@@ -137,31 +195,45 @@ void MoveMailToolJob::slotCollectionFetchResult(KJob *job)
         finish(i18n("Several mail folders match “%1”, use the full path or folder_id:\n%2", mFolder, candidates.join(u'\n')), true);
         return;
     }
-    moveItem(matches.constFirst().first, matches.constFirst().second);
+    transferItem(matches.constFirst().first, matches.constFirst().second);
 }
 
-void MoveMailToolJob::moveItem(const Akonadi::Collection &destination, const QString &destinationName)
+void MoveMailToolJob::transferItem(const Akonadi::Collection &destination, const QString &destinationName)
 {
     if (mItem.parentCollection().id() == destination.id()) {
-        finish(i18n("Mail %1 is already in folder “%2”", mItemId, destinationName));
+        // A copy there would only create a duplicate
+        finish(i18n("Mail %1 is already in folder “%2”", mItemId, destinationName), mCopy);
         return;
     }
     if (!(destination.rights() & Akonadi::Collection::CanCreateItem)) {
         finish(i18n("Mail folder “%1” is read-only", destinationName), true);
         return;
     }
-    auto moveJob = new Akonadi::ItemMoveJob(mItem, destination, this);
-    moveJob->setProperty("destinationName", destinationName);
-    connect(moveJob, &KJob::result, this, &MoveMailToolJob::slotItemMoveResult);
-    setCurrentJob(moveJob);
+    KJob *transferJob = nullptr;
+    if (mCopy) {
+        transferJob = new Akonadi::ItemCopyJob(mItem, destination, this);
+    } else {
+        transferJob = new Akonadi::ItemMoveJob(mItem, destination, this);
+    }
+    transferJob->setProperty("destinationName", destinationName);
+    connect(transferJob, &KJob::result, this, &MoveMailToolJob::slotTransferResult);
+    setCurrentJob(transferJob);
 }
 
-void MoveMailToolJob::slotItemMoveResult(KJob *job)
+void MoveMailToolJob::slotTransferResult(KJob *job)
 {
+    const QString destinationName = job->property("destinationName").toString();
+    if (mCopy) {
+        if (!checkJobResult(job, ki18n("Mail copy failed: %1"))) {
+            return;
+        }
+        finish(i18n("Mail %1 copied to folder “%2”", mItemId, destinationName));
+        return;
+    }
     if (!checkJobResult(job, ki18n("Mail move failed: %1"))) {
         return;
     }
-    finish(i18n("Mail %1 moved to folder “%2”", mItemId, job->property("destinationName").toString()));
+    finish(i18n("Mail %1 moved to folder “%2”", mItemId, destinationName));
 }
 
 #include "moc_movemailtooljob.cpp"

@@ -119,6 +119,8 @@ target_sources(
         createidentitytool/createidentitytool.cpp
         modifyidentitytool/modifyidentitytool.h
         modifyidentitytool/modifyidentitytool.cpp
+        deleteidentitytool/deleteidentitytool.h
+        deleteidentitytool/deleteidentitytool.cpp
         markmailtool/markmailtool.h
         markmailtool/markmailtool.cpp
         markmailtool/markmailtooljob.h
@@ -131,6 +133,8 @@ target_sources(
         movemailtool/movemailtool.cpp
         movemailtool/movemailtooljob.h
         movemailtool/movemailtooljob.cpp
+        copymailtool/copymailtool.h
+        copymailtool/copymailtool.cpp
         updatecontacttool/updatecontacttool.h
         updatecontacttool/updatecontacttool.cpp
         updatecontacttool/updatecontacttooljob.h

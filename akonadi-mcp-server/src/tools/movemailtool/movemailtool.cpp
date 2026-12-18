@@ -8,8 +8,6 @@
 #include "common/toolutils.h"
 #include "movemailtooljob.h"
 #include <KLocalizedString>
-#include <QJsonValue>
-#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolArguments>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolToolAnnotations>
 
@@ -42,49 +40,7 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool MoveMailTool::definition() 
 
 void MoveMailTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)
 {
-    const auto arguments = call->arguments();
-    const QJsonValue idValue = arguments.value(u"id"_s);
-    const std::optional<qint64> itemIdArgument = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(idValue);
-    if (!itemIdArgument) {
-        call->finishWithText(i18n("Argument id must be an integer"), true);
-        return;
+    if (auto job = MoveMailToolJob::createFromArguments(call)) {
+        job->start();
     }
-    const qint64 itemId = *itemIdArgument;
-    if (itemId < 0) {
-        call->finishWithText(i18n("Argument id must be a positive integer"), true);
-        return;
-    }
-
-    std::optional<QString> folder;
-    if (!TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::readOptionalString(arguments, u"folder"_s, folder)) {
-        call->finishWithText(i18n("Argument folder must be a string"), true);
-        return;
-    }
-    if (folder && folder->isEmpty()) {
-        call->finishWithText(i18n("Argument folder must not be empty"), true);
-        return;
-    }
-
-    qint64 folderId = -1;
-    if (const QJsonValue folderIdValue = arguments.value(u"folder_id"_s);
-        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(folderIdValue)) {
-        const std::optional<qint64> id = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(folderIdValue);
-        if (!id || *id < 0) {
-            call->finishWithText(i18n("Argument folder_id must be a positive integer"), true);
-            return;
-        }
-        folderId = *id;
-    }
-
-    if (folder.has_value() == (folderId >= 0)) {
-        call->finishWithText(i18n("Exactly one of folder or folder_id must be given"), true);
-        return;
-    }
-
-    auto job = new MoveMailToolJob(call);
-    job->setMcpProtocolServerToolCall(call);
-    job->setItemId(itemId);
-    job->setFolderId(folderId);
-    job->setFolder(folder.value_or(QString()));
-    job->start();
 }
