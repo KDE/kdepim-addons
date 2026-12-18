@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-10 17:42+0300\n"
+"PO-Revision-Date: 2026-12-17 22:20+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -187,17 +187,15 @@ msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "%3 koleksiyonu içinde “%1” koleksiyonu oluşturuldu (kimlik: %2)"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Create Tag"
-msgstr "Akonadi Künyeleri Listele"
+msgstr "Akonadi Künye Oluştur"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
-#, fuzzy, kde-format
-#| msgid "Argument name must not be empty"
+#, kde-format
 msgid "Tag name must not be empty"
-msgstr "name argümanı, boş olmamalıdır"
+msgstr "Künye adı, boş olmamalıdır"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
@@ -209,34 +207,29 @@ msgstr "Künye getirilemedi: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "“%1” deleted (item id: %2)"
+#, kde-format
 msgid "Tag “%1” already exists (id: %2)"
-msgstr "“%1” silindi (öge kimliği: %2)"
+msgstr "“%1” künyesi hâlihazırda var (kimlik: %2)"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Parent tag %1 not found"
-msgstr "%1 kişisi bulunamadı"
+msgstr "Üst künye %1 bulunamadı"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
-#, fuzzy, kde-format
-#| msgid "Mail creation failed: %1"
+#, kde-format
 msgid "Tag creation failed: %1"
-msgstr "Posta oluşturulamadı: %1"
+msgstr "Künye oluşturulamadı: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” created (id: %2)"
-msgstr "“%1” taşıması oluşturuldu (kimlik: %2)"
+msgstr "“%1” künyesi oluşturuldu (kimlik: %2)"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Delete Collection"
-msgstr "Akonadi Koleksiyon Oluştur"
+msgstr "Akonadi Koleksiyonu Sil"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
@@ -272,16 +265,14 @@ msgid "Collection id must be a positive integer"
 msgstr "Koleksiyon kimliği, pozitif bir tam sayı olmalıdır"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be deleted"
-msgstr "%1 koleksiyonu yeniden adlandırılamıyor"
+msgstr "%1 koleksiyonu silinemiyor"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be deleted"
-msgstr "%1 koleksiyonu yeniden adlandırılamıyor"
+msgstr "%1 koleksiyonu özel bir koleksiyondur ve silinemez"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
@@ -291,48 +282,41 @@ msgid "Collection %1 is read-only"
 msgstr "%1 koleksiyonu salt okunur"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Collection creation failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "Koleksiyon oluşturulamadı: %1"
+msgstr "Koleksiyon silinemedi: %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Collection “%1” (id: %2) deleted"
-msgstr "“%1” taşıması oluşturuldu (kimlik: %2)"
+msgstr "“%1” koleksiyonu silindi (kimlik: %2)"
 
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Delete Tag"
-msgstr "Akonadi Künyeleri Listele"
+msgstr "Akonadi Künyeyi Sil"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Tag id must be a positive integer"
-msgstr "Posta kimliği, pozitif bir tam sayı olmalıdır"
+msgstr "Künye kimliği, pozitif bir tam sayı olmalıdır"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Mail %1 not found"
+#, kde-format
 msgid "Tag %1 not found"
-msgstr "%1 postası bulunamadı"
+msgstr "%1 künyesi bulunamadı"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Contact deletion failed: %1"
+#, kde-format
 msgid "Tag deletion failed: %1"
-msgstr "Kişi silinemedi: %1"
+msgstr "Künye silinemedi: %1"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” (id: %2) deleted"
-msgstr "“%1” taşıması oluşturuldu (kimlik: %2)"
+msgstr "“%1” künyesi silindi (kimlik: %2)"
 
 #: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
 #, kde-format
@@ -345,59 +329,50 @@ msgid "No tag found"
 msgstr "Bulunan künye yok"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Move Collection"
-msgstr "Akonadi Koleksiyon Oluştur"
+msgstr "Akonadi Koleksiyonu Taşı"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "A collection cannot be moved into itself"
-msgstr "%1 koleksiyonu yeniden adlandırılamıyor"
+msgstr "Bir koleksiyon, kendi üzerine taşınamaz"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be moved"
-msgstr "%1 koleksiyonu yeniden adlandırılamıyor"
+msgstr "%1 koleksiyonu taşınamıyor"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be moved"
-msgstr "%1 koleksiyonu yeniden adlandırılamıyor"
+msgstr "%1 koleksiyonu özel bir koleksiyondur ve taşınamaz"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 cannot be moved into its own sub-collection %2"
-msgstr "%1 koleksiyonu, alt koleksiyonların oluşturulmasına izin vermiyor"
+msgstr "%1 koleksiyonu, kendi alt koleksiyonu olan %2 içine taşınamaz"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 does not accept the content of collection %2"
-msgstr "%1 koleksiyonu, alt koleksiyonların oluşturulmasına izin vermiyor"
+msgstr "%1 koleksiyonu, %2 koleksiyonunun içeriğini kabul etmiyor"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Collection “%1” is already in collection “%2”"
-msgstr "%1 koleksiyonu, hâlihazırda “%2” olarak adlandırılmış"
+msgstr "%1 koleksiyonu, hâlihazırda “%2” koleksiyonunun içinde"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Collection rename failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "Koleksiyon yeniden adlandırılamadı: %1"
+msgstr "Koleksiyon taşınamadı: %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
-#, fuzzy, kde-format
-#| msgid "Collection “%1” created (id: %2) in collection %3"
+#, kde-format
 msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
-msgstr "%3 koleksiyonu içinde “%1” koleksiyonu oluşturuldu (kimlik: %2)"
+msgstr "“%1” koleksiyonu (kimlik: %2), “%3” koleksiyonuna (kimlik: %4) taşındı"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -425,28 +400,24 @@ msgid "Collection %1 renamed from “%2” to “%3”"
 msgstr "%1 koleksiyonunun adı, “%2” iken “%3” olarak değiştirildi"
 
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Rename Collection"
+#, kde-format
 msgid "Akonadi Rename Tag"
-msgstr "Akonadi Koleksiyonu Yeniden Adlandır"
+msgstr "Akonadi Künyeyi Yeniden Adlandır"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Tag %1 is already named “%2”"
-msgstr "%1 koleksiyonu, hâlihazırda “%2” olarak adlandırılmış"
+msgstr "%1 künyesi, hâlihazırda “%2” olarak adlandırılmış"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
-#, fuzzy, kde-format
-#| msgid "Tag fetch failed: %1"
+#, kde-format
 msgid "Tag rename failed: %1"
-msgstr "Künye getirilemedi: %1"
+msgstr "Künye yeniden adlandırılamadı: %1"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
-#, fuzzy, kde-format
-#| msgid "Collection %1 renamed from “%2” to “%3”"
+#, kde-format
 msgid "Tag %1 renamed from “%2” to “%3”"
-msgstr "%1 koleksiyonunun adı, “%2” iken “%3” olarak değiştirildi"
+msgstr "%1 künyesi adı, “%2” iken “%3” olarak değiştirildi"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -1130,10 +1101,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr "“%1” taşıması oluşturuldu (kimlik: %2)"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "Kişi Grubu Oluştur"
+msgstr "Kişi Grubunu Sil"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1179,16 +1149,14 @@ msgid "Item %1 is not a contact group"
 msgstr "%1 ögesi bir kişi grubu değil"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "Kişi grubu oluşturulamadı: %1"
+msgstr "Kişi grubu silinemedi: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact “%1” deleted (item id: %2)"
+#, kde-format
 msgid "Contact group “%1” deleted (item id: %2)"
-msgstr "“%1” kişisi silindi (öge kimliği: %2)"
+msgstr "“%1” kişi grubu silindi (öge kimliği: %2)"
 
 #: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format

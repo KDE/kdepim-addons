@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 16:53+0100\n"
+"PO-Revision-Date: 2026-12-17 19:32+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -229,10 +229,9 @@ msgid "Tag “%1” created (id: %2)"
 msgstr "S'ha creat l'etiqueta «%1» (ID: %2)"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Delete Collection"
-msgstr "Creació de col·lecció de l'Akonadi"
+msgstr "Supressió de col·lecció de l'Akonadi"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
@@ -268,16 +267,14 @@ msgid "Collection id must be a positive integer"
 msgstr "L'«id» de la col·lecció ha de ser un enter positiu"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be deleted"
-msgstr "La col·lecció %1 no es pot canviar de nom"
+msgstr "La col·lecció %1 no es pot suprimir"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be deleted"
-msgstr "La col·lecció %1 no es pot canviar de nom"
+msgstr "La col·lecció %1 és una col·lecció especial i no es pot suprimir"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
@@ -287,16 +284,14 @@ msgid "Collection %1 is read-only"
 msgstr "La col·lecció %1 només és de lectura"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Collection creation failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "Ha fallat la creació de la col·lecció: %1"
+msgstr "Ha fallat la supressió de la col·lecció: %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
-#, fuzzy, kde-format
-#| msgid "Tag “%1” (id: %2) deleted"
+#, kde-format
 msgid "Collection “%1” (id: %2) deleted"
-msgstr "S'ha suprimit l'etiqueta «%1» (ID: %2)"
+msgstr "S'ha suprimit la col·lecció «%1» (ID: %2)"
 
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
 #, kde-format
@@ -336,59 +331,50 @@ msgid "No tag found"
 msgstr "No s'ha trobat cap etiqueta"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Move Collection"
-msgstr "Creació de col·lecció de l'Akonadi"
+msgstr "Moure la col·lecció de l'Akonadi"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "A collection cannot be moved into itself"
-msgstr "La col·lecció %1 no es pot canviar de nom"
+msgstr "Una col·lecció no es pot moure dins si mateixa"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be moved"
-msgstr "La col·lecció %1 no es pot canviar de nom"
+msgstr "La col·lecció %1 no es pot moure"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be moved"
-msgstr "La col·lecció %1 no es pot canviar de nom"
+msgstr "La col·lecció %1 és una col·lecció especial i no es pot moure"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 cannot be moved into its own sub-collection %2"
-msgstr "La col·lecció %1 no permet crear subcol·leccions"
+msgstr "La col·lecció %1 no es pot moure dins la seva pròpia subcol·lecció %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 does not accept the content of collection %2"
-msgstr "La col·lecció %1 no permet crear subcol·leccions"
+msgstr "La col·lecció %1 no accepta el contingut de la col·lecció %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Collection “%1” is already in collection “%2”"
-msgstr "La col·lecció %1 ja té el nom «%2»"
+msgstr "La col·lecció «%1» ja existeix en la col·lecció «%2»"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Collection rename failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "Ha fallat el canvi de nom de la col·lecció: %1"
+msgstr "Ha fallat el moviment de la col·lecció: %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
-#, fuzzy, kde-format
-#| msgid "Collection “%1” created (id: %2) in collection %3"
+#, kde-format
 msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
-msgstr "S'ha creat la col·lecció «%1» (ID: %2) en la col·lecció %3"
+msgstr "La col·lecció «%1» (ID: %2) s'ha mogut a la col·lecció «%3» (ID: %4)"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -1122,10 +1108,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr "S'ha creat el transport «%1» (ID %2)"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "Creació de grup de contactes"
+msgstr "Suprimeix un grup de contactes"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1171,16 +1156,14 @@ msgid "Item %1 is not a contact group"
 msgstr "L'element %1 no és un grup de contactes"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "Ha fallat la creació del grup de contactes: %1"
+msgstr "Ha fallat la supressió del grup de contactes: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact “%1” deleted (item id: %2)"
+#, kde-format
 msgid "Contact group “%1” deleted (item id: %2)"
-msgstr "S'ha suprimit el contacte «%1» (ID d'element: %2)"
+msgstr "S'ha suprimit el grup de contactes «%1» (ID d'element: %2)"
 
 #: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format

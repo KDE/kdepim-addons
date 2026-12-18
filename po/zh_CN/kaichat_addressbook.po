@@ -43,7 +43,7 @@ msgstr "配置地址簿工具插件"
 #: kaichataddressbookpluginjob.cpp:30
 #, kde-format
 msgid "Searching address book…"
-msgstr ""
+msgstr "正在搜索地址簿…"
 
 #: kaichataddressbookpluginjob.cpp:65
 #, kde-format

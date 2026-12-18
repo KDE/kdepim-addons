@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 09:49+0100\n"
+"PO-Revision-Date: 2026-12-17 09:52+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -224,10 +224,9 @@ msgid "Tag “%1” created (id: %2)"
 msgstr "Oznaka \"%1\" ustvarjena (id: %2)"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Delete Collection"
-msgstr "Akonadi ustvarjanje zbirke"
+msgstr "Akonadi brisanje zbirke"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
@@ -263,16 +262,14 @@ msgid "Collection id must be a positive integer"
 msgstr "Id zbirke mora biti pozitivno celo število"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be deleted"
-msgstr "Zbirke %1 ni mogoče preimenovati"
+msgstr "Zbirke %1 ni mogoče izbrisati"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be deleted"
-msgstr "Zbirke %1 ni mogoče preimenovati"
+msgstr "Zbirka %1 je posebna zbirka in je ni mogoče izbrisati"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
@@ -282,16 +279,14 @@ msgid "Collection %1 is read-only"
 msgstr "Zbirka \"%1\" je samo za branje"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Collection creation failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "Ustvarjanje zbirke ni uspelo: %1"
+msgstr "Brisanje zbirke ni uspelo: %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
-#, fuzzy, kde-format
-#| msgid "Tag “%1” (id: %2) deleted"
+#, kde-format
 msgid "Collection “%1” (id: %2) deleted"
-msgstr "Oznaka \"%1\" (id: %2) izbrisana"
+msgstr "Zbirka \"%1\" (id: %2) izbrisana"
 
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
 #, kde-format
@@ -331,59 +326,50 @@ msgid "No tag found"
 msgstr "Ni najdene oznake"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Move Collection"
-msgstr "Akonadi ustvarjanje zbirke"
+msgstr "Akonadi premikanje zbirke"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "A collection cannot be moved into itself"
-msgstr "Zbirke %1 ni mogoče preimenovati"
+msgstr "Zbirke ni mogoče premakniti vanjo samo"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be moved"
-msgstr "Zbirke %1 ni mogoče preimenovati"
+msgstr "Zbirke %1 ni mogoče premikati"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be moved"
-msgstr "Zbirke %1 ni mogoče preimenovati"
+msgstr "Zbirka %1 je posebna zbirka in je ni mogoče premikati"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 cannot be moved into its own sub-collection %2"
-msgstr "Zbirka %1 ne omogoča ustvarjanja podzbirk"
+msgstr "Zbirke %1 ni mogoče premakniti v njeno lastno podzbirko %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 does not accept the content of collection %2"
-msgstr "Zbirka %1 ne omogoča ustvarjanja podzbirk"
+msgstr "Zbirka %1 ne sprejema vsebine zbirke %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Collection “%1” is already in collection “%2”"
-msgstr "Zbirka %1 je že poimenovana \"%2\""
+msgstr "Zbirka \"%1\" je že v zbirki \"%2\""
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Collection rename failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "Preimenovanje zbirke ni uspelo: %1"
+msgstr "Premikanje zbirke ni uspelo: %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
-#, fuzzy, kde-format
-#| msgid "Collection “%1” created (id: %2) in collection %3"
+#, kde-format
 msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
-msgstr "Zbirka \"%1\" je bila ustvarjena (id: %2) v zbirki %3"
+msgstr "Zbirka \"%1\" (ID: %2) je bila premaknjena v zbirko \"%3\" (ID: %4)"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -1125,10 +1111,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr "Transport \"%1\" je ustvaril (id: %2)"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "Ustvari skupino stikov"
+msgstr "Zbriši skupino stikov"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1174,16 +1159,14 @@ msgid "Item %1 is not a contact group"
 msgstr "Element %1 ni skupina stikov"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "Ustvarjanje skupine stikov ni uspelo: %1"
+msgstr "Brisanje skupine stikov ni uspelo: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact “%1” deleted (item id: %2)"
+#, kde-format
 msgid "Contact group “%1” deleted (item id: %2)"
-msgstr "Stik \"%1\" je zbrisan (id elementa: %2)"
+msgstr "Skupina stikov \"%1\" je bila izbrisana (ID elementa: %2)"
 
 #: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format

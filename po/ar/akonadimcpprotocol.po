@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-10 09:55+0400\n"
+"PO-Revision-Date: 2026-12-17 10:51+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -61,7 +61,7 @@ msgstr "اسرد أدوات MCP المدعومة مع وسائطها ثم اخر
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the description and arguments of the given MCP tool and exit."
-msgstr ""
+msgstr "اعرض وصف وأوساط أداة MCP المعطاة ثم اخرج."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:39
 #, kde-format
@@ -1171,31 +1171,27 @@ msgstr "يجب أن تكون الوسيطة id عددًا صحيحًا"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:33
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Contact group id must be a positive integer"
-msgstr "يجب أن يكون معرّف المتراسل عددًا صحيحًا موجبًا"
+msgstr "يجب أن يكون معرّف مجموعة المتراسلين عددًا صحيحًا موجبًا"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:47
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, fuzzy, kde-format
-#| msgid "Contact group search failed: %1"
+#, kde-format
 msgid "Contact group fetch failed: %1"
-msgstr "فشل البحث عن مجموعة المتراسلين: %1"
+msgstr "فشل جلب مجموعة المتراسلين: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:52
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Contact group %1 not found"
-msgstr "المتراسل %1 غير موجود"
+msgstr "لم تُعثر على مجموعة المتراسلين %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:57
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, fuzzy, kde-format
-#| msgid "Item %1 is not a contact"
+#, kde-format
 msgid "Item %1 is not a contact group"
-msgstr "العنصر %1 ليس متراسلًا"
+msgstr "العنصر %1 ليس مجموعة متراسلين"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
 #, fuzzy, kde-format
@@ -1807,55 +1803,44 @@ msgid "Reply composer opened in KMail for mail %1"
 msgstr "فُتح محرر الرد في بريدك للبريد %1"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Mark Mail"
+#, kde-format
 msgid "Tag Mail"
-msgstr "علّم البريد"
+msgstr "وسم البريد"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:83
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
-msgstr "يجب أن تكون الوسيطة contact_ids مصفوفة من أعداد صحيحة موجبة"
+msgstr "يجب أن يكون الوسيط add_tag_ids مصفوفة من الأعداد الصحيحة الموجبة"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:89
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
-msgstr "يجب أن تكون الوسيطة contact_ids مصفوفة من أعداد صحيحة موجبة"
+msgstr "يجب أن يكون الوسيط remove_tag_ids مصفوفة من الأعداد الصحيحة الموجبة"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:94
-#, fuzzy, kde-format
-#| msgid "At least one of read or important must be given"
+#, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
-msgstr "يجب إعطاء read أو important على الأقل"
+msgstr "يجب إعطاء add_tag_ids أو remove_tag_ids على الأقل"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:100
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
-msgstr ""
+msgstr "لا يمكن إضافة الوسم %1 وإزالته في آن واحد"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:42
-#, fuzzy, kde-format
-#| msgid ""
-#| "Mail id must be a positive integer and reply strategy must be smart, "
-#| "author, list or all"
+#, kde-format
 msgid "Mail id must be a positive integer and at least one tag must be given"
-msgstr ""
-"يجب أن يكون معرّف البريد عددًا صحيحًا موجبًا وأن تكون استراتيجية الرد smart أو "
-"author أو list أو all"
+msgstr "يجب أن يكون معرّف البريد عددًا صحيحًا موجبًا ويجب إعطاء وسم واحد على الأقل"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:79
-#, fuzzy, kde-format
-#| msgid "Mail modification failed: %1"
+#, kde-format
 msgid "Mail tag modification failed: %1"
-msgstr "فشل تعديل البريد: %1"
+msgstr "فشل تعديل وسم البريد: %1"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Mail %1 modified"
+#, kde-format
 msgid "Tags of mail %1 modified"
-msgstr "عُدّل البريد %1"
+msgstr "عُدّلت وسوم البريد %1"
 
 #: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
@@ -1914,34 +1899,30 @@ msgstr[4] "لا توجد أعياد ميلاد في الـ %1 يوماً الق�
 msgstr[5] "لا توجد أعياد ميلاد في الـ %1 يوم القادمة"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Update Contact Group"
-msgstr "أنشئ مجموعة متراسلين جديدة"
+msgstr "حدّث مجموعة المتراسلين"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
-msgstr "يجب أن تكون الوسيطة contact_ids مصفوفة من أعداد صحيحة موجبة"
+msgstr "يجب أن يكون الوسيط add_contact_ids مصفوفة من الأعداد الصحيحة الموجبة"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
-msgstr "يجب أن تكون الوسيطة contact_ids مصفوفة من أعداد صحيحة موجبة"
+msgstr ""
+"يجب أن يكون الوسيط remove_contact_ids مصفوفة من الأعداد الصحيحة الموجبة"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument add_emails must be an array of strings"
-msgstr "يجب أن تكون الوسيطة emails مصفوفة من النصوص"
+msgstr "يجب أن يكون الوسيط add_emails مصفوفة من السلاسل النصية"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument remove_emails must be an array of strings"
-msgstr "يجب أن تكون الوسيطة emails مصفوفة من النصوص"
+msgstr "يجب أن يكون الوسيط remove_emails مصفوفة من السلاسل النصية"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
@@ -1954,49 +1935,30 @@ msgid "No field to update"
 msgstr "لا حقل للتحديث"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
-#, fuzzy, kde-format
-#| msgid "Contact modification failed: %1"
+#, kde-format
 msgid "Contact group modification failed: %1"
-msgstr "فشل تعديل المتراسل: %1"
+msgstr "فشل تعديل مجموعة المتراسلين: %1"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:176
-#, fuzzy, kde-format
-#| msgid ""
-#| "Contact group “%2” with %1 member created in address book “%3” (item id: "
-#| "%4)"
-#| msgid_plural ""
-#| "Contact group “%2” with %1 members created in address book “%3” (item id: "
-#| "%4)"
+#, kde-format
 msgid "Contact group “%2” with %1 member updated (item id: %3)"
 msgid_plural "Contact group “%2” with %1 members updated (item id: %3)"
-msgstr[0] ""
-"أُنشئت مجموعة المتراسلين “%2” التي لا تضم أي عضو في دفتر العناوين “%3” (معرّف "
-"العنصر: %4)"
-msgstr[1] ""
-"أُنشئت مجموعة المتراسلين “%2” التي تضم عضوًا واحدًا في دفتر العناوين “%3” (معرّف "
-"العنصر: %4)"
-msgstr[2] ""
-"أُنشئت مجموعة المتراسلين “%2” التي تضم عضوين اثنين في دفتر العناوين "
-"“%3” (معرّف العنصر: %4)"
-msgstr[3] ""
-"أُنشئت مجموعة المتراسلين “%2” التي تضم %1 أعضاء في دفتر العناوين “%3” (معرّف "
-"العنصر: %4)"
-msgstr[4] ""
-"أُنشئت مجموعة المتراسلين “%2” التي تضم %1 عضوًا في دفتر العناوين “%3” (معرّف "
-"العنصر: %4)"
-msgstr[5] ""
-"أُنشئت مجموعة المتراسلين “%2” التي تضم %1 عضو في دفتر العناوين “%3” (معرّف "
-"العنصر: %4)"
+msgstr[0] "حُدّثت مجموعة المتراسلين «%2» بلا أعضاء (معرّف العنصر: %3)"
+msgstr[1] "حُدّثت مجموعة المتراسلين «%2» بمتراسل واحد (معرّف العنصر: %3)"
+msgstr[2] "حُدّثت مجموعة المتراسلين «%2» بمتراسلين (معرّف العنصر: %3)"
+msgstr[3] "حُدّثت مجموعة المتراسلين «%2» بـ%1 متراسلين (معرّف العنصر: %3)"
+msgstr[4] "حُدّثت مجموعة المتراسلين «%2» بـ%1 متراسلًا (معرّف العنصر: %3)"
+msgstr[5] "حُدّثت مجموعة المتراسلين «%2» بـ%1 متراسل (معرّف العنصر: %3)"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:192
 #, kde-format
 msgid "Contact %1 is not a member of the contact group"
-msgstr ""
+msgstr "المتراسل %1 ليس عضوًا في مجموعة المتراسلين"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:200
 #, kde-format
 msgid "Email address “%1” is not a member of the contact group"
-msgstr ""
+msgstr "عنوان البريد «%1» ليس عضوًا في مجموعة المتراسلين"
 
 #: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format

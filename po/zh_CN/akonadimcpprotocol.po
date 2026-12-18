@@ -186,17 +186,15 @@ msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr ""
 
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi MCP Server"
+#, kde-format
 msgid "Akonadi Create Tag"
-msgstr "Akonadi MCP 服务器"
+msgstr ""
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
-#, fuzzy, kde-format
-#| msgid "Argument folder must not be empty"
+#, kde-format
 msgid "Tag name must not be empty"
-msgstr "参数 folder 不能为空"
+msgstr ""
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
@@ -213,16 +211,14 @@ msgid "Tag “%1” already exists (id: %2)"
 msgstr ""
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Parent tag %1 not found"
-msgstr "联系人 %1 无法找到"
+msgstr ""
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
-#, fuzzy, kde-format
-#| msgid "Mail creation failed: %1"
+#, kde-format
 msgid "Tag creation failed: %1"
-msgstr "邮件创建失败：%1"
+msgstr ""
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
 #, kde-format
@@ -285,10 +281,9 @@ msgid "Collection %1 is read-only"
 msgstr ""
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Contact deletion failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "联系人删除失败：%1"
+msgstr ""
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
 #, kde-format
@@ -302,23 +297,20 @@ msgstr ""
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Tag id must be a positive integer"
-msgstr "邮件 ID 必须是正整数"
+msgstr ""
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Mail %1 not found"
+#, kde-format
 msgid "Tag %1 not found"
-msgstr "邮件 %1 无法找到"
+msgstr ""
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Contact deletion failed: %1"
+#, kde-format
 msgid "Tag deletion failed: %1"
-msgstr "联系人删除失败：%1"
+msgstr ""
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
 #, kde-format
@@ -372,10 +364,9 @@ msgid "Collection “%1” is already in collection “%2”"
 msgstr ""
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Creation failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "创建失败：%1"
+msgstr ""
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
 #, kde-format
@@ -408,10 +399,9 @@ msgid "Collection %1 renamed from “%2” to “%3”"
 msgstr ""
 
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Rename Tag"
-msgstr "Akonadi 资源状态"
+msgstr ""
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
 #, kde-format
@@ -419,10 +409,9 @@ msgid "Tag %1 is already named “%2”"
 msgstr ""
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
-#, fuzzy, kde-format
-#| msgid "Mail move failed: %1"
+#, kde-format
 msgid "Tag rename failed: %1"
-msgstr "邮件移动失败：%1"
+msgstr ""
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
 #, kde-format
@@ -1098,10 +1087,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr ""
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "创建联系人组"
+msgstr ""
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1147,10 +1135,9 @@ msgid "Item %1 is not a contact group"
 msgstr ""
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "联系人组创建失败：%1"
+msgstr ""
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
 #, kde-format

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 21:49+0100\n"
+"PO-Revision-Date: 2026-12-17 20:23+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -229,10 +229,9 @@ msgid "Tag “%1” created (id: %2)"
 msgstr "Етикет „%1“ е създаден (id: %2)"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Delete Collection"
-msgstr "Създаване на колекция в Akonadi"
+msgstr "Изтриване на колекция в Akonadi"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
@@ -268,16 +267,14 @@ msgid "Collection id must be a positive integer"
 msgstr "Идентификаторът на колекцията трябва да бъде положително цяло число"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be deleted"
-msgstr "Колекцията %1 не може да бъде преименувана"
+msgstr "Колекцията %1 не може да бъде изтрита"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be deleted"
-msgstr "Колекцията %1 не може да бъде преименувана"
+msgstr "Колекцията %1 е специална колекция и не може да бъде изтрита"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
@@ -287,16 +284,14 @@ msgid "Collection %1 is read-only"
 msgstr "Колекцията %1 е само за четене"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Collection creation failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "Грешка при създаване на колекция: %1"
+msgstr "Грешка при изтриване на колекция: %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
-#, fuzzy, kde-format
-#| msgid "Tag “%1” (id: %2) deleted"
+#, kde-format
 msgid "Collection “%1” (id: %2) deleted"
-msgstr "Етикет „%1“ (id: %2) е изтрит"
+msgstr "Колекция „%1“ (id: %2) е изтрита"
 
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
 #, kde-format
@@ -336,59 +331,50 @@ msgid "No tag found"
 msgstr "Няма намерени етикети"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Move Collection"
-msgstr "Създаване на колекция в Akonadi"
+msgstr "Преместване на колекция в Akonadi"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "A collection cannot be moved into itself"
-msgstr "Колекцията %1 не може да бъде преименувана"
+msgstr "Колекцията не може да бъде преместена в себе си"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be moved"
-msgstr "Колекцията %1 не може да бъде преименувана"
+msgstr "Колекцията %1 не може да бъде преместена"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be moved"
-msgstr "Колекцията %1 не може да бъде преименувана"
+msgstr "Колекцията %1 е специална колекция и не може да бъде преместена"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 cannot be moved into its own sub-collection %2"
-msgstr "Колекцията %1 не позволява създаване на подколекции"
+msgstr "Колекцията %1 не може да бъде преместена в собствена подколекция %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 does not accept the content of collection %2"
-msgstr "Колекцията %1 не позволява създаване на подколекции"
+msgstr "Колекцията %1 не приема съдържанието на колекция %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Collection “%1” is already in collection “%2”"
-msgstr "Колекция %1 вече е с име „%2“"
+msgstr "Колекция „%1“ вече е в колекция „%2“"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Collection rename failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "Грешка при преименуване на колекцията: %1"
+msgstr "Грешка при преместване на колекцията: %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
-#, fuzzy, kde-format
-#| msgid "Collection “%1” created (id: %2) in collection %3"
+#, kde-format
 msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
-msgstr "Колекция „%1“ създадена (id: %2) в колекция %3"
+msgstr "Колекция „%1“ (id: %2) преместена в колекция „%3“ (id: %4)"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -1121,10 +1107,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr "Транспорт „%1“ създаден (id %2)"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "Създаване на група за контакти"
+msgstr "Изтриване на група за контакти"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1171,16 +1156,14 @@ msgid "Item %1 is not a contact group"
 msgstr "Елемент %1 не е група контакти"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "Грешка при създаване на група контакти: %1"
+msgstr "Грешка при изтриване на група контакти: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact “%1” deleted (item id: %2)"
+#, kde-format
 msgid "Contact group “%1” deleted (item id: %2)"
-msgstr "Контактът „%1“ е изтрит (ID на елемента: %2)"
+msgstr "Групата контакти „%1“ е изтрита (ID на елемента: %2)"
 
 #: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format

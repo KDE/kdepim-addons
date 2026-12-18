@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 07:27-0300\n"
+"PO-Revision-Date: 2026-12-17 09:05-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.12.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -228,10 +228,9 @@ msgid "Tag “%1” created (id: %2)"
 msgstr "Etiqueta “%1“ criada (ID: %2)"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Delete Collection"
-msgstr "Criar coleção no Akonadi"
+msgstr "Excluir coleção no Akonadi"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
@@ -267,16 +266,14 @@ msgid "Collection id must be a positive integer"
 msgstr "O “id“ da coleção deve ser um número inteiro positivo"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be deleted"
-msgstr "A coleção %1 não pode ser renomeada"
+msgstr "A coleção %1 não pode ser excluída"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be deleted"
-msgstr "A coleção %1 não pode ser renomeada"
+msgstr "A coleção %1 é uma coleção especial e não pode ser excluída"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
@@ -286,16 +283,14 @@ msgid "Collection %1 is read-only"
 msgstr "A coleção %1 é somente leitura"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Collection creation failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "Falha ao criar coleção: %1"
+msgstr "Falha ao excluir coleção: %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
-#, fuzzy, kde-format
-#| msgid "Tag “%1” (id: %2) deleted"
+#, kde-format
 msgid "Collection “%1” (id: %2) deleted"
-msgstr "Etiqueta “%1“ (ID: %2) excluída"
+msgstr "Coleção “%1“ (ID: %2) excluída"
 
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
 #, kde-format
@@ -335,59 +330,50 @@ msgid "No tag found"
 msgstr "Nenhuma etiqueta encontrada"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Move Collection"
-msgstr "Criar coleção no Akonadi"
+msgstr "Mover coleção no Akonadi"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "A collection cannot be moved into itself"
-msgstr "A coleção %1 não pode ser renomeada"
+msgstr "Uma coleção não pode ser movida para dentro de si mesma"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be moved"
-msgstr "A coleção %1 não pode ser renomeada"
+msgstr "A coleção %1 não pode ser movida"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be moved"
-msgstr "A coleção %1 não pode ser renomeada"
+msgstr "A coleção %1 é uma coleção especial e não pode ser movida"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 cannot be moved into its own sub-collection %2"
-msgstr "A coleção %1 não permite a criação de subcoleções"
+msgstr "A coleção %1 não pode ser movida para sua própria subcoleção %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 does not accept the content of collection %2"
-msgstr "A coleção %1 não permite a criação de subcoleções"
+msgstr "A coleção %1 não aceita o conteúdo da coleção %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Collection “%1” is already in collection “%2”"
-msgstr "O coleção %1 já possui o nome “%2“"
+msgstr "A coleção “%1” já está na coleção “%2”"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Collection rename failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "Falha ao renomear coleção: %1"
+msgstr "Falha ao mover coleção: %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
-#, fuzzy, kde-format
-#| msgid "Collection “%1” created (id: %2) in collection %3"
+#, kde-format
 msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
-msgstr "Coleção “%1“ criada (id %2) na coleção %3"
+msgstr "Coleção “%1“ (ID: %2) movida para a coleção “%3“ (ID: %4)"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -1050,7 +1036,7 @@ msgid ""
 msgstr ""
 "Identidade %1 não encontrada; a identidade padrão foi utilizada. Mensagem "
 "“%2“ criada na pasta “%3“ (ID do item: %4). Ela pode ser editada no KMail "
-"usando o mail_edit."
+"usando o mail_edit"
 
 #: src/tools/createmailtool/createmailtooljob.cpp:155
 #, kde-format
@@ -1119,10 +1105,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr "Transporte “%1“ criado (ID %2)"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "Criar grupo de contatos"
+msgstr "Excluir grupo de contatos"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1168,16 +1153,14 @@ msgid "Item %1 is not a contact group"
 msgstr "Item %1 não é um grupo de contatos"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "Falha ao criar grupo de contatos: %1"
+msgstr "Falha ao excluir grupo de contatos: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact “%1” deleted (item id: %2)"
+#, kde-format
 msgid "Contact group “%1” deleted (item id: %2)"
-msgstr "Contato “%1“ excluído (ID do item: %2)"
+msgstr "Grupo de contatos “%1“ excluído (ID do item: %2)"
 
 #: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format
@@ -1468,7 +1451,7 @@ msgstr "Anexos de e-mail"
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
 #, kde-format
 msgid "Argument index must be an integer greater than or equal to 1"
-msgstr "O argumento \"index\" deve ser um número inteiro maior ou igual a 1."
+msgstr "O argumento \"index\" deve ser um número inteiro maior ou igual a 1"
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
 #: src/tools/readmailtool/readmailtool.cpp:64
@@ -1769,7 +1752,7 @@ msgid ""
 "list or all"
 msgstr ""
 "O “id“ do e-mail deve ser um número inteiro positivo, e a estratégia de "
-"resposta deve ser “smart“, “author“, “list“ ou “all“."
+"resposta deve ser “smart“, “author“, “list“ ou “all“"
 
 #: src/tools/replymailtool/replymailtooljob.cpp:50
 #, kde-format

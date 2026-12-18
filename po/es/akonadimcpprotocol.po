@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: akonadimcpprotocol\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-12 18:53+0100\n"
+"PO-Revision-Date: 2026-12-17 15:53+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -191,17 +191,15 @@ msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "Colección «%1» creada (id %2) en la colección %3"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Create Tag"
-msgstr "Listar etiquetas de Akonadi"
+msgstr "Crear etiqueta de Akonadi"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
-#, fuzzy, kde-format
-#| msgid "Argument name must not be empty"
+#, kde-format
 msgid "Tag name must not be empty"
-msgstr "El argumento «name» no puede estar vacío"
+msgstr "El nombre de la etiqueta no puede estar vacío"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
@@ -213,34 +211,29 @@ msgstr "La obtención de etiquetas ha fallado: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "“%1” deleted (item id: %2)"
+#, kde-format
 msgid "Tag “%1” already exists (id: %2)"
-msgstr "«%1» borrado (ID del elemento: %2)"
+msgstr "La etiqueta «%1» ya existe (ID: %2)"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Parent tag %1 not found"
-msgstr "Contacto %1 no encontrado"
+msgstr "Etiqueta padre %1 no encontrada"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
-#, fuzzy, kde-format
-#| msgid "Mail creation failed: %1"
+#, kde-format
 msgid "Tag creation failed: %1"
-msgstr "La creación del correo ha fallado: %1"
+msgstr "La creación de la etiqueta ha fallado: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” created (id: %2)"
-msgstr "Transporte «%1» creado (ID %2)"
+msgstr "Etiqueta «%1» creada (ID: %2)"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Delete Collection"
-msgstr "Crear colección de Akonadi"
+msgstr "Borrar colección de Akonadi"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
@@ -276,16 +269,14 @@ msgid "Collection id must be a positive integer"
 msgstr "El identificador de la colección debe ser un entero positivo"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be deleted"
-msgstr "No se puede cambiar el nombre de la colección %1"
+msgstr "No se puede borrar la colección %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be deleted"
-msgstr "No se puede cambiar el nombre de la colección %1"
+msgstr "La colección %1 es especial y no se puede borrar"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
@@ -295,48 +286,41 @@ msgid "Collection %1 is read-only"
 msgstr "La colección %1 es de solo lectura"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Collection creation failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "La creación de la colección ha fallado: %1"
+msgstr "El borrado de la colección ha fallado: %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Collection “%1” (id: %2) deleted"
-msgstr "Transporte «%1» creado (ID %2)"
+msgstr "Colección «%1» borrada (ID: %2)"
 
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Delete Tag"
-msgstr "Listar etiquetas de Akonadi"
+msgstr "Borrar etiqueta de Akonadi"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Tag id must be a positive integer"
-msgstr "El identificador del correo debe ser un entero positivo"
+msgstr "El identificador de la etiqueta debe ser un entero positivo"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Mail %1 not found"
+#, kde-format
 msgid "Tag %1 not found"
-msgstr "Correo %1 no encontrado"
+msgstr "Etiqueta %1 no encontrada"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Contact deletion failed: %1"
+#, kde-format
 msgid "Tag deletion failed: %1"
-msgstr "El borrado del contacto ha fallado: %1"
+msgstr "El borrado de la etiqueta ha fallado: %1"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” (id: %2) deleted"
-msgstr "Transporte «%1» creado (ID %2)"
+msgstr "Etiqueta «%1» borrada (ID: %2)"
 
 #: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
 #, kde-format
@@ -349,59 +333,50 @@ msgid "No tag found"
 msgstr "No se ha encontrado ninguna etiqueta"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Move Collection"
-msgstr "Crear colección de Akonadi"
+msgstr "Mover colección de Akonadi"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "A collection cannot be moved into itself"
-msgstr "No se puede cambiar el nombre de la colección %1"
+msgstr "No se puede mover una colección sobre sí misma"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be moved"
-msgstr "No se puede cambiar el nombre de la colección %1"
+msgstr "No se puede mover la colección %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be moved"
-msgstr "No se puede cambiar el nombre de la colección %1"
+msgstr "La colección %1 es especial y no se puede mover"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 cannot be moved into its own sub-collection %2"
-msgstr "La colección %1 no permite crear colecciones anidadas"
+msgstr "La colección %1 no se puede mover a su subcolección %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 does not accept the content of collection %2"
-msgstr "La colección %1 no permite crear colecciones anidadas"
+msgstr "La colección %1 no acepta el contenido de la colección %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Collection “%1” is already in collection “%2”"
-msgstr "La colección %1 ya tiene el nombre «%2»"
+msgstr "La colección «%1» ya está en la colección «%2»"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Collection rename failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "El cambio de nombre de la colección ha fallado: %1"
+msgstr "El movimiento de la colección ha fallado: %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
-#, fuzzy, kde-format
-#| msgid "Collection “%1” created (id: %2) in collection %3"
+#, kde-format
 msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
-msgstr "Colección «%1» creada (id %2) en la colección %3"
+msgstr "Colección «%1» (id: %2) movida a la colección «%3» (id: %4)"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -429,28 +404,24 @@ msgid "Collection %1 renamed from “%2” to “%3”"
 msgstr "Se ha cambiado el nombre de la colección %1 de «%2» a «%3»"
 
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Rename Collection"
+#, kde-format
 msgid "Akonadi Rename Tag"
-msgstr "Cambiar nombre de colección de Akonadi"
+msgstr "Cambiar nombre de etiqueta de Akonadi"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Tag %1 is already named “%2”"
-msgstr "La colección %1 ya tiene el nombre «%2»"
+msgstr "La etiqueta %1 ya tiene el nombre «%2»"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
-#, fuzzy, kde-format
-#| msgid "Tag fetch failed: %1"
+#, kde-format
 msgid "Tag rename failed: %1"
-msgstr "La obtención de etiquetas ha fallado: %1"
+msgstr "El cambio de nombre de la etiqueta ha fallado: %1"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
-#, fuzzy, kde-format
-#| msgid "Collection %1 renamed from “%2” to “%3”"
+#, kde-format
 msgid "Tag %1 renamed from “%2” to “%3”"
-msgstr "Se ha cambiado el nombre de la colección %1 de «%2» a «%3»"
+msgstr "Se ha cambiado el nombre de la etiqueta %1 de «%2» a «%3»"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -1143,10 +1114,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr "Transporte «%1» creado (ID %2)"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "Crear grupo de contactos"
+msgstr "Borrar grupo de contactos"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1192,16 +1162,14 @@ msgid "Item %1 is not a contact group"
 msgstr "El elemento %1 no es un grupo de contactos"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "La creación del grupo de contactos ha fallado: %1"
+msgstr "El borrado del grupo de contactos ha fallado: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact “%1” deleted (item id: %2)"
+#, kde-format
 msgid "Contact group “%1” deleted (item id: %2)"
-msgstr "Contacto «%1» borrado (ID del elemento: %2)"
+msgstr "Grupo de contactos «%1» borrado (ID del elemento: %2)"
 
 #: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format

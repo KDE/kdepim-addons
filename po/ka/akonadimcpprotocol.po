@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 16:54+0100\n"
+"PO-Revision-Date: 2026-12-17 05:48+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -228,10 +228,9 @@ msgid "Tag “%1” created (id: %2)"
 msgstr "ჭდე \"%1\" შეიქმნა (id %2)"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Delete Collection"
-msgstr "Akonadi კოლექციის შექმნა"
+msgstr "Akonadi კოლექციის წაშლა"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
@@ -267,16 +266,14 @@ msgid "Collection id must be a positive integer"
 msgstr "კოლექციის id მთელი დადებითი რიცხვი უნდა იყოს"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be deleted"
-msgstr "კოლექციის %1 სახელის გადარქმევა შეუძლებელია"
+msgstr "კოლექციის %1 წაშლა შეუძლებელია"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be deleted"
-msgstr "კოლექციის %1 სახელის გადარქმევა შეუძლებელია"
+msgstr "კოლექცია %1 სპეციალურია და მას ვერ წაშლით"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
@@ -286,16 +283,14 @@ msgid "Collection %1 is read-only"
 msgstr "კოლექცია %1 მხოლოდ-წაკითხვადია"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Collection creation failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "კოლექციის შექმნა ჩავარდა: %1"
+msgstr "კოლექციის წაშლა ჩავარდა: %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
-#, fuzzy, kde-format
-#| msgid "Tag “%1” (id: %2) deleted"
+#, kde-format
 msgid "Collection “%1” (id: %2) deleted"
-msgstr "ჭდე \"%1\" (id %2) წაიშალა"
+msgstr "კოლექცია \"%1\" (id %2) წაიშალა"
 
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
 #, kde-format
@@ -335,59 +330,50 @@ msgid "No tag found"
 msgstr "ჭდეები აღმოჩენილი არაა"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Move Collection"
-msgstr "Akonadi კოლექციის შექმნა"
+msgstr "Akonadi კოლექციის გადატანა"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "A collection cannot be moved into itself"
-msgstr "კოლექციის %1 სახელის გადარქმევა შეუძლებელია"
+msgstr "კოლექციას საკუთარ თავში ვერ გადაიტანთ"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be moved"
-msgstr "კოლექციის %1 სახელის გადარქმევა შეუძლებელია"
+msgstr "კოლექციას %1 ვერ გადაიტანთ"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be moved"
-msgstr "კოლექციის %1 სახელის გადარქმევა შეუძლებელია"
+msgstr "კოლექცია %1 სპეციალურია და მას ვერ გადაიტანთ"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 cannot be moved into its own sub-collection %2"
-msgstr "კოლექციას %1 ქვეკოლექციების ქონა არ შეუძლია"
+msgstr "კოლექციას %1 თავისავე ქვეკოლექციაში %2 ვერ გადაიტანთ"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 does not accept the content of collection %2"
-msgstr "კოლექციას %1 ქვეკოლექციების ქონა არ შეუძლია"
+msgstr "კოლექციას %1 კოლექციის %2 შემცველობის მიღება არ შეუძლია"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Collection “%1” is already in collection “%2”"
-msgstr "კოლექციას %1 უკვე ჰქვია \"%2\""
+msgstr "კოლექცია %1 უკვე არის კოლექციაში \"%2\""
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Collection rename failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "კოლექციის სახელის გადარქმევა ჩავარდა: %1"
+msgstr "კოლექციის გადატანა ჩავარდა: %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
-#, fuzzy, kde-format
-#| msgid "Collection “%1” created (id: %2) in collection %3"
+#, kde-format
 msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
-msgstr "კოლექცია \"%1\" შეიქმნა (id: %2) კოლექციაში %3"
+msgstr "კოლექცია \"%1\" (id: %2) გადატანილია კოლექციაში \"%3\" (id: %4)"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -1117,10 +1103,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr "ტრანსპორტი \"%1\" შეიქმნა (id %2)"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "კონტაქტების ჯგუფის შექმნა"
+msgstr "კონტაქტების ჯგუფის წაშლა"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1166,16 +1151,14 @@ msgid "Item %1 is not a contact group"
 msgstr "ელემენტი %1 კონტაქტების ჯგუფი არაა"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "კონტაქტების ჯგუფის შექმნა ჩავარდა: %1"
+msgstr "კონტაქტების ჯგუფის წაშლა ჩავარდა: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact “%1” deleted (item id: %2)"
+#, kde-format
 msgid "Contact group “%1” deleted (item id: %2)"
-msgstr "კონტაქტი \"%1\" წაიშალა (ელემენტის id: %2)"
+msgstr "კონტაქტების ჯგუფი \"%1\" წაიშალა (ელემენტის id: %2)"
 
 #: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format
