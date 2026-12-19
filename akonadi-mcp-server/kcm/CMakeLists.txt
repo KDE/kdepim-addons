@@ -7,6 +7,14 @@ add_library(
     kcm_akonadimcpserver.cpp
     kcm_akonadimcpserver.h
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kcm_akonadi_mcp_protocol
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 target_link_libraries(
     kcm_akonadi_mcp_protocol
     KF6::CoreAddons

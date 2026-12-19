@@ -6,6 +6,14 @@ add_library(
     ktexttemplateextension.cpp
     ktexttemplateextension.h
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kitinerary_ktexttemplate_extension
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 target_link_libraries(
     kitinerary_ktexttemplate_extension
     KPim6::Itinerary

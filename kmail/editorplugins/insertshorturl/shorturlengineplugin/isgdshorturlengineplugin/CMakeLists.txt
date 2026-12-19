@@ -1,4 +1,12 @@
 kcoreaddons_add_plugin(pimcommon_isgdshorturlengineplugin INSTALL_NAMESPACE pim6/pimcommon/shorturlengine)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        pimcommon_isgdshorturlengineplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 target_sources(
     pimcommon_isgdshorturlengineplugin
     PRIVATE

@@ -129,6 +129,14 @@ install(
 )
 
 kcoreaddons_add_plugin(webengineviewer_adblockplugin INSTALL_NAMESPACE pim6/webengineviewer/urlinterceptor)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        webengineviewer_adblockplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 target_sources(
     webengineviewer_adblockplugin
     PRIVATE

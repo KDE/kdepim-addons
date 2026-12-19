@@ -3,6 +3,14 @@
 
 include_directories(${CMAKE_CURRENT_BINARY_DIR})
 kcoreaddons_add_plugin(kldapactivitiesplugin INSTALL_NAMESPACE "pim6/ldapactivities")
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kldapactivitiesplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 target_sources(
     kldapactivitiesplugin

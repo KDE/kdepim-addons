@@ -61,6 +61,14 @@ install(
 
 ######
 kcoreaddons_add_plugin(messageviewer_scamconfiguresettingsplugin INSTALL_NAMESPACE pim6/messageviewer/configuresettings)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        messageviewer_scamconfiguresettingsplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 target_sources(
     messageviewer_scamconfiguresettingsplugin

@@ -51,6 +51,14 @@ install(
 
 add_subdirectory(shorturlengineplugin)
 kcoreaddons_add_plugin(kmail_insertshorturleditorplugin INSTALL_NAMESPACE pim6/kmail/plugineditor)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kmail_insertshorturleditorplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 target_sources(
     kmail_insertshorturleditorplugin

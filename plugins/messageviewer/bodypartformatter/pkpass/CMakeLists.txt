@@ -2,6 +2,14 @@
 # SPDX-License-Identifier: BSD-3-Clause
 add_definitions(-DTRANSLATION_DOMAIN=\"messageviewer_bodypartformatter_pkpass\")
 add_library(messageviewer_bodypartformatter_pkpass MODULE)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        messageviewer_bodypartformatter_pkpass
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 target_sources(
     messageviewer_bodypartformatter_pkpass

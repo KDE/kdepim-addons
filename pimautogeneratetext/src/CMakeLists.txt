@@ -2,6 +2,14 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 add_library(KPim6AutoGenerateText)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        KPim6AutoGenerateText
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 generate_export_header(KPim6AutoGenerateText BASE_NAME PimAutoGenerateText)
 
 ecm_qt_declare_logging_category(KPim6AutoGenerateText HEADER pimautogeneratetext_debug.h IDENTIFIER PIMAUTOGENERATE_LOG CATEGORY_NAME org.kde.pim.pimautogeneratetext

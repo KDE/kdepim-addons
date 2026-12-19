@@ -52,6 +52,14 @@ set_target_properties(
 )
 
 kcoreaddons_add_plugin(kmail_akonadidatabasetoolplugin INSTALL_NAMESPACE pim6/kmail/mainview)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kmail_akonadidatabasetoolplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 target_sources(
     kmail_akonadidatabasetoolplugin
     PRIVATE

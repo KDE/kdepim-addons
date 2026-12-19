@@ -2,6 +2,14 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 add_library(akonadimcptools STATIC)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        akonadimcptools
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 ecm_qt_declare_logging_category(akonadimcptools HEADER akonadimcpprotocol_debug.h IDENTIFIER AKONADI_MCP_PROTOCOL_LOG
     CATEGORY_NAME org.kde.akonadimcpprotocol DESCRIPTION "akonadi mcp protocol" EXPORT KDEPIMADDONS
 )

@@ -8,6 +8,14 @@ set(pmailimporter_SRCS
 kcoreaddons_add_plugin(pmailimporterplugin SOURCES
     ${pmailimporter_SRCS} INSTALL_NAMESPACE pim6/importwizard
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        pmailimporterplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 target_link_libraries(
     pmailimporterplugin

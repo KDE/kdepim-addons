@@ -8,6 +8,14 @@ if(BUILD_TESTING)
 endif()
 
 kcoreaddons_add_plugin(templateparseraddressrequesterplugin INSTALL_NAMESPACE pim6/templateparser)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        templateparseraddressrequesterplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 target_sources(
     templateparseraddressrequesterplugin

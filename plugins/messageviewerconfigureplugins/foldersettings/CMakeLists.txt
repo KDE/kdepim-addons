@@ -73,6 +73,14 @@ install(
 
 #####
 kcoreaddons_add_plugin(messageviewer_folderconfiguresettingsplugin INSTALL_NAMESPACE pim6/messageviewer/configuresettings)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        messageviewer_folderconfiguresettingsplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 target_sources(
     messageviewer_folderconfiguresettingsplugin

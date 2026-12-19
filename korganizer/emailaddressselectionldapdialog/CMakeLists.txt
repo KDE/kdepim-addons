@@ -8,6 +8,14 @@ include_directories(${CMAKE_CURRENT_BINARY_DIR})
 #endif()
 
 kcoreaddons_add_plugin(emailaddressselectionldapdialogplugin INSTALL_NAMESPACE pim6/akonadi)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        emailaddressselectionldapdialogplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 target_sources(
     emailaddressselectionldapdialogplugin
     PRIVATE

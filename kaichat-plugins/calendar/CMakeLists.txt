@@ -4,6 +4,14 @@
 add_definitions(-DTRANSLATION_DOMAIN=\"kaichat_calendar\")
 
 kcoreaddons_add_plugin(kaichat_calendarplugin INSTALL_NAMESPACE autogeneratetext/toolplugins)
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kaichat_calendarplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 ecm_qt_declare_logging_category(kaichat_calendarplugin HEADER kaichat_calendarplugin_debug.h IDENTIFIER KAICHAT_CALENDAR_LOG
     CATEGORY_NAME org.kde.kaichat_calendarplugin DESCRIPTION "kaichat (calendar)" EXPORT KDEPIMADDONS
