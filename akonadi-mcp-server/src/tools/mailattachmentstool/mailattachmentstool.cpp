@@ -18,9 +18,9 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-constexpr int defaultMaximumLength = 20000;
-constexpr int minimumLength = 100;
-constexpr int maximumLength = 100000;
+constexpr int defaultMaximumAttachmentLength = 20000;
+constexpr int minimumAttachmentLength = 100;
+constexpr int maximumAttachmentLength = 100000;
 }
 
 MailAttachmentsTool::MailAttachmentsTool() = default;
@@ -75,12 +75,12 @@ void MailAttachmentsTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtoco
         attachmentIndex = static_cast<int>(*indexArgument);
     }
 
-    int maxLength = defaultMaximumLength;
+    int maxLength = defaultMaximumAttachmentLength;
     if (const QJsonValue maxLengthValue = arguments.value(u"max_length"_s);
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(maxLengthValue)) {
         const std::optional<qint64> maxLengthArgument = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(maxLengthValue);
-        if (!maxLengthArgument || *maxLengthArgument < minimumLength || *maxLengthArgument > maximumLength) {
-            call->finishWithText(i18n("Argument max_length must be an integer between %1 and %2", minimumLength, maximumLength), true);
+        if (!maxLengthArgument || *maxLengthArgument < minimumAttachmentLength || *maxLengthArgument > maximumAttachmentLength) {
+            call->finishWithText(i18n("Argument max_length must be an integer between %1 and %2", minimumAttachmentLength, maximumAttachmentLength), true);
             return;
         }
         maxLength = static_cast<int>(*maxLengthArgument);

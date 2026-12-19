@@ -13,7 +13,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-constexpr int maximumEntries = 200;
+constexpr int maximumEventEntries = 200;
 }
 
 CalendarEventsToolJob::CalendarEventsToolJob(QObject *parent)
@@ -50,10 +50,10 @@ QString CalendarEventsToolJob::generateResult(const KCalendarCore::Calendar::Ptr
         return i18n("No event between %1 and %2", CalendarToolUtils::formatDateTime(mStart), CalendarToolUtils::formatDateTime(mEnd));
     }
     QStringList entries;
-    entries.reserve(std::min<qsizetype>(occurrences.count(), maximumEntries) + 1);
+    entries.reserve(std::min<qsizetype>(occurrences.count(), maximumEventEntries) + 1);
     for (const CalendarToolUtils::Occurrence &occurrence : occurrences) {
-        if (entries.count() == maximumEntries) {
-            entries.append(u"... and %1 more events"_s.arg(occurrences.count() - maximumEntries));
+        if (entries.count() == maximumEventEntries) {
+            entries.append(u"... and %1 more events"_s.arg(occurrences.count() - maximumEventEntries));
             break;
         }
         entries.append(CalendarToolUtils::formatOccurrence(occurrence));

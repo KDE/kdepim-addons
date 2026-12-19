@@ -7,7 +7,6 @@
 #include "common/toolutils.h"
 #include "searchmailtooljob.h"
 #include <KLocalizedString>
-#include <QJsonArray>
 #include <QJsonValue>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolArguments>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
@@ -15,42 +14,8 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-constexpr int defaultLimit = 20;
-constexpr int maximumLimit = 100;
-
-// An undefined or null value is accepted, returns false if value is not an array of positive integers
-[[nodiscard]] bool readFolderIds(const QJsonValue &value, QList<Akonadi::Collection::Id> &ids)
-{
-    if (!TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(value)) {
-        return true;
-    }
-    if (!value.isArray()) {
-        return false;
-    }
-    const QJsonArray array = value.toArray();
-    ids.reserve(array.count());
-    for (const QJsonValue &element : array) {
-        const std::optional<qint64> id = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(element);
-        if (!id || *id < 0) {
-            return false;
-        }
-        ids.append(*id);
-    }
-    return true;
-}
-
-// Returns false and finishes the call when the argument is not a boolean
-[[nodiscard]] bool readOptionalBoolean(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call, const QString &name, bool &value)
-{
-    const QJsonValue jsonValue = call->arguments().value(name);
-    if (const std::optional<bool> boolean = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::boolean(jsonValue)) {
-        value = *boolean;
-    } else if (TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(jsonValue)) {
-        call->finishWithText(i18n("Argument %1 must be a boolean", name), true);
-        return false;
-    }
-    return true;
-}
+constexpr int defaultSearchLimit = 20;
+constexpr int maximumSearchLimit = 100;
 }
 SearchMailTool::SearchMailTool() = default;
 SearchMailTool::~SearchMailTool() = default;
@@ -114,11 +79,11 @@ void SearchMailTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServ
         return;
     }
 
-    int limit = defaultLimit;
+    int limit = defaultSearchLimit;
     const QJsonValue limitValue = arguments.value(u"limit"_s);
     if (const std::optional<qint64> limitInteger = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(limitValue)) {
-        if (*limitInteger < 1 || *limitInteger > maximumLimit) {
-            call->finishWithText(i18n("Argument limit must be an integer between 1 and %1", maximumLimit), true);
+        if (*limitInteger < 1 || *limitInteger > maximumSearchLimit) {
+            call->finishWithText(i18n("Argument limit must be an integer between 1 and %1", maximumSearchLimit), true);
             return;
         }
         limit = static_cast<int>(*limitInteger);
@@ -128,16 +93,16 @@ void SearchMailTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServ
     }
 
     QList<Akonadi::Collection::Id> folderIds;
-    if (!readFolderIds(arguments.value(u"folder_ids"_s), folderIds)) {
+    if (!ToolUtils::readIdList(arguments.value(u"folder_ids"_s), folderIds)) {
         call->finishWithText(i18n("Argument folder_ids must be an array of positive integers"), true);
         return;
     }
     bool recursive = false;
-    if (!readOptionalBoolean(call, u"recursive"_s, recursive)) {
+    if (!ToolUtils::readOptionalBoolean(call, u"recursive"_s, recursive)) {
         return;
     }
     bool hasAttachment = false;
-    if (!readOptionalBoolean(call, u"has_attachment"_s, hasAttachment)) {
+    if (!ToolUtils::readOptionalBoolean(call, u"has_attachment"_s, hasAttachment)) {
         return;
     }
 

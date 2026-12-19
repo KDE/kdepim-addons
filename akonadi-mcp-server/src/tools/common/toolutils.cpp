@@ -5,7 +5,11 @@
 */
 #include "toolutils.h"
 #include <KLocalizedString>
+#include <QJsonArray>
+#include <QJsonValue>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolCommonUtils>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolArguments>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolTool>
 using namespace Qt::Literals::StringLiterals;
 
@@ -65,4 +69,36 @@ QString ToolUtils::collectionPath(const Akonadi::Collection &collection, const Q
         parentId = it->parentCollection().id();
     }
     return names.join(u'/');
+}
+
+bool ToolUtils::readIdList(const QJsonValue &value, QList<qint64> &ids)
+{
+    if (!TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(value)) {
+        return true;
+    }
+    if (!value.isArray()) {
+        return false;
+    }
+    const QJsonArray array = value.toArray();
+    ids.reserve(ids.size() + array.size());
+    for (const QJsonValue &element : array) {
+        const std::optional<qint64> id = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(element);
+        if (!id || *id < 0) {
+            return false;
+        }
+        ids.append(*id);
+    }
+    return true;
+}
+
+bool ToolUtils::readOptionalBoolean(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call, const QString &name, bool &value)
+{
+    const QJsonValue jsonValue = call->arguments().value(name);
+    if (const std::optional<bool> boolean = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::boolean(jsonValue)) {
+        value = *boolean;
+    } else if (TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(jsonValue)) {
+        call->finishWithText(i18n("Argument %1 must be a boolean", name), true);
+        return false;
+    }
+    return true;
 }

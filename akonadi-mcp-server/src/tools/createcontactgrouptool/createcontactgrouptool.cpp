@@ -8,35 +8,11 @@
 #include "common/toolutils.h"
 #include "createcontactgrouptooljob.h"
 #include <KLocalizedString>
-#include <QJsonArray>
 #include <QJsonValue>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolArguments>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
 
 using namespace Qt::Literals::StringLiterals;
-
-namespace
-{
-// An undefined or null value is accepted, returns false if value is not an array of positive integers
-[[nodiscard]] bool readIdList(const QJsonValue &value, QList<Akonadi::Item::Id> &ids)
-{
-    if (!TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(value)) {
-        return true;
-    }
-    if (!value.isArray()) {
-        return false;
-    }
-    const QJsonArray array = value.toArray();
-    for (const QJsonValue &element : array) {
-        const std::optional<qint64> id = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(element);
-        if (!id || *id < 0) {
-            return false;
-        }
-        ids.append(*id);
-    }
-    return true;
-}
-}
 
 CreateContactGroupTool::CreateContactGroupTool() = default;
 CreateContactGroupTool::~CreateContactGroupTool() = default;
@@ -75,7 +51,7 @@ void CreateContactGroupTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProt
     }
 
     QList<Akonadi::Item::Id> contactIds;
-    if (!readIdList(arguments.value(u"contact_ids"_s), contactIds)) {
+    if (!ToolUtils::readIdList(arguments.value(u"contact_ids"_s), contactIds)) {
         call->finishWithText(i18n("Argument contact_ids must be an array of positive integers"), true);
         return;
     }

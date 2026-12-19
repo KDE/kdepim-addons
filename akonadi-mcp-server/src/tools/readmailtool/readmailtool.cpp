@@ -16,9 +16,9 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-constexpr int defaultMaximumLength = 20000;
-constexpr int minimumLength = 100;
-constexpr int maximumLength = 100000;
+constexpr int defaultMaximumBodyLength = 20000;
+constexpr int minimumBodyLength = 100;
+constexpr int maximumBodyLength = 100000;
 }
 
 ReadMailTool::ReadMailTool() = default;
@@ -57,11 +57,11 @@ void ReadMailTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServer
         return;
     }
 
-    int maxLength = defaultMaximumLength;
+    int maxLength = defaultMaximumBodyLength;
     if (const QJsonValue maxLengthValue = arguments.value(u"max_length"_s); !maxLengthValue.isUndefined() && !maxLengthValue.isNull()) {
         const std::optional<qint64> maxLengthArgument = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(maxLengthValue);
-        if (!maxLengthArgument || *maxLengthArgument < minimumLength || *maxLengthArgument > maximumLength) {
-            call->finishWithText(i18n("Argument max_length must be an integer between %1 and %2", minimumLength, maximumLength), true);
+        if (!maxLengthArgument || *maxLengthArgument < minimumBodyLength || *maxLengthArgument > maximumBodyLength) {
+            call->finishWithText(i18n("Argument max_length must be an integer between %1 and %2", minimumBodyLength, maximumBodyLength), true);
             return;
         }
         maxLength = static_cast<int>(*maxLengthArgument);

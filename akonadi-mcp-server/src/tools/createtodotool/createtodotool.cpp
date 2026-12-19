@@ -18,7 +18,7 @@ using namespace Qt::Literals::StringLiterals;
 namespace
 {
 constexpr int highestPriority = 1;
-constexpr int lowestPriority = 9;
+constexpr int lowestTodoPriority = 9;
 }
 CreateTodoTool::CreateTodoTool() = default;
 CreateTodoTool::~CreateTodoTool() = default;
@@ -69,8 +69,8 @@ void CreateTodoTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServ
 
     const QJsonValue priorityValue = arguments.value(u"priority"_s);
     if (const std::optional<qint64> priority = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(priorityValue)) {
-        if (*priority < highestPriority || *priority > lowestPriority) {
-            call->finishWithText(i18n("Argument priority must be an integer between %1 and %2", highestPriority, lowestPriority), true);
+        if (*priority < highestPriority || *priority > lowestTodoPriority) {
+            call->finishWithText(i18n("Argument priority must be an integer between %1 and %2", highestPriority, lowestTodoPriority), true);
             return;
         }
         todo->setPriority(static_cast<int>(*priority));

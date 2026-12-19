@@ -8,8 +8,6 @@
 #include "common/toolutils.h"
 #include "tagmailtooljob.h"
 #include <KLocalizedString>
-#include <QJsonArray>
-#include <QJsonValue>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolArguments>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolToolAnnotations>
@@ -18,29 +16,6 @@ using namespace Qt::Literals::StringLiterals;
 
 TagMailTool::TagMailTool() = default;
 TagMailTool::~TagMailTool() = default;
-
-namespace
-{
-// An undefined or null value is accepted, returns false if value is not an array of positive integers
-[[nodiscard]] bool readIdList(const QJsonValue &value, QList<Akonadi::Tag::Id> &ids)
-{
-    if (!TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(value)) {
-        return true;
-    }
-    if (!value.isArray()) {
-        return false;
-    }
-    const QJsonArray array = value.toArray();
-    for (const QJsonValue &element : array) {
-        const std::optional<qint64> id = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(element);
-        if (!id || *id < 0) {
-            return false;
-        }
-        ids.append(*id);
-    }
-    return true;
-}
-}
 
 TextAutoGenerateTextMcpProtocolCore::McpProtocolTool TagMailTool::definition() const
 {
@@ -79,13 +54,13 @@ void TagMailTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerT
     }
 
     QList<Akonadi::Tag::Id> addTagIds;
-    if (!readIdList(arguments.value(u"add_tag_ids"_s), addTagIds)) {
+    if (!ToolUtils::readIdList(arguments.value(u"add_tag_ids"_s), addTagIds)) {
         call->finishWithText(i18n("Argument add_tag_ids must be an array of positive integers"), true);
         return;
     }
 
     QList<Akonadi::Tag::Id> removeTagIds;
-    if (!readIdList(arguments.value(u"remove_tag_ids"_s), removeTagIds)) {
+    if (!ToolUtils::readIdList(arguments.value(u"remove_tag_ids"_s), removeTagIds)) {
         call->finishWithText(i18n("Argument remove_tag_ids must be an array of positive integers"), true);
         return;
     }

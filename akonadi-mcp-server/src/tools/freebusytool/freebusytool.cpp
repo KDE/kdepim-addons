@@ -15,7 +15,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-constexpr int maximumDays = 31;
+constexpr int maximumFreeBusyDays = 31;
 }
 FreeBusyTool::FreeBusyTool() = default;
 FreeBusyTool::~FreeBusyTool() = default;
@@ -58,8 +58,8 @@ void FreeBusyTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServer
         call->finishWithText(i18n("Argument end must be after start"), true);
         return;
     }
-    if (start->daysTo(*end) > maximumDays) {
-        call->finishWithText(i18np("Period must not exceed %1 day", "Period must not exceed %1 days", maximumDays), true);
+    if (start->daysTo(*end) > maximumFreeBusyDays) {
+        call->finishWithText(i18np("Period must not exceed %1 day", "Period must not exceed %1 days", maximumFreeBusyDays), true);
         return;
     }
 

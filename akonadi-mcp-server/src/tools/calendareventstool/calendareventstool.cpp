@@ -16,8 +16,8 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-constexpr int defaultDays = 7;
-constexpr int maximumDays = 366;
+constexpr int defaultEventDays = 7;
+constexpr int maximumEventDays = 366;
 }
 CalendarEventsTool::CalendarEventsTool() = default;
 CalendarEventsTool::~CalendarEventsTool() = default;
@@ -54,7 +54,7 @@ void CalendarEventsTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocol
         }
         start = *dateTime;
     }
-    QDateTime end = start.addDays(defaultDays);
+    QDateTime end = start.addDays(defaultEventDays);
     if (const QJsonValue endValue = call->arguments().value(u"end"_s);
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(endValue)) {
         const std::optional<QDateTime> dateTime = CalendarToolUtils::parseDateTime(endValue.toString(), CalendarToolUtils::DateBound::End);
@@ -68,8 +68,8 @@ void CalendarEventsTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocol
         call->finishWithText(i18n("Argument end must be after start"), true);
         return;
     }
-    if (start.daysTo(end) > maximumDays) {
-        call->finishWithText(i18np("Period must not exceed %1 day", "Period must not exceed %1 days", maximumDays), true);
+    if (start.daysTo(end) > maximumEventDays) {
+        call->finishWithText(i18np("Period must not exceed %1 day", "Period must not exceed %1 days", maximumEventDays), true);
         return;
     }
 

@@ -18,7 +18,7 @@ using namespace Qt::Literals::StringLiterals;
 namespace
 {
 constexpr int undefinedPriority = 0;
-constexpr int lowestPriority = 9;
+constexpr int lowestIncidencePriority = 9;
 }
 
 UpdateIncidenceTool::UpdateIncidenceTool() = default;
@@ -139,8 +139,8 @@ void UpdateIncidenceTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtoco
     if (const QJsonValue priorityValue = arguments.value(u"priority"_s);
         TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(priorityValue)) {
         const std::optional<qint64> priority = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(priorityValue);
-        if (!priority || *priority < undefinedPriority || *priority > lowestPriority) {
-            call->finishWithText(i18n("Argument priority must be an integer between %1 and %2", undefinedPriority, lowestPriority), true);
+        if (!priority || *priority < undefinedPriority || *priority > lowestIncidencePriority) {
+            call->finishWithText(i18n("Argument priority must be an integer between %1 and %2", undefinedPriority, lowestIncidencePriority), true);
             return;
         }
         changes.priority = static_cast<int>(*priority);

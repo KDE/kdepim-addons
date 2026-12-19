@@ -8,36 +8,12 @@
 #include "common/toolutils.h"
 #include "updatecontactgrouptooljob.h"
 #include <KLocalizedString>
-#include <QJsonArray>
 #include <QJsonValue>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolArguments>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolToolAnnotations>
 
 using namespace Qt::Literals::StringLiterals;
-
-namespace
-{
-// An undefined or null value is accepted, returns false if value is not an array of positive integers
-[[nodiscard]] bool readIdList(const QJsonValue &value, QList<Akonadi::Item::Id> &ids)
-{
-    if (!TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(value)) {
-        return true;
-    }
-    if (!value.isArray()) {
-        return false;
-    }
-    const QJsonArray array = value.toArray();
-    for (const QJsonValue &element : array) {
-        const std::optional<qint64> id = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(element);
-        if (!id || *id < 0) {
-            return false;
-        }
-        ids.append(*id);
-    }
-    return true;
-}
-}
 
 UpdateContactGroupTool::UpdateContactGroupTool() = default;
 UpdateContactGroupTool::~UpdateContactGroupTool() = default;
@@ -97,11 +73,11 @@ void UpdateContactGroupTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProt
         changes.name = name;
     }
 
-    if (!readIdList(arguments.value(u"add_contact_ids"_s), changes.addContactIds)) {
+    if (!ToolUtils::readIdList(arguments.value(u"add_contact_ids"_s), changes.addContactIds)) {
         call->finishWithText(i18n("Argument add_contact_ids must be an array of positive integers"), true);
         return;
     }
-    if (!readIdList(arguments.value(u"remove_contact_ids"_s), changes.removeContactIds)) {
+    if (!ToolUtils::readIdList(arguments.value(u"remove_contact_ids"_s), changes.removeContactIds)) {
         call->finishWithText(i18n("Argument remove_contact_ids must be an array of positive integers"), true);
         return;
     }

@@ -13,7 +13,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-constexpr int maximumEntries = 200;
+constexpr int maximumTodoEntries = 200;
 
 [[nodiscard]] bool lessThan(const KCalendarCore::Todo::Ptr &left, const KCalendarCore::Todo::Ptr &right)
 {
@@ -98,10 +98,10 @@ QString TodoListToolJob::generateResult(const KCalendarCore::Calendar::Ptr &cale
     std::ranges::sort(todos, lessThan);
 
     QStringList entries;
-    entries.reserve(std::min<qsizetype>(todos.count(), maximumEntries) + 1);
+    entries.reserve(std::min<qsizetype>(todos.count(), maximumTodoEntries) + 1);
     for (const KCalendarCore::Todo::Ptr &todo : std::as_const(todos)) {
-        if (entries.count() == maximumEntries) {
-            entries.append(u"... and %1 more to-dos"_s.arg(todos.count() - maximumEntries));
+        if (entries.count() == maximumTodoEntries) {
+            entries.append(u"... and %1 more to-dos"_s.arg(todos.count() - maximumTodoEntries));
             break;
         }
         entries.append(todoEntry(todo));

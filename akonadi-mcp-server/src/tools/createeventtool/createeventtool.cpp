@@ -17,7 +17,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-constexpr int defaultDurationSecs = 3600;
+constexpr int defaultEventDurationSecs = 3600;
 }
 CreateEventTool::CreateEventTool() = default;
 CreateEventTool::~CreateEventTool() = default;
@@ -64,7 +64,7 @@ void CreateEventTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolSer
         return;
     }
 
-    QDateTime end = start->allDay ? start->dateTime : start->dateTime.addSecs(defaultDurationSecs);
+    QDateTime end = start->allDay ? start->dateTime : start->dateTime.addSecs(defaultEventDurationSecs);
     if (const QJsonValue endValue = arguments.value(u"end"_s); TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(endValue)) {
         const std::optional<CalendarToolUtils::IncidenceDateTime> endDateTime = CalendarToolUtils::parseIncidenceDateTime(endValue.toString());
         if (!endDateTime) {

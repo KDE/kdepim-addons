@@ -15,21 +15,8 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-constexpr int defaultLimit = 20;
-constexpr int maximumLimit = 100;
-
-// Returns false and finishes the call when the argument is not a boolean
-[[nodiscard]] bool readOptionalBoolean(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call, const QString &name, bool &value)
-{
-    const QJsonValue jsonValue = call->arguments().value(name);
-    if (const std::optional<bool> boolean = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::boolean(jsonValue)) {
-        value = *boolean;
-    } else if (TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::isProvided(jsonValue)) {
-        call->finishWithText(i18n("Argument %1 must be a boolean", name), true);
-        return false;
-    }
-    return true;
-}
+constexpr int defaultListLimit = 20;
+constexpr int maximumListLimit = 100;
 }
 ListMailsTool::ListMailsTool() = default;
 ListMailsTool::~ListMailsTool() = default;
@@ -63,19 +50,19 @@ void ListMailsTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServe
     }
 
     bool unreadOnly = false;
-    if (!readOptionalBoolean(call, u"unread_only"_s, unreadOnly)) {
+    if (!ToolUtils::readOptionalBoolean(call, u"unread_only"_s, unreadOnly)) {
         return;
     }
     bool importantOnly = false;
-    if (!readOptionalBoolean(call, u"important_only"_s, importantOnly)) {
+    if (!ToolUtils::readOptionalBoolean(call, u"important_only"_s, importantOnly)) {
         return;
     }
 
-    int limit = defaultLimit;
+    int limit = defaultListLimit;
     const QJsonValue limitValue = arguments.value(u"limit"_s);
     if (const std::optional<qint64> limitInteger = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(limitValue)) {
-        if (*limitInteger < 1 || *limitInteger > maximumLimit) {
-            call->finishWithText(i18n("Argument limit must be an integer between 1 and %1", maximumLimit), true);
+        if (*limitInteger < 1 || *limitInteger > maximumListLimit) {
+            call->finishWithText(i18n("Argument limit must be an integer between 1 and %1", maximumListLimit), true);
             return;
         }
         limit = static_cast<int>(*limitInteger);

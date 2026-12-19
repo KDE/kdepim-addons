@@ -15,7 +15,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-constexpr int maximumDays = 366;
+constexpr int maximumDueWithinDays = 366;
 }
 TodoListTool::TodoListTool() = default;
 TodoListTool::~TodoListTool() = default;
@@ -52,8 +52,8 @@ void TodoListTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServer
     int dueWithinDays = 0;
     const QJsonValue daysValue = call->arguments().value(u"due_within_days"_s);
     if (const std::optional<qint64> days = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(daysValue)) {
-        if (*days < 1 || *days > maximumDays) {
-            call->finishWithText(i18n("Argument due_within_days must be an integer between 1 and %1", maximumDays), true);
+        if (*days < 1 || *days > maximumDueWithinDays) {
+            call->finishWithText(i18n("Argument due_within_days must be an integer between 1 and %1", maximumDueWithinDays), true);
             return;
         }
         dueWithinDays = static_cast<int>(*days);

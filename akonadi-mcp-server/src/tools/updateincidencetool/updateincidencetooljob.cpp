@@ -15,7 +15,7 @@
 
 namespace
 {
-constexpr int defaultDurationSecs = 3600;
+constexpr int defaultIncidenceDurationSecs = 3600;
 }
 
 bool UpdateIncidenceToolJob::IncidenceChanges::isEmpty() const
@@ -164,7 +164,7 @@ QString UpdateIncidenceToolJob::applyEventChanges(const KCalendarCore::Incidence
     if (mChanges.end) {
         end = mChanges.end->dateTime;
     } else if (allDay != event->allDay()) {
-        end = allDay ? start : start.addSecs(defaultDurationSecs);
+        end = allDay ? start : start.addSecs(defaultIncidenceDurationSecs);
     } else if (event->hasEndDate()) {
         // Keep the duration when only the start is moved
         end = allDay ? start.addDays(event->dtStart().date().daysTo(event->dtEnd().date())) : start.addSecs(event->dtStart().secsTo(event->dtEnd()));

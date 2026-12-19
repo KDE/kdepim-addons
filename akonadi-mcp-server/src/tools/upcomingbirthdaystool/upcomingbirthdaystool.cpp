@@ -15,8 +15,8 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-constexpr int defaultDays = 30;
-constexpr int maximumDays = 366;
+constexpr int defaultBirthdayDays = 30;
+constexpr int maximumBirthdayDays = 366;
 }
 UpcomingBirthdaysTool::UpcomingBirthdaysTool() = default;
 UpcomingBirthdaysTool::~UpcomingBirthdaysTool() = default;
@@ -38,11 +38,11 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool UpcomingBirthdaysTool::defi
 
 void UpcomingBirthdaysTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolCall *call)
 {
-    int days = defaultDays;
+    int days = defaultBirthdayDays;
     const QJsonValue daysValue = call->arguments().value(u"days"_s);
     if (const std::optional<qint64> daysInteger = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(daysValue)) {
-        if (*daysInteger < 1 || *daysInteger > maximumDays) {
-            call->finishWithText(i18n("Argument days must be an integer between 1 and %1", maximumDays), true);
+        if (*daysInteger < 1 || *daysInteger > maximumBirthdayDays) {
+            call->finishWithText(i18n("Argument days must be an integer between 1 and %1", maximumBirthdayDays), true);
             return;
         }
         days = static_cast<int>(*daysInteger);
