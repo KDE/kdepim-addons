@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:01+0000\n"
 "PO-Revision-Date: 2026-10-28 10:57+0100\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -74,7 +74,7 @@ msgstr "Nahradiť existujúcu inštanciu."
 msgid "List of Tools:"
 msgstr "Zoznam nástrojov:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:78
+#: src/apps/akonadimcpprotocolmanager.cpp:80
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Správa informácií z Akonadi"
@@ -251,7 +251,7 @@ msgstr "Akonadi Vytvoriť zbierku"
 #: src/tools/forwardmailtool/forwardmailtool.cpp:54
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:63
 #: src/tools/markmailtool/markmailtool.cpp:67
-#: src/tools/movemailtool/movemailtool.cpp:54
+#: src/tools/movemailtool/movemailtooljob.cpp:42
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
@@ -752,6 +752,12 @@ msgstr "Hľadanie kontaktov zlyhalo: %1"
 msgid "No contact found for “%1”"
 msgstr "Pre „%1“ sa nenašiel žiadny kontakt"
 
+#: src/tools/copymailtool/copymailtool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Move Mail"
+msgid "Copy Mail"
+msgstr "Presunúť správu"
+
 #: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
 #, kde-format
 msgid "Create Contact Group"
@@ -1146,7 +1152,7 @@ msgstr "Vytvoriť skupinu kontaktov"
 #: src/tools/forwardmailtool/forwardmailtool.cpp:49
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:58
 #: src/tools/markmailtool/markmailtool.cpp:62
-#: src/tools/movemailtool/movemailtool.cpp:49
+#: src/tools/movemailtool/movemailtooljob.cpp:37
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
@@ -1215,6 +1221,35 @@ msgstr "Odstránenie kontaktu zlyhalo: %1"
 msgid "Contact “%1” deleted (item id: %2)"
 msgstr "Kontakt „%1“ bol odstránený (ID položky: %2)"
 
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:25
+#, fuzzy, kde-format
+#| msgid "Create Identity"
+msgid "Delete Identity"
+msgstr "Vytvoriť identitu"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:44
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
+#, kde-format
+msgid "Argument identity_id must be a non-negative integer"
+msgstr "Argument identity_id musí byť nezáporné celé číslo"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:51
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
+#, kde-format
+msgid "No identity found with id %1"
+msgstr "Nenašla sa žiadna identita s ID %1"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:57
+#, kde-format
+msgid "Identity “%1” cannot be deleted: it is the last identity"
+msgstr ""
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
+msgstr "Identita „%1“ bola vytvorená (uoid %2)"
+
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
 msgid "Delete Incidence"
@@ -1278,7 +1313,7 @@ msgstr "Upraviť správu"
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:134
 #: src/tools/markmailtool/markmailtooljob.cpp:58
-#: src/tools/movemailtool/movemailtooljob.cpp:50
+#: src/tools/movemailtool/movemailtooljob.cpp:108
 #: src/tools/openmailtool/openmailtooljob.cpp:32
 #: src/tools/readmailtool/readmailtooljob.cpp:93
 #, kde-format
@@ -1289,7 +1324,7 @@ msgstr "ID správy musí byť kladné celé číslo"
 #: src/tools/listmails/listmailstooljob.cpp:125
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:165
 #: src/tools/markmailtool/markmailtooljob.cpp:71
-#: src/tools/movemailtool/movemailtooljob.cpp:65
+#: src/tools/movemailtool/movemailtooljob.cpp:123
 #: src/tools/readmailtool/readmailtooljob.cpp:137
 #: src/tools/tagmailtool/tagmailtooljob.cpp:56
 #, kde-format
@@ -1299,7 +1334,7 @@ msgstr "Získanie správy zlyhalo: %1"
 #: src/tools/editmailtool/editmailtooljob.cpp:58
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:170
 #: src/tools/markmailtool/markmailtooljob.cpp:76
-#: src/tools/movemailtool/movemailtooljob.cpp:70
+#: src/tools/movemailtool/movemailtooljob.cpp:128
 #: src/tools/readmailtool/readmailtooljob.cpp:142
 #: src/tools/tagmailtool/tagmailtooljob.cpp:61
 #, kde-format
@@ -1402,7 +1437,7 @@ msgstr "Zoznam poštových priečinkov"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
 #: src/tools/listmails/listmailstooljob.cpp:77
-#: src/tools/movemailtool/movemailtooljob.cpp:88
+#: src/tools/movemailtool/movemailtooljob.cpp:146
 #, kde-format
 msgid "Mail folder fetch failed: %1"
 msgstr "Získanie poštového priečinka zlyhalo: %1"
@@ -1424,7 +1459,7 @@ msgid "List Mails"
 msgstr "Zoznam správ"
 
 #: src/tools/listmails/listmailstool.cpp:61
-#: src/tools/movemailtool/movemailtool.cpp:73
+#: src/tools/movemailtool/movemailtooljob.cpp:61
 #, kde-format
 msgid "Argument folder_id must be a positive integer"
 msgstr "Argument folder_id musí byť kladné celé číslo"
@@ -1618,16 +1653,6 @@ msgstr "Upraviť identitu"
 msgid "Argument %1 must be an array of strings"
 msgstr "Argument %1 musí byť pole reťazcov"
 
-#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
-#, kde-format
-msgid "Argument identity_id must be a non-negative integer"
-msgstr "Argument identity_id musí byť nezáporné celé číslo"
-
-#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
-#, kde-format
-msgid "No identity found with id %1"
-msgstr "Nenašla sa žiadna identita s ID %1"
-
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
 #, kde-format
 msgid "Argument %1 must be a string"
@@ -1657,43 +1682,43 @@ msgstr ""
 msgid "Identity “%1” modified (uoid %2)"
 msgstr "Identita „%1“ bola upravená (uoid %2)"
 
-#: src/tools/movemailtool/movemailtool.cpp:25
+#: src/tools/movemailtool/movemailtool.cpp:23
 #, kde-format
 msgid "Move Mail"
 msgstr "Presunúť správu"
 
-#: src/tools/movemailtool/movemailtool.cpp:60
+#: src/tools/movemailtool/movemailtooljob.cpp:48
 #, kde-format
 msgid "Argument folder must be a string"
 msgstr "Argument folder musí byť reťazec"
 
-#: src/tools/movemailtool/movemailtool.cpp:64
+#: src/tools/movemailtool/movemailtooljob.cpp:52
 #, kde-format
 msgid "Argument folder must not be empty"
 msgstr "Argument folder nesmie byť prázdny"
 
-#: src/tools/movemailtool/movemailtool.cpp:80
-#: src/tools/movemailtool/movemailtooljob.cpp:52
+#: src/tools/movemailtool/movemailtooljob.cpp:68
+#: src/tools/movemailtool/movemailtooljob.cpp:110
 #, kde-format
 msgid "Exactly one of folder or folder_id must be given"
 msgstr "Musí byť zadaný práve jeden z argumentov folder alebo folder_id"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:75
+#: src/tools/movemailtool/movemailtooljob.cpp:133
 #, kde-format
 msgid "Item %1 is not a mail"
 msgstr "Položka %1 nie je správa"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:105
+#: src/tools/movemailtool/movemailtooljob.cpp:163
 #, kde-format
 msgid "Mail folder %1 not found"
 msgstr "Poštový priečinok %1 sa nenašiel"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:128
+#: src/tools/movemailtool/movemailtooljob.cpp:186
 #, kde-format
 msgid "Mail folder “%1” not found"
 msgstr "Poštový priečinok „%1“ sa nenašiel"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:137
+#: src/tools/movemailtool/movemailtooljob.cpp:195
 #, kde-format
 msgid ""
 "Several mail folders match “%1”, use the full path or folder_id:\n"
@@ -1703,22 +1728,34 @@ msgstr ""
 "folder_id:\n"
 "%2"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:146
+#: src/tools/movemailtool/movemailtooljob.cpp:205
 #, kde-format
 msgid "Mail %1 is already in folder “%2”"
 msgstr "Správa %1 už je v priečinku „%2“"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:150
+#: src/tools/movemailtool/movemailtooljob.cpp:209
 #, kde-format
 msgid "Mail folder “%1” is read-only"
 msgstr "Poštový priečinok „%1“ je iba na čítanie"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:161
+#: src/tools/movemailtool/movemailtooljob.cpp:227
+#, fuzzy, kde-format
+#| msgid "Mail move failed: %1"
+msgid "Mail copy failed: %1"
+msgstr "Presun správy zlyhal: %1"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:230
+#, fuzzy, kde-format
+#| msgid "Mail %1 moved to folder “%2”"
+msgid "Mail %1 copied to folder “%2”"
+msgstr "Správa %1 bola presunutá do priečinka „%2“"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:233
 #, kde-format
 msgid "Mail move failed: %1"
 msgstr "Presun správy zlyhal: %1"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:164
+#: src/tools/movemailtool/movemailtooljob.cpp:236
 #, kde-format
 msgid "Mail %1 moved to folder “%2”"
 msgstr "Správa %1 bola presunutá do priečinka „%2“"

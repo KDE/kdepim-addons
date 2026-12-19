@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-13 23:06+0100\n"
+"POT-Creation-Date: 2026-12-19 01:01+0000\n"
+"PO-Revision-Date: 2026-12-18 10:06+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -77,7 +77,7 @@ msgstr "Nahradit existující instanci."
 msgid "List of Tools:"
 msgstr "Seznam nástrojů:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:78
+#: src/apps/akonadimcpprotocolmanager.cpp:80
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Správa informací z Akonadi"
@@ -190,17 +190,15 @@ msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "Sbírka \"%1\" byla vytvořena (ID: %2) ve sbírce %3"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Create Tag"
-msgstr "Seznam značek Akonadi"
+msgstr "Vytvořit značku Akonadi"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
-#, fuzzy, kde-format
-#| msgid "Argument name must not be empty"
+#, kde-format
 msgid "Tag name must not be empty"
-msgstr "Název argumentu nesmí být prázdný"
+msgstr "Název značky nesmí být prázdný"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
@@ -212,34 +210,29 @@ msgstr "Načtení značky se nezdařilo: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "“%1” deleted (item id: %2)"
+#, kde-format
 msgid "Tag “%1” already exists (id: %2)"
-msgstr "\"%1\" bylo smazáno (ID položky: %2)"
+msgstr "Značka \"%1\" již existuje (id: %2)"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Parent tag %1 not found"
-msgstr "Kontakt %1 nebyl nalezen"
+msgstr "Nenašla se nadřazená značka %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
-#, fuzzy, kde-format
-#| msgid "Mail creation failed: %1"
+#, kde-format
 msgid "Tag creation failed: %1"
-msgstr "Vytvoření e-mailu se nezdařilo: %1"
+msgstr "Vytvoření značky se nezdařilo: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” created (id: %2)"
-msgstr "Přenos \"%1\" byl vytvořen (ID %2)"
+msgstr "Značka \"%1\" byla vytvořena (ID: %2)"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Delete Collection"
-msgstr "Vytvořit sbírku Akonadi"
+msgstr "Odstranění sbírky Akonadi"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
@@ -254,7 +247,7 @@ msgstr "Vytvořit sbírku Akonadi"
 #: src/tools/forwardmailtool/forwardmailtool.cpp:54
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:63
 #: src/tools/markmailtool/markmailtool.cpp:67
-#: src/tools/movemailtool/movemailtool.cpp:54
+#: src/tools/movemailtool/movemailtooljob.cpp:42
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
@@ -275,16 +268,14 @@ msgid "Collection id must be a positive integer"
 msgstr "ID sbírky musí být kladné celé číslo"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be deleted"
-msgstr "Sbírku %1 nelze přejmenovat"
+msgstr "Sbírku %1 nelze smazat"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be deleted"
-msgstr "Sbírku %1 nelze přejmenovat"
+msgstr "Sbírka %1 je speciální sbírka a nelze ji smazat"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
@@ -294,48 +285,41 @@ msgid "Collection %1 is read-only"
 msgstr "Sbírka %1 je jen pro čtení"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Collection creation failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "Vytvoření sbírky se nezdařilo: %1"
+msgstr "Vymazání sbírky se nezdařilo: %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Collection “%1” (id: %2) deleted"
-msgstr "Přenos \"%1\" byl vytvořen (ID %2)"
+msgstr "Sbírka \"%1\" (ID: %2) byla odstraněna"
 
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Delete Tag"
-msgstr "Seznam značek Akonadi"
+msgstr "Odstranit značku Akonadi"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Tag id must be a positive integer"
-msgstr "ID e-mailu musí být kladné celé číslo"
+msgstr "ID značky musí být kladné celé číslo"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Mail %1 not found"
+#, kde-format
 msgid "Tag %1 not found"
-msgstr "E-mail %1 nebyl nalezen"
+msgstr "Značka %1 nebyla nalezena"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Contact deletion failed: %1"
+#, kde-format
 msgid "Tag deletion failed: %1"
-msgstr "Smazání kontaktu selhalo: %1"
+msgstr "Odstranění značky se nezdařilo: %1"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” (id: %2) deleted"
-msgstr "Přenos \"%1\" byl vytvořen (ID %2)"
+msgstr "Značka \"%1\" (ID: %2) byla smazána"
 
 #: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
 #, kde-format
@@ -348,59 +332,50 @@ msgid "No tag found"
 msgstr "Žádná značka nenalezena"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Move Collection"
-msgstr "Vytvořit sbírku Akonadi"
+msgstr "Přesun sbírky Akonadi"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "A collection cannot be moved into itself"
-msgstr "Sbírku %1 nelze přejmenovat"
+msgstr "Sbírku nelze přesunout do sebe samé"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be moved"
-msgstr "Sbírku %1 nelze přejmenovat"
+msgstr "Sbírku %1 nelze přesunout"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be moved"
-msgstr "Sbírku %1 nelze přejmenovat"
+msgstr "Sbírka %1 je speciální sbírka a nelze ji přesunout"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 cannot be moved into its own sub-collection %2"
-msgstr "Sbírka %1 neumožňuje vytváření podsbírek"
+msgstr "Sbírku %1 nelze přesunout do vlastní podsbírky %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 does not accept the content of collection %2"
-msgstr "Sbírka %1 neumožňuje vytváření podsbírek"
+msgstr "Sbírka %1 nepřijímá obsah sbírky %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Collection “%1” is already in collection “%2”"
-msgstr "Sbírka %1 se již jmenuje \"%2\""
+msgstr "Sbírka \"%1\" je již součástí sbírky \"%2\""
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Collection rename failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "Přejmenování sbírky se nezdařilo: %1"
+msgstr "Přesun sbírky se nezdařil: %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
-#, fuzzy, kde-format
-#| msgid "Collection “%1” created (id: %2) in collection %3"
+#, kde-format
 msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
-msgstr "Sbírka \"%1\" byla vytvořena (ID: %2) ve sbírce %3"
+msgstr "Sbírka \"%1\" (ID: %2) byla přesunuta do sbírky \"%3\" (ID: %4)"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -428,28 +403,24 @@ msgid "Collection %1 renamed from “%2” to “%3”"
 msgstr "Sbírka %1 byla přejmenována z \"%2\" na \"%3\""
 
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Rename Collection"
+#, kde-format
 msgid "Akonadi Rename Tag"
-msgstr "Přejmenování sbírky Akonadi"
+msgstr "Přejmenování značky Akonadi"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Tag %1 is already named “%2”"
-msgstr "Sbírka %1 se již jmenuje \"%2\""
+msgstr "Značka %1 již nese název \"%2\""
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
-#, fuzzy, kde-format
-#| msgid "Tag fetch failed: %1"
+#, kde-format
 msgid "Tag rename failed: %1"
-msgstr "Načtení značky se nezdařilo: %1"
+msgstr "Přejmenování značky se nezdařilo: %1"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
-#, fuzzy, kde-format
-#| msgid "Collection %1 renamed from “%2” to “%3”"
+#, kde-format
 msgid "Tag %1 renamed from “%2” to “%3”"
-msgstr "Sbírka %1 byla přejmenována z \"%2\" na \"%3\""
+msgstr "Značka %1 byla přejmenována z \"%2\" na \"%3\""
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -755,6 +726,12 @@ msgstr "Vyhledávání kontaktu se nezdařilo: %1"
 #, kde-format
 msgid "No contact found for “%1”"
 msgstr "Pro \"%1\" nebyl nalezen žádný kontakt."
+
+#: src/tools/copymailtool/copymailtool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Move Mail"
+msgid "Copy Mail"
+msgstr "Přesunout e-mail"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
 #, kde-format
@@ -1141,10 +1118,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr "Přenos \"%1\" byl vytvořen (ID %2)"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "Vytvořit skupinu kontaktů"
+msgstr "Odstranit skupinu kontaktů"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1153,7 +1129,7 @@ msgstr "Vytvořit skupinu kontaktů"
 #: src/tools/forwardmailtool/forwardmailtool.cpp:49
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:58
 #: src/tools/markmailtool/markmailtool.cpp:62
-#: src/tools/movemailtool/movemailtool.cpp:49
+#: src/tools/movemailtool/movemailtooljob.cpp:37
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
@@ -1190,16 +1166,14 @@ msgid "Item %1 is not a contact group"
 msgstr "Položka %1 není skupina kontaktů"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "Vytvoření skupiny kontaktů se nezdařilo: %1"
+msgstr "Vymazání kontaktní skupiny se nezdařilo: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact “%1” deleted (item id: %2)"
+#, kde-format
 msgid "Contact group “%1” deleted (item id: %2)"
-msgstr "Kontakt \"%1\" byl odstraněn (ID položky: %2)"
+msgstr "Skupina kontaktů \"%1\" byla odstraněna (ID položky: %2)"
 
 #: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format
@@ -1221,6 +1195,35 @@ msgstr "Smazání kontaktu selhalo: %1"
 #, kde-format
 msgid "Contact “%1” deleted (item id: %2)"
 msgstr "Kontakt \"%1\" byl odstraněn (ID položky: %2)"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:25
+#, fuzzy, kde-format
+#| msgid "Create Identity"
+msgid "Delete Identity"
+msgstr "Vytvořit identitu"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:44
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
+#, kde-format
+msgid "Argument identity_id must be a non-negative integer"
+msgstr "Argument identity_id musí být nezáporné celé číslo"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:51
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
+#, kde-format
+msgid "No identity found with id %1"
+msgstr "Nebyla nalezena žádná identita s ID %1"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:57
+#, kde-format
+msgid "Identity “%1” cannot be deleted: it is the last identity"
+msgstr ""
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
+msgstr "Byla vytvořena identita \"%1\" (uoid %2)"
 
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
@@ -1285,7 +1288,7 @@ msgstr "Upravit e-mail"
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:134
 #: src/tools/markmailtool/markmailtooljob.cpp:58
-#: src/tools/movemailtool/movemailtooljob.cpp:50
+#: src/tools/movemailtool/movemailtooljob.cpp:108
 #: src/tools/openmailtool/openmailtooljob.cpp:32
 #: src/tools/readmailtool/readmailtooljob.cpp:93
 #, kde-format
@@ -1296,7 +1299,7 @@ msgstr "ID e-mailu musí být kladné celé číslo"
 #: src/tools/listmails/listmailstooljob.cpp:125
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:165
 #: src/tools/markmailtool/markmailtooljob.cpp:71
-#: src/tools/movemailtool/movemailtooljob.cpp:65
+#: src/tools/movemailtool/movemailtooljob.cpp:123
 #: src/tools/readmailtool/readmailtooljob.cpp:137
 #: src/tools/tagmailtool/tagmailtooljob.cpp:56
 #, kde-format
@@ -1306,7 +1309,7 @@ msgstr "Načtení pošty se nezdařilo: %1"
 #: src/tools/editmailtool/editmailtooljob.cpp:58
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:170
 #: src/tools/markmailtool/markmailtooljob.cpp:76
-#: src/tools/movemailtool/movemailtooljob.cpp:70
+#: src/tools/movemailtool/movemailtooljob.cpp:128
 #: src/tools/readmailtool/readmailtooljob.cpp:142
 #: src/tools/tagmailtool/tagmailtooljob.cpp:61
 #, kde-format
@@ -1409,7 +1412,7 @@ msgstr "Seznam e-mailových složek"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
 #: src/tools/listmails/listmailstooljob.cpp:77
-#: src/tools/movemailtool/movemailtooljob.cpp:88
+#: src/tools/movemailtool/movemailtooljob.cpp:146
 #, kde-format
 msgid "Mail folder fetch failed: %1"
 msgstr "Načtení složky e-mailů se nezdařilo: %1"
@@ -1431,7 +1434,7 @@ msgid "List Mails"
 msgstr "Seznam e-mailů"
 
 #: src/tools/listmails/listmailstool.cpp:61
-#: src/tools/movemailtool/movemailtool.cpp:73
+#: src/tools/movemailtool/movemailtooljob.cpp:61
 #, kde-format
 msgid "Argument folder_id must be a positive integer"
 msgstr "Argument folder_id musí být kladné celé číslo"
@@ -1625,16 +1628,6 @@ msgstr "Upravit identitu"
 msgid "Argument %1 must be an array of strings"
 msgstr "Argument %1 musí být pole řetězců"
 
-#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
-#, kde-format
-msgid "Argument identity_id must be a non-negative integer"
-msgstr "Argument identity_id musí být nezáporné celé číslo"
-
-#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
-#, kde-format
-msgid "No identity found with id %1"
-msgstr "Nebyla nalezena žádná identita s ID %1"
-
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
 #, kde-format
 msgid "Argument %1 must be a string"
@@ -1664,43 +1657,43 @@ msgstr ""
 msgid "Identity “%1” modified (uoid %2)"
 msgstr "Identita \"%1\" byla změněna (uoid %2)"
 
-#: src/tools/movemailtool/movemailtool.cpp:25
+#: src/tools/movemailtool/movemailtool.cpp:23
 #, kde-format
 msgid "Move Mail"
 msgstr "Přesunout e-mail"
 
-#: src/tools/movemailtool/movemailtool.cpp:60
+#: src/tools/movemailtool/movemailtooljob.cpp:48
 #, kde-format
 msgid "Argument folder must be a string"
 msgstr "Argument folder musí být řetězec"
 
-#: src/tools/movemailtool/movemailtool.cpp:64
+#: src/tools/movemailtool/movemailtooljob.cpp:52
 #, kde-format
 msgid "Argument folder must not be empty"
 msgstr "Argument folder nesmí být prázdný"
 
-#: src/tools/movemailtool/movemailtool.cpp:80
-#: src/tools/movemailtool/movemailtooljob.cpp:52
+#: src/tools/movemailtool/movemailtooljob.cpp:68
+#: src/tools/movemailtool/movemailtooljob.cpp:110
 #, kde-format
 msgid "Exactly one of folder or folder_id must be given"
 msgstr "Je nutné zadat přesně jednu z hodnot folder nebo folder_id"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:75
+#: src/tools/movemailtool/movemailtooljob.cpp:133
 #, kde-format
 msgid "Item %1 is not a mail"
 msgstr "Položka %1 není e-mail"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:105
+#: src/tools/movemailtool/movemailtooljob.cpp:163
 #, kde-format
 msgid "Mail folder %1 not found"
 msgstr "Složka e-mailů %1 nebyla nalezena"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:128
+#: src/tools/movemailtool/movemailtooljob.cpp:186
 #, kde-format
 msgid "Mail folder “%1” not found"
 msgstr "Složka e-mailů \"%1\" nebyla nalezena"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:137
+#: src/tools/movemailtool/movemailtooljob.cpp:195
 #, kde-format
 msgid ""
 "Several mail folders match “%1”, use the full path or folder_id:\n"
@@ -1710,22 +1703,34 @@ msgstr ""
 "ID složky:\n"
 "%2"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:146
+#: src/tools/movemailtool/movemailtooljob.cpp:205
 #, kde-format
 msgid "Mail %1 is already in folder “%2”"
 msgstr "E-mail %1 se již nachází ve složce \"%2\""
 
-#: src/tools/movemailtool/movemailtooljob.cpp:150
+#: src/tools/movemailtool/movemailtooljob.cpp:209
 #, kde-format
 msgid "Mail folder “%1” is read-only"
 msgstr "Složka e-mailů \"%1\" je pouze pro čtení"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:161
+#: src/tools/movemailtool/movemailtooljob.cpp:227
+#, fuzzy, kde-format
+#| msgid "Mail move failed: %1"
+msgid "Mail copy failed: %1"
+msgstr "Přesun e-mailu se nezdařil: %1"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:230
+#, fuzzy, kde-format
+#| msgid "Mail %1 moved to folder “%2”"
+msgid "Mail %1 copied to folder “%2”"
+msgstr "E-mail %1 byl přesunut do složky \"%2\""
+
+#: src/tools/movemailtool/movemailtooljob.cpp:233
 #, kde-format
 msgid "Mail move failed: %1"
 msgstr "Přesun e-mailu se nezdařil: %1"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:164
+#: src/tools/movemailtool/movemailtooljob.cpp:236
 #, kde-format
 msgid "Mail %1 moved to folder “%2”"
 msgstr "E-mail %1 byl přesunut do složky \"%2\""

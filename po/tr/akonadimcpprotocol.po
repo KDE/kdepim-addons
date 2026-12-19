@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:01+0000\n"
 "PO-Revision-Date: 2026-12-17 22:20+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -74,7 +74,7 @@ msgstr "Var olan bir örneği başkasıyla değiştir."
 msgid "List of Tools:"
 msgstr "Araçlar listesi:"
 
-#: src/apps/akonadimcpprotocolmanager.cpp:78
+#: src/apps/akonadimcpprotocolmanager.cpp:80
 #, kde-format
 msgid "Manage information from Akonadi"
 msgstr "Akonadi’den gelen bilgiyi yönetin"
@@ -244,7 +244,7 @@ msgstr "Akonadi Koleksiyonu Sil"
 #: src/tools/forwardmailtool/forwardmailtool.cpp:54
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:63
 #: src/tools/markmailtool/markmailtool.cpp:67
-#: src/tools/movemailtool/movemailtool.cpp:54
+#: src/tools/movemailtool/movemailtooljob.cpp:42
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
@@ -722,6 +722,12 @@ msgstr "Kişi araması yapılamadı: %1"
 msgid "No contact found for “%1”"
 msgstr "“%1” için bir kişi bulunamadı"
 
+#: src/tools/copymailtool/copymailtool.cpp:22
+#, fuzzy, kde-format
+#| msgid "Move Mail"
+msgid "Copy Mail"
+msgstr "Postayı Taşı"
+
 #: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
 #, kde-format
 msgid "Create Contact Group"
@@ -1112,7 +1118,7 @@ msgstr "Kişi Grubunu Sil"
 #: src/tools/forwardmailtool/forwardmailtool.cpp:49
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:58
 #: src/tools/markmailtool/markmailtool.cpp:62
-#: src/tools/movemailtool/movemailtool.cpp:49
+#: src/tools/movemailtool/movemailtooljob.cpp:37
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
@@ -1179,6 +1185,35 @@ msgstr "Kişi silinemedi: %1"
 msgid "Contact “%1” deleted (item id: %2)"
 msgstr "“%1” kişisi silindi (öge kimliği: %2)"
 
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:25
+#, fuzzy, kde-format
+#| msgid "Create Identity"
+msgid "Delete Identity"
+msgstr "Kimlik Oluştur"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:44
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
+#, kde-format
+msgid "Argument identity_id must be a non-negative integer"
+msgstr "identity_id argümanı, negatif olmayan bir tam sayı olmalıdır"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:51
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
+#, kde-format
+msgid "No identity found with id %1"
+msgstr "“%1” kimliğiyle bir kimlik bulunamadı"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:57
+#, kde-format
+msgid "Identity “%1” cannot be deleted: it is the last identity"
+msgstr ""
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
+#, fuzzy, kde-format
+#| msgid "Identity “%1” created (uoid %2)"
+msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
+msgstr "“%1” kimliği oluşturuldu (uoid: %2)"
+
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
 msgid "Delete Incidence"
@@ -1242,7 +1277,7 @@ msgstr "Postayı Düzenle"
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:134
 #: src/tools/markmailtool/markmailtooljob.cpp:58
-#: src/tools/movemailtool/movemailtooljob.cpp:50
+#: src/tools/movemailtool/movemailtooljob.cpp:108
 #: src/tools/openmailtool/openmailtooljob.cpp:32
 #: src/tools/readmailtool/readmailtooljob.cpp:93
 #, kde-format
@@ -1253,7 +1288,7 @@ msgstr "Posta kimliği, pozitif bir tam sayı olmalıdır"
 #: src/tools/listmails/listmailstooljob.cpp:125
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:165
 #: src/tools/markmailtool/markmailtooljob.cpp:71
-#: src/tools/movemailtool/movemailtooljob.cpp:65
+#: src/tools/movemailtool/movemailtooljob.cpp:123
 #: src/tools/readmailtool/readmailtooljob.cpp:137
 #: src/tools/tagmailtool/tagmailtooljob.cpp:56
 #, kde-format
@@ -1263,7 +1298,7 @@ msgstr "Posta getirilemedi: %1"
 #: src/tools/editmailtool/editmailtooljob.cpp:58
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:170
 #: src/tools/markmailtool/markmailtooljob.cpp:76
-#: src/tools/movemailtool/movemailtooljob.cpp:70
+#: src/tools/movemailtool/movemailtooljob.cpp:128
 #: src/tools/readmailtool/readmailtooljob.cpp:142
 #: src/tools/tagmailtool/tagmailtooljob.cpp:61
 #, kde-format
@@ -1366,7 +1401,7 @@ msgstr "Posta Klasörlerini Listele"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
 #: src/tools/listmails/listmailstooljob.cpp:77
-#: src/tools/movemailtool/movemailtooljob.cpp:88
+#: src/tools/movemailtool/movemailtooljob.cpp:146
 #, kde-format
 msgid "Mail folder fetch failed: %1"
 msgstr "Posta klasörü getirilemedi: %1"
@@ -1388,7 +1423,7 @@ msgid "List Mails"
 msgstr "Postaları Listele"
 
 #: src/tools/listmails/listmailstool.cpp:61
-#: src/tools/movemailtool/movemailtool.cpp:73
+#: src/tools/movemailtool/movemailtooljob.cpp:61
 #, kde-format
 msgid "Argument folder_id must be a positive integer"
 msgstr "folder_id argümanı, pozitif bir tam sayı olmalıdır"
@@ -1578,16 +1613,6 @@ msgstr "Kimlikte Değişiklikl Yap"
 msgid "Argument %1 must be an array of strings"
 msgstr "%1 argümanı, bir dizgeler dizisi olmalıdır"
 
-#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
-#, kde-format
-msgid "Argument identity_id must be a non-negative integer"
-msgstr "identity_id argümanı, negatif olmayan bir tam sayı olmalıdır"
-
-#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
-#, kde-format
-msgid "No identity found with id %1"
-msgstr "“%1” kimliğiyle bir kimlik bulunamadı"
-
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
 #, kde-format
 msgid "Argument %1 must be a string"
@@ -1617,43 +1642,43 @@ msgstr ""
 msgid "Identity “%1” modified (uoid %2)"
 msgstr "“%1” kimliğinde değişiklik yapıldı (uoid: %2)"
 
-#: src/tools/movemailtool/movemailtool.cpp:25
+#: src/tools/movemailtool/movemailtool.cpp:23
 #, kde-format
 msgid "Move Mail"
 msgstr "Postayı Taşı"
 
-#: src/tools/movemailtool/movemailtool.cpp:60
+#: src/tools/movemailtool/movemailtooljob.cpp:48
 #, kde-format
 msgid "Argument folder must be a string"
 msgstr "folder argümanı, bir dizge olmalıdır"
 
-#: src/tools/movemailtool/movemailtool.cpp:64
+#: src/tools/movemailtool/movemailtooljob.cpp:52
 #, kde-format
 msgid "Argument folder must not be empty"
 msgstr "folder argümanı, boş olmamalıdır"
 
-#: src/tools/movemailtool/movemailtool.cpp:80
-#: src/tools/movemailtool/movemailtooljob.cpp:52
+#: src/tools/movemailtool/movemailtooljob.cpp:68
+#: src/tools/movemailtool/movemailtooljob.cpp:110
 #, kde-format
 msgid "Exactly one of folder or folder_id must be given"
 msgstr "Ya folder ya da folder_id arasından biri kullanılmalıdır"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:75
+#: src/tools/movemailtool/movemailtooljob.cpp:133
 #, kde-format
 msgid "Item %1 is not a mail"
 msgstr "%1 ögesi bir posta değil"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:105
+#: src/tools/movemailtool/movemailtooljob.cpp:163
 #, kde-format
 msgid "Mail folder %1 not found"
 msgstr "%1 posta klasörü bulunamadı"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:128
+#: src/tools/movemailtool/movemailtooljob.cpp:186
 #, kde-format
 msgid "Mail folder “%1” not found"
 msgstr "%1 posta klasörü bulunamadı"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:137
+#: src/tools/movemailtool/movemailtooljob.cpp:195
 #, kde-format
 msgid ""
 "Several mail folders match “%1”, use the full path or folder_id:\n"
@@ -1663,22 +1688,34 @@ msgstr ""
 "kullanın:\n"
 "%2"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:146
+#: src/tools/movemailtool/movemailtooljob.cpp:205
 #, kde-format
 msgid "Mail %1 is already in folder “%2”"
 msgstr "%1 postası, hâlihazırda “%2” klasörünün içinde"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:150
+#: src/tools/movemailtool/movemailtooljob.cpp:209
 #, kde-format
 msgid "Mail folder “%1” is read-only"
 msgstr "“%1” posta klasörü salt okunur"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:161
+#: src/tools/movemailtool/movemailtooljob.cpp:227
+#, fuzzy, kde-format
+#| msgid "Mail move failed: %1"
+msgid "Mail copy failed: %1"
+msgstr "Posta taşınamadı: %1"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:230
+#, fuzzy, kde-format
+#| msgid "Mail %1 moved to folder “%2”"
+msgid "Mail %1 copied to folder “%2”"
+msgstr "%1 postası, “%2” klasörüne taşındı"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:233
 #, kde-format
 msgid "Mail move failed: %1"
 msgstr "Posta taşınamadı: %1"
 
-#: src/tools/movemailtool/movemailtooljob.cpp:164
+#: src/tools/movemailtool/movemailtooljob.cpp:236
 #, kde-format
 msgid "Mail %1 moved to folder “%2”"
 msgstr "%1 postası, “%2” klasörüne taşındı"
