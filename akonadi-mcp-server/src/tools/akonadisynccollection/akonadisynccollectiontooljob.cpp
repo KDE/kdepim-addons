@@ -68,3 +68,5 @@ void AkonadiSyncCollectionToolJob::slotCollectionFetchResult(KJob *job)
     Akonadi::AgentManager::self()->synchronizeCollection(collection, mRecursive);
     finish(i18n("Synchronization of collection %1 started", mCollectionId));
 }
+
+#include "moc_akonadisynccollectiontooljob.cpp"
