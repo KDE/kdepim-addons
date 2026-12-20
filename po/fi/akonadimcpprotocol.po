@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:01+0000\n"
+"POT-Creation-Date: 2026-12-20 01:03+0000\n"
 "PO-Revision-Date: 2026-11-12 11:13+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -261,8 +261,8 @@ msgstr ""
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
-#: src/tools/tagmailtool/tagmailtool.cpp:77
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
+#: src/tools/tagmailtool/tagmailtool.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:61
 #: src/tools/updatecontacttool/updatecontacttool.cpp:61
 #: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -676,25 +676,31 @@ msgstr ""
 msgid "Invalid arguments"
 msgstr "Virheellisiä parametreja"
 
-#: src/tools/common/toolutils.cpp:16
+#: src/tools/common/toolutils.cpp:20
 #, kde-format
 msgid "Mail"
 msgstr "Sähköposti"
 
-#: src/tools/common/toolutils.cpp:18
+#: src/tools/common/toolutils.cpp:22
 #, kde-format
 msgid "Contact"
 msgstr "Yhteystieto"
 
-#: src/tools/common/toolutils.cpp:20
+#: src/tools/common/toolutils.cpp:24
 #, kde-format
 msgid "Calendar"
 msgstr "Kalenteri"
 
-#: src/tools/common/toolutils.cpp:22
+#: src/tools/common/toolutils.cpp:26
 #, kde-format
 msgid "Akonadi"
 msgstr "Akonadi"
+
+#: src/tools/common/toolutils.cpp:100
+#, fuzzy, kde-format
+#| msgid "Argument read must be a boolean"
+msgid "Argument %1 must be a boolean"
+msgstr "Luettuusparametrin on oltava totuusarvo"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
 #, kde-format
@@ -703,7 +709,7 @@ msgstr "Etsi yhteystietoryhmää"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
 #: src/tools/contactsearchtool/contactsearchtool.cpp:41
-#: src/tools/mailsearch/searchmailtool.cpp:90
+#: src/tools/mailsearch/searchmailtool.cpp:55
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "Kyselyparametrin on oltava ei-tyhjä merkkijono"
@@ -762,34 +768,34 @@ msgstr ""
 msgid "Copy Mail"
 msgstr "Siirrä viesti"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
 #, kde-format
 msgid "Create Contact Group"
 msgstr "Luo yhteystietoryhmä"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:49
 #: src/tools/createcontacttool/createcontacttool.cpp:52
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:70
 #: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
 msgstr "Nimiparametrin on oltava ei-tyhjä merkkijono"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:79
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:55
 #, kde-format
 msgid "Argument contact_ids must be an array of positive integers"
 msgstr ""
 "Yhteystietotunnisteparametrin on oltava positiivisten kokonaislukujen "
 "taulukko"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:85
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:61
 #: src/tools/createcontacttool/createcontacttool.cpp:62
 #: src/tools/updatecontacttool/updatecontacttool.cpp:80
 #, kde-format
 msgid "Argument emails must be an array of strings"
 msgstr "Sähköpostiosoiteparametrin on oltava merkkijonotaulukko"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:94
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:70
 #: src/tools/createcontacttool/createcontacttool.cpp:96
 #, kde-format
 msgid "Argument address_book_id must be a positive integer"
@@ -1157,8 +1163,8 @@ msgstr "Luo yhteystietoryhmä"
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
-#: src/tools/tagmailtool/tagmailtool.cpp:72
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:80
+#: src/tools/tagmailtool/tagmailtool.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:56
 #: src/tools/updatecontacttool/updatecontacttool.cpp:56
 #: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -1452,37 +1458,30 @@ msgid "No mail folder found"
 msgstr ""
 
 #: src/tools/listmails/listmailstool.cpp:28
-#: src/tools/mailsearch/searchmailtool.cpp:49
-#, fuzzy, kde-format
-#| msgid "Argument read must be a boolean"
-msgid "Argument %1 must be a boolean"
-msgstr "Luettuusparametrin on oltava totuusarvo"
-
-#: src/tools/listmails/listmailstool.cpp:41
 #, fuzzy, kde-format
 #| msgid "Edit Mail"
 msgid "List Mails"
 msgstr "Muokkaa viestiä"
 
-#: src/tools/listmails/listmailstool.cpp:61
+#: src/tools/listmails/listmailstool.cpp:48
 #: src/tools/movemailtool/movemailtooljob.cpp:61
 #, kde-format
 msgid "Argument folder_id must be a positive integer"
 msgstr "Kansiotunnisteparametrin on oltava positiivinen kokonaisluku"
 
-#: src/tools/listmails/listmailstool.cpp:78
-#: src/tools/mailsearch/searchmailtool.cpp:121
+#: src/tools/listmails/listmailstool.cpp:65
+#: src/tools/mailsearch/searchmailtool.cpp:86
 #, kde-format
 msgid "Argument limit must be an integer between 1 and %1"
 msgstr "Rajoitusparametrin on oltava kokonaisluku väliltä 1–%1"
 
-#: src/tools/listmails/listmailstool.cpp:83
-#: src/tools/mailsearch/searchmailtool.cpp:126
+#: src/tools/listmails/listmailstool.cpp:70
+#: src/tools/mailsearch/searchmailtool.cpp:91
 #, kde-format
 msgid "Argument limit must be an integer"
 msgstr "Rajoitusparametrin on oltava kokonaisluku"
 
-#: src/tools/listmails/listmailstool.cpp:92
+#: src/tools/listmails/listmailstool.cpp:79
 #, fuzzy, kde-format
 #| msgid "Argument due must be an ISO 8601 date or date-time"
 msgid "Argument since must be an ISO 8601 date or date-time"
@@ -1573,22 +1572,22 @@ msgstr "(Ei aihetta)"
 msgid "(Unnamed)"
 msgstr ""
 
-#: src/tools/mailsearch/searchmailtool.cpp:62
+#: src/tools/mailsearch/searchmailtool.cpp:27
 #, kde-format
 msgid "Search Mail"
 msgstr "Etsi viestiä"
 
-#: src/tools/mailsearch/searchmailtool.cpp:109
+#: src/tools/mailsearch/searchmailtool.cpp:74
 #, kde-format
 msgid "Unknown mail field: %1"
 msgstr "Tuntematon sähköpostikenttä: %1"
 
-#: src/tools/mailsearch/searchmailtool.cpp:113
+#: src/tools/mailsearch/searchmailtool.cpp:78
 #, kde-format
 msgid "Argument field must be a string"
 msgstr "Kenttäparametrin on oltava merkkijono"
 
-#: src/tools/mailsearch/searchmailtool.cpp:132
+#: src/tools/mailsearch/searchmailtool.cpp:97
 #, fuzzy, kde-format
 #| msgid "Argument contact_ids must be an array of positive integers"
 msgid "Argument folder_ids must be an array of positive integers"
@@ -1839,13 +1838,13 @@ msgstr "Viestiin %1 ei voitu vastata: KMailin pääikkuna ei ole käytettäviss�
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "Vastausikkuna avattu KMailiin viestille %1"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:49
+#: src/tools/tagmailtool/tagmailtool.cpp:24
 #, fuzzy, kde-format
 #| msgid "Mark Mail"
 msgid "Tag Mail"
 msgstr "Merkitse viesti"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:83
+#: src/tools/tagmailtool/tagmailtool.cpp:58
 #, fuzzy, kde-format
 #| msgid "Argument contact_ids must be an array of positive integers"
 msgid "Argument add_tag_ids must be an array of positive integers"
@@ -1853,7 +1852,7 @@ msgstr ""
 "Yhteystietotunnisteparametrin on oltava positiivisten kokonaislukujen "
 "taulukko"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:89
+#: src/tools/tagmailtool/tagmailtool.cpp:64
 #, fuzzy, kde-format
 #| msgid "Argument contact_ids must be an array of positive integers"
 msgid "Argument remove_tag_ids must be an array of positive integers"
@@ -1861,13 +1860,13 @@ msgstr ""
 "Yhteystietotunnisteparametrin on oltava positiivisten kokonaislukujen "
 "taulukko"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:94
+#: src/tools/tagmailtool/tagmailtool.cpp:69
 #, fuzzy, kde-format
 #| msgid "At least one of read or important must be given"
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
 msgstr "Joko luettuus tai tärkeys on annettava"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:100
+#: src/tools/tagmailtool/tagmailtool.cpp:75
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
 msgstr ""
@@ -1946,13 +1945,13 @@ msgid_plural "No birthday in the next %1 days"
 msgstr[0] "Ei syntymäpäiviä seuraavana päivänä"
 msgstr[1] "Ei syntymäpäiviä seuraaviin %1 päivään"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:25
 #, fuzzy, kde-format
 #| msgid "Create Contact Group"
 msgid "Update Contact Group"
 msgstr "Luo yhteystietoryhmä"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:77
 #, fuzzy, kde-format
 #| msgid "Argument contact_ids must be an array of positive integers"
 msgid "Argument add_contact_ids must be an array of positive integers"
@@ -1960,7 +1959,7 @@ msgstr ""
 "Yhteystietotunnisteparametrin on oltava positiivisten kokonaislukujen "
 "taulukko"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:81
 #, fuzzy, kde-format
 #| msgid "Argument contact_ids must be an array of positive integers"
 msgid "Argument remove_contact_ids must be an array of positive integers"
@@ -1968,19 +1967,19 @@ msgstr ""
 "Yhteystietotunnisteparametrin on oltava positiivisten kokonaislukujen "
 "taulukko"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
 #, fuzzy, kde-format
 #| msgid "Argument emails must be an array of strings"
 msgid "Argument add_emails must be an array of strings"
 msgstr "Sähköpostiosoiteparametrin on oltava merkkijonotaulukko"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:89
 #, fuzzy, kde-format
 #| msgid "Argument emails must be an array of strings"
 msgid "Argument remove_emails must be an array of strings"
 msgstr "Sähköpostiosoiteparametrin on oltava merkkijonotaulukko"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
 #: src/tools/updatecontacttool/updatecontacttool.cpp:122
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:46

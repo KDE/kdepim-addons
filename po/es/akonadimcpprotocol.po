@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadimcpprotocol\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:01+0000\n"
+"POT-Creation-Date: 2026-12-20 01:03+0000\n"
 "PO-Revision-Date: 2026-12-17 15:53+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -252,8 +252,8 @@ msgstr "Borrar colección de Akonadi"
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
-#: src/tools/tagmailtool/tagmailtool.cpp:77
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
+#: src/tools/tagmailtool/tagmailtool.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:61
 #: src/tools/updatecontacttool/updatecontacttool.cpp:61
 #: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -650,25 +650,30 @@ msgstr "Rechazar"
 msgid "Invalid arguments"
 msgstr "Argumentos no válidos"
 
-#: src/tools/common/toolutils.cpp:16
+#: src/tools/common/toolutils.cpp:20
 #, kde-format
 msgid "Mail"
 msgstr "Correo"
 
-#: src/tools/common/toolutils.cpp:18
+#: src/tools/common/toolutils.cpp:22
 #, kde-format
 msgid "Contact"
 msgstr "Contacto"
 
-#: src/tools/common/toolutils.cpp:20
+#: src/tools/common/toolutils.cpp:24
 #, kde-format
 msgid "Calendar"
 msgstr "Calendario"
 
-#: src/tools/common/toolutils.cpp:22
+#: src/tools/common/toolutils.cpp:26
 #, kde-format
 msgid "Akonadi"
 msgstr "Akonadi"
+
+#: src/tools/common/toolutils.cpp:100
+#, kde-format
+msgid "Argument %1 must be a boolean"
+msgstr "El argumento «%1» debe ser un valor lógico"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
 #, kde-format
@@ -677,7 +682,7 @@ msgstr "Buscar grupo de contactos"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
 #: src/tools/contactsearchtool/contactsearchtool.cpp:41
-#: src/tools/mailsearch/searchmailtool.cpp:90
+#: src/tools/mailsearch/searchmailtool.cpp:55
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "La consulta del argumento debe ser una cadena no vacía"
@@ -736,25 +741,25 @@ msgstr "No se ha encontrado ningún contacto para «%1»"
 msgid "Copy Mail"
 msgstr "Mover correo"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
 #, kde-format
 msgid "Create Contact Group"
 msgstr "Crear grupo de contactos"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:49
 #: src/tools/createcontacttool/createcontacttool.cpp:52
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:70
 #: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
 msgstr "El nombre del argumento debe ser una cadena no vacía"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:79
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:55
 #, kde-format
 msgid "Argument contact_ids must be an array of positive integers"
 msgstr "El argumento «contact_ids» debe ser un array de enteros positivos"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:85
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:61
 #: src/tools/createcontacttool/createcontacttool.cpp:62
 #: src/tools/updatecontacttool/updatecontacttool.cpp:80
 #, kde-format
@@ -763,7 +768,7 @@ msgstr ""
 "Las direcciones de correo electrónico del argumento deben ser un array de "
 "cadenas"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:94
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:70
 #: src/tools/createcontacttool/createcontacttool.cpp:96
 #, kde-format
 msgid "Argument address_book_id must be a positive integer"
@@ -1135,8 +1140,8 @@ msgstr "Borrar grupo de contactos"
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
-#: src/tools/tagmailtool/tagmailtool.cpp:72
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:80
+#: src/tools/tagmailtool/tagmailtool.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:56
 #: src/tools/updatecontacttool/updatecontacttool.cpp:56
 #: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -1430,35 +1435,29 @@ msgid "No mail folder found"
 msgstr "No se han encontrado carpetas de correo"
 
 #: src/tools/listmails/listmailstool.cpp:28
-#: src/tools/mailsearch/searchmailtool.cpp:49
-#, kde-format
-msgid "Argument %1 must be a boolean"
-msgstr "El argumento «%1» debe ser un valor lógico"
-
-#: src/tools/listmails/listmailstool.cpp:41
 #, kde-format
 msgid "List Mails"
 msgstr "Listar mensajes de correo"
 
-#: src/tools/listmails/listmailstool.cpp:61
+#: src/tools/listmails/listmailstool.cpp:48
 #: src/tools/movemailtool/movemailtooljob.cpp:61
 #, kde-format
 msgid "Argument folder_id must be a positive integer"
 msgstr "El argumento «folder_id» debe ser un entero positivo"
 
-#: src/tools/listmails/listmailstool.cpp:78
-#: src/tools/mailsearch/searchmailtool.cpp:121
+#: src/tools/listmails/listmailstool.cpp:65
+#: src/tools/mailsearch/searchmailtool.cpp:86
 #, kde-format
 msgid "Argument limit must be an integer between 1 and %1"
 msgstr "El argumento «limit» debe ser un entero entre 1 y %1"
 
-#: src/tools/listmails/listmailstool.cpp:83
-#: src/tools/mailsearch/searchmailtool.cpp:126
+#: src/tools/listmails/listmailstool.cpp:70
+#: src/tools/mailsearch/searchmailtool.cpp:91
 #, kde-format
 msgid "Argument limit must be an integer"
 msgstr "El argumento «limit» debe ser un entero"
 
-#: src/tools/listmails/listmailstool.cpp:92
+#: src/tools/listmails/listmailstool.cpp:79
 #, kde-format
 msgid "Argument since must be an ISO 8601 date or date-time"
 msgstr ""
@@ -1547,22 +1546,22 @@ msgstr "(Sin asunto)"
 msgid "(Unnamed)"
 msgstr "(Sin nombre)"
 
-#: src/tools/mailsearch/searchmailtool.cpp:62
+#: src/tools/mailsearch/searchmailtool.cpp:27
 #, kde-format
 msgid "Search Mail"
 msgstr "Buscar correo"
 
-#: src/tools/mailsearch/searchmailtool.cpp:109
+#: src/tools/mailsearch/searchmailtool.cpp:74
 #, kde-format
 msgid "Unknown mail field: %1"
 msgstr "Campo de correo desconocido: %1"
 
-#: src/tools/mailsearch/searchmailtool.cpp:113
+#: src/tools/mailsearch/searchmailtool.cpp:78
 #, kde-format
 msgid "Argument field must be a string"
 msgstr "El argumento «field» debe ser una cadena"
 
-#: src/tools/mailsearch/searchmailtool.cpp:132
+#: src/tools/mailsearch/searchmailtool.cpp:97
 #, kde-format
 msgid "Argument folder_ids must be an array of positive integers"
 msgstr "El argumento «folder_ids» debe ser un array de enteros positivos"
@@ -1820,29 +1819,29 @@ msgstr ""
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "Editor de respuesta abierto en KMail para el correo %1"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:49
+#: src/tools/tagmailtool/tagmailtool.cpp:24
 #, kde-format
 msgid "Tag Mail"
 msgstr "Etiquetar correo"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:83
+#: src/tools/tagmailtool/tagmailtool.cpp:58
 #, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
 msgstr "El argumento «add_tag_ids» debe ser un array de enteros positivos"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:89
+#: src/tools/tagmailtool/tagmailtool.cpp:64
 #, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
 msgstr "El argumento «remove_tag_ids» debe ser un array de enteros positivos"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:94
+#: src/tools/tagmailtool/tagmailtool.cpp:69
 #, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
 msgstr ""
 "Se debe proporcionar al menos uno de los argumentos «add_tag_ids» o "
 "«remove_tag_ids»"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:100
+#: src/tools/tagmailtool/tagmailtool.cpp:75
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
 msgstr "La etiqueta %1 no se puede añadir y eliminar a la vez"
@@ -1918,33 +1917,33 @@ msgid_plural "No birthday in the next %1 days"
 msgstr[0] "No hay cumpleaños en el próximo día"
 msgstr[1] "No hay cumpleaños en los próximos %1 días"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:25
 #, kde-format
 msgid "Update Contact Group"
 msgstr "Actualizar grupo de contactos"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:77
 #, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
 msgstr "El argumento «add_contact_ids» debe ser un array de enteros positivos"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:81
 #, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
 msgstr ""
 "El argumento «remove_contact_ids» debe ser un array de enteros positivos"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
 #, kde-format
 msgid "Argument add_emails must be an array of strings"
 msgstr "El argumento «add_emails» debe ser un array de cadenas"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:89
 #, kde-format
 msgid "Argument remove_emails must be an array of strings"
 msgstr "El argumento «remove_emails» debe ser un array de cadenas"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
 #: src/tools/updatecontacttool/updatecontacttool.cpp:122
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:46

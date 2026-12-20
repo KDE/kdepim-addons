@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:01+0000\n"
+"POT-Creation-Date: 2026-12-20 01:03+0000\n"
 "PO-Revision-Date: 2026-12-17 20:23+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -250,8 +250,8 @@ msgstr "Изтриване на колекция в Akonadi"
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
-#: src/tools/tagmailtool/tagmailtool.cpp:77
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
+#: src/tools/tagmailtool/tagmailtool.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:61
 #: src/tools/updatecontacttool/updatecontacttool.cpp:61
 #: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -645,25 +645,30 @@ msgstr "Отхвърляне"
 msgid "Invalid arguments"
 msgstr "Невалидни аргументи"
 
-#: src/tools/common/toolutils.cpp:16
+#: src/tools/common/toolutils.cpp:20
 #, kde-format
 msgid "Mail"
 msgstr "Поща"
 
-#: src/tools/common/toolutils.cpp:18
+#: src/tools/common/toolutils.cpp:22
 #, kde-format
 msgid "Contact"
 msgstr "Контакт"
 
-#: src/tools/common/toolutils.cpp:20
+#: src/tools/common/toolutils.cpp:24
 #, kde-format
 msgid "Calendar"
 msgstr "Календар"
 
-#: src/tools/common/toolutils.cpp:22
+#: src/tools/common/toolutils.cpp:26
 #, kde-format
 msgid "Akonadi"
 msgstr "Akonadi"
+
+#: src/tools/common/toolutils.cpp:100
+#, kde-format
+msgid "Argument %1 must be a boolean"
+msgstr "Аргументът %1 трябва да бъде булеви стойност"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
 #, kde-format
@@ -672,7 +677,7 @@ msgstr "Търсене на група контакти"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
 #: src/tools/contactsearchtool/contactsearchtool.cpp:41
-#: src/tools/mailsearch/searchmailtool.cpp:90
+#: src/tools/mailsearch/searchmailtool.cpp:55
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "Аргументът за заявка трябва да бъде непразен низ"
@@ -731,32 +736,32 @@ msgstr "Няма намерен контакт за „%1“"
 msgid "Copy Mail"
 msgstr "Преместване на поща"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
 #, kde-format
 msgid "Create Contact Group"
 msgstr "Създаване на група за контакти"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:49
 #: src/tools/createcontacttool/createcontacttool.cpp:52
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:70
 #: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
 msgstr "Аргументът name  трябва да бъде непразен низ"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:79
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:55
 #, kde-format
 msgid "Argument contact_ids must be an array of positive integers"
 msgstr "Аргументът contact_ids трябва да бъде масив от положителни цели числа"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:85
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:61
 #: src/tools/createcontacttool/createcontacttool.cpp:62
 #: src/tools/updatecontacttool/updatecontacttool.cpp:80
 #, kde-format
 msgid "Argument emails must be an array of strings"
 msgstr "Аргументът emails трябва да бъде масив от низове"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:94
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:70
 #: src/tools/createcontacttool/createcontacttool.cpp:96
 #, kde-format
 msgid "Argument address_book_id must be a positive integer"
@@ -1128,8 +1133,8 @@ msgstr "Изтриване на група за контакти"
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
-#: src/tools/tagmailtool/tagmailtool.cpp:72
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:80
+#: src/tools/tagmailtool/tagmailtool.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:56
 #: src/tools/updatecontacttool/updatecontacttool.cpp:56
 #: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -1424,35 +1429,29 @@ msgid "No mail folder found"
 msgstr "Не е намерена папка за поща"
 
 #: src/tools/listmails/listmailstool.cpp:28
-#: src/tools/mailsearch/searchmailtool.cpp:49
-#, kde-format
-msgid "Argument %1 must be a boolean"
-msgstr "Аргументът %1 трябва да бъде булеви стойност"
-
-#: src/tools/listmails/listmailstool.cpp:41
 #, kde-format
 msgid "List Mails"
 msgstr "Списък с имейли"
 
-#: src/tools/listmails/listmailstool.cpp:61
+#: src/tools/listmails/listmailstool.cpp:48
 #: src/tools/movemailtool/movemailtooljob.cpp:61
 #, kde-format
 msgid "Argument folder_id must be a positive integer"
 msgstr "Аргументът folder_id трябва да бъде положително цяло число"
 
-#: src/tools/listmails/listmailstool.cpp:78
-#: src/tools/mailsearch/searchmailtool.cpp:121
+#: src/tools/listmails/listmailstool.cpp:65
+#: src/tools/mailsearch/searchmailtool.cpp:86
 #, kde-format
 msgid "Argument limit must be an integer between 1 and %1"
 msgstr "Лимитът на аргументите трябва да бъде цяло число между 1 и %1"
 
-#: src/tools/listmails/listmailstool.cpp:83
-#: src/tools/mailsearch/searchmailtool.cpp:126
+#: src/tools/listmails/listmailstool.cpp:70
+#: src/tools/mailsearch/searchmailtool.cpp:91
 #, kde-format
 msgid "Argument limit must be an integer"
 msgstr "Лимитът на аргументите трябва да бъде цяло число"
 
-#: src/tools/listmails/listmailstool.cpp:92
+#: src/tools/listmails/listmailstool.cpp:79
 #, kde-format
 msgid "Argument since must be an ISO 8601 date or date-time"
 msgstr "Аргументът since трябва да бъде дата или дата и час в ISO 8601 формат"
@@ -1540,22 +1539,22 @@ msgstr "(Няма тема)"
 msgid "(Unnamed)"
 msgstr "(Неозаглавен)"
 
-#: src/tools/mailsearch/searchmailtool.cpp:62
+#: src/tools/mailsearch/searchmailtool.cpp:27
 #, kde-format
 msgid "Search Mail"
 msgstr "Търсене на поща"
 
-#: src/tools/mailsearch/searchmailtool.cpp:109
+#: src/tools/mailsearch/searchmailtool.cpp:74
 #, kde-format
 msgid "Unknown mail field: %1"
 msgstr "Непознато поле на имейла: %1"
 
-#: src/tools/mailsearch/searchmailtool.cpp:113
+#: src/tools/mailsearch/searchmailtool.cpp:78
 #, kde-format
 msgid "Argument field must be a string"
 msgstr "Полето за аргумент трябва да бъде низ"
 
-#: src/tools/mailsearch/searchmailtool.cpp:132
+#: src/tools/mailsearch/searchmailtool.cpp:97
 #, kde-format
 msgid "Argument folder_ids must be an array of positive integers"
 msgstr "Аргументът folder_ids трябва да бъде масив от положителни цели числа"
@@ -1810,30 +1809,30 @@ msgstr ""
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "Отваряне на редактор за отговор в KMail за имейл %1"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:49
+#: src/tools/tagmailtool/tagmailtool.cpp:24
 #, kde-format
 msgid "Tag Mail"
 msgstr "Задаване на етикет на имейла"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:83
+#: src/tools/tagmailtool/tagmailtool.cpp:58
 #, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
 msgstr "Аргументът add_tag_ids трябва да бъде масив от положителни цели числа"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:89
+#: src/tools/tagmailtool/tagmailtool.cpp:64
 #, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
 msgstr ""
 "Аргументът remove_tag_ids трябва да бъде масив от положителни цели числа"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:94
+#: src/tools/tagmailtool/tagmailtool.cpp:69
 #, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
 msgstr ""
 "Трябва да бъде посочен поне един от аргументите add_tag_ids или "
 "remove_tag_ids"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:100
+#: src/tools/tagmailtool/tagmailtool.cpp:75
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
 msgstr "Етикет %1 не може едновременно да бъде добавен и премахнат"
@@ -1907,34 +1906,34 @@ msgid_plural "No birthday in the next %1 days"
 msgstr[0] "Няма рожден ден през следващия ден"
 msgstr[1] "Няма рождени дни през следващите %1 дни"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:25
 #, kde-format
 msgid "Update Contact Group"
 msgstr "Обновяване на група за контакти"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:77
 #, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
 msgstr ""
 "Аргументът add_contact_ids трябва да бъде масив от положителни цели числа"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:81
 #, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
 msgstr ""
 "Аргументът remove_contact_ids трябва да бъде масив от положителни цели числа"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
 #, kde-format
 msgid "Argument add_emails must be an array of strings"
 msgstr "Аргументът add_emails трябва да бъде масив от низове"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:89
 #, kde-format
 msgid "Argument remove_emails must be an array of strings"
 msgstr "Аргументът remove_emails трябва да бъде масив от низове"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
 #: src/tools/updatecontacttool/updatecontacttool.cpp:122
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:46

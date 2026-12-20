@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:01+0000\n"
+"POT-Creation-Date: 2026-12-20 01:03+0000\n"
 "PO-Revision-Date: 2026-10-27 09:25\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -247,8 +247,8 @@ msgstr ""
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
-#: src/tools/tagmailtool/tagmailtool.cpp:77
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
+#: src/tools/tagmailtool/tagmailtool.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:61
 #: src/tools/updatecontacttool/updatecontacttool.cpp:61
 #: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -638,25 +638,30 @@ msgstr ""
 msgid "Invalid arguments"
 msgstr "无效参数"
 
-#: src/tools/common/toolutils.cpp:16
+#: src/tools/common/toolutils.cpp:20
 #, kde-format
 msgid "Mail"
 msgstr "邮件"
 
-#: src/tools/common/toolutils.cpp:18
+#: src/tools/common/toolutils.cpp:22
 #, kde-format
 msgid "Contact"
 msgstr "联系人"
 
-#: src/tools/common/toolutils.cpp:20
+#: src/tools/common/toolutils.cpp:24
 #, kde-format
 msgid "Calendar"
 msgstr "日历"
 
-#: src/tools/common/toolutils.cpp:22
+#: src/tools/common/toolutils.cpp:26
 #, kde-format
 msgid "Akonadi"
 msgstr "Akonadi"
+
+#: src/tools/common/toolutils.cpp:100
+#, kde-format
+msgid "Argument %1 must be a boolean"
+msgstr ""
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
 #, kde-format
@@ -665,7 +670,7 @@ msgstr "查找联系人组"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
 #: src/tools/contactsearchtool/contactsearchtool.cpp:41
-#: src/tools/mailsearch/searchmailtool.cpp:90
+#: src/tools/mailsearch/searchmailtool.cpp:55
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "参数 query 必须是非空字符串"
@@ -724,32 +729,32 @@ msgstr ""
 msgid "Copy Mail"
 msgstr "移动邮件"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
 #, kde-format
 msgid "Create Contact Group"
 msgstr "创建联系人组"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:49
 #: src/tools/createcontacttool/createcontacttool.cpp:52
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:70
 #: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
 msgstr "参数 name 必须是非空字符串"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:79
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:55
 #, kde-format
 msgid "Argument contact_ids must be an array of positive integers"
 msgstr "参数 contact_ids 必须是正整数的数组"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:85
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:61
 #: src/tools/createcontacttool/createcontacttool.cpp:62
 #: src/tools/updatecontacttool/updatecontacttool.cpp:80
 #, kde-format
 msgid "Argument emails must be an array of strings"
 msgstr "参数 emails 必须是字符串数组"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:94
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:70
 #: src/tools/createcontacttool/createcontacttool.cpp:96
 #, kde-format
 msgid "Argument address_book_id must be a positive integer"
@@ -1108,8 +1113,8 @@ msgstr ""
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
-#: src/tools/tagmailtool/tagmailtool.cpp:72
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:80
+#: src/tools/tagmailtool/tagmailtool.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:56
 #: src/tools/updatecontacttool/updatecontacttool.cpp:56
 #: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -1397,35 +1402,29 @@ msgid "No mail folder found"
 msgstr ""
 
 #: src/tools/listmails/listmailstool.cpp:28
-#: src/tools/mailsearch/searchmailtool.cpp:49
-#, kde-format
-msgid "Argument %1 must be a boolean"
-msgstr ""
-
-#: src/tools/listmails/listmailstool.cpp:41
 #, kde-format
 msgid "List Mails"
 msgstr ""
 
-#: src/tools/listmails/listmailstool.cpp:61
+#: src/tools/listmails/listmailstool.cpp:48
 #: src/tools/movemailtool/movemailtooljob.cpp:61
 #, kde-format
 msgid "Argument folder_id must be a positive integer"
 msgstr "参数 folder_id 必须是正整数"
 
-#: src/tools/listmails/listmailstool.cpp:78
-#: src/tools/mailsearch/searchmailtool.cpp:121
+#: src/tools/listmails/listmailstool.cpp:65
+#: src/tools/mailsearch/searchmailtool.cpp:86
 #, kde-format
 msgid "Argument limit must be an integer between 1 and %1"
 msgstr "参数 limit 必须是介于 1 和 %1 之间的整数"
 
-#: src/tools/listmails/listmailstool.cpp:83
-#: src/tools/mailsearch/searchmailtool.cpp:126
+#: src/tools/listmails/listmailstool.cpp:70
+#: src/tools/mailsearch/searchmailtool.cpp:91
 #, kde-format
 msgid "Argument limit must be an integer"
 msgstr "参数 limit 必须是整数"
 
-#: src/tools/listmails/listmailstool.cpp:92
+#: src/tools/listmails/listmailstool.cpp:79
 #, kde-format
 msgid "Argument since must be an ISO 8601 date or date-time"
 msgstr ""
@@ -1510,22 +1509,22 @@ msgstr "(无主题)"
 msgid "(Unnamed)"
 msgstr ""
 
-#: src/tools/mailsearch/searchmailtool.cpp:62
+#: src/tools/mailsearch/searchmailtool.cpp:27
 #, kde-format
 msgid "Search Mail"
 msgstr "搜索邮件"
 
-#: src/tools/mailsearch/searchmailtool.cpp:109
+#: src/tools/mailsearch/searchmailtool.cpp:74
 #, kde-format
 msgid "Unknown mail field: %1"
 msgstr "未知邮件字段：%1"
 
-#: src/tools/mailsearch/searchmailtool.cpp:113
+#: src/tools/mailsearch/searchmailtool.cpp:78
 #, kde-format
 msgid "Argument field must be a string"
 msgstr "参数 field 必须是字符串"
 
-#: src/tools/mailsearch/searchmailtool.cpp:132
+#: src/tools/mailsearch/searchmailtool.cpp:97
 #, kde-format
 msgid "Argument folder_ids must be an array of positive integers"
 msgstr ""
@@ -1764,27 +1763,27 @@ msgstr "无法回复邮件 %1：KMail 主窗口不可用"
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "邮件 %1 的回复撰写器已在 KMail 中打开"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:49
+#: src/tools/tagmailtool/tagmailtool.cpp:24
 #, kde-format
 msgid "Tag Mail"
 msgstr ""
 
-#: src/tools/tagmailtool/tagmailtool.cpp:83
+#: src/tools/tagmailtool/tagmailtool.cpp:58
 #, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
 msgstr ""
 
-#: src/tools/tagmailtool/tagmailtool.cpp:89
+#: src/tools/tagmailtool/tagmailtool.cpp:64
 #, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
 msgstr ""
 
-#: src/tools/tagmailtool/tagmailtool.cpp:94
+#: src/tools/tagmailtool/tagmailtool.cpp:69
 #, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
 msgstr ""
 
-#: src/tools/tagmailtool/tagmailtool.cpp:100
+#: src/tools/tagmailtool/tagmailtool.cpp:75
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
 msgstr ""
@@ -1855,32 +1854,32 @@ msgid "No birthday in the next day"
 msgid_plural "No birthday in the next %1 days"
 msgstr[0] "接下来的 %1 天内没有生日"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:25
 #, kde-format
 msgid "Update Contact Group"
 msgstr ""
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:77
 #, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
 msgstr ""
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:81
 #, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
 msgstr ""
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
 #, kde-format
 msgid "Argument add_emails must be an array of strings"
 msgstr ""
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:89
 #, kde-format
 msgid "Argument remove_emails must be an array of strings"
 msgstr ""
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
 #: src/tools/updatecontacttool/updatecontacttool.cpp:122
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:46

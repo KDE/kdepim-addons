@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:01+0000\n"
-"PO-Revision-Date: 2026-12-17 19:32+0100\n"
+"POT-Creation-Date: 2026-12-20 01:03+0000\n"
+"PO-Revision-Date: 2026-12-19 11:24+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -250,8 +250,8 @@ msgstr "Supressió de col·lecció de l'Akonadi"
 #: src/tools/openmailtool/openmailtool.cpp:45
 #: src/tools/readmailtool/readmailtool.cpp:56
 #: src/tools/replymailtool/replymailtool.cpp:69
-#: src/tools/tagmailtool/tagmailtool.cpp:77
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
+#: src/tools/tagmailtool/tagmailtool.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:61
 #: src/tools/updatecontacttool/updatecontacttool.cpp:61
 #: src/tools/updateincidencetool/updateincidencetool.cpp:70
 #, kde-format
@@ -646,25 +646,30 @@ msgstr "Rebutja"
 msgid "Invalid arguments"
 msgstr "Arguments no vàlids"
 
-#: src/tools/common/toolutils.cpp:16
+#: src/tools/common/toolutils.cpp:20
 #, kde-format
 msgid "Mail"
 msgstr "Correu"
 
-#: src/tools/common/toolutils.cpp:18
+#: src/tools/common/toolutils.cpp:22
 #, kde-format
 msgid "Contact"
 msgstr "Contacte"
 
-#: src/tools/common/toolutils.cpp:20
+#: src/tools/common/toolutils.cpp:24
 #, kde-format
 msgid "Calendar"
 msgstr "Calendari"
 
-#: src/tools/common/toolutils.cpp:22
+#: src/tools/common/toolutils.cpp:26
 #, kde-format
 msgid "Akonadi"
 msgstr "Akonadi"
+
+#: src/tools/common/toolutils.cpp:100
+#, kde-format
+msgid "Argument %1 must be a boolean"
+msgstr "L'argument %1 ha de ser un booleà"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
 #, kde-format
@@ -673,7 +678,7 @@ msgstr "Cerca un grup de contactes"
 
 #: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
 #: src/tools/contactsearchtool/contactsearchtool.cpp:41
-#: src/tools/mailsearch/searchmailtool.cpp:90
+#: src/tools/mailsearch/searchmailtool.cpp:55
 #, kde-format
 msgid "Argument query must be a non-empty string"
 msgstr "L'argument «consulta» ha de ser una cadena no buida"
@@ -727,37 +732,36 @@ msgid "No contact found for “%1”"
 msgstr "No s'ha trobat cap contacte per a «%1»"
 
 #: src/tools/copymailtool/copymailtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Move Mail"
+#, kde-format
 msgid "Copy Mail"
-msgstr "Mou el correu"
+msgstr "Copia correu"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:48
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
 #, kde-format
 msgid "Create Contact Group"
 msgstr "Creació de grup de contactes"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:73
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:49
 #: src/tools/createcontacttool/createcontacttool.cpp:52
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:70
 #: src/tools/updatecontacttool/updatecontacttool.cpp:70
 #, kde-format
 msgid "Argument name must be a non-empty string"
 msgstr "L'argument «nom» ha de ser una cadena no buida"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:79
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:55
 #, kde-format
 msgid "Argument contact_ids must be an array of positive integers"
 msgstr "L'argument «contact_ids» ha de ser una matriu d'enters positius"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:85
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:61
 #: src/tools/createcontacttool/createcontacttool.cpp:62
 #: src/tools/updatecontacttool/updatecontacttool.cpp:80
 #, kde-format
 msgid "Argument emails must be an array of strings"
 msgstr "L'argument «emails» ha de ser una matriu de cadenes"
 
-#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:94
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:70
 #: src/tools/createcontacttool/createcontacttool.cpp:96
 #, kde-format
 msgid "Argument address_book_id must be a positive integer"
@@ -1129,8 +1133,8 @@ msgstr "Suprimeix un grup de contactes"
 #: src/tools/openmailtool/openmailtool.cpp:40
 #: src/tools/readmailtool/readmailtool.cpp:51
 #: src/tools/replymailtool/replymailtool.cpp:64
-#: src/tools/tagmailtool/tagmailtool.cpp:72
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:80
+#: src/tools/tagmailtool/tagmailtool.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:56
 #: src/tools/updatecontacttool/updatecontacttool.cpp:56
 #: src/tools/updateincidencetool/updateincidencetool.cpp:65
 #, kde-format
@@ -1193,10 +1197,9 @@ msgid "Contact “%1” deleted (item id: %2)"
 msgstr "S'ha suprimit el contacte «%1» (ID d'element: %2)"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Identity"
+#, kde-format
 msgid "Delete Identity"
-msgstr "Crea una identitat"
+msgstr "Suprimeix la identitat"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:44
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
@@ -1213,13 +1216,13 @@ msgstr "No s'ha trobat cap identitat amb ID %1"
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:57
 #, kde-format
 msgid "Identity “%1” cannot be deleted: it is the last identity"
-msgstr ""
+msgstr "No es pot suprimir la identitat «%1»: és la última identitat"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
-msgstr "S'ha creat la identitat «%1» (UOID %2)"
+msgstr ""
+"S'ha suprimit la identitat «%1» (UOID %2). Identitat predeterminada: «%3»"
 
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
@@ -1423,35 +1426,29 @@ msgid "No mail folder found"
 msgstr "No s'ha trobat cap carpeta de correu"
 
 #: src/tools/listmails/listmailstool.cpp:28
-#: src/tools/mailsearch/searchmailtool.cpp:49
-#, kde-format
-msgid "Argument %1 must be a boolean"
-msgstr "L'argument %1 ha de ser un booleà"
-
-#: src/tools/listmails/listmailstool.cpp:41
 #, kde-format
 msgid "List Mails"
 msgstr "Llista de correus"
 
-#: src/tools/listmails/listmailstool.cpp:61
+#: src/tools/listmails/listmailstool.cpp:48
 #: src/tools/movemailtool/movemailtooljob.cpp:61
 #, kde-format
 msgid "Argument folder_id must be a positive integer"
 msgstr "L'argument «folder_id» ha de ser un enter positiu"
 
-#: src/tools/listmails/listmailstool.cpp:78
-#: src/tools/mailsearch/searchmailtool.cpp:121
+#: src/tools/listmails/listmailstool.cpp:65
+#: src/tools/mailsearch/searchmailtool.cpp:86
 #, kde-format
 msgid "Argument limit must be an integer between 1 and %1"
 msgstr "L'argument «límit» ha de ser un enter entre 1 i %1"
 
-#: src/tools/listmails/listmailstool.cpp:83
-#: src/tools/mailsearch/searchmailtool.cpp:126
+#: src/tools/listmails/listmailstool.cpp:70
+#: src/tools/mailsearch/searchmailtool.cpp:91
 #, kde-format
 msgid "Argument limit must be an integer"
 msgstr "L'argument «límit» ha de ser un enter"
 
-#: src/tools/listmails/listmailstool.cpp:92
+#: src/tools/listmails/listmailstool.cpp:79
 #, kde-format
 msgid "Argument since must be an ISO 8601 date or date-time"
 msgstr "L'argument «since» ha de ser una data ISO 8601 o data-hora"
@@ -1539,22 +1536,22 @@ msgstr "(Sense assumpte)"
 msgid "(Unnamed)"
 msgstr "(Sense nom)"
 
-#: src/tools/mailsearch/searchmailtool.cpp:62
+#: src/tools/mailsearch/searchmailtool.cpp:27
 #, kde-format
 msgid "Search Mail"
 msgstr "Cerca correu"
 
-#: src/tools/mailsearch/searchmailtool.cpp:109
+#: src/tools/mailsearch/searchmailtool.cpp:74
 #, kde-format
 msgid "Unknown mail field: %1"
 msgstr "Camp desconegut de correu: %1"
 
-#: src/tools/mailsearch/searchmailtool.cpp:113
+#: src/tools/mailsearch/searchmailtool.cpp:78
 #, kde-format
 msgid "Argument field must be a string"
 msgstr "L'argument «camp» ha de ser una cadena"
 
-#: src/tools/mailsearch/searchmailtool.cpp:132
+#: src/tools/mailsearch/searchmailtool.cpp:97
 #, kde-format
 msgid "Argument folder_ids must be an array of positive integers"
 msgstr "L'argument «folder_ids» ha de ser una matriu d'enters positius"
@@ -1711,16 +1708,14 @@ msgid "Mail folder “%1” is read-only"
 msgstr "La carpeta de correu «%1» només és de lectura"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:227
-#, fuzzy, kde-format
-#| msgid "Mail move failed: %1"
+#, kde-format
 msgid "Mail copy failed: %1"
-msgstr "Ha fallat el moviment del correu: %1"
+msgstr "Ha fallat la copia del correu: %1"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:230
-#, fuzzy, kde-format
-#| msgid "Mail %1 moved to folder “%2”"
+#, kde-format
 msgid "Mail %1 copied to folder “%2”"
-msgstr "El correu %1 s'ha mogut a la carpeta «%2»"
+msgstr "El correu %1 s'ha copiat a la carpeta «%2»"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:233
 #, kde-format
@@ -1810,27 +1805,27 @@ msgstr ""
 msgid "Reply composer opened in KMail for mail %1"
 msgstr "L'editor de respostes s'ha obert al KMail per al correu %1"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:49
+#: src/tools/tagmailtool/tagmailtool.cpp:24
 #, kde-format
 msgid "Tag Mail"
 msgstr "Etiqueta el correu"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:83
+#: src/tools/tagmailtool/tagmailtool.cpp:58
 #, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
 msgstr "L'argument «add_tag_ids» ha de ser una matriu d'enters positius"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:89
+#: src/tools/tagmailtool/tagmailtool.cpp:64
 #, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
 msgstr "L'argument «remove_tags_ids» ha de ser una matriu d'enters positius"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:94
+#: src/tools/tagmailtool/tagmailtool.cpp:69
 #, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
 msgstr "Com a mínim s'ha d'indicar «add_tags_ids» o «remove_tags_ids»"
 
-#: src/tools/tagmailtool/tagmailtool.cpp:100
+#: src/tools/tagmailtool/tagmailtool.cpp:75
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
 msgstr "No es pot afegir ni eliminar l'etiqueta %1"
@@ -1904,32 +1899,32 @@ msgid_plural "No birthday in the next %1 days"
 msgstr[0] "Cap aniversari demà"
 msgstr[1] "No hi ha cap aniversari en els %1 dies vinents"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:49
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:25
 #, kde-format
 msgid "Update Contact Group"
 msgstr "Actualitza un grup de contactes"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:101
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:77
 #, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
 msgstr "L'argument «add_contact_ids» ha de ser una matriu d'enters positius"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:105
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:81
 #, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
 msgstr "L'argument «remove_contact_ids» ha de ser una matriu d'enters positius"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:109
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
 #, kde-format
 msgid "Argument add_emails must be an array of strings"
 msgstr "L'argument «add_emails» ha de ser una matriu de cadenes"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:113
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:89
 #, kde-format
 msgid "Argument remove_emails must be an array of strings"
 msgstr "L'argument «remove_emails» ha de ser una matriu de cadenes"
 
-#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:118
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
 #: src/tools/updatecontacttool/updatecontacttool.cpp:122
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
