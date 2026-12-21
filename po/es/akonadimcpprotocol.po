@@ -736,10 +736,9 @@ msgid "No contact found for “%1”"
 msgstr "No se ha encontrado ningún contacto para «%1»"
 
 #: src/tools/copymailtool/copymailtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Move Mail"
+#, kde-format
 msgid "Copy Mail"
-msgstr "Mover correo"
+msgstr "Copiar correo"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
 #, kde-format
@@ -1204,10 +1203,9 @@ msgid "Contact “%1” deleted (item id: %2)"
 msgstr "Contacto «%1» borrado (ID del elemento: %2)"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Identity"
+#, kde-format
 msgid "Delete Identity"
-msgstr "Crear identidad"
+msgstr "Borrar identidad"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:44
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
@@ -1224,13 +1222,12 @@ msgstr "No se ha encontrado ninguna identidad con ID %1"
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:57
 #, kde-format
 msgid "Identity “%1” cannot be deleted: it is the last identity"
-msgstr ""
+msgstr "La identidad «%1» no se puede borrar: es la última identidad"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
-msgstr "Identidad «%1» creada (uoid %2)"
+msgstr "Identidad «%1» borrada (uoid %2). Identidad predeterminada: «%3»"
 
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
@@ -1721,16 +1718,14 @@ msgid "Mail folder “%1” is read-only"
 msgstr "La carpeta de correo «%1» es de solo lectura"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:227
-#, fuzzy, kde-format
-#| msgid "Mail move failed: %1"
+#, kde-format
 msgid "Mail copy failed: %1"
-msgstr "El movimiento de correo ha fallado: %1"
+msgstr "La copia de correo ha fallado: %1"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:230
-#, fuzzy, kde-format
-#| msgid "Mail %1 moved to folder “%2”"
+#, kde-format
 msgid "Mail %1 copied to folder “%2”"
-msgstr "Correo %1 movido a la carpeta «%2»"
+msgstr "Correo %1 copiado a la carpeta «%2»"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:233
 #, kde-format
