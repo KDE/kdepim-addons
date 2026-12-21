@@ -33,7 +33,9 @@ MimeTreeParser::MessagePartPtr ApplicationPGPKeyFormatter::process(MimeTreeParse
         auto nodeHelper = part.nodeHelper();
         if (nodeHelper) {
             QObject::connect(memento, &PgpKeyMemento::update, nodeHelper, &MimeTreeParser::NodeHelper::update);
-            memento->start(mp->fingerprint());
+            if (!memento->start(mp->fingerprint())) {
+                m = memento;
+            }
         } else {
             memento->exec(mp->fingerprint());
             m = memento;

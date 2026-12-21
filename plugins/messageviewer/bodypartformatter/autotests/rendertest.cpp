@@ -12,6 +12,8 @@
 
 #include <MessageViewer/CSSHelperBase>
 #include <MessageViewer/FileHtmlWriter>
+#include <MimeTreeParser/BodyPart>
+#include <MimeTreeParser/MessagePart>
 #include <MimeTreeParser/ObjectTreeParser>
 
 #include <KMime/Message>
@@ -22,6 +24,7 @@
 #include <QStyle>
 #include <QStyleFactory>
 #include <QTest>
+#include <algorithm>
 using namespace Qt::Literals::StringLiterals;
 
 #ifndef Q_OS_WIN
@@ -48,6 +51,21 @@ void RenderTest::initTestCase()
     p.setColor(QPalette::ButtonText, QColor::fromRgb(0, 0, 0));
     p.setColor(QPalette::Shadow, QColor::fromRgb(0x76, 0x74, 0x72));
     QApplication::setPalette(p);
+}
+
+// The key formatter is loaded as a plugin, so inspect its mementos via Qt's meta-object.
+static bool hasPendingKeyLookup(const MimeTreeParser::MessagePartPtr &part)
+{
+    if (!part) {
+        return false;
+    }
+    if (part->inherits("PgpKeyMessagePart")) {
+        const auto memento = dynamic_cast<QObject *>(part->memento());
+        if (memento && memento->property("running").toBool()) {
+            return true;
+        }
+    }
+    return std::ranges::any_of(part->subParts(), hasPendingKeyLookup);
 }
 
 void RenderTest::testRender_data()
@@ -102,6 +120,9 @@ void RenderTest::testRender()
     fileWriter.end();
 
     compareFile(outFileName, referenceFileName);
+
+    QTRY_VERIFY_WITH_TIMEOUT(!hasPendingKeyLookup(otp.parsedPart()), 10000);
+    QCoreApplication::sendPostedEvents(nullptr, QEvent::DeferredDelete);
 }
 
 void RenderTest::testRenderKeyDetails_data()
@@ -148,6 +169,8 @@ void RenderTest::testRenderKeyDetails()
     fileWriter.end();
 
     compareFile(outFileName, referenceFileName + u".running"_s);
+    QTRY_VERIFY_WITH_TIMEOUT(!hasPendingKeyLookup(otp.parsedPart()), 10000);
+    QCoreApplication::sendPostedEvents(nullptr, QEvent::DeferredDelete);
 
     {
         MimeTreeParser::ObjectTreeParser otpNew(&testSource, &nodeHelper);
