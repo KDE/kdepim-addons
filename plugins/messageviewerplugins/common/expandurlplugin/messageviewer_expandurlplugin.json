@@ -38,6 +38,7 @@
         "Description[ta]": "இச்செருகுநிரல் முகவரிகளை விரவுபடுத்தும்",
         "Description[tr]": "Bu eklenti, URL’leri genişletir.",
         "Description[uk]": "Цей додаток розгортає адресу.",
+        "Description[uz]": "Uşbu plagin manzilni yoyadi.",
         "Description[zh_CN]": "此插件可展开 URL。",
         "Description[zh_TW]": "這個外掛程式會展開網址。",
         "EnabledByDefault": false,
@@ -79,6 +80,7 @@
         "Name[ta]": "முகவரியை விரிவுபடுத்துவது",
         "Name[tr]": "URL Genişlet",
         "Name[uk]": "Розгортання адреси",
+        "Name[uz]": "Manzilni yoyiş",
         "Name[zh_CN]": "展开 URL",
         "Name[zh_TW]": "展開網址",
         "Version": "2.0"

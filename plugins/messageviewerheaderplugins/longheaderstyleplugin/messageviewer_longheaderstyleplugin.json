@@ -37,6 +37,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att visa alla huvuden från brev.",
         "Description[tr]": "Bu eklenti, postadaki tüm üst bilgiyi görmenize olanak tanır.",
         "Description[uk]": "За допомогою цього додатка можна переглянути усі заголовки повідомлення.",
+        "Description[uz]": "Uşbu plagin xatdagi barça sarlavhalarni körsatiş imkonini beradi.",
         "Description[zh_CN]": "此插件允许您显示邮件的所有头部。",
         "Description[zh_TW]": "這個外掛程式讓您顯示郵件中的所有標頭。",
         "EnabledByDefault": false,
@@ -77,6 +78,7 @@
         "Name[sv]": "Lång rubrikstil",
         "Name[tr]": "Uzun Üst Bilgi Biçimi",
         "Name[uk]": "Довгий стиль заголовків",
+        "Name[uz]": "Töliq sarlavha uslubi",
         "Name[zh_CN]": "长信头风格",
         "Name[zh_TW]": "長標頭風格",
         "Version": "1.0"

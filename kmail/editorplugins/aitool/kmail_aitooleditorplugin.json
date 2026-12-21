@@ -25,6 +25,7 @@
         "Description[sv]": "Insticksprogrammet öppnar en AI-chatt.",
         "Description[tr]": "Bu eklenti, yapay zekâ sohbetini açar.",
         "Description[uk]": "Цей додаток відкриває вікно спілкування з ШІ.",
+        "Description[uz]": "Uşbu plagin SI suhbatini oçadi.",
         "Description[zh_CN]": "此插件将开启 AI 对话。",
         "Description[zh_TW]": "這個外掛程式會開啟 AI 聊天。",
         "EnabledByDefault": false,
@@ -54,6 +55,7 @@
         "Name[tr]": "Yapay Zekâ Sohbeti",
         "Name[ug]": "سۈنئىي ئەقىل سۆھبەت",
         "Name[uk]": "Спілкування з ШІ",
+        "Name[uz]": "SI suhbati",
         "Name[zh_CN]": "AI 对话",
         "Name[zh_TW]": "AI 聊天",
         "Version": "1.0"

@@ -24,6 +24,7 @@
         "Description[sv]": "Insticksprogrammet gör det möjligt att hämta information från adressboken.",
         "Description[tr]": "Bu eklenti, bir adres defterinden bilgi almanıza olanak tanır.",
         "Description[uk]": "Цей додаток інструменту надає змогу отримувати відомості з адресної книги.",
+        "Description[uz]": "Uşbu vosita plagini manzillar daftaridan maʼlumot oliş imkonini beradi.",
         "Description[zh_CN]": "此工具插件允许从 addressbook 获取信息。",
         "Description[zh_TW]": "這個外掛程式允許從通訊錄取得資訊。",
         "EnabledByDefault": true,
@@ -51,6 +52,7 @@
         "Name[sv]": "Adressbok",
         "Name[tr]": "Adres Defteri",
         "Name[uk]": "Адресна книга",
+        "Name[uz]": "Manzillar daftari",
         "Name[zh_CN]": "地址簿",
         "Name[zh_TW]": "通訊錄",
         "Version": "1.0"

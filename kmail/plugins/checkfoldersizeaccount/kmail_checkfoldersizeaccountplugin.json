@@ -29,6 +29,7 @@
         "Description[ta]": "இச்செருகுநிரல் அடைவுகளில் அளவுகளைக் காட்டும்.",
         "Description[tr]": "Bu eklenti, klasör boyutlarını denetlemenize olanak tanır.",
         "Description[uk]": "За допомогою цього додатка можна перевіряти розмір тек.",
+        "Description[uz]": "Uşbu plagin jildlar hajmini tekşiriş imkonini beradi.",
         "Description[zh_CN]": "此插件能让您检查文件夹大小。",
         "Description[zh_TW]": "這個外掛程式讓您查看資料夾大小。",
         "EnabledByDefault": false,
@@ -61,6 +62,7 @@
         "Name[ta]": "அடைவு அளவு சரிபார்ப்பு",
         "Name[tr]": "Klasör Boyutu Denetimi",
         "Name[uk]": "Перевірка розміру тек",
+        "Name[uz]": "Jild hajmini tekşiriş",
         "Name[zh_CN]": "文件夹大小检查",
         "Name[zh_TW]": "資料夾大小確認",
         "Version": "1.0"
