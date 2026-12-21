@@ -3,14 +3,15 @@
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2005, 2006.
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kaddressbook\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-31 00:44+0000\n"
 "PO-Revision-Date: 2006-12-17 13:24+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,86 +20,82 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: csv/csvimportexportplugininterface.cpp:36
-#, fuzzy, kde-format
-#| msgid "Export CSV List..."
+#, kde-format
 msgid "Export CSV file…"
-msgstr "CSV roʻyxatini eksport qilish"
+msgstr "CSV faylini eksport qiliş…"
 
 #: csv/csvimportexportplugininterface.cpp:37
 #, kde-format
 msgid "Export contacts to a file in comma separated value format."
 msgstr ""
+"Kontaktlarni vergul bilan ajratilgan qiymatlar formatidagi faylga eksport "
+"qiliş."
 
 #: csv/csvimportexportplugininterface.cpp:42
-#, fuzzy, kde-format
-#| msgid "Import CSV List..."
+#, kde-format
 msgid "Import CSV file…"
-msgstr "CSV roʻyxatini import qilish"
+msgstr "CSV faylini import qiliş…"
 
 #: csv/csvimportexportplugininterface.cpp:43
 #, kde-format
 msgid "Import contacts from a file in comma separated value format."
 msgstr ""
+"Kontaktlarni vergul bilan ajratilgan qiymatlar formatidagi fayldan import "
+"qiliş."
 
 #: csv/csvimportexportplugininterface.cpp:148
 #: gmx/gmximportexportplugininterface.cpp:81
 #: ldif/ldifimportexportplugininterface.cpp:124
 #: vcards/vcardimportexportplugininterface.cpp:347
-#, fuzzy, kde-format
-#| msgid "Which contacts do you want to export?"
+#, kde-format
 msgid "Which contact do you want to export?"
-msgstr "Qaysi aloqalarni eksport qilmoqchisiz?"
+msgstr "Qaysi kontaktni eksport qilmoqçisiz?"
 
 #: csv/csvimportexportplugininterface.cpp:158
 #: gmx/gmximportexportplugininterface.cpp:91
 #: ldif/ldifimportexportplugininterface.cpp:134
 #: vcards/vcardimportexportplugininterface.cpp:359
-#, fuzzy, kde-format
-#| msgid "Delete all selected contacts."
+#, kde-format
 msgid "You have not selected any contacts to export."
-msgstr "Tanlangan aloqalarni oʻchirish."
+msgstr "Eksport qiliş uçun birorta ham kontakt tanlamadingiz."
 
 #: csv/csvimportexportplugininterface.cpp:187
 #: gmx/gmximportexportplugininterface.cpp:125
 #: ldif/ldifimportexportplugininterface.cpp:155
-#, fuzzy, kde-format
+#, kde-format
 msgid "<qt>Unable to open file <b>%1</b></qt>"
-msgstr "<qt> <b>%1</b> faylini ochib boʻlmadi.</qt>"
+msgstr "<qt><b>%1</b> faylini oçib bölmadi</qt>"
 
 #: csv/csvimportexportplugininterface.cpp:199
 #: gmx/gmximportexportplugininterface.cpp:140
 #: ldif/ldifimportexportplugininterface.cpp:185
 #, kde-format
 msgid "<qt>Unable to open file <b>%1</b>.</qt>"
-msgstr "<qt> <b>%1</b> faylini ochib boʻlmadi.</qt>"
+msgstr "<qt> <b>%1</b> faylini oçib bölmadi.</qt>"
 
 #: csv/import/csvimportdialog.cpp:169
-#, fuzzy, kde-format
-#| msgid "CSV Import Dialog"
+#, kde-format
 msgctxt "@title:window"
 msgid "CSV Import Dialog"
-msgstr "CSV import oynasi"
+msgstr "CSV import muloqot oynasi"
 
 #: csv/import/csvimportdialog.cpp:224
-#, fuzzy, kde-format
-#| msgid "Importing contacts"
+#, kde-format
 msgctxt "@label"
 msgid "Importing contacts"
-msgstr "Aloqalar import qilinmoqda"
+msgstr "Kontaktlar import qilinmoqda"
 
 #: csv/import/csvimportdialog.cpp:295
-#, fuzzy, kde-format
-#| msgid "File to import:"
+#, kde-format
 msgctxt "@label"
 msgid "File to import:"
-msgstr "Import qilish uchun fayl:"
+msgstr "Import qilinadigan fayl:"
 
 #: csv/import/csvimportdialog.cpp:303
-#, fuzzy, kde-format
-#| msgid "Select vCard to Import"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Select a csv file to import"
-msgstr "Import qilish uchun vCard tanlang"
+msgstr "Import qiliş uçun CSV faylini tanlang"
 
 #: csv/import/csvimportdialog.cpp:305
 #, kde-format
@@ -107,27 +104,26 @@ msgid ""
 "Click this button to start a file chooser that will allow you to select a "
 "csv file to import."
 msgstr ""
+"Import qiliş uçun CSV faylini tanlaş imkonini beruvçi fayl tanlagiçni işga "
+"tuşiriş uçun uşbu tugmani bosing."
 
 #: csv/import/csvimportdialog.cpp:312
-#, fuzzy, kde-format
-#| msgid "Delimiter"
+#, kde-format
 msgctxt "@title:group"
 msgid "Delimiter"
-msgstr "Ajratuvchi"
+msgstr "Ajratuvçi"
 
 #: csv/import/csvimportdialog.cpp:322
-#, fuzzy, kde-format
-#| msgid "Comma"
+#, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Comma"
 msgstr "Vergul"
 
 #: csv/import/csvimportdialog.cpp:323
-#, fuzzy, kde-format
-#| msgid "Select the field you want to remove:"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a comma"
-msgstr "Olib tashlash uchun maydonni tanlash:"
+msgstr "Maydon ajratuvçisini vergul qilib belgilaş"
 
 #: csv/import/csvimportdialog.cpp:324
 #, kde-format
@@ -135,20 +131,20 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the comma as a field separator."
 msgstr ""
+"Agar CSV faylingiz maydon ajratuvçisi sifatida verguldan foydalansa, uşbu "
+"parametrni tanlang."
 
 #: csv/import/csvimportdialog.cpp:329
-#, fuzzy, kde-format
-#| msgid "Semicolon"
+#, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Semicolon"
-msgstr "Nuqta vergul"
+msgstr "Nuqtali vergul"
 
 #: csv/import/csvimportdialog.cpp:330
-#, fuzzy, kde-format
-#| msgid "Select the field you want to remove:"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a semicolon"
-msgstr "Olib tashlash uchun maydonni tanlash:"
+msgstr "Maydon ajratuvçisini nuqtali vergul qilib belgilaş"
 
 #: csv/import/csvimportdialog.cpp:331
 #, kde-format
@@ -156,20 +152,20 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Select this option if your csv file uses the semicolon as a field separator."
 msgstr ""
+"Agar CSV faylingiz maydon ajratuvçisi sifatida nuqtali verguldan foydalansa, "
+"uşbu parametrni tanlang."
 
 #: csv/import/csvimportdialog.cpp:335
-#, fuzzy, kde-format
-#| msgid "Tabulator"
+#, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Tabulator"
-msgstr "Tab"
+msgstr "Tabulyator"
 
 #: csv/import/csvimportdialog.cpp:336
-#, fuzzy, kde-format
-#| msgid "Select the field you want to remove:"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a tab character"
-msgstr "Olib tashlash uchun maydonni tanlash:"
+msgstr "Maydon ajratuvçisini tabulyatsiya belgisi qilib belgilaş"
 
 #: csv/import/csvimportdialog.cpp:337
 #, kde-format
@@ -178,20 +174,20 @@ msgid ""
 "Select this option if your csv file uses the tab character as a field "
 "separator."
 msgstr ""
+"Agar CSV faylingiz maydon ajratuvçisi sifatida tabulyatsiya belgisidan "
+"foydalansa, uşbu parametrni tanlang."
 
 #: csv/import/csvimportdialog.cpp:341
-#, fuzzy, kde-format
-#| msgid "Space"
+#, kde-format
 msgctxt "@option:radio Field separator"
 msgid "Space"
-msgstr "Boʻsh joy"
+msgstr "Böş joy"
 
 #: csv/import/csvimportdialog.cpp:342
-#, fuzzy, kde-format
-#| msgid "Select the field you want to remove:"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a space character"
-msgstr "Olib tashlash uchun maydonni tanlash:"
+msgstr "Maydon ajratuvçisini böşliq belgisi qilib belgilaş"
 
 #: csv/import/csvimportdialog.cpp:343
 #, kde-format
@@ -200,20 +196,20 @@ msgid ""
 "Select this option if your csv file uses the space character as a field "
 "separator."
 msgstr ""
+"Agar CSV faylingiz maydon ajratuvçisi sifatida böşliq belgisidan foydalansa, "
+"uşbu parametrni tanlang."
 
 #: csv/import/csvimportdialog.cpp:347
-#, fuzzy, kde-format
-#| msgid "Other"
+#, kde-format
 msgctxt "@option:radio Custom field separator"
 msgid "Other"
-msgstr "Boshqa"
+msgstr "Boşqa"
 
 #: csv/import/csvimportdialog.cpp:348
-#, fuzzy, kde-format
-#| msgid "Select the field you want to remove:"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the field separator to a custom character"
-msgstr "Olib tashlash uchun maydonni tanlash:"
+msgstr "Maydon ajratuvçisini maxsus belgi qilib belgilaş"
 
 #: csv/import/csvimportdialog.cpp:350
 #, kde-format
@@ -222,13 +218,14 @@ msgid ""
 "Select this option if to use some other character as the field delimiter for "
 "the data in your csv file."
 msgstr ""
+"Agar CSV faylingizdagi maʼlumotlar uçun maydon ajratuvçisi sifatida boşqa "
+"biror belgidan foydalanilsa, uşbu parametrni tanlang."
 
 #: csv/import/csvimportdialog.cpp:356
-#, fuzzy, kde-format
-#| msgid "&Selected contacts"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the custom delimiter character"
-msgstr "&Tanlangan aloqalar"
+msgstr "Maxsus ajratuvçi belgisini belgilaş"
 
 #: csv/import/csvimportdialog.cpp:358
 #, kde-format
@@ -238,20 +235,21 @@ msgid ""
 "more than 1 character, only the first will be used and the remaining "
 "characters will be ignored."
 msgstr ""
+"Ajratuvçi belgi sifatida işlatiladigan maxsus belgini kiriting. Agar 1 tadan "
+"köp belgi kiritsangiz, faqat birinçisi işlatiladi va qolgan belgilar "
+"eʼtiborsiz qoldiriladi."
 
 #: csv/import/csvimportdialog.cpp:364
-#, fuzzy, kde-format
-#| msgid "&Text font:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Text quote:"
-msgstr "&Matnning shrifti:"
+msgstr "Matn qöştirnoği:"
 
 #: csv/import/csvimportdialog.cpp:370
-#, fuzzy, kde-format
-#| msgid "&Selected contacts"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the quote character"
-msgstr "&Tanlangan aloqalar"
+msgstr "Qöştirnoq belgisini tanlang"
 
 #: csv/import/csvimportdialog.cpp:372
 #, kde-format
@@ -262,34 +260,34 @@ msgid ""
 "if the comma is the field delimiter, then any comma occurring with the data "
 "will be \"quoted\" by the character specified here."
 msgstr ""
+"Agar maydon ajratuvçisi maʼlumotlar içida uçrab qolsa, CSV maʼlumotlaringiz "
+"uni \"qöştirnoqqa oliş\" uçun işlatadigan belgini tanlang. Masalan, agar "
+"vergul maydon ajratuvçisi bölsa, maʼlumotlar içida uçragan har qanday vergul "
+"bu yerda körsatilgan belgi bilan \"qöştirnoqqa olinadi\"."
 
 #: csv/import/csvimportdialog.cpp:377
-#, fuzzy, kde-format
-#| msgid "\""
+#, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "\""
 msgstr "\""
 
 #: csv/import/csvimportdialog.cpp:378
-#, fuzzy, kde-format
-#| msgid "'"
+#, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "'"
 msgstr "'"
 
 #: csv/import/csvimportdialog.cpp:379
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox Quote character option"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: csv/import/csvimportdialog.cpp:383
-#, fuzzy, kde-format
-#| msgid "Date format:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Date format:"
-msgstr "Sanani koʻrinishi:"
+msgstr "Sana formati:"
 
 #: csv/import/csvimportdialog.cpp:391
 #, kde-kuit-format
@@ -301,6 +299,11 @@ msgid ""
 "item><item>H: hours with 2 digits</item><item>I: minutes with 2 digits</"
 "item><item>S: seconds with 2 digits</item></list></para>"
 msgstr ""
+"<para><list><item>y: 2 raqamli yil</item><item>Y: 4 raqamli yil</"
+"item><item>m: 1 yoki 2 raqamli oy</item><item>M: 2 raqamli oy</item><item>d: "
+"1 yoki 2 raqamli kun</item><item>D: 2 raqamli kun</item><item>H: 2 raqamli "
+"soat</item><item>I: 2 raqamli daqiqa</item><item>S: 2 raqamli soniya</item></"
+"list></para>"
 
 #: csv/import/csvimportdialog.cpp:402
 #, kde-kuit-format
@@ -316,38 +319,44 @@ msgid ""
 "para><para>Example: \"Y-M-D\" corresponds to a date like \"2012-01-04\"</"
 "para>"
 msgstr ""
+"<para>CSV maʼlumotlaringizga kiritilgan sanalar uçun işlatiladigan formatni "
+"körsating. Formatni belgilaşda quyidagi ketma-ketliklardan foydalaning:</"
+"para><para><list><item>y: 2 raqamli yil</item><item>Y: 4 raqamli yil</"
+"item><item>m: 1 yoki 2 raqamli oy</item><item>M: 2 raqamli oy</item><item>d: "
+"1 yoki 2 raqamli kun</item><item>D: 2 raqamli kun</item><item>H: 2 raqamli "
+"soat</item><item>I: 2 raqamli daqiqa</item><item>S: 2 raqamli soniya</item></"
+"list></para><para>Misol: \"Y-M-D\" formati \"2012-01-04\" kabi sanaga mos "
+"keladi</para>"
 
 #: csv/import/csvimportdialog.cpp:418
-#, fuzzy, kde-format
-#| msgid "&Text font:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Text codec:"
-msgstr "&Matnning shrifti:"
+msgstr "Matn kodeki:"
 
 #: csv/import/csvimportdialog.cpp:424
-#, fuzzy, kde-format
-#| msgid "%1 address book"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the text codec"
-msgstr "%1 manzillar daftari"
+msgstr "Matn kodekini tanlang"
 
 #: csv/import/csvimportdialog.cpp:425
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose the character encoding of the data in your csv file."
-msgstr ""
+msgstr "CSV faylingizdagi maʼlumotlarning belgilar kodlaşini tanlang."
 
 #: csv/import/csvimportdialog.cpp:429
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip first row of file"
-msgstr ""
+msgstr "Faylning birinçi satrini ötkazib yuboriş"
 
 #: csv/import/csvimportdialog.cpp:431
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Skip first row of csv file when importing"
-msgstr ""
+msgstr "Import qilişda CSV faylning birinçi satrini ötkazib yuboriş"
 
 #: csv/import/csvimportdialog.cpp:433
 #, kde-format
@@ -357,217 +366,200 @@ msgid ""
 "data. In many cases, the first line of a csv file will be a comment line "
 "describing the order of the data fields included in the file."
 msgstr ""
+"Import qilişda CSV maʼlumotlarining birinçi satrini ötkazib yuborişni "
+"xohlasangiz, uşbu katakçani belgilang. Köp hollarda CSV faylning birinçi "
+"satri faylga kiritilgan maʼlumot maydonlari tartibini tavsiflovçi izoh satri "
+"böladi."
 
 #: csv/import/csvimportdialog.cpp:449
-#, fuzzy, kde-format
-#| msgid "Apply Template..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Apply Template…"
-msgstr "Namunani qoʻllash"
+msgstr "Andozani qöllaş…"
 
 #: csv/import/csvimportdialog.cpp:450
-#, fuzzy, kde-format
-#| msgid "Save Template..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Save Template…"
-msgstr "Namunani saqlash"
+msgstr "Andozani saqlaş…"
 
 #: csv/import/csvimportdialog.cpp:471
 #, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Local (%1)"
-msgstr ""
+msgstr "Mahalliy (%1)"
 
 #: csv/import/csvimportdialog.cpp:472
-#, fuzzy, kde-format
-#| msgid "Latin1"
+#, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Latin1"
 msgstr "Latin1"
 
 #: csv/import/csvimportdialog.cpp:473
-#, fuzzy, kde-format
-#| msgid "Unicode"
+#, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Unicode"
-msgstr "Yunikod"
+msgstr "Unicode"
 
 #: csv/import/csvimportdialog.cpp:474
-#, fuzzy, kde-format
-#| msgid "Microsoft Unicode"
+#, kde-format
 msgctxt "@item:inlistbox Codec setting"
 msgid "Microsoft Unicode"
-msgstr "Microsoft yunikod"
+msgstr "Microsoft Unicode"
 
 #: csv/import/csvimportdialog.cpp:575
 #, kde-format
 msgctxt "@info:status"
 msgid "You must assign at least one column."
-msgstr ""
+msgstr "Kamida bitta ustunni tayinlaşingiz kerak."
 
 #: csv/import/csvimportdialog.cpp:585
 #, kde-format
 msgctxt "@label"
 msgid "There are no templates available yet."
-msgstr ""
+msgstr "Hozirça mavjud andozalar yöq."
 
 #: csv/import/csvimportdialog.cpp:585
 #, kde-format
 msgctxt "@title:window"
 msgid "No templates available"
-msgstr ""
+msgstr "Mavjud andozalar yöq"
 
 #: csv/import/csvimportdialog.cpp:650
-#, fuzzy, kde-format
-#| msgid "Template Name"
+#, kde-format
 msgctxt "@title:window"
 msgid "Template Name"
-msgstr "Namunaning nomi"
+msgstr "Andoza nomi"
 
 #: csv/import/csvimportdialog.cpp:650
-#, fuzzy, kde-format
-#| msgid "Please enter a name for the template:"
+#, kde-format
 msgctxt "@info"
 msgid "Please enter a name for the template:"
-msgstr "Iltimos namunaning nomi kiriting:"
+msgstr "Andoza uçun nom kiriting:"
 
 #: csv/import/csvimportdialog.cpp:700
-#, fuzzy, kde-format
-#| msgid "Cannot open input file."
+#, kde-format
 msgctxt "@info:status"
 msgid "Cannot open input file."
-msgstr "Kiritish faylini ochib boʻlmadi."
+msgstr "Kiriş faylini oçib bölmadi."
 
 #: csv/import/qcsvreader.cpp:92
 #, kde-format
 msgid "Device is not open"
-msgstr ""
+msgstr "Qurilma oçiq emas"
 
 #: csv/import/templateselectiondialog.cpp:183
-#, fuzzy, kde-format
-#| msgid "<qt>Do you really want to remove the address book <b>%1</b>?</qt>"
+#, kde-format
 msgctxt "@label"
 msgid "Do you really want to delete template '%1'?"
-msgstr "<qt>Rostdan <b>%1</b> manzillar daftarini oʻchirishni istaysizmi?</qt>"
+msgstr "Rostdan ham '%1' andozasini öçirmoqçimisiz?"
 
 #: csv/import/templateselectiondialog.cpp:204
-#, fuzzy, kde-format
-#| msgid "Template Selection"
+#, kde-format
 msgctxt "@title:window"
 msgid "Template Selection"
-msgstr "Namunani tanlash"
+msgstr "Andozani tanlaş"
 
 #: csv/import/templateselectiondialog.cpp:207
 #, kde-format
 msgctxt "@info"
 msgid "Please select a template, that matches the CSV file:"
-msgstr ""
+msgstr "CSV fayliga mos keladigan andozani tanlang:"
 
 #: gmx/gmximportexportplugininterface.cpp:26
-#, fuzzy, kde-format
+#, kde-format
 msgid "GMX address book file (*.gmxa)"
-msgstr "%1 manzillar daftari"
+msgstr "GMX manzillar daftari fayli (*.gmxa)"
 
 #: gmx/gmximportexportplugininterface.cpp:41
-#, fuzzy, kde-format
-#| msgid "Import All..."
+#, kde-format
 msgid "Import GMX file…"
-msgstr "Hammasini import qilish"
+msgstr "GMX faylini import qiliş…"
 
 #: gmx/gmximportexportplugininterface.cpp:42
-#, fuzzy, kde-format
+#, kde-format
 msgid "Import contacts from a GMX address book file."
-msgstr "%1 manzillar daftari"
+msgstr "GMX manzillar daftari faylidan kontaktlarni import qiliş."
 
 #: gmx/gmximportexportplugininterface.cpp:47
-#, fuzzy, kde-format
+#, kde-format
 msgid "Export GMX file…"
-msgstr "LDIF manzillar daftarini eksport qilish"
+msgstr "GMX faylini eksport qiliş…"
 
 #: gmx/gmximportexportplugininterface.cpp:48
-#, fuzzy, kde-format
+#, kde-format
 msgid "Export contacts to a GMX address book file."
-msgstr "%1 manzillar daftari"
+msgstr "Kontaktlarni GMX manzillar daftari fayliga eksport qiliş."
 
 #: gmx/gmximportexportplugininterface.cpp:434
 #: ldif/ldifimportexportplugininterface.cpp:81
 #: windows-contacts/importwindowcontact.cpp:27
-#, fuzzy, kde-format
-#| msgid "<qt>Unable to open file <b>%1</b>.</qt>"
+#, kde-format
 msgid "<qt>Unable to open <b>%1</b> for reading.</qt>"
-msgstr "<qt> <b>%1</b> faylini ochib boʻlmadi.</qt>"
+msgstr "<qt><b>%1</b> ni öqiş uçun oçib bölmadi.</qt>"
 
 #: gmx/gmximportexportplugininterface.cpp:447
-#, fuzzy, kde-format
+#, kde-format
 msgid "%1 is not a GMX address book file."
-msgstr "%1 manzillar daftari"
+msgstr "%1 — GMX manzillar daftari fayli emas."
 
 #: ldap/ldapimportexportplugininterface.cpp:26
-#, fuzzy, kde-format
-#| msgid "Import From Mobile Phone..."
+#, kde-format
 msgid "Import From LDAP server…"
-msgstr "Uyali telefonidan import qilish..."
+msgstr "LDAP serveridan import qiliş…"
 
 #: ldap/ldapimportexportplugininterface.cpp:27
-#, fuzzy, kde-format
-#| msgid "Import Contacts?"
+#, kde-format
 msgid "Import contacts from an LDAP server."
-msgstr "Aloqalarni import qilish"
+msgstr "LDAP serveridan kontaktlarni import qiliş."
 
 #: ldif/ldifimportexportplugininterface.cpp:37
-#, fuzzy, kde-format
-#| msgid "Import LDIF Addressbook..."
+#, kde-format
 msgid "Import LDIF file…"
-msgstr "LDIF manzillar daftarini import qilish"
+msgstr "LDIF faylini import qiliş…"
 
 #: ldif/ldifimportexportplugininterface.cpp:38
-#, fuzzy, kde-format
-#| msgid "Import Contacts?"
+#, kde-format
 msgid "Import contacts from an LDIF file."
-msgstr "Aloqalarni import qilish"
+msgstr "LDIF faylidan kontaktlarni import qiliş."
 
 #: ldif/ldifimportexportplugininterface.cpp:43
-#, fuzzy, kde-format
-#| msgid "Export LDIF Addressbook..."
+#, kde-format
 msgid "Export LDIF file…"
-msgstr "LDIF manzillar daftarini eksport qilish"
+msgstr "LDIF faylini eksport qiliş…"
 
 #: ldif/ldifimportexportplugininterface.cpp:44
-#, fuzzy, kde-format
-#| msgid "Export LDIF Addressbook..."
+#, kde-format
 msgid "Export contacts to an LDIF file."
-msgstr "LDIF manzillar daftarini eksport qilish"
+msgstr "Kontaktlarni LDIF fayliga eksport qiliş."
 
 #: ldif/ldifimportexportplugininterface.cpp:107
 #, kde-format
 msgid "LDif Files"
-msgstr ""
+msgstr "LDIF fayllari"
 
 #: ldif/ldifimportexportplugininterface.cpp:145
 #, kde-format
 msgid "LDif Files (*.ldif)"
-msgstr ""
+msgstr "LDIF fayllari (*.ldif)"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:23
-#, fuzzy, kde-format
-#| msgid "File to import:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Fields to be exported"
-msgstr "Import qilish uchun fayl:"
+msgstr "Eksport qilinadigan maydonlar"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:30
-#, fuzzy, kde-format
-#| msgid "Private fields"
+#, kde-format
 msgctxt "@option:check"
 msgid "Private fields"
-msgstr "Shaxsiy maydonlar"
+msgstr "Şaxsiy maydonlar"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:31
-#, fuzzy, kde-format
-#| msgid "Private fields"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export private fields"
-msgstr "Shaxsiy maydonlar"
+msgstr "Şaxsiy maydonlarni eksport qiliş"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:33
 #, kde-format
@@ -576,20 +568,20 @@ msgid ""
 "Check this box if you want to export the contact's private fields to the "
 "vCard output file."
 msgstr ""
+"Agar kontaktning şaxsiy maydonlarini vCard çiqiş fayliga eksport qilişni "
+"xohlasangiz, uşbu katakçani belgilang."
 
 #: vcards/engine/vcardexportselectionwidget.cpp:37
-#, fuzzy, kde-format
-#| msgid "Business fields"
+#, kde-format
 msgctxt "@option:check"
 msgid "Business fields"
-msgstr "Ish maydonlari"
+msgstr "Iş maydonlari"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:38
-#, fuzzy, kde-format
-#| msgid "Business fields"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export business fields"
-msgstr "Ish maydonlari"
+msgstr "Iş maydonlarini eksport qiliş"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:40
 #, kde-format
@@ -598,20 +590,20 @@ msgid ""
 "Check this box if you want to export the contact's business fields to the "
 "vCard output file."
 msgstr ""
+"Agar kontaktning iş maydonlarini vCard çiqiş fayliga eksport qilişni "
+"xohlasangiz, uşbu katakçani belgilang."
 
 #: vcards/engine/vcardexportselectionwidget.cpp:44
-#, fuzzy, kde-format
-#| msgid "Other fields"
+#, kde-format
 msgctxt "@option:check"
 msgid "Other fields"
-msgstr "Boshqa maydonlar"
+msgstr "Boşqa maydonlar"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:45
-#, fuzzy, kde-format
-#| msgid "Other fields"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export other fields"
-msgstr "Boshqa maydonlar"
+msgstr "Boşqa maydonlarni eksport qiliş"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:47
 #, kde-format
@@ -620,19 +612,20 @@ msgid ""
 "Check this box if you want to export the contact's other fields to the vCard "
 "output file."
 msgstr ""
+"Agar kontaktning boşqa maydonlarini vCard çiqiş fayliga eksport qilişni "
+"xohlasangiz, uşbu katakçani belgilang."
 
 #: vcards/engine/vcardexportselectionwidget.cpp:51
 #, kde-format
 msgctxt "@option:check"
 msgid "Encryption keys"
-msgstr ""
+msgstr "Şifrlaş kalitlari"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:52
-#, fuzzy, kde-format
-#| msgid "Export to One File"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export encryption keys"
-msgstr "Bitta faylga eksport qilish"
+msgstr "Şifrlaş kalitlarini eksport qiliş"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:54
 #, kde-format
@@ -641,20 +634,20 @@ msgid ""
 "Check this box if you want to export the contact's encryption keys to the "
 "vCard output file."
 msgstr ""
+"Agar kontaktning şifrlaş kalitlarini vCard çiqiş fayliga eksport qilişni "
+"xohlasangiz, uşbu katakçani belgilang."
 
 #: vcards/engine/vcardexportselectionwidget.cpp:58
-#, fuzzy, kde-format
-#| msgid "Picture"
+#, kde-format
 msgctxt "@option:check"
 msgid "Pictures"
-msgstr "Rasm"
+msgstr "Rasmlar"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:59
-#, fuzzy, kde-format
-#| msgid "Picture"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Export pictures"
-msgstr "Rasm"
+msgstr "Rasmlarni eksport qiliş"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:61
 #, kde-format
@@ -663,25 +656,26 @@ msgid ""
 "Check this box if you want to export the contact's picture to the vCard "
 "output file."
 msgstr ""
+"Agar kontaktning rasmini vCard çiqiş fayliga eksport qilişni xohlasangiz, "
+"uşbu katakçani belgilang."
 
 #: vcards/engine/vcardexportselectionwidget.cpp:65
-#, fuzzy, kde-format
-#| msgid "Export to One File"
+#, kde-format
 msgctxt "@title:group"
 msgid "Export options"
-msgstr "Bitta faylga eksport qilish"
+msgstr "Eksport parametrlari"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:71
 #, kde-format
 msgctxt "@option:check"
 msgid "Display name as full name"
-msgstr ""
+msgstr "Körsatiladigan nomni töliq ism sifatida"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:72
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export display name as full name"
-msgstr ""
+msgstr "Körsatiladigan nomni töliq ism sifatida eksport qiliş"
 
 #: vcards/engine/vcardexportselectionwidget.cpp:74
 #, kde-format
@@ -691,77 +685,70 @@ msgid ""
 "vCard's full name field.  This may be required to get the name shown "
 "correctly in GMail or Android."
 msgstr ""
+"Agar kontaktning körsatiladigan nomini vCard'ning töliq ism maydoniga "
+"eksport qilişni xohlasangiz, uşbu katakçani belgilang. Bu nom GMail yoki "
+"Android'da töğri körsatilişi uçun talab qilinişi mumkin."
 
 #: vcards/engine/vcardviewerdialog.cpp:29
-#, fuzzy, kde-format
-#| msgid "Import vCard"
+#, kde-format
 msgctxt "@title:window"
 msgid "Import vCard"
-msgstr "vCard import qilish"
+msgstr "vCard import qiliş"
 
 #: vcards/engine/vcardviewerdialog.cpp:52
-#, fuzzy, kde-format
-#| msgid "Do you want to import this contact in your address book?"
+#, kde-format
 msgctxt "@info"
 msgid "Do you want to import this contact into your address book?"
-msgstr "Ushbu aloqani manzillar daftariga import qilishni istaysizmi?"
+msgstr "Uşbu kontaktni manzillar daftaringizga import qilmoqçimisiz?"
 
 #: vcards/engine/vcardviewerdialog.cpp:62
-#, fuzzy, kde-format
-#| msgid "Import All..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Import All…"
-msgstr "Hammasini import qilish"
+msgstr "Barçasini import qiliş…"
 
 #: vcards/vcardimportexportplugininterface.cpp:45
-#, fuzzy, kde-format
-#| msgid "Import vCard"
+#, kde-format
 msgid "Import vCard…"
-msgstr "vCard import qilish"
+msgstr "vCard import qiliş…"
 
 #: vcards/vcardimportexportplugininterface.cpp:46
-#, fuzzy, kde-format
-#| msgid "Import Contacts?"
+#, kde-format
 msgid "Import contacts from a vCard file."
-msgstr "Aloqalarni import qilish"
+msgstr "vCard faylidan kontaktlarni import qiliş."
 
 #: vcards/vcardimportexportplugininterface.cpp:53
-#, fuzzy, kde-format
-#| msgid "Export vCard 3.0..."
+#, kde-format
 msgid "Export contacts to a vCard file."
-msgstr "vCard 3.0 eksport qilish..."
+msgstr "Kontaktlarni vCard fayliga eksport qiliş."
 
 #: vcards/vcardimportexportplugininterface.cpp:54
-#, fuzzy, kde-format
-#| msgid "Export vCard 3.0..."
+#, kde-format
 msgid "Export vCard…"
-msgstr "vCard 3.0 eksport qilish..."
+msgstr "vCard eksport qiliş…"
 
 #: vcards/vcardimportexportplugininterface.cpp:86
 #, kde-format
 msgid "vCard (*.vcf *.vcard *.vct *.gcrd);;All files (*)"
-msgstr ""
+msgstr "vCard (*.vcf *.vcard *.vct *.gcrd);;Barça fayllar (*)"
 
 #: vcards/vcardimportexportplugininterface.cpp:87
-#, fuzzy, kde-format
-#| msgid "Select vCard to Import"
+#, kde-format
 msgctxt "@title:window"
 msgid "Select vCard to Import"
-msgstr "Import qilish uchun vCard tanlang"
+msgstr "Import qiliş uçun vCard tanlang"
 
 #: vcards/vcardimportexportplugininterface.cpp:98
-#, fuzzy, kde-format
-#| msgid "vCard Import Failed"
+#, kde-format
 msgctxt "@title:window"
 msgid "vCard Import Failed"
-msgstr "vCard import qilish muvaffaqiyatsiz tugadi"
+msgstr "vCard import qiliş muvaffaqiyatsiz tugadi"
 
 #: vcards/vcardimportexportplugininterface.cpp:112
-#, fuzzy, kde-kuit-format
-#| msgid "<qt>Unable to access vCard: %1</qt>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "<para>Unable to access vCard:</para><para>%1</para>"
-msgstr "<qt>vCard'ga murojaat etib boʻlmadi: %1</qt>"
+msgstr "<para>vCard'ga kirib bölmadi:</para><para>%1</para>"
 
 #: vcards/vcardimportexportplugininterface.cpp:402
 #, kde-format
@@ -770,37 +757,35 @@ msgid ""
 "You have selected a list of contacts, shall they be exported to several "
 "files?"
 msgstr ""
+"Siz kontaktlar röyxatini tanladingiz, ular bir neçta faylga eksport "
+"qilinsinmi?"
 
 #: vcards/vcardimportexportplugininterface.cpp:405
-#, fuzzy, kde-format
-#| msgid "Export to One File"
+#, kde-format
 msgctxt "@action:button"
 msgid "Export to One File"
-msgstr "Bitta faylga eksport qilish"
+msgstr "Bitta faylga eksport qiliş"
 
 #: vcards/vcardimportexportplugininterface.cpp:406
-#, fuzzy, kde-format
-#| msgid "Export to Several Files"
+#, kde-format
 msgctxt "@action:button"
 msgid "Export to Several Files"
-msgstr "Bir necha faylga eksport qilish"
+msgstr "Bir neçta faylga eksport qiliş"
 
 #: windows-contacts/windowscontactimportexportplugininterface.cpp:30
-#, fuzzy, kde-format
-#| msgid "Import CSV List..."
+#, kde-format
 msgid "Import Windows Contact file…"
-msgstr "CSV roʻyxatini import qilish"
+msgstr "Windows Contact faylini import qiliş…"
 
 #: windows-contacts/windowscontactimportexportplugininterface.cpp:31
-#, fuzzy, kde-format
-#| msgid "Import Contacts?"
+#, kde-format
 msgid "Import contacts from windows contact file."
-msgstr "Aloqalarni import qilish"
+msgstr "Windows Contact faylidan kontaktlarni import qiliş."
 
 #: windows-contacts/windowscontactimportexportplugininterface.cpp:69
 #, kde-format
 msgid "Windows Contact file (*.contact)"
-msgstr ""
+msgstr "Windows Contact fayli (*.contact)"
 
 #, fuzzy
 #~| msgid "Export vCard 3.0..."

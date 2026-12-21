@@ -1,0 +1,296 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kdepim-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-31 00:44+0000\n"
+"PO-Revision-Date: 2026-12-15 09:05+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: checkgravatar/checkgravatarplugininterface.cpp:37
+#, kde-format
+msgid "Check Gravatar…"
+msgstr "Gravatar’ni tekşiriş…"
+
+#: checkgravatar/checkgravatarplugininterface.cpp:61
+#: sendmail/sendmailplugininterface.cpp:60
+#, kde-format
+msgid "You have not selected any contacts."
+msgstr "Siz heç qanday kontakt tanlamadingiz."
+
+#: checkgravatar/checkgravatarplugininterface.cpp:69
+#, kde-format
+msgid "No email found for this contact."
+msgstr "Uşbu kontakt uçun elektron poçta topilmadi."
+
+#: checkgravatar/checkgravatarplugininterface.cpp:109
+#, kde-format
+msgid "A contact group was selected."
+msgstr "Kontaktlar guruhi tanlandi."
+
+#: checkgravatar/checkgravatarplugininterface.cpp:112
+#, kde-format
+msgid "Too many contacts selected."
+msgstr "Juda köp kontakt tanlandi."
+
+#: checkgravatar/gravatar/widgets/gravatarupdatedialog.cpp:28
+#, kde-format
+msgctxt "@action:button"
+msgid "Save Image"
+msgstr "Rasmni saqlaş"
+
+#: checkgravatar/gravatar/widgets/gravatarupdatedialog.cpp:29
+#, kde-format
+msgctxt "@action:button"
+msgid "Save Image URL"
+msgstr "Rasm manzilini saqlaş"
+
+#: checkgravatar/gravatar/widgets/gravatarupdatedialog.cpp:32
+#, kde-format
+msgctxt "@title:window"
+msgid "Check and update Gravatar"
+msgstr "Gravatar’ni tekşiriş va yangilaş"
+
+#: checkgravatar/gravatar/widgets/gravatarupdatewidget.cpp:24
+#, kde-format
+msgctxt "@action:button"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: checkgravatar/gravatar/widgets/gravatarupdatewidget.cpp:32
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Email:"
+msgstr "Elektron poçta:"
+
+#: checkgravatar/gravatar/widgets/gravatarupdatewidget.cpp:111
+#, kde-format
+msgid "Search is impossible."
+msgstr "Qidirişning imkoni yöq."
+
+#: checkgravatar/gravatar/widgets/gravatarupdatewidget.cpp:130
+#, kde-format
+msgid "No Gravatar Found."
+msgstr "Gravatar topilmadi."
+
+#: mergecontacts/mergecontactsplugininterface.cpp:26
+#, kde-format
+msgid "Merge Contacts…"
+msgstr "Kontaktlarni birlaştiriş…"
+
+#: mergelib/manualmerge/mergecontactsdialog.cpp:41
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Contacts to merge"
+msgstr "Birlaştiriş uçun kontaktlarni tanlang"
+
+#: mergelib/manualmerge/mergecontactwidget.cpp:32
+#, kde-format
+msgctxt "@action:button"
+msgid "merge"
+msgstr "birlaştiriş"
+
+#: mergelib/manualmerge/mergecontactwidget.cpp:48
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Select contacts that you really want to merge:"
+msgstr "Haqiqatan ham birlaştirmoqçi bölgan kontaktlarni tanlang:"
+
+#: mergelib/manualmerge/mergecontactwidget.cpp:68
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Select the addressbook in which to store merged contacts:"
+msgstr "Birlaştirilgan kontaktlarni saqlaş uçun manzillar daftarini tanlang:"
+
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:38
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:102
+#, kde-format
+msgid "Select All"
+msgstr "Barçasini tanlaş"
+
+#: mergelib/manualmerge/mergecontactwidgetlist.cpp:39
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:103
+#, kde-format
+msgid "Deselect All"
+msgstr "Tanlovni bekor qiliş"
+
+#: mergelib/searchduplicate/mergecontactselectinformationtabwidget.cpp:35
+#, kde-format
+msgid "Duplicate contact %1"
+msgstr "Takroriy kontakt %1"
+
+#: mergelib/searchduplicate/resultduplicatetreewidget.cpp:17
+#, kde-format
+msgid "Contacts"
+msgstr "Kontaktlar"
+
+#: mergelib/searchduplicate/resultduplicatetreewidget.cpp:79
+#, kde-format
+msgid "Duplicate contact \"%1\" (%2 times)"
+msgstr "Takroriy kontakt \"%1\" (%2 marta)"
+
+#: mergelib/searchduplicate/searchandmergecontactduplicatecontactdialog.cpp:43
+#, kde-format
+msgctxt "@title:window"
+msgid "Search and Select Duplicate Contacts to merge"
+msgstr "Birlaştiriş uçun takroriy kontaktlarni qidiriş va tanlaş"
+
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:49
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search in result…"
+msgstr "Natijada qidiriş…"
+
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:73
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Select AddressBook:"
+msgstr "Manzillar daftarini tanlang:"
+
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:86
+#: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:45
+#, kde-format
+msgctxt "@action:button"
+msgid "Merge"
+msgstr "Birlaştiriş"
+
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:99
+#, kde-format
+msgid "Expand All"
+msgstr "Barçasini yoyiş"
+
+#: mergelib/searchduplicate/searchduplicateresultwidget.cpp:100
+#, kde-format
+msgid "Collapse All"
+msgstr "Barçasini yiğiş"
+
+#: mergelib/widgets/mergecontacterrorlabel.cpp:18
+#, kde-format
+msgid "You must select at least two elements."
+msgstr "Kamida ikkita elementni tanlaşingiz kerak."
+
+#: mergelib/widgets/mergecontacterrorlabel.cpp:21
+#, kde-format
+msgid "No duplicated contact found."
+msgstr "Takroriy kontakt topilmadi."
+
+#: mergelib/widgets/mergecontacterrorlabel.cpp:24
+#, kde-format
+msgid "No contacts selected."
+msgstr "Kontaktlar tanlanmagan."
+
+#: mergelib/widgets/mergecontactloseinformationwarning.cpp:21
+#, kde-format
+msgid ""
+"Some information can be lost. Do you want to continue, or customize what you "
+"want to merge?"
+msgstr ""
+"Ayrim maʼlumotlar yöqolişi mumkin. Davom etasizmi yoki nimalarni "
+"birlaştirişni özingiz moslaysizmi?"
+
+#: mergelib/widgets/mergecontactloseinformationwarning.cpp:23
+#, kde-format
+msgctxt "@action"
+msgid "Customize"
+msgstr "Moslaş"
+
+#: mergelib/widgets/mergecontactloseinformationwarning.cpp:28
+#, kde-format
+msgctxt "@action"
+msgid "Automatic Merging"
+msgstr "Avtomatik birlaştiriş"
+
+#: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:89
+#, kde-format
+msgid ""
+"Some information was not selected. You can lose this information. Do you "
+"want to continue merging?"
+msgstr ""
+"Ayrim maʼlumotlar tanlanmadi. Uşbu maʼlumotlarni yöqotişingiz mumkin. "
+"Birlaştirişni davom ettirasizmi?"
+
+#: mergelib/widgets/mergecontactselectinformationscrollarea.cpp:90
+#, kde-format
+msgctxt "@title:window"
+msgid "Missing Selected Information"
+msgstr "Tanlangan maʼlumotlar yetişmayapti"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:64
+#, kde-format
+msgctxt "The wedding anniversary of a contact"
+msgid "Anniversary"
+msgstr "Yubiley"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:73
+#, kde-format
+msgid "Blog Feed"
+msgstr "Blog tasmasi"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:82
+#, kde-format
+msgid "Profession"
+msgstr "Kasbi"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:91
+#, kde-format
+msgid "Office"
+msgstr "Ofis"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:94
+#, kde-format
+msgid "Manager"
+msgstr "Menejer"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:97
+#, kde-format
+msgid "Assistant"
+msgstr "Yordamçi"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:106
+#, kde-format
+msgid "Spouse"
+msgstr "Turmuş örtoği"
+
+#: mergelib/widgets/mergecontactselectlistwidget.cpp:121
+#, kde-format
+msgid "(Undefined)"
+msgstr "(Aniqlanmagan)"
+
+#: searchduplicates/searchduplicatesplugininterface.cpp:25
+#, kde-format
+msgid "Search Duplicate Contacts…"
+msgstr "Takroriy kontaktlarni qidiriş…"
+
+#: sendmail/mailsenderjob.cpp:127
+#, kde-format
+msgid "No emails found in selected contacts."
+msgstr "Tanlangan kontaktlarda elektron poçtalar topilmadi."
+
+#: sendmail/sendmailplugininterface.cpp:27
+#, kde-format
+msgid "Send an email…"
+msgstr "Xat yuboriş…"
+
+#: sendvcards/sendvcardsjob.cpp:121
+#, kde-format
+msgid "No vCard created."
+msgstr "vCard yaratilmadi."
+
+#: sendvcards/sendvcardsjob.cpp:159
+#, kde-format
+msgid "Temporary file '%1' cannot be created"
+msgstr "'%1' vaqtinçalik faylini yaratib bölmadi"
+
+#: sendvcards/sendvcardsplugininterface.cpp:35
+#, kde-format
+msgid "Send vCards…"
+msgstr "vCard yuboriş…"

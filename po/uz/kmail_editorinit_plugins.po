@@ -1,0 +1,46 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kdepim-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-26 00:46+0000\n"
+"PO-Revision-Date: 2026-12-15 09:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: externalcomposer/externalcomposerconfiguredialog.cpp:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure \"External Composer\" Plugin"
+msgstr "\"Taşqi muharrir\" plaginini sozlaş"
+
+#: externalcomposer/externalcomposerconfigurewidget.cpp:25
+#, kde-format
+msgctxt "@option:check"
+msgid "Use external editor instead of composer"
+msgstr "Xat muharriri örniga taşqi muharrirdan foydalaniş"
+
+#: externalcomposer/externalcomposerconfigurewidget.cpp:37
+#, kde-format
+msgid "Specify editor:"
+msgstr "Muharrirni körsating:"
+
+#: externalcomposer/externalcomposerconfigurewidget.cpp:53
+#, kde-format
+msgctxt "@label:textbox"
+msgid ""
+"<b>%f</b> will be replaced with the filename to edit.<br /><b>%w</b> will be "
+"replaced with the window id.<br /><b>%l</b> will be replaced with the line "
+"number."
+msgstr ""
+"<b>%f</b> tahrirlanadigan fayl nomi bilan almaştiriladi.<br /><b>%w</b> oyna "
+"identifikatori bilan almaştiriladi.<br /><b>%l</b> satr raqami bilan "
+"almaştiriladi."

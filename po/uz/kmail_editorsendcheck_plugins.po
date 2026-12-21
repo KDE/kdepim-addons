@@ -1,0 +1,268 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kdepim-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:47+0000\n"
+"PO-Revision-Date: 2026-12-15 09:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: automaticaddcontacts/automaticaddcontactsconfiguredialog.cpp:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure \"Automatic Add Contacts\" Plugin"
+msgstr "\"Kontaktlarni avtomatik qöşiş\" plaginini sozlaş"
+
+#: automaticaddcontacts/automaticaddcontactsjob.cpp:107
+#, kde-format
+msgctxt "@info"
+msgid ""
+"You must create an address book before adding a contact. Do you want to "
+"create an address book?"
+msgstr ""
+"Kontakt qöşişdan oldin manzillar daftarini yaratişingiz kerak. Manzillar "
+"daftarini yaratmoqçimisiz?"
+
+#: automaticaddcontacts/automaticaddcontactsjob.cpp:108
+#, kde-format
+msgctxt "@title:window"
+msgid "No Address Book Available"
+msgstr "Manzillar daftari mavjud emas"
+
+#: automaticaddcontacts/automaticaddcontactsjob.cpp:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Address Book"
+msgstr "Manzillar daftarini yaratiş"
+
+#: automaticaddcontacts/automaticaddcontactsjob.cpp:113
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Address Book"
+msgstr "Manzillar daftarini qöşiş"
+
+#: automaticaddcontacts/automaticaddcontactstabwidget.cpp:29
+#, kde-format
+msgctxt "@option:check"
+msgid "Automatic Add Contacts"
+msgstr "Kontaktlarni avtomatik qöşiş"
+
+#: automaticaddcontacts/automaticaddcontactstabwidget.cpp:43
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Select the addressbook in which to store contacts:"
+msgstr "Kontaktlarni saqlaş uçun manzillar daftarini tanlang:"
+
+#: checkbeforesend/checkbeforesendinterface.cpp:38
+#, kde-format
+msgid "Do you want to send the email as HTML?"
+msgstr "Xatni HTML sifatida yubormoqçimisiz?"
+
+#: checkbeforesend/checkbeforesendinterface.cpp:39
+#, kde-format
+msgid "Send email as plain text"
+msgstr "Xatni oddiy matn sifatida yuboriş"
+
+#: checkbeforesend/checkbeforesendinterface.cpp:40
+#, kde-format
+msgctxt "@action:button"
+msgid "Send As HTML"
+msgstr "HTML sifatida yuboriş"
+
+#: checkbeforesend/checkbeforesendupdatesmtpdialog.cpp:17
+#, kde-format
+msgctxt "@option:check"
+msgid "Update SMTP server"
+msgstr "SMTP serverini yangilaş"
+
+#: checkbeforesend/checkbeforesendupdatesmtpdialog.cpp:19
+#, kde-format
+msgctxt "@title:window"
+msgid "Check SMTP server"
+msgstr "SMTP serverini tekşiriş"
+
+#: checkbeforesend/checkbeforesendupdatesmtpdialog.cpp:23
+#, kde-format
+msgctxt "@label:textbox"
+msgid ""
+"Do you want to send the email with a different SMTP than the one defined in "
+"the current identity?"
+msgstr ""
+"Xatni joriy şaxsiyatda belgilanganidan boşqa SMTP orqali yubormoqçimisiz?"
+
+#: checkbeforesend/configurewidget/checkbeforesendconfiguredialog.cpp:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure \"Check Before Send Mail\" Plugin"
+msgstr "\"Yuborişdan oldin tekşiriş\" plaginini sozlaş"
+
+#: checkbeforesend/configurewidget/checkbeforesendconfigurewidget.cpp:20
+#, kde-format
+msgctxt "@option:check"
+msgid "Send as plain text"
+msgstr "Oddiy matn sifatida yuboriş"
+
+#: checkbeforesend/configurewidget/checkbeforesendconfigurewidget.cpp:21
+#, kde-format
+msgctxt "@option:check"
+msgid "Use SMTP server defined in identity"
+msgstr "Şaxsiyatda belgilangan SMTP serveridan foydalaniş"
+
+#: checkbeforesend/configurewidget/checkbeforesendconfigurewidget.cpp:22
+#, kde-format
+msgctxt "@option:check"
+msgid "Check duplicated emails addresses"
+msgstr "Takroriy elektron poçta manzillarini tekşiriş"
+
+#: checkbeforesend/configurewidget/checkbeforesendconfigurewidget.cpp:23
+#, kde-format
+msgctxt "@option:check"
+msgid "Check send attachment"
+msgstr "Ilova yuborilişini tekşiriş"
+
+#: checkbeforesend/duplicateemails/checkduplicateemailsdialog.cpp:28
+#, kde-format
+msgctxt "@title:window"
+msgid "Duplicated emails"
+msgstr "Takroriy elektron poçtalar"
+
+#: checkbeforesend/duplicateemails/checkduplicateemailsdialog.cpp:30
+#, kde-format
+msgctxt "@label:textbox"
+msgid "These emails are duplicated. Do you want to send email?"
+msgstr "Uşbu elektron poçta manzillari takrorlangan. Xatni yubormoqçimisiz?"
+
+#: checkbeforesend/duplicateemails/checkduplicateemailsdialog.cpp:54
+#, kde-format
+msgctxt "emails (number of emails)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: checkbeforesend/sendattachments/checkattachmentdialog.cpp:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Check Attachment"
+msgstr "Ilovani tekşiriş"
+
+#: checkbeforesend/sendattachments/checkattachmentdialog.cpp:29
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Do you want to send some attachment?"
+msgstr "Biror ilova yubormoqçimisiz?"
+
+#: confirm-address/confirmaddressconfiguredialog.cpp:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure \"Confirm Email Address\" Plugin"
+msgstr "\"Elektron poçta manzilini tasdiqlaş\" plaginini sozlaş"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:35
+#, kde-format
+msgctxt "@option:radio"
+msgid "Accepted Domain Name"
+msgstr "Qabul qilingan domen nomi"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:40
+#, kde-format
+msgctxt "@option:radio"
+msgid "Rejected Domain Name"
+msgstr "Rad etilgan domen nomi"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:48
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:67
+#, kde-format
+msgid "A&dd…"
+msgstr "Qö&şiş…"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:49
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:68
+#, kde-format
+msgid "Re&move"
+msgstr "&Olib taşlaş"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:50
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:69
+#, kde-format
+msgid "Mod&ify…"
+msgstr "Öz&gartiriş…"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:51
+#, kde-format
+msgid "Enter new domain name:"
+msgstr "Yangi domen nomini kiriting:"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:53
+#, kde-format
+msgid "Do you want to remove this domain?"
+msgstr "Uşbu domenni olib taşlamoqçimisiz?"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:57
+#, kde-format
+msgid "Whitelist of Addresses"
+msgstr "Manzillarning oq röyxati"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:70
+#, kde-format
+msgid "Enter new email address:"
+msgstr "Yangi elektron poçta manzilini kiriting:"
+
+#: confirm-address/confirmaddressconfiguretabwidget.cpp:72
+#, kde-format
+msgid "Do you want to remove this email address?"
+msgstr "Uşbu elektron poçta manzilini olib taşlamoqçimisiz?"
+
+#: confirm-address/confirmaddressdialog.cpp:28
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Selected Emails to WhiteList"
+msgstr "Tanlangan elektron poçtalarni oq röyxatga qöşiş"
+
+#: confirm-address/confirmaddressdialog.cpp:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Confirm Addresses"
+msgstr "Manzillarni tasdiqlaş"
+
+#: confirm-address/confirmaddressdialog.cpp:90
+#, kde-format
+msgid "All selected emails are added to white list"
+msgstr "Tanlangan barça elektron poçtalar oq röyxatga qöşildi"
+
+#: confirm-address/confirmaddressdialog.cpp:90
+#, kde-format
+msgctxt "@title:window"
+msgid "Emails added to white list"
+msgstr "Oq röyxatga qöşilgan elektron poçtalar"
+
+#: confirm-address/confirmaddressemailentrydialog.cpp:22
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Enter new domain name:"
+msgstr "Yangi domen nomini kiriting:"
+
+#: confirm-address/confirmaddresssimplestringlisteditor.cpp:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Value"
+msgstr "Qiymat qöşiş"
+
+#: confirm-address/confirmaddresssimplestringlisteditor.cpp:37
+#, kde-format
+msgctxt "@title:window"
+msgid "Change Value"
+msgstr "Qiymatni özgartiriş"
+
+#: confirm-address/confirmaddresswidget.cpp:23
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Potentially invalid emails are displayed in red:"
+msgstr "Ehtimoliy yaroqsiz elektron poçtalar qizil rangda körsatiladi:"
