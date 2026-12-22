@@ -6,12 +6,55 @@
 
 #include "utils.h"
 #include <MessageViewer/HeaderStyle>
+#include <QCryptographicHash>
 #include <QFile>
+#include <QImage>
 #include <QProcess>
 #include <QRegularExpression>
 #include <QStandardPaths>
 #include <QTest>
 using namespace Qt::Literals::StringLiterals;
+
+// The compressed bytes of an embedded PNG depend on the zlib implementation in use.
+// Replace them with a checksum of the decoded pixels, so that only the picture is compared.
+static QString replaceEmbeddedImageData(const QString &html)
+{
+    static const QRegularExpression dataUrl(u"data:image/PNG;(base64,([A-Za-z0-9+/=]+))"_s);
+    const QStringView htmlView(html);
+    QString result;
+    qsizetype pos = 0;
+    auto it = dataUrl.globalMatch(html);
+    while (it.hasNext()) {
+        const auto match = it.next();
+        QImage image = QImage::fromData(QByteArray::fromBase64(match.capturedView(2).toLatin1()), "PNG");
+        if (image.isNull()) {
+            continue;
+        }
+        image.convertTo(QImage::Format_RGBA8888);
+        QCryptographicHash hash(QCryptographicHash::Sha1);
+        for (int y = 0; y < image.height(); ++y) {
+            hash.addData(QByteArrayView(image.constScanLine(y), image.width() * 4));
+        }
+        result += htmlView.sliced(pos, match.capturedStart(1) - pos);
+        result += u"pixels,%1x%2,%3"_s.arg(image.width()).arg(image.height()).arg(QLatin1StringView(hash.result().toHex()));
+        pos = match.capturedEnd(1);
+    }
+    result += htmlView.sliced(pos);
+    return result;
+}
+
+static bool writeWithImageChecksums(const QString &sourceFile, const QString &targetFile)
+{
+    QFile source(sourceFile);
+    if (!source.open(QIODevice::ReadOnly)) {
+        return false;
+    }
+    const QByteArray html = replaceEmbeddedImageData(QString::fromUtf8(source.readAll())).toUtf8();
+    source.close();
+
+    QFile target(targetFile);
+    return target.open(QIODevice::WriteOnly) && target.write(html) == html.size();
+}
 
 void testHeaderFile(const QString &data, const QString &name, const QString &dir)
 {
@@ -54,9 +97,13 @@ void testHeaderFile(const QString &data, const QString &name, const QString &dir
         QCOMPARE(QProcess::execute(u"xmllint"_s, args), 0);
     }
 
+    const QString comparableReferenceFile = name + u".reference.html"_s;
+    QVERIFY(writeWithImageChecksums(fName, fName));
+    QVERIFY(writeWithImageChecksums(referenceFile, comparableReferenceFile));
+
     {
         // compare to reference file
-        const QStringList args = QStringList() << u"-u"_s << fName << referenceFile;
+        const QStringList args = QStringList() << u"-u"_s << fName << comparableReferenceFile;
         QProcess proc;
         proc.setProcessChannelMode(QProcess::ForwardedChannels);
         proc.start(u"diff"_s, args);
