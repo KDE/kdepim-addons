@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:03+0000\n"
-"PO-Revision-Date: 2026-12-09 07:29+0100\n"
+"PO-Revision-Date: 2026-12-19 14:24+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -51,18 +51,19 @@ msgid "List supported MCP tools and exit."
 msgstr "Elenca gli strumenti MCP supportati ed esci."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "List supported MCP tools and exit."
+#, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr "Elenca gli strumenti MCP supportati ed esci."
+msgstr ""
+"Elenca gli strumenti MCP supportati, insieme ai relativi argomenti, ed esci."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:36
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the description and arguments of the given MCP tool and exit."
 msgstr ""
+"Mostra la descrizione e gli argomenti dello strumento MCP specificato ed "
+"esci."
 
 #: src/apps/akonadimcpcommandlineparser.cpp:39
 #, kde-format
@@ -142,10 +143,9 @@ msgstr "L'argomento «nome» non deve contenere '/'"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:44
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Parent collection id must be a positive integer"
-msgstr "L'ID del contatto deve essere un intero positivo"
+msgstr "L'ID della raccolta superiore deve essere un numero intero positivo"
 
 #: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:40
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
@@ -189,17 +189,15 @@ msgid "Collection “%1” created (id: %2) in collection %3"
 msgstr "Raccolta «%1» creata (id: %2) nella raccolta %3"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Create Tag"
-msgstr "Elenco delle etichette di Akonadi"
+msgstr "Crea etichetta di Akonadi"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
-#, fuzzy, kde-format
-#| msgid "Argument name must not be empty"
+#, kde-format
 msgid "Tag name must not be empty"
-msgstr "L'argomento «nome» non deve essere vuoto"
+msgstr "Il nome dell'etichetta non deve essere vuoto"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
@@ -211,34 +209,29 @@ msgstr "Recupero delle etichette non riuscito: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "“%1” deleted (item id: %2)"
+#, kde-format
 msgid "Tag “%1” already exists (id: %2)"
-msgstr "«%1» eliminato (ID elemento: %2)"
+msgstr "L'etichetta «%1» esiste già (id: %2)"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Parent tag %1 not found"
-msgstr "Contatto %1 non trovato"
+msgstr "Etichetta principale %1 non trovata"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
-#, fuzzy, kde-format
-#| msgid "Mail creation failed: %1"
+#, kde-format
 msgid "Tag creation failed: %1"
-msgstr "Creazione del messaggio non riuscita: %1"
+msgstr "Creazione dell'etichetta non riuscita: %1"
 
 #: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” created (id: %2)"
-msgstr "Trasporto «%1» creato (id %2)"
+msgstr "Etichetta «%1» creata (id: %2)"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Delete Collection"
-msgstr "Crea raccolta di Akonadi"
+msgstr "Elimina raccolta di Akonadi"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
@@ -274,16 +267,14 @@ msgid "Collection id must be a positive integer"
 msgstr "L'ID della raccolta deve essere un intero positivo"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be deleted"
-msgstr "Non è possibile rinominare la raccolta %1"
+msgstr "La raccolta %1 non può essere eliminata"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be deleted"
-msgstr "Non è possibile rinominare la raccolta %1"
+msgstr "La raccolta %1 è una raccolta speciale e non può essere eliminata"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
@@ -293,48 +284,41 @@ msgid "Collection %1 is read-only"
 msgstr "La raccolta «%1» è in sola lettura"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
-#, fuzzy, kde-format
-#| msgid "Collection creation failed: %1"
+#, kde-format
 msgid "Collection deletion failed: %1"
-msgstr "Creazione della raccolta non riuscita: %1"
+msgstr "Eliminazione della raccolta non riuscita: %1"
 
 #: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Collection “%1” (id: %2) deleted"
-msgstr "Trasporto «%1» creato (id %2)"
+msgstr "Raccolta «%1» (id: %2) eliminata"
 
 #: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi List Tags"
+#, kde-format
 msgid "Akonadi Delete Tag"
-msgstr "Elenco delle etichette di Akonadi"
+msgstr "Elimina etichetta di Akonadi"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
-#, fuzzy, kde-format
-#| msgid "Mail id must be a positive integer"
+#, kde-format
 msgid "Tag id must be a positive integer"
-msgstr "L'ID del messaggio deve essere un intero positivo"
+msgstr "L'ID dell'etichetta deve essere un intero positivo"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Mail %1 not found"
+#, kde-format
 msgid "Tag %1 not found"
-msgstr "Messaggio %1 non trovato"
+msgstr "Etichetta %1 non trovata"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
-#, fuzzy, kde-format
-#| msgid "Contact deletion failed: %1"
+#, kde-format
 msgid "Tag deletion failed: %1"
-msgstr "Eliminazione del contatto non riuscita: %1"
+msgstr "Eliminazione dell'etichetta non riuscita: %1"
 
 #: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
-#, fuzzy, kde-format
-#| msgid "Transport “%1” created (id %2)"
+#, kde-format
 msgid "Tag “%1” (id: %2) deleted"
-msgstr "Trasporto «%1» creato (id %2)"
+msgstr "Etichetta «%1» (id %2) eliminata"
 
 #: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
 #, kde-format
@@ -347,59 +331,52 @@ msgid "No tag found"
 msgstr "Nessuna etichetta trovata"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Akonadi Create Collection"
+#, kde-format
 msgid "Akonadi Move Collection"
-msgstr "Crea raccolta di Akonadi"
+msgstr "Sposta raccolta di Akonadi"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "A collection cannot be moved into itself"
-msgstr "Non è possibile rinominare la raccolta %1"
+msgstr "Una raccolta non può essere spostata all'interno di se stessa"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 cannot be moved"
-msgstr "Non è possibile rinominare la raccolta %1"
+msgstr "Impossibile spostare la raccolta %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
-#, fuzzy, kde-format
-#| msgid "Collection %1 cannot be renamed"
+#, kde-format
 msgid "Collection %1 is a special collection and cannot be moved"
-msgstr "Non è possibile rinominare la raccolta %1"
+msgstr "La raccolta %1 è una raccolta speciale e non può essere spostata"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 cannot be moved into its own sub-collection %2"
-msgstr "La raccolta %1 non consente la creazione di sotto-raccolte"
+msgstr ""
+"La raccolta %1 non può essere spostata all'interno della sua stessa sotto-"
+"raccolta %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
-#, fuzzy, kde-format
-#| msgid "Collection %1 does not allow creating sub-collections"
+#, kde-format
 msgid "Collection %1 does not accept the content of collection %2"
-msgstr "La raccolta %1 non consente la creazione di sotto-raccolte"
+msgstr "La raccolta %1 non accetta il contenuto della raccolta %2"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Collection “%1” is already in collection “%2”"
-msgstr "La raccolta %1 è già denominata «%2»"
+msgstr "La raccolta «%1» è già presente nella raccolta «%2»"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
-#, fuzzy, kde-format
-#| msgid "Collection rename failed: %1"
+#, kde-format
 msgid "Collection move failed: %1"
-msgstr "Rinomina della raccolta non riuscita: %1"
+msgstr "Spostamento della raccolta non riuscito: %1"
 
 #: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
-#, fuzzy, kde-format
-#| msgid "Collection “%1” created (id: %2) in collection %3"
+#, kde-format
 msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
-msgstr "Raccolta «%1» creata (id: %2) nella raccolta %3"
+msgstr "Raccolta «%1» (id: %2) spostata nella raccolta «%3» (id: %4)"
 
 #: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
 #, kde-format
@@ -427,28 +404,24 @@ msgid "Collection %1 renamed from “%2” to “%3”"
 msgstr "Raccolta %1 rinominata da «%2» a «%3»"
 
 #: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Rename Collection"
+#, kde-format
 msgid "Akonadi Rename Tag"
-msgstr "Rinomina raccolta di Akonadi"
+msgstr "Rinomina etichetta di Akonadi"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
-#, fuzzy, kde-format
-#| msgid "Collection %1 is already named “%2”"
+#, kde-format
 msgid "Tag %1 is already named “%2”"
-msgstr "La raccolta %1 è già denominata «%2»"
+msgstr "L'etichetta %1 è già denominata «%2»"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
-#, fuzzy, kde-format
-#| msgid "Tag fetch failed: %1"
+#, kde-format
 msgid "Tag rename failed: %1"
-msgstr "Recupero delle etichette non riuscito: %1"
+msgstr "Rinomina dell'etichetta non riuscita: %1"
 
 #: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
-#, fuzzy, kde-format
-#| msgid "Collection %1 renamed from “%2” to “%3”"
+#, kde-format
 msgid "Tag %1 renamed from “%2” to “%3”"
-msgstr "Raccolta %1 rinominata da «%2» a «%3»"
+msgstr "Etichetta %1 rinominata da «%2» a «%3»"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
@@ -461,10 +434,9 @@ msgid "No Akonadi resource found"
 msgstr "Nessuna risorsa di Akonadi trovata"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
-#, fuzzy, kde-format
-#| msgid "Akonadi Resources Status"
+#, kde-format
 msgid "Akonadi Set Resource Online"
-msgstr "Stato delle risorse di Akonadi"
+msgstr "Imposta risorsa di Akonadi come in linea"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
@@ -762,10 +734,9 @@ msgid "No contact found for “%1”"
 msgstr "Nessun contatto trovato per «%1»"
 
 #: src/tools/copymailtool/copymailtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Move Mail"
+#, kde-format
 msgid "Copy Mail"
-msgstr "Sposta messaggio"
+msgstr "Copia messaggio"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
 #, kde-format
@@ -1150,10 +1121,9 @@ msgid "Transport “%1” created (id %2)"
 msgstr "Trasporto «%1» creato (id %2)"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Delete Contact Group"
-msgstr "Cerca gruppo di contatti"
+msgstr "Elimina gruppo di contatti"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
 #: src/tools/deletecontacttool/deletecontacttool.cpp:42
@@ -1176,43 +1146,37 @@ msgstr "L'argomento «id» deve essere un intero"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:33
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Contact id must be a positive integer"
+#, kde-format
 msgid "Contact group id must be a positive integer"
-msgstr "L'ID del contatto deve essere un intero positivo"
+msgstr "L'ID del gruppo di contatti deve essere un intero positivo"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:47
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
-#, fuzzy, kde-format
-#| msgid "Contact group search failed: %1"
+#, kde-format
 msgid "Contact group fetch failed: %1"
-msgstr "Ricerca del gruppo di contatti non riuscita: %1"
+msgstr "Recupero del gruppo di contatti non riuscito: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:52
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
-#, fuzzy, kde-format
-#| msgid "Contact %1 not found"
+#, kde-format
 msgid "Contact group %1 not found"
-msgstr "Contatto %1 non trovato"
+msgstr "Gruppo di contatti %1 non trovato"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:57
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
-#, fuzzy, kde-format
-#| msgid "Item %1 is not a contact"
+#, kde-format
 msgid "Item %1 is not a contact group"
-msgstr "L'elemento %1 non è un contatto"
+msgstr "L'elemento %1 non è un gruppo di contatti"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
-#, fuzzy, kde-format
-#| msgid "Contact group creation failed: %1"
+#, kde-format
 msgid "Contact group deletion failed: %1"
-msgstr "Creazione del gruppo di contatti non riuscita: %1"
+msgstr "Eliminazione del gruppo di contatti non riuscita: %1"
 
 #: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
-#, fuzzy, kde-format
-#| msgid "Contact “%1” deleted (item id: %2)"
+#, kde-format
 msgid "Contact group “%1” deleted (item id: %2)"
-msgstr "Contatto «%1» eliminato (ID elemento: %2)"
+msgstr "Gruppo di contatti «%1» eliminato (ID elemento: %2)"
 
 #: src/tools/deletecontacttool/deletecontacttool.cpp:25
 #, kde-format
@@ -1236,10 +1200,9 @@ msgid "Contact “%1” deleted (item id: %2)"
 msgstr "Contatto «%1» eliminato (ID elemento: %2)"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Identity"
+#, kde-format
 msgid "Delete Identity"
-msgstr "Crea identità"
+msgstr "Elimina identità"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:44
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
@@ -1256,13 +1219,12 @@ msgstr "Nessuna identità trovata con ID %1"
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:57
 #, kde-format
 msgid "Identity “%1” cannot be deleted: it is the last identity"
-msgstr ""
+msgstr "L'identità «%1» non può essere eliminata: è l'ultima identità"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
-msgstr "Identità «%1» creata (uoid %2)"
+msgstr "Identità «%1» eliminata (uoid %2). Identità predefinita: «%3»"
 
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
@@ -1450,10 +1412,9 @@ msgid "No Identity found"
 msgstr "Nessuna identità trovata"
 
 #: src/tools/listmailfolders/listmailfolderstool.cpp:21
-#, fuzzy, kde-format
-#| msgid "List Calendars"
+#, kde-format
 msgid "List Mail Folders"
-msgstr "Elenca i calendari"
+msgstr "Elenca le cartelle di posta"
 
 #: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
 #: src/tools/listmails/listmailstooljob.cpp:77
@@ -1468,10 +1429,9 @@ msgid "No mail folder found"
 msgstr "Nessuna cartella di posta trovata"
 
 #: src/tools/listmails/listmailstool.cpp:28
-#, fuzzy, kde-format
-#| msgid "List Calendars"
+#, kde-format
 msgid "List Mails"
-msgstr "Elenca i calendari"
+msgstr "Elenca i messaggi"
 
 #: src/tools/listmails/listmailstool.cpp:48
 #: src/tools/movemailtool/movemailtooljob.cpp:61
@@ -1527,14 +1487,13 @@ msgstr "Nessun trasporto di posta trovato"
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
 #, kde-format
 msgid "Mail Attachments"
-msgstr ""
+msgstr "Allegati di posta"
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
-#, fuzzy, kde-format
-#| msgid "Argument days must be an integer between 1 and %1"
+#, kde-format
 msgid "Argument index must be an integer greater than or equal to 1"
 msgstr ""
-"L'argomento «giorni» devono essere un numero intero compreso tra 1 e %1"
+"L'argomento «indice» deve essere un numero intero maggiore o uguale a 1"
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
 #: src/tools/readmailtool/readmailtool.cpp:64
@@ -1547,30 +1506,32 @@ msgstr ""
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
 #, kde-format
 msgid "Mail %1 has no attachment"
-msgstr ""
+msgstr "Il messaggio %1 non contiene allegati"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
 #, kde-format
 msgid "Mail %2 has only one attachment"
 msgid_plural "Mail %2 has only %1 attachments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Il messaggio %2 ha un solo allegato"
+msgstr[1] "Il messaggio %2 contiene solo %1 allegati"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
 #, kde-format
 msgid ""
 "Attachment %1 (%2) is not a text attachment, its text can't be extracted"
 msgstr ""
+"L'allegato %1 (%2) non è un allegato di testo; il suo testo non può essere "
+"estratto"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:225
 #, kde-format
 msgid "(Empty attachment)"
-msgstr ""
+msgstr "(Allegato vuoto)(Allegato vuoto)"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:228
 #, kde-format
 msgid "[Text truncated, %1 of %2 characters shown]"
-msgstr ""
+msgstr "[Corpo troncato, mostrati %1 di %2 caratteri]"
 
 #: src/tools/mailcommon/mailtoolutils.cpp:26
 #: src/tools/readmailtool/readmailtooljob.cpp:179
@@ -1756,16 +1717,14 @@ msgid "Mail folder “%1” is read-only"
 msgstr "La cartella di posta «%1» è in sola lettura"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:227
-#, fuzzy, kde-format
-#| msgid "Mail move failed: %1"
+#, kde-format
 msgid "Mail copy failed: %1"
-msgstr "Spostamento dei messaggi non riuscito: %1"
+msgstr "Copia dei messaggi non riuscita: %1"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:230
-#, fuzzy, kde-format
-#| msgid "Mail %1 moved to folder “%2”"
+#, kde-format
 msgid "Mail %1 copied to folder “%2”"
-msgstr "Messaggio %1 spostato nella cartella «%2»"
+msgstr "Messaggio %1 copiato nella cartella «%2»"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:233
 #, kde-format
@@ -1856,58 +1815,46 @@ msgid "Reply composer opened in KMail for mail %1"
 msgstr "Compositore della risposta aperto in KMail per il messaggio %1"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:24
-#, fuzzy, kde-format
-#| msgid "Mark Mail"
+#, kde-format
 msgid "Tag Mail"
-msgstr "Contrassegna messaggio"
+msgstr "Etichetta messaggio"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:58
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_tag_ids must be an array of positive integers"
-msgstr "L'argomento contact_ids deve essere un array di interi positivi"
+msgstr "L'argomento add_tag_ids deve essere un array di interi positivi"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_tag_ids must be an array of positive integers"
-msgstr "L'argomento contact_ids deve essere un array di interi positivi"
+msgstr "L'argomento remove_tag_ids deve essere un array di interi positivi"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:69
-#, fuzzy, kde-format
-#| msgid ""
-#| "At least one of read, important, ignored, spam or toact must be given"
+#, kde-format
 msgid "At least one of add_tag_ids or remove_tag_ids must be given"
-msgstr ""
-"È necessario specificare almeno uno tra: read, important, ignored, spam o "
-"toact"
+msgstr "È necessario fornire almeno uno tra add_tag_ids o remove_tag_ids"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:75
 #, kde-format
 msgid "Tag %1 cannot be both added and removed"
-msgstr ""
+msgstr "L'etichetta %1 non può essere sia aggiunta che rimossa"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:42
-#, fuzzy, kde-format
-#| msgid ""
-#| "Mail id must be a positive integer and reply strategy must be smart, "
-#| "author, list or all"
+#, kde-format
 msgid "Mail id must be a positive integer and at least one tag must be given"
 msgstr ""
-"L'ID del messaggio deve essere un numero intero positivo e la strategia di "
-"risposta deve essere intelligente, autore, elenco o tutto"
+"L'ID della messaggio deve essere un numero intero positivo e deve essere "
+"indicato almeno un tag"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:79
-#, fuzzy, kde-format
-#| msgid "Mail modification failed: %1"
+#, kde-format
 msgid "Mail tag modification failed: %1"
-msgstr "Modifica del messaggio non riuscita: %1"
+msgstr "Modifica dell'etichetta del messaggio di posta non riuscita: %1"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:82
-#, fuzzy, kde-format
-#| msgid "Mail %1 modified"
+#, kde-format
 msgid "Tags of mail %1 modified"
-msgstr "Messaggio %1 modificato"
+msgstr "Etichette del messaggio %1 modificate"
 
 #: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
@@ -1964,34 +1911,29 @@ msgstr[0] "Nessun compleanno nel corso della prossima giornata"
 msgstr[1] "Nessun compleanno nei prossimi %1 giorni"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Contact Group"
+#, kde-format
 msgid "Update Contact Group"
-msgstr "Cerca gruppo di contatti"
+msgstr "Aggiorna gruppo di contatti"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:77
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument add_contact_ids must be an array of positive integers"
-msgstr "L'argomento contact_ids deve essere un array di interi positivi"
+msgstr "L'argomento add_contact_ids deve essere un array di interi positivi"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:81
-#, fuzzy, kde-format
-#| msgid "Argument contact_ids must be an array of positive integers"
+#, kde-format
 msgid "Argument remove_contact_ids must be an array of positive integers"
-msgstr "L'argomento contact_ids deve essere un array di interi positivi"
+msgstr "L'argomento remove_contact_ids deve essere un array di interi positivi"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument add_emails must be an array of strings"
-msgstr "L'argomento «messaggi» deve essere un array di stringhe"
+msgstr "L'argomento add_emails deve essere un array di stringhe"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:89
-#, fuzzy, kde-format
-#| msgid "Argument emails must be an array of strings"
+#, kde-format
 msgid "Argument remove_emails must be an array of strings"
-msgstr "L'argomento «messaggi» deve essere un array di stringhe"
+msgstr "L'argomento remove_emails deve essere un array di stringhe"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
@@ -2004,37 +1946,26 @@ msgid "No field to update"
 msgstr "Nessun campo da aggiornare"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
-#, fuzzy, kde-format
-#| msgid "Contact modification failed: %1"
+#, kde-format
 msgid "Contact group modification failed: %1"
-msgstr "Modifica del contatto non riuscita: %1"
+msgstr "Modifica del gruppo di contatti non riuscita: %1"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:176
-#, fuzzy, kde-format
-#| msgid ""
-#| "Contact group “%2” with %1 member created in address book “%3” (item id: "
-#| "%4)"
-#| msgid_plural ""
-#| "Contact group “%2” with %1 members created in address book “%3” (item id: "
-#| "%4)"
+#, kde-format
 msgid "Contact group “%2” with %1 member updated (item id: %3)"
 msgid_plural "Contact group “%2” with %1 members updated (item id: %3)"
-msgstr[0] ""
-"Gruppo di contatti «%2» con %1 membro creato nella rubrica «%3» (ID "
-"elemento: %4)"
-msgstr[1] ""
-"Gruppo di contatti «%2» con %1 membri creato nella rubrica «%3» (ID "
-"elemento: %4)"
+msgstr[0] "Gruppo di contatti «%2» con %1 membro aggiornato (ID elemento: %3)"
+msgstr[1] "Gruppo di contatti «%2» con %1 membro aggiornato (ID elemento: %3)"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:192
 #, kde-format
 msgid "Contact %1 is not a member of the contact group"
-msgstr ""
+msgstr "Il contatto %1 non è un membro del gruppo di contatti"
 
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:200
 #, kde-format
 msgid "Email address “%1” is not a member of the contact group"
-msgstr ""
+msgstr "L'indirizzo di posta «%1» non è un membro del gruppo di contatti"
 
 #: src/tools/updatecontacttool/updatecontacttool.cpp:26
 #, kde-format

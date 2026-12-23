@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:07+0000\n"
+"POT-Creation-Date: 2026-12-23 01:10+0000\n"
 "PO-Revision-Date: 2024-05-13 23:14+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -29,10 +29,15 @@ msgstr "Показване на данни за ключ"
 msgid "Publish the key"
 msgstr "Публикуване на ключа"
 
-#: pgpkeyformatter.cpp:44
+#: pgpkeyformatter.cpp:46
 #, kde-format
 msgid "No valid key data in file."
 msgstr "Няма валидни данни за ключа във файла."
+
+#: pgpkeymemento.cpp:68
+#, kde-format
+msgid "Could not start the OpenPGP key lookup."
+msgstr ""
 
 #: pgpkeyurlhandler.cpp:46
 #, kde-format

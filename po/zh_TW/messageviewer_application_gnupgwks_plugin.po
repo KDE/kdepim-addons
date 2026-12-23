@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messageviewer_application_gnupgwks_plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:07+0000\n"
+"POT-Creation-Date: 2026-12-23 01:10+0000\n"
 "PO-Revision-Date: 2024-05-18 17:47+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -27,10 +27,15 @@ msgstr "顯示金鑰詳情"
 msgid "Publish the key"
 msgstr "公開發佈金鑰"
 
-#: pgpkeyformatter.cpp:44
+#: pgpkeyformatter.cpp:46
 #, kde-format
 msgid "No valid key data in file."
 msgstr "檔案中沒有有效的金鑰資料。"
+
+#: pgpkeymemento.cpp:68
+#, kde-format
+msgid "Could not start the OpenPGP key lookup."
+msgstr ""
 
 #: pgpkeyurlhandler.cpp:46
 #, kde-format

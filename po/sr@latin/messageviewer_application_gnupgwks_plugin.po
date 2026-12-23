@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messageviewer_application_gnupgwks_plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:07+0000\n"
+"POT-Creation-Date: 2026-12-23 01:10+0000\n"
 "PO-Revision-Date: 2017-12-15 12:38+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -28,10 +28,15 @@ msgstr "Prikaži detalje ključa"
 msgid "Publish the key"
 msgstr "Objavi ključ"
 
-#: pgpkeyformatter.cpp:44
+#: pgpkeyformatter.cpp:46
 #, kde-format
 msgid "No valid key data in file."
 msgstr "U fajlu nema valjanih podataka o ključu."
+
+#: pgpkeymemento.cpp:68
+#, kde-format
+msgid "Could not start the OpenPGP key lookup."
+msgstr ""
 
 #: pgpkeyurlhandler.cpp:46
 #, kde-format
