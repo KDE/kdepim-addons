@@ -10,8 +10,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:10+0000\n"
-"PO-Revision-Date: 2024-11-18 09:52+0300\n"
-"Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
+"PO-Revision-Date: 2026-12-23 07:49+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -39,7 +39,7 @@ msgstr "В файле нет подходящих данных ключа."
 #: pgpkeymemento.cpp:68
 #, kde-format
 msgid "Could not start the OpenPGP key lookup."
-msgstr ""
+msgstr "Не удалось запустить поиск ключа OpenPGP."
 
 #: pgpkeyurlhandler.cpp:46
 #, kde-format

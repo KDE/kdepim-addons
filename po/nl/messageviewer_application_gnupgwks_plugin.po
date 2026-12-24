@@ -1,13 +1,13 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# SPDX-FileCopyrightText: 2016, 2017, 2018, 2023, 2024 Freek de Kruijf <freekdekruijf@kde.nl>
+# SPDX-FileCopyrightText: 2016-2018, 2023-2024, 2026 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:10+0000\n"
-"PO-Revision-Date: 2024-05-12 14:15+0200\n"
+"PO-Revision-Date: 2026-12-23 18:02+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.02.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: gnupgwksurlhandler.cpp:88
 #, kde-format
@@ -35,7 +35,7 @@ msgstr "Geen geldige sleutelgegevens in bestand."
 #: pgpkeymemento.cpp:68
 #, kde-format
 msgid "Could not start the OpenPGP key lookup."
-msgstr ""
+msgstr "Het opzoeken van de OpenPGP-sleutel kon niet worden gestart."
 
 #: pgpkeyurlhandler.cpp:46
 #, kde-format

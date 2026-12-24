@@ -1,24 +1,24 @@
 # Translation of messageviewer_application_gnupgwks_plugin.po to Catalan
-# Copyright (C) 2016-2025 This_file_is_part_of_KDE
+# Copyright (C) 2016-2026 This_file_is_part_of_KDE
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
 # SPDX-FileCopyrightText: 2016-2017, 2020, 2025 Antoni Bella Pérez <antonibella5@yahoo.com>
-# SPDX-FileCopyrightText: 2017, 2020, 2023-2024 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2017, 2020, 2023-2024, 2026 Josep M. Ferrer <txemaq@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-23 01:10+0000\n"
-"PO-Revision-Date: 2025-12-12 18:21+0100\n"
-"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
+"PO-Revision-Date: 2026-12-23 08:58+0100\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.08.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: gnupgwksurlhandler.cpp:88
 #, kde-format
@@ -38,7 +38,7 @@ msgstr "En aquest fitxer no hi ha dades vàlides de clau."
 #: pgpkeymemento.cpp:68
 #, kde-format
 msgid "Could not start the OpenPGP key lookup."
-msgstr ""
+msgstr "No s'ha pogut iniciar la cerca de la clau OpenPGP."
 
 #: pgpkeyurlhandler.cpp:46
 #, kde-format
