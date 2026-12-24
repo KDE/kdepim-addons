@@ -21,7 +21,6 @@ GnuPGSystemConfigurationModule::GnuPGSystemConfigurationModule(QObject *parent, 
     auto lay = new QVBoxLayout(widget());
     lay->setContentsMargins({});
     lay->addWidget(mGnuPGSystemConfigurePage);
-    lay->addStretch(1);
 
     connect(mGnuPGSystemConfigurePage, &Kleo::CryptoConfigModule::changed, this, &GnuPGSystemConfigurationModule::slotConfigChanged);
 }
