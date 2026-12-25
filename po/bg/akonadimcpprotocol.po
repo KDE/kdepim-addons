@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:03+0000\n"
-"PO-Revision-Date: 2026-12-17 20:23+0100\n"
+"PO-Revision-Date: 2026-12-24 13:36+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -648,7 +648,7 @@ msgstr "Невалидни аргументи"
 #: src/tools/common/toolutils.cpp:20
 #, kde-format
 msgid "Mail"
-msgstr "Поща"
+msgstr "Писмо"
 
 #: src/tools/common/toolutils.cpp:22
 #, kde-format
@@ -731,10 +731,9 @@ msgid "No contact found for “%1”"
 msgstr "Няма намерен контакт за „%1“"
 
 #: src/tools/copymailtool/copymailtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Move Mail"
+#, kde-format
 msgid "Copy Mail"
-msgstr "Преместване на поща"
+msgstr "Копиране на писмото"
 
 #: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
 #, kde-format
@@ -932,7 +931,7 @@ msgstr "Създаване на идентификационни данни"
 #: src/tools/createidentitytool/createidentitytool.cpp:55
 #, kde-format
 msgid "Argument email must be a non-empty string"
-msgstr "Аргументът за имейл трябва да бъде непразен низ"
+msgstr "Аргументът email трябва да бъде непразен низ"
 
 #: src/tools/createidentitytool/createidentitytool.cpp:65
 #, kde-format
@@ -943,7 +942,7 @@ msgstr "Аргументът email_aliases трябва да бъде масив
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:78
 #, kde-format
 msgid "Invalid email alias “%1”"
-msgstr "Невалиден псевдоним на имейл „%1“"
+msgstr "Невалиден псевдоним на писмо „%1“"
 
 #: src/tools/createidentitytool/createidentitytool.cpp:79
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:159
@@ -983,7 +982,7 @@ msgstr ""
 #: src/tools/createmailtool/createmailtool.cpp:24
 #, kde-format
 msgid "Create Mail"
-msgstr "Създаване на имейл"
+msgstr "Създаване на писмо"
 
 #: src/tools/createmailtool/createmailtool.cpp:46
 #, kde-format
@@ -1008,17 +1007,17 @@ msgstr "Аргументът bcc трябва да бъде масив от ни
 #: src/tools/createmailtool/createmailtool.cpp:68
 #, kde-format
 msgid "Argument body must be a string"
-msgstr "Тялото на аргумента трябва да бъде низ"
+msgstr "Аргументът body трябва да бъде низ"
 
 #: src/tools/createmailtool/createmailtool.cpp:77
 #, kde-format
 msgid "Argument identity must be a positive integer"
-msgstr "Аргументът за идентификатор трябва да бъде положително цяло число"
+msgstr "Аргументът identity трябва да бъде положително цяло число"
 
 #: src/tools/createmailtool/createmailtool.cpp:82
 #, kde-format
 msgid "Argument identity must be an integer"
-msgstr "Аргументът за идентификатора трябва да бъде цяло число"
+msgstr "Аргументът identity трябва да бъде цяло число"
 
 #: src/tools/createmailtool/createmailtooljob.cpp:66
 #, kde-format
@@ -1039,7 +1038,7 @@ msgstr "Не е намерена папка за чернови"
 #: src/tools/createmailtool/createmailtooljob.cpp:142
 #, kde-format
 msgid "Mail creation failed: %1"
-msgstr "Грешка при създаване на имейл: %1"
+msgstr "Грешка при създаване на писмо: %1"
 
 #: src/tools/createmailtool/createmailtooljob.cpp:148
 #, kde-format
@@ -1057,7 +1056,7 @@ msgid ""
 "Mail “%1” created in folder “%2” (item id: %3). It can be edited in KMail "
 "with mail_edit"
 msgstr ""
-"Имейлът „%1“ е създаден в папка „%2“ (ID на елемента: %3). Той може да бъде "
+"Писмото „%1“ е създадено в папка „%2“ (ID на елемента: %3). Той може да бъде "
 "редактиран в KMail чрез mail_edit"
 
 #: src/tools/createtodotool/createtodotool.cpp:30
@@ -1198,10 +1197,9 @@ msgid "Contact “%1” deleted (item id: %2)"
 msgstr "Контактът „%1“ е изтрит (ID на елемента: %2)"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Create Identity"
+#, kde-format
 msgid "Delete Identity"
-msgstr "Създаване на идентификационни данни"
+msgstr "Изтриване на самоличност"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:44
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
@@ -1219,12 +1217,13 @@ msgstr "Не е намерена идентичност с идентифика�
 #, kde-format
 msgid "Identity “%1” cannot be deleted: it is the last identity"
 msgstr ""
+"Самоличността „%1“ не може да бъде изтрита: тя е последната самоличност"
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Identity “%1” created (uoid %2)"
+#, kde-format
 msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
-msgstr "Самоличност „%1“ създадена (uoid %2)"
+msgstr ""
+"Самоличността „%1“ е изтрита (uoid %2). Самоличност по подразбиране: „%3“"
 
 #: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
 #, kde-format
@@ -1283,7 +1282,7 @@ msgstr "„%1“ е изтрит (id на елемента: %2)"
 #: src/tools/editmailtool/editmailtool.cpp:24
 #, kde-format
 msgid "Edit Mail"
-msgstr "Редактиране на имейл"
+msgstr "Редактиране на писмо"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:39
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
@@ -1294,7 +1293,7 @@ msgstr "Редактиране на имейл"
 #: src/tools/readmailtool/readmailtooljob.cpp:93
 #, kde-format
 msgid "Mail id must be a positive integer"
-msgstr "Идентификаторът на имейла трябва да бъде положително цяло число"
+msgstr "Идентификаторът на писмо трябва да бъде положително цяло число"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:53
 #: src/tools/listmails/listmailstooljob.cpp:125
@@ -1315,7 +1314,7 @@ msgstr "Грешка при изтегляне на поща: %1"
 #: src/tools/tagmailtool/tagmailtooljob.cpp:61
 #, kde-format
 msgid "Mail %1 not found"
-msgstr "Имейл %1 не е намерен"
+msgstr "Писмото %1 не е намерено"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:86
 #, kde-format
@@ -1323,30 +1322,30 @@ msgid ""
 "Mail %1 is not stored in a Drafts folder, it can't be edited. Use mail_open "
 "or mail_reply instead"
 msgstr ""
-"Имейл %1 не е съхранен в папка „Чернови“ и не може да бъде редактиран. "
+"Писмото %1 не е съхранено в папка „Чернови“ и не може да бъде редактирано. "
 "Вместо това използвайте mail_open или mail_reply"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:101
 #, kde-format
 msgid "Unable to edit mail %1: %2"
-msgstr "Грешка при редактиране на имейла %1: %2"
+msgstr "Грешка при редактиране на писмо %1: %2"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:108
 #, kde-format
 msgid "Unable to edit mail %1: KMail main window is not available"
 msgstr ""
-"Невъзможно е редактирането на имейл %1: Главният прозорец на KMail не е "
+"Невъзможно е редактирането на писмо %1: Главният прозорец на KMail не е "
 "наличен"
 
 #: src/tools/editmailtool/editmailtooljob.cpp:111
 #, kde-format
 msgid "Draft mail %1 opened in a KMail composer"
-msgstr "Отворена чернова на имейл %1 в редактор на KMail"
+msgstr "Отворена чернова на писмо %1 в редактор на KMail"
 
 #: src/tools/forwardmailtool/forwardmailtool.cpp:30
 #, kde-format
 msgid "Forward Mail"
-msgstr "Препращане на поща"
+msgstr "Препращане на писмо"
 
 #: src/tools/forwardmailtool/forwardmailtool.cpp:64
 #, kde-format
@@ -1357,19 +1356,19 @@ msgstr ""
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:49
 #, kde-format
 msgid "Unable to forward mail %1: %2"
-msgstr "Грешка при препращане на имейл %1: %2"
+msgstr "Грешка при препращане на писмо %1: %2"
 
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:56
 #, kde-format
 msgid "Unable to forward mail %1: KMail main window is not available"
 msgstr ""
-"Невъзможно е препращането на имейл %1: Главният прозорец на KMail не е "
+"Невъзможно е препращането на писмо %1: Главният прозорец на KMail не е "
 "наличен"
 
 #: src/tools/forwardmailtool/forwardmailtooljob.cpp:59
 #, kde-format
 msgid "Forward composer opened in KMail for mail %1"
-msgstr "Отваряне на редактор за препращане в KMail за имейл %1"
+msgstr "Отваряне на редактор за препращане в KMail за писмо %1"
 
 #: src/tools/freebusytool/freebusytool.cpp:27
 #, kde-format
@@ -1431,7 +1430,7 @@ msgstr "Не е намерена папка за поща"
 #: src/tools/listmails/listmailstool.cpp:28
 #, kde-format
 msgid "List Mails"
-msgstr "Списък с имейли"
+msgstr "Списък с писма"
 
 #: src/tools/listmails/listmailstool.cpp:48
 #: src/tools/movemailtool/movemailtooljob.cpp:61
@@ -1464,12 +1463,12 @@ msgstr "Идентификаторът на папката трябва да б�
 #: src/tools/listmails/listmailstooljob.cpp:63
 #, kde-format
 msgid "No matching mail in folder %1 (%2 mails, %3 unread)"
-msgstr "Няма съвпадащи имейли в папка %1 (%2 имейла, %3 непрочетени)"
+msgstr "Няма съвпадащи имейли в папка %1 (%2 писмо, %3 непрочетени)"
 
 #: src/tools/listmails/listmailstooljob.cpp:149
 #, kde-format
 msgid "Folder %1: %2 mails, %3 unread, %4 matching, %5 shown"
-msgstr "Папка %1: %2 имейла, %3 непрочетени, %4 съвпадащи, %5 показани"
+msgstr "Папка %1: %2 писма, %3 непрочетени, %4 съвпадащи, %5 показани"
 
 #: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
 #, kde-format
@@ -1484,7 +1483,7 @@ msgstr "Не е намерен транспорт за поща"
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
 #, kde-format
 msgid "Mail Attachments"
-msgstr "Прикачени файлове на е-поща"
+msgstr "Прикачени файлове"
 
 #: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
 #, kde-format
@@ -1501,14 +1500,14 @@ msgstr "Аргументът max_length трябва да бъде цяло чи
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
 #, kde-format
 msgid "Mail %1 has no attachment"
-msgstr "Имейлът %1 няма прикачени файлове"
+msgstr "Писмото %1 няма прикачени файлове"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
 #, kde-format
 msgid "Mail %2 has only one attachment"
 msgid_plural "Mail %2 has only %1 attachments"
-msgstr[0] "Имейл %2 има само един прикачен файл"
-msgstr[1] "Имейл %2 има само %1 прикачени файла"
+msgstr[0] "Писмото %2 има само един прикачен файл"
+msgstr[1] "Писмото %2 има само %1 прикачени файла"
 
 #: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
 #, kde-format
@@ -1542,12 +1541,12 @@ msgstr "(Неозаглавен)"
 #: src/tools/mailsearch/searchmailtool.cpp:27
 #, kde-format
 msgid "Search Mail"
-msgstr "Търсене на поща"
+msgstr "Търсене на писма"
 
 #: src/tools/mailsearch/searchmailtool.cpp:74
 #, kde-format
 msgid "Unknown mail field: %1"
-msgstr "Непознато поле на имейла: %1"
+msgstr "Непознато поле на писмо: %1"
 
 #: src/tools/mailsearch/searchmailtool.cpp:78
 #, kde-format
@@ -1609,12 +1608,12 @@ msgstr ""
 #: src/tools/markmailtool/markmailtooljob.cpp:97
 #, kde-format
 msgid "Mail modification failed: %1"
-msgstr "Грешка при модификация на пощата: %1"
+msgstr "Грешка при модификация на писмото: %1"
 
 #: src/tools/markmailtool/markmailtooljob.cpp:100
 #, kde-format
 msgid "Mail %1 modified"
-msgstr "Имейл %1 променен"
+msgstr "Писмото %1 променено"
 
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
 #, kde-format
@@ -1658,7 +1657,7 @@ msgstr "Самоличност „%1“ e променена (uoid %2)"
 #: src/tools/movemailtool/movemailtool.cpp:23
 #, kde-format
 msgid "Move Mail"
-msgstr "Преместване на поща"
+msgstr "Преместване на писмо"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:48
 #, kde-format
@@ -1679,7 +1678,7 @@ msgstr "Трябва да бъде подадена точно една от о�
 #: src/tools/movemailtool/movemailtooljob.cpp:133
 #, kde-format
 msgid "Item %1 is not a mail"
-msgstr "Елемент %1 не е имейл"
+msgstr "Елемент %1 не е писмо"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:163
 #, kde-format
@@ -1704,7 +1703,7 @@ msgstr ""
 #: src/tools/movemailtool/movemailtooljob.cpp:205
 #, kde-format
 msgid "Mail %1 is already in folder “%2”"
-msgstr "Имейл %1 вече се намира в папка „%2“"
+msgstr "Писмото %1 вече се намира в папка „%2“"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:209
 #, kde-format
@@ -1712,16 +1711,14 @@ msgid "Mail folder “%1” is read-only"
 msgstr "Пощенската папка „%1“ е само за четене"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:227
-#, fuzzy, kde-format
-#| msgid "Mail move failed: %1"
+#, kde-format
 msgid "Mail copy failed: %1"
-msgstr "Грешка при преместване на пощата: %1"
+msgstr "Грешка при преместване на писмоч: %1"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:230
-#, fuzzy, kde-format
-#| msgid "Mail %1 moved to folder “%2”"
+#, kde-format
 msgid "Mail %1 copied to folder “%2”"
-msgstr "Поща %1 преместена в папка „%2“"
+msgstr "Писмото %1 е копирано в папка „%2“"
 
 #: src/tools/movemailtool/movemailtooljob.cpp:233
 #, kde-format
@@ -1741,7 +1738,7 @@ msgstr "Отваряне на поща"
 #: src/tools/openmailtool/openmailtooljob.cpp:44
 #, kde-format
 msgid "Unable to open mail %1: %2"
-msgstr "Невъзможно е отварянето на имейл %1: %2"
+msgstr "Невъзможно е отварянето на писмо %1: %2"
 
 #: src/tools/openmailtool/openmailtooljob.cpp:51
 #, kde-format
@@ -1753,13 +1750,13 @@ msgstr "Поща %1 не е намерена или основният проз�
 msgid ""
 "Mail %1 displayed in a read-only KMail viewer, it can't be modified there"
 msgstr ""
-"Имейл %1, показан в KMail преглед само за четене; модификациите там не са "
-"възможни"
+"Писмото %1, показано в преглед на KMail само за четене; модификациите там не "
+"са възможни"
 
 #: src/tools/readmailtool/readmailtool.cpp:31
 #, kde-format
 msgid "Read Mail"
-msgstr "Четене на имейл"
+msgstr "Четене на писмо"
 
 #: src/tools/readmailtool/readmailtooljob.cpp:225
 #, kde-format
@@ -1774,7 +1771,7 @@ msgstr "[Текстът е съкратен, показани са %1 от %2 з
 #: src/tools/replymailtool/replymailtool.cpp:44
 #, kde-format
 msgid "Reply to Mail"
-msgstr "Отговор на имейл"
+msgstr "Отговор на писмо"
 
 #: src/tools/replymailtool/replymailtool.cpp:81
 #, kde-format
@@ -1789,30 +1786,30 @@ msgid ""
 "Mail id must be a positive integer and reply strategy must be smart, author, "
 "list or all"
 msgstr ""
-"Идентификаторът на имейла трябва да бъде положително число, а стратегията за "
+"Идентификаторът на писмо трябва да бъде положително число, а стратегията за "
 "отговор трябва да бъде smart, author, list или all"
 
 #: src/tools/replymailtool/replymailtooljob.cpp:50
 #, kde-format
 msgid "Unable to reply to mail %1: %2"
-msgstr "Неуспешен отговор до имейл %1: %2"
+msgstr "Неуспешен отговор до писмо %1: %2"
 
 #: src/tools/replymailtool/replymailtooljob.cpp:57
 #, kde-format
 msgid "Unable to reply to mail %1: KMail main window is not available"
 msgstr ""
-"Невъзможно е да се отговори на имейл %1: Главният прозорец на KMail не е "
+"Невъзможно е да се отговори на писмо %1: Главният прозорец на KMail не е "
 "наличен"
 
 #: src/tools/replymailtool/replymailtooljob.cpp:60
 #, kde-format
 msgid "Reply composer opened in KMail for mail %1"
-msgstr "Отваряне на редактор за отговор в KMail за имейл %1"
+msgstr "Прозорецът за отговор е отворен в KMail за писмото %1"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:24
 #, kde-format
 msgid "Tag Mail"
-msgstr "Задаване на етикет на имейла"
+msgstr "Задаване на етикет на писмо"
 
 #: src/tools/tagmailtool/tagmailtool.cpp:58
 #, kde-format
@@ -1841,7 +1838,7 @@ msgstr "Етикет %1 не може едновременно да бъде д�
 #, kde-format
 msgid "Mail id must be a positive integer and at least one tag must be given"
 msgstr ""
-"Идентификаторът на имейла трябва да бъде положително число и трябва да бъде "
+"Идентификаторът на писмо трябва да бъде положително число и трябва да бъде "
 "зададен поне един таг"
 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:79
@@ -1852,7 +1849,7 @@ msgstr "Грешка при модификация на етикетите на 
 #: src/tools/tagmailtool/tagmailtooljob.cpp:82
 #, kde-format
 msgid "Tags of mail %1 modified"
-msgstr "Етикетите на имейл %1 са променени"
+msgstr "Етикетите на писмо %1 са променени"
 
 #: src/tools/todolisttool/todolisttool.cpp:27
 #, kde-format
