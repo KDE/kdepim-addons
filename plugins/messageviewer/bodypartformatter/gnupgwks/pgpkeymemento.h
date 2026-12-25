@@ -9,23 +9,31 @@
 #include <MimeTreeParser/BodyPart>
 #include <MimeTreeParser/Enums>
 #include <QObject>
+#include <QPointer>
 
 #include <gpgme++/key.h>
+
+#include <memory>
 
 namespace GpgME
 {
 class KeyListResult;
 }
 
+namespace QGpgME
+{
+class KeyListJob;
+}
+
 class PgpKeyMemento : public QObject, public MimeTreeParser::Interface::BodyPartMemento
 {
     Q_OBJECT
+    Q_PROPERTY(bool running READ isRunning)
 public:
     PgpKeyMemento();
     ~PgpKeyMemento() override;
 
     [[nodiscard]] bool isRunning() const;
-    void setRunning(bool running);
 
     [[nodiscard]] GpgME::Key key() const;
     [[nodiscard]] QString error() const;
@@ -40,12 +48,16 @@ Q_SIGNALS:
 
 private:
     void notify();
+    void cancelJob();
+    [[nodiscard]] std::unique_ptr<QGpgME::KeyListJob> createJob();
 
 private:
     void onKeyReceived(const GpgME::Key &key);
     void onListJobFinished(const GpgME::KeyListResult &result);
 
+    QPointer<QGpgME::KeyListJob> mJob;
     GpgME::Key mKey;
     QString mError;
-    bool mIsRunning = false;
+
+    friend class PgpKeyMementoTest;
 };

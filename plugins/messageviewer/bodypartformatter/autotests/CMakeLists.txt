@@ -22,6 +22,21 @@ macro(add_kdepimaddons_crypto_unittest _source)
 endmacro()
 add_kdepimaddons_crypto_unittest(rendertest.cpp)
 
+add_executable(
+    pgpkeymementotest
+    pgpkeymementotest.cpp
+    ../gnupgwks/pgpkeymemento.cpp
+)
+target_link_libraries(
+    pgpkeymementotest
+    KPim6::MessageViewer
+    Gpgmepp
+    KF6::I18n
+    Qt::Test
+)
+add_gpg_crypto_test(pgpkeymementotest messageviewerplugins-pgpkeymementotest)
+ecm_mark_as_test(pgpkeymementotest)
+
 if(KDEPIM_RUN_AKONADI_TEST)
     add_akonadi_isolated_test(SOURCE rendertest-akonadi.cpp BACKENDS SQLITE LINK_LIBRARIES KPim6::MessageViewer)
     target_compile_definitions(rendertest-akonadi PRIVATE -DDATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data-akonadi")
