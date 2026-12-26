@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messageviewer_application_gnupgwks_plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-31 00:44+0000\n"
+"POT-Creation-Date: 2026-12-26 03:50+0000\n"
 "PO-Revision-Date: 2024-05-12 09:24+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian\n"
@@ -30,10 +30,15 @@ msgstr "Показати параметри ключа"
 msgid "Publish the key"
 msgstr "Оприлюднити ключ"
 
-#: pgpkeyformatter.cpp:44
+#: pgpkeyformatter.cpp:46
 #, kde-format
 msgid "No valid key data in file."
 msgstr "У файлі немає коректних даних ключа."
+
+#: pgpkeymemento.cpp:69
+#, kde-format
+msgid "Could not start the OpenPGP key lookup."
+msgstr ""
 
 #: pgpkeyurlhandler.cpp:48
 #, kde-format
