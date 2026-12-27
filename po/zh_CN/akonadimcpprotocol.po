@@ -724,10 +724,9 @@ msgid "No contact found for “%1”"
 msgstr ""
 
 #: src/tools/copymailtool/copymailtool.cpp:22
-#, fuzzy, kde-format
-#| msgid "Move Mail"
+#, kde-format
 msgid "Copy Mail"
-msgstr "移动邮件"
+msgstr ""
 
 #: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
 #, kde-format
@@ -1177,10 +1176,9 @@ msgid "Contact “%1” deleted (item id: %2)"
 msgstr ""
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:25
-#, fuzzy, kde-format
-#| msgid "Delete Incidence"
+#, kde-format
 msgid "Delete Identity"
-msgstr "删除事件"
+msgstr ""
 
 #: src/tools/deleteidentitytool/deleteidentitytool.cpp:44
 #: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
@@ -1675,10 +1673,9 @@ msgid "Mail folder “%1” is read-only"
 msgstr ""
 
 #: src/tools/movemailtool/movemailtooljob.cpp:227
-#, fuzzy, kde-format
-#| msgid "Mail move failed: %1"
+#, kde-format
 msgid "Mail copy failed: %1"
-msgstr "邮件移动失败：%1"
+msgstr ""
 
 #: src/tools/movemailtool/movemailtooljob.cpp:230
 #, kde-format
