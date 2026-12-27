@@ -88,7 +88,7 @@ include(ECMQtDeclareLoggingCategory)
 include(ECMDeprecationSettings)
 include(ECMFeatureSummary)
 include(ECMQmlModule)
-set(KTEXTADDONS_MIN_VERSION "2.3.0")
+set(KTEXTADDONS_MIN_VERSION "2.3.1")
 include_directories(${CMAKE_CURRENT_BINARY_DIR})
 
 if(EXISTS "${PROJECT_SOURCE_DIR}/.git/")
