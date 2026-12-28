@@ -1,0 +1,2066 @@
+# Uzbek translations for kdepim-addons package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kdepim-addons package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdepim-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-20 01:03+0000\n"
+"PO-Revision-Date: 2026-12-20 01:03+0000\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: kcm/kcm_akonadimcpserver.cpp:74
+#, kde-format
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: kcm/kcm_akonadimcpserver.cpp:75
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask confirmation before running tools which modify data"
+msgstr ""
+"Maʼlumotlarni özgartiruvçi vositalarni işga tuşirişdan oldin tasdiqlaşni "
+"söraş"
+
+#: src/apps/akonadimcpcommandlineparser.cpp:27
+#, kde-format
+msgctxt "@info:shell"
+msgid "Url where server listens."
+msgstr "Server tinglaydigan URL manzili."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:29
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools and exit."
+msgstr "Qöllab-quvvatlanadigan MCP vositalari röyxatini körsatiş va çiqiş."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:32
+#, kde-format
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr ""
+"Qöllab-quvvatlanadigan MCP vositalari va ularning argumentlari röyxatini "
+"körsatiş va çiqiş."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:36
+#, kde-format
+msgctxt "@info:shell"
+msgid "Show the description and arguments of the given MCP tool and exit."
+msgstr "Berilgan MCP vositasining tavsifi va argumentlarini körsatiş va çiqiş."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:39
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr "Mavjud nusxani almaştiriş."
+
+#: src/apps/akonadimcpcommandlineparser.cpp:71
+#, kde-format
+msgid "List of Tools:"
+msgstr "Vositalar röyxati:"
+
+#: src/apps/akonadimcpprotocolmanager.cpp:80
+#, kde-format
+msgid "Manage information from Akonadi"
+msgstr "Akonadi maʼlumotlarini boşqariş"
+
+#: src/apps/main.cpp:37 src/apps/main.cpp:39
+#, kde-format
+msgid "Akonadi MCP Server"
+msgstr "Akonadi MCP serveri"
+
+#: src/apps/main.cpp:41
+#, kde-format
+msgid "Copyright © 2026 Laurent Montel"
+msgstr "Mualliflik huquqi © 2026 Laurent Montel"
+
+#: src/apps/main.cpp:42
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: src/apps/main.cpp:42
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: src/apps/main.cpp:100
+#, kde-format
+msgid "Akonadi MCP Server is already running."
+msgstr "Akonadi MCP serveri allaqaçon işlamoqda."
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:21
+#, kde-format
+msgid "Akonadi Create Collection"
+msgstr "Akonadi töplam yaratiş"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:39
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:48
+#, kde-format
+msgid "Argument parent_id must be a positive integer"
+msgstr "parent_id argumenti musbat butun son bölişi kerak"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:45
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:38
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:49
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:47
+#, kde-format
+msgid "Argument name must be a string"
+msgstr "name argumenti satr bölişi kerak"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:49
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:42
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:51
+#, kde-format
+msgid "Argument name must not be empty"
+msgstr "name argumenti böş bölmasligi kerak"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontool.cpp:53
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:57
+#, kde-format
+msgid "Argument name must not contain '/'"
+msgstr "name argumentida '/' bölmasligi kerak"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:38
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:44
+#, kde-format
+msgid "Parent collection id must be a positive integer"
+msgstr "Yuqori töplam identifikatori musbat butun son bölişi kerak"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:40
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:41
+#, kde-format
+msgid "Collection name must not be empty"
+msgstr "Töplam nomi böş bölmasligi kerak"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:53
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:46
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:62
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:53
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:51
+#, kde-format
+msgid "Collection fetch failed: %1"
+msgstr "Töplamni oliş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:58
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:51
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:73
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:78
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:58
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:56
+#, kde-format
+msgid "Collection %1 not found"
+msgstr "%1 töplami topilmadi"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:63
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:99
+#, kde-format
+msgid "Collection %1 does not allow creating sub-collections"
+msgstr "%1 töplami quyi töplamlar yaratişga ruxsat bermaydi"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:78
+#, kde-format
+msgid "Collection creation failed: %1"
+msgstr "Töplam yaratiş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/akonadicreatecollection/akonadicreatecollectiontooljob.cpp:82
+#, kde-format
+msgid "Collection “%1” created (id: %2) in collection %3"
+msgstr "%3 töplamida “%1” töplami yaratildi (id: %2)"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtool.cpp:22
+#, kde-format
+msgid "Akonadi Create Tag"
+msgstr "Akonadi teg yaratiş"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:39
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:43
+#, kde-format
+msgid "Tag name must not be empty"
+msgstr "Teg nomi böş bölmasligi kerak"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:53
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:48
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:33
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:57
+#, kde-format
+msgid "Tag fetch failed: %1"
+msgstr "Tegni oliş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:64
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:77
+#, kde-format
+msgid "Tag “%1” already exists (id: %2)"
+msgstr "“%1” tegi allaqaçon mavjud (id: %2)"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:69
+#, kde-format
+msgid "Parent tag %1 not found"
+msgstr "%1 yuqori tegi topilmadi"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:84
+#, kde-format
+msgid "Tag creation failed: %1"
+msgstr "Teg yaratiş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/akonadicreatetag/akonadicreatetagtooljob.cpp:88
+#, kde-format
+msgid "Tag “%1” created (id: %2)"
+msgstr "“%1” tegi yaratildi (id: %2)"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Delete Collection"
+msgstr "Akonadi töplamni öçiriş"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontool.cpp:41
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:39
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:43
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:43
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:41
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:42
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:48
+#: src/tools/deletecontacttool/deletecontacttool.cpp:47
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:48
+#: src/tools/editmailtool/editmailtool.cpp:46
+#: src/tools/forwardmailtool/forwardmailtool.cpp:54
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:63
+#: src/tools/markmailtool/markmailtool.cpp:67
+#: src/tools/movemailtool/movemailtooljob.cpp:42
+#: src/tools/openmailtool/openmailtool.cpp:45
+#: src/tools/readmailtool/readmailtool.cpp:56
+#: src/tools/replymailtool/replymailtool.cpp:69
+#: src/tools/tagmailtool/tagmailtool.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:61
+#: src/tools/updatecontacttool/updatecontacttool.cpp:61
+#: src/tools/updateincidencetool/updateincidencetool.cpp:70
+#, kde-format
+msgid "Argument id must be a positive integer"
+msgstr "id argumenti musbat butun son bölişi kerak"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:33
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:41
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:39
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:38
+#, kde-format
+msgid "Collection id must be a positive integer"
+msgstr "Töplam identifikatori musbat butun son bölişi kerak"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:57
+#, kde-format
+msgid "Collection %1 cannot be deleted"
+msgstr "%1 töplamini öçirib bölmaydi"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:62
+#, kde-format
+msgid "Collection %1 is a special collection and cannot be deleted"
+msgstr "%1 töplami maxsus töplam bölib, uni öçirib bölmaydi"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:66
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:95
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:68
+#, kde-format
+msgid "Collection %1 is read-only"
+msgstr "%1 töplami faqat öqiş uçun"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:77
+#, kde-format
+msgid "Collection deletion failed: %1"
+msgstr "Töplamni öçiriş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/akonadideletecollection/akonadideletecollectiontooljob.cpp:80
+#, kde-format
+msgid "Collection “%1” (id: %2) deleted"
+msgstr "“%1” töplami (id: %2) öçirildi"
+
+#: src/tools/akonadideletetag/akonadideletetagtool.cpp:23
+#, kde-format
+msgid "Akonadi Delete Tag"
+msgstr "Akonadi tegni öçiriş"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:34
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:41
+#, kde-format
+msgid "Tag id must be a positive integer"
+msgstr "Teg identifikatori musbat butun son bölişi kerak"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:53
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:65
+#, kde-format
+msgid "Tag %1 not found"
+msgstr "%1 tegi topilmadi"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:65
+#, kde-format
+msgid "Tag deletion failed: %1"
+msgstr "Tegni öçiriş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/akonadideletetag/akonadideletetagtooljob.cpp:68
+#, kde-format
+msgid "Tag “%1” (id: %2) deleted"
+msgstr "“%1” tegi (id: %2) öçirildi"
+
+#: src/tools/akonadilisttags/akonadilisttagstool.cpp:21
+#, kde-format
+msgid "Akonadi List Tags"
+msgstr "Akonadi teglar röyxati"
+
+#: src/tools/akonadilisttags/akonadilisttagstooljob.cpp:52
+#, kde-format
+msgid "No tag found"
+msgstr "Heç qanday teg topilmadi"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Move Collection"
+msgstr "Akonadi töplamni köçiriş"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontool.cpp:52
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:46
+#, kde-format
+msgid "A collection cannot be moved into itself"
+msgstr "Töplamni öz içiga köçirib bölmaydi"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:86
+#, kde-format
+msgid "Collection %1 cannot be moved"
+msgstr "%1 töplamini köçirib bölmaydi"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:91
+#, kde-format
+msgid "Collection %1 is a special collection and cannot be moved"
+msgstr "%1 töplami maxsus töplam bölib, uni köçirib bölmaydi"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:105
+#, kde-format
+msgid "Collection %1 cannot be moved into its own sub-collection %2"
+msgstr "%1 töplamini özining %2 quyi töplamiga köçirib bölmaydi"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:116
+#, kde-format
+msgid "Collection %1 does not accept the content of collection %2"
+msgstr "%1 töplami %2 töplamining tarkibini qabul qilmaydi"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:123
+#, kde-format
+msgid "Collection “%1” is already in collection “%2”"
+msgstr "“%1” töplami allaqaçon “%2” töplamining içida"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:134
+#, kde-format
+msgid "Collection move failed: %1"
+msgstr "Töplamni köçiriş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/akonadimovecollection/akonadimovecollectiontooljob.cpp:137
+#, kde-format
+msgid "Collection “%1” (id: %2) moved to collection “%3” (id: %4)"
+msgstr "“%1” töplami (id: %2) “%3” töplamiga (id: %4) köçirildi"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontool.cpp:22
+#, kde-format
+msgid "Akonadi Rename Collection"
+msgstr "Akonadi töplam nomini özgartiriş"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:64
+#, kde-format
+msgid "Collection %1 cannot be renamed"
+msgstr "%1 töplamining nomini özgartirib bölmaydi"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:73
+#, kde-format
+msgid "Collection %1 is already named “%2”"
+msgstr "%1 töplami allaqaçon “%2” deb nomlangan"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:89
+#, kde-format
+msgid "Collection rename failed: %1"
+msgstr "Töplam nomini özgartiriş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/akonadirenamecollection/akonadirenamecollectiontooljob.cpp:92
+#, kde-format
+msgid "Collection %1 renamed from “%2” to “%3”"
+msgstr "%1 töplamining nomi “%2” dan “%3” ga özgartirildi"
+
+#: src/tools/akonadirenametag/akonadirenametagtool.cpp:23
+#, kde-format
+msgid "Akonadi Rename Tag"
+msgstr "Akonadi teg nomini özgartiriş"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:71
+#, kde-format
+msgid "Tag %1 is already named “%2”"
+msgstr "%1 tegi allaqaçon “%2” deb nomlangan"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:90
+#, kde-format
+msgid "Tag rename failed: %1"
+msgstr "Teg nomini özgartiriş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/akonadirenametag/akonadirenametagtooljob.cpp:93
+#, kde-format
+msgid "Tag %1 renamed from “%2” to “%3”"
+msgstr "%1 tegining nomi “%2” dan “%3” ga özgartirildi"
+
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
+#, kde-format
+msgid "Akonadi Resources Status"
+msgstr "Akonadi resurslari holati"
+
+#: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
+#, kde-format
+msgid "No Akonadi resource found"
+msgstr "Heç qanday Akonadi resursi topilmadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
+#, kde-format
+msgid "Akonadi Set Resource Online"
+msgstr "Akonadi resursini onlayn qiliş"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
+#, kde-format
+msgid "Argument id must be a non-empty string"
+msgstr "id argumenti böş bölmagan satr bölişi kerak"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:48
+#, kde-format
+msgid "Argument online must be a boolean"
+msgstr "online argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:54
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:46
+#, kde-format
+msgid "No Akonadi resource %1 found"
+msgstr "%1 Akonadi resursi topilmadi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
+#, kde-format
+msgid "Akonadi resource %1 is already online"
+msgstr "%1 Akonadi resursi allaqaçon onlayn"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
+#, kde-format
+msgid "Akonadi resource %1 is already offline"
+msgstr "%1 Akonadi resursi allaqaçon oflayn"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
+#, kde-format
+msgid "Akonadi resource %1 switched online"
+msgstr "%1 Akonadi resursi onlayn holatga ötkazildi"
+
+#: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
+#, kde-format
+msgid "Akonadi resource %1 switched offline"
+msgstr "%1 Akonadi resursi oflayn holatga ötkazildi"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:21
+#, kde-format
+msgid "Akonadi Sync Collection"
+msgstr "Akonadi töplamini sinxronlaş"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:51
+#, kde-format
+msgid "Argument recursive must be a boolean"
+msgstr "recursive argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:61
+#, kde-format
+msgid "Collection %1 cannot be synchronized"
+msgstr "%1 töplamini sinxronlab bölmaydi"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:65
+#, kde-format
+msgid "Akonadi resource %1 of collection %2 is offline"
+msgstr "%2 töplamining %1 Akonadi resursi oflayn"
+
+#: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:69
+#, kde-format
+msgid "Synchronization of collection %1 started"
+msgstr "%1 töplamini sinxronlaş boşlandi"
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:22
+#, kde-format
+msgid "Akonadi Sync Resource"
+msgstr "Akonadi resursini sinxronlaş"
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:50
+#, kde-format
+msgid "Akonadi resource %1 is offline"
+msgstr "%1 Akonadi resursi oflayn"
+
+#: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:54
+#, kde-format
+msgid "Synchronization of Akonadi resource %1 started"
+msgstr "%1 Akonadi resursini sinxronlaş boşlandi"
+
+#: src/tools/calendarcommon/calendartooljobbase.cpp:34
+#: src/tools/calendarcommon/createincidencetooljob.cpp:57
+#: src/tools/listcalendars/listcalendarstooljob.cpp:59
+#, kde-format
+msgid "Calendar fetch failed: %1"
+msgstr "Taqvimni oliş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:38
+#, kde-format
+msgid "Summary must be a non-empty string"
+msgstr "Qisqa mazmun böş bölmagan satr bölişi kerak"
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:70
+#, kde-format
+msgid "Calendar %1 does not exist or does not accept new items"
+msgstr "%1 taqvimi mavjud emas yoki yangi elementlarni qabul qilmaydi"
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:72
+#, kde-format
+msgid "No writable calendar found"
+msgstr "Yozib böladigan taqvim topilmadi"
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:90
+#, kde-format
+msgid "Creation failed: %1"
+msgstr "Yaratiş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:98
+#, kde-format
+msgid "Event “%1” created in calendar “%2” (item id: %3)"
+msgstr "“%2” taqvimida “%1” tadbiri yaratildi (element id: %3)"
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:101
+#, kde-format
+msgid "To-do “%1” created in calendar “%2” (item id: %3)"
+msgstr "“%2” taqvimida “%1” vazifasi yaratildi (element id: %3)"
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:104
+#, kde-format
+msgid "Journal entry “%1” created in calendar “%2” (item id: %3)"
+msgstr "“%2” taqvimida “%1” jurnal yozuvi yaratildi (element id: %3)"
+
+#: src/tools/calendarcommon/createincidencetooljob.cpp:107
+#, kde-format
+msgid "“%1” created in calendar “%2” (item id: %3)"
+msgstr "“%2” taqvimida “%1” yaratildi (element id: %3)"
+
+#: src/tools/calendareventstool/calendareventstool.cpp:29
+#, kde-format
+msgid "Calendar Events"
+msgstr "Taqvim tadbirlari"
+
+#: src/tools/calendareventstool/calendareventstool.cpp:52
+#: src/tools/createeventtool/createeventtool.cpp:63
+#: src/tools/freebusytool/freebusytool.cpp:49
+#: src/tools/updateincidencetool/updateincidencetool.cpp:100
+#, kde-format
+msgid "Argument start must be an ISO 8601 date or date-time"
+msgstr "start argumenti ISO 8601 sanasi yoki sana-vaqti bölişi kerak"
+
+#: src/tools/calendareventstool/calendareventstool.cpp:62
+#: src/tools/createeventtool/createeventtool.cpp:71
+#: src/tools/freebusytool/freebusytool.cpp:54
+#: src/tools/updateincidencetool/updateincidencetool.cpp:108
+#, kde-format
+msgid "Argument end must be an ISO 8601 date or date-time"
+msgstr "end argumenti ISO 8601 sanasi yoki sana-vaqti bölişi kerak"
+
+#: src/tools/calendareventstool/calendareventstool.cpp:68
+#: src/tools/freebusytool/freebusytool.cpp:58
+#, kde-format
+msgid "Argument end must be after start"
+msgstr "end argumenti start dan keyin bölişi kerak"
+
+#: src/tools/calendareventstool/calendareventstool.cpp:72
+#: src/tools/freebusytool/freebusytool.cpp:62
+#, kde-format
+msgid "Period must not exceed %1 day"
+msgid_plural "Period must not exceed %1 days"
+msgstr[0] "Davr %1 kundan oşmasligi kerak"
+msgstr[1] "Davr %1 kundan oşmasligi kerak"
+
+#: src/tools/calendareventstool/calendareventstooljob.cpp:50
+#, kde-format
+msgid "No event between %1 and %2"
+msgstr "%1 va %2 oraliğida heç qanday tadbir yöq"
+
+#: src/tools/common/kmaildbustooljobbase.cpp:51
+#, kde-format
+msgid "Unable to start KMail: %1"
+msgstr "KMail dasturini işga tuşirib bölmadi: %1"
+
+#: src/tools/common/toolbase.cpp:96
+#, kde-format
+msgid "Another confirmation is pending"
+msgstr "Boşqa tasdiqlaş kutilmoqda"
+
+#: src/tools/common/toolbase.cpp:102
+#, kde-format
+msgid "MCP tool asks confirmation"
+msgstr "MCP vositasi tasdiqlaşni söramoqda"
+
+#: src/tools/common/toolbase.cpp:103
+#, kde-format
+msgid ""
+"Run “%1”?\n"
+"%2"
+msgstr ""
+"“%1” işga tuşirilsinmi?\n"
+"%2"
+
+#: src/tools/common/toolbase.cpp:117
+#, kde-format
+msgid "Action refused by user"
+msgstr "Amal foydalanuvçi tomonidan rad etildi"
+
+#: src/tools/common/toolbase.cpp:120
+#, kde-format
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#: src/tools/common/toolbase.cpp:128
+#, kde-format
+msgid "Reject"
+msgstr "Rad etiş"
+
+#: src/tools/common/tooljobbase.cpp:37
+#, kde-format
+msgid "Invalid arguments"
+msgstr "Notöğri argumentlar"
+
+#: src/tools/common/toolutils.cpp:20
+#, kde-format
+msgid "Mail"
+msgstr "Poçta"
+
+#: src/tools/common/toolutils.cpp:22
+#, kde-format
+msgid "Contact"
+msgstr "Kontakt"
+
+#: src/tools/common/toolutils.cpp:24
+#, kde-format
+msgid "Calendar"
+msgstr "Taqvim"
+
+#: src/tools/common/toolutils.cpp:26
+#, kde-format
+msgid "Akonadi"
+msgstr "Akonadi"
+
+#: src/tools/common/toolutils.cpp:100
+#, kde-format
+msgid "Argument %1 must be a boolean"
+msgstr "%1 argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:22
+#, kde-format
+msgid "Search Contact Group"
+msgstr "Kontaktlar guruhini qidiriş"
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtool.cpp:36
+#: src/tools/contactsearchtool/contactsearchtool.cpp:41
+#: src/tools/mailsearch/searchmailtool.cpp:55
+#, kde-format
+msgid "Argument query must be a non-empty string"
+msgstr "query argumenti böş bölmagan satr bölişi kerak"
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:34
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:38
+#: src/tools/mailsearch/searchmailtooljob.cpp:63
+#, kde-format
+msgid "Search string must be a non-empty string"
+msgstr "Qidiruv satri böş bölmagan satr bölişi kerak"
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:47
+#, kde-format
+msgid "Contact group search failed: %1"
+msgstr "Kontaktlar guruhini qidiriş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:52
+#, kde-format
+msgid "No contact group found for “%1”"
+msgstr "“%1” uçun heç qanday kontaktlar guruhi topilmadi"
+
+#: src/tools/contactgroupexpandtool/contactgroupexpandtooljob.cpp:80
+#, kde-format
+msgid "%1: expand failed: %2"
+msgstr "%1: yoyiş muvaffaqiyatsiz tugadi: %2"
+
+#: src/tools/contactsearchtool/contactsearchtool.cpp:24
+#, kde-format
+msgid "Search Contacts"
+msgstr "Kontaktlarni qidiriş"
+
+#: src/tools/contactsearchtool/contactsearchtool.cpp:60
+#, kde-format
+msgid "Unknown contact field: %1"
+msgstr "Nomaʼlum kontakt maydoni: %1"
+
+#: src/tools/contactsearchtool/contactsearchtool.cpp:65
+#, kde-format
+msgid "Argument fields must be an array"
+msgstr "fields argumenti massiv bölişi kerak"
+
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:51
+#, kde-format
+msgid "Contact search failed: %1"
+msgstr "Kontaktlarni qidiriş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:56
+#: src/tools/contactsearchtool/contactsearchtooljob.cpp:101
+#, kde-format
+msgid "No contact found for “%1”"
+msgstr "“%1” uçun heç qanday kontakt topilmadi"
+
+#: src/tools/copymailtool/copymailtool.cpp:22
+#, kde-format
+msgid "Copy Mail"
+msgstr "Xatni nusxalaş"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:24
+#, kde-format
+msgid "Create Contact Group"
+msgstr "Kontaktlar guruhini yaratiş"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:49
+#: src/tools/createcontacttool/createcontacttool.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:70
+#: src/tools/updatecontacttool/updatecontacttool.cpp:70
+#, kde-format
+msgid "Argument name must be a non-empty string"
+msgstr "name argumenti böş bölmagan satr bölişi kerak"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:55
+#, kde-format
+msgid "Argument contact_ids must be an array of positive integers"
+msgstr "contact_ids argumenti musbat butun sonlar massivi bölişi kerak"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:61
+#: src/tools/createcontacttool/createcontacttool.cpp:62
+#: src/tools/updatecontacttool/updatecontacttool.cpp:80
+#, kde-format
+msgid "Argument emails must be an array of strings"
+msgstr "emails argumenti satrlar massivi bölişi kerak"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptool.cpp:70
+#: src/tools/createcontacttool/createcontacttool.cpp:96
+#, kde-format
+msgid "Argument address_book_id must be a positive integer"
+msgstr "address_book_id argumenti musbat butun son bölişi kerak"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:50
+#, kde-format
+msgid "Contact group name is empty"
+msgstr "Kontaktlar guruhi nomi böş"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:61
+#: src/tools/createidentitytool/createidentitytool.cpp:59
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:125
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:92
+#, kde-format
+msgid "Invalid email address “%1”"
+msgstr "Notöğri elektron poçta manzili “%1”"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:85
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:47
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:68
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:115
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:59
+#, kde-format
+msgid "Contact fetch failed: %1"
+msgstr "Kontaktni oliş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:94
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:124
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:64
+#, kde-format
+msgid "Contact %1 not found"
+msgstr "%1 kontakti topilmadi"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:98
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:57
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:128
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:69
+#, kde-format
+msgid "Item %1 is not a contact"
+msgstr "%1 elementi kontakt emas"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:123
+#: src/tools/createcontacttool/createcontacttooljob.cpp:59
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:33
+#, kde-format
+msgid "Address book fetch failed: %1"
+msgstr "Manzillar kitobini oliş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:136
+#, kde-format
+msgid "Address book %1 does not exist or does not accept new contact groups"
+msgstr ""
+"%1 manzillar kitobi mavjud emas yoki yangi kontaktlar guruhini qabul qilmaydi"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:138
+#: src/tools/createcontacttool/createcontacttooljob.cpp:74
+#, kde-format
+msgid "No writable address book found"
+msgstr "Yozib böladigan manzillar kitobi topilmadi"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:156
+#, kde-format
+msgid "Contact group creation failed: %1"
+msgstr "Kontaktlar guruhini yaratiş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/createcontactgrouptool/createcontactgrouptooljob.cpp:160
+#, kde-format
+msgid ""
+"Contact group “%2” with %1 member created in address book “%3” (item id: %4)"
+msgid_plural ""
+"Contact group “%2” with %1 members created in address book “%3” (item id: %4)"
+msgstr[0] ""
+"“%3” manzillar kitobida %1 ta aʼzodan iborat “%2” kontaktlar guruhi "
+"yaratildi (element id: %4)"
+msgstr[1] ""
+"“%3” manzillar kitobida %1 ta aʼzodan iborat “%2” kontaktlar guruhi "
+"yaratildi (element id: %4)"
+
+#: src/tools/createcontacttool/createcontacttool.cpp:26
+#, kde-format
+msgid "Create Contact"
+msgstr "Kontakt yaratiş"
+
+#: src/tools/createcontacttool/createcontacttool.cpp:69
+#: src/tools/updatecontacttool/updatecontacttool.cpp:90
+#, kde-format
+msgid "Argument phone_numbers must be an array of strings"
+msgstr "phone_numbers argumenti satrlar massivi bölişi kerak"
+
+#: src/tools/createcontacttool/createcontacttool.cpp:85
+#: src/tools/updatecontacttool/updatecontacttool.cpp:115
+#, kde-format
+msgid "Invalid birthday “%1”, expected format is YYYY-MM-DD"
+msgstr "Notöğri tuğilgan kun “%1”, kutilgan format: YYYY-MM-DD"
+
+#: src/tools/createcontacttool/createcontacttool.cpp:100
+#, kde-format
+msgid "Argument address_book_id must be an integer"
+msgstr "address_book_id argumenti butun son bölişi kerak"
+
+#: src/tools/createcontacttool/createcontacttooljob.cpp:40
+#, kde-format
+msgid "Contact is empty"
+msgstr "Kontakt böş"
+
+#: src/tools/createcontacttool/createcontacttooljob.cpp:72
+#, kde-format
+msgid "Address book %1 does not exist or does not accept new contacts"
+msgstr "%1 manzillar kitobi mavjud emas yoki yangi kontaktlarni qabul qilmaydi"
+
+#: src/tools/createcontacttool/createcontacttooljob.cpp:92
+#, kde-format
+msgid "Contact creation failed: %1"
+msgstr "Kontakt yaratiş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/createcontacttool/createcontacttooljob.cpp:96
+#, kde-format
+msgid "Contact “%1” created in address book “%2” (item id: %3)"
+msgstr "“%2” manzillar kitobida “%1” kontakti yaratildi (element id: %3)"
+
+#: src/tools/createeventtool/createeventtool.cpp:29
+#, kde-format
+msgid "Create Event"
+msgstr "Tadbir yaratiş"
+
+#: src/tools/createeventtool/createeventtool.cpp:57
+#: src/tools/createjournaltool/createjournaltool.cpp:50
+#: src/tools/createtodotool/createtodotool.cpp:53
+#: src/tools/updateincidencetool/updateincidencetool.cpp:80
+#, kde-format
+msgid "Argument summary must be a non-empty string"
+msgstr "summary argumenti böş bölmagan satr bölişi kerak"
+
+#: src/tools/createeventtool/createeventtool.cpp:75
+#: src/tools/updateincidencetool/updateincidencetool.cpp:112
+#, kde-format
+msgid "Arguments start and end must both be dates or both be date-times"
+msgstr ""
+"start va end argumentlarining ikkalasi ham sana yoki ikkalasi ham sana-vaqt "
+"bölişi kerak"
+
+#: src/tools/createeventtool/createeventtool.cpp:81
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:173
+#, kde-format
+msgid "Argument end must not be before start"
+msgstr "end argumenti start dan oldin bölmasligi kerak"
+
+#: src/tools/createeventtool/createeventtool.cpp:102
+#: src/tools/createjournaltool/createjournaltool.cpp:76
+#: src/tools/createtodotool/createtodotool.cpp:91
+#, kde-format
+msgid "Argument calendar_id must be a positive integer"
+msgstr "calendar_id argumenti musbat butun son bölişi kerak"
+
+#: src/tools/createeventtool/createeventtool.cpp:106
+#: src/tools/createjournaltool/createjournaltool.cpp:80
+#: src/tools/createtodotool/createtodotool.cpp:95
+#, kde-format
+msgid "Argument calendar_id must be an integer"
+msgstr "calendar_id argumenti butun son bölişi kerak"
+
+#: src/tools/createidentitytool/createidentitytool.cpp:28
+#, kde-format
+msgid "Create Identity"
+msgstr "Şaxsiyat yaratiş"
+
+#: src/tools/createidentitytool/createidentitytool.cpp:55
+#, kde-format
+msgid "Argument email must be a non-empty string"
+msgstr "email argumenti böş bölmagan satr bölişi kerak"
+
+#: src/tools/createidentitytool/createidentitytool.cpp:65
+#, kde-format
+msgid "Argument email_aliases must be an array of strings"
+msgstr "email_aliases argumenti satrlar massivi bölişi kerak"
+
+#: src/tools/createidentitytool/createidentitytool.cpp:70
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:78
+#, kde-format
+msgid "Invalid email alias “%1”"
+msgstr "Notöğri elektron poçta taxallusi “%1”"
+
+#: src/tools/createidentitytool/createidentitytool.cpp:79
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:159
+#, kde-format
+msgid "No mail transport found with id %1"
+msgstr "%1 identifikatorli poçta transporti topilmadi"
+
+#: src/tools/createidentitytool/createidentitytool.cpp:84
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:164
+#, kde-format
+msgid "Argument transport_id must be an integer"
+msgstr "transport_id argumenti butun son bölişi kerak"
+
+#: src/tools/createidentitytool/createidentitytool.cpp:93
+#: src/tools/createtransporttool/createtransporttool.cpp:137
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:173
+#, kde-format
+msgid "Argument set_as_default must be a boolean"
+msgstr "set_as_default argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/createidentitytool/createidentitytool.cpp:136
+#, kde-format
+msgid "Identity “%1” created (uoid %2)"
+msgstr "“%1” şaxsiyati yaratildi (uoid %2)"
+
+#: src/tools/createjournaltool/createjournaltool.cpp:27
+#, kde-format
+msgid "Create Journal Entry"
+msgstr "Jurnal yozuvini yaratiş"
+
+#: src/tools/createjournaltool/createjournaltool.cpp:58
+#, kde-format
+msgid "Argument date must be an ISO 8601 date or date-time"
+msgstr "date argumenti ISO 8601 sanasi yoki sana-vaqti bölişi kerak"
+
+#: src/tools/createmailtool/createmailtool.cpp:24
+#, kde-format
+msgid "Create Mail"
+msgstr "Xat yaratiş"
+
+#: src/tools/createmailtool/createmailtool.cpp:46
+#, kde-format
+msgid "Argument subject must be a non-empty string"
+msgstr "subject argumenti böş bölmagan satr bölişi kerak"
+
+#: src/tools/createmailtool/createmailtool.cpp:52
+#, kde-format
+msgid "Argument to must be an array of strings"
+msgstr "to argumenti satrlar massivi bölişi kerak"
+
+#: src/tools/createmailtool/createmailtool.cpp:57
+#, kde-format
+msgid "Argument cc must be an array of strings"
+msgstr "cc argumenti satrlar massivi bölişi kerak"
+
+#: src/tools/createmailtool/createmailtool.cpp:62
+#, kde-format
+msgid "Argument bcc must be an array of strings"
+msgstr "bcc argumenti satrlar massivi bölişi kerak"
+
+#: src/tools/createmailtool/createmailtool.cpp:68
+#, kde-format
+msgid "Argument body must be a string"
+msgstr "body argumenti satr bölişi kerak"
+
+#: src/tools/createmailtool/createmailtool.cpp:77
+#, kde-format
+msgid "Argument identity must be a positive integer"
+msgstr "identity argumenti musbat butun son bölişi kerak"
+
+#: src/tools/createmailtool/createmailtool.cpp:82
+#, kde-format
+msgid "Argument identity must be an integer"
+msgstr "identity argumenti butun son bölişi kerak"
+
+#: src/tools/createmailtool/createmailtooljob.cpp:66
+#, kde-format
+msgid "Subject must be a non-empty string"
+msgstr "Mavzu böş bölmagan satr bölişi kerak"
+
+#: src/tools/createmailtool/createmailtooljob.cpp:79
+#: src/tools/editmailtool/editmailtooljob.cpp:81
+#, kde-format
+msgid "Drafts folder fetch failed: %1"
+msgstr "Qoralamalar jildini oliş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/createmailtool/createmailtooljob.cpp:84
+#, kde-format
+msgid "No Drafts folder found"
+msgstr "Qoralamalar jildi topilmadi"
+
+#: src/tools/createmailtool/createmailtooljob.cpp:142
+#, kde-format
+msgid "Mail creation failed: %1"
+msgstr "Xat yaratiş muvaffaqiyatsiz tugadi: %1"
+
+#: src/tools/createmailtool/createmailtooljob.cpp:148
+#, kde-format
+msgid ""
+"Identity %1 not found, the default identity was used. Mail “%2” created in "
+"folder “%3” (item id: %4). It can be edited in KMail with mail_edit"
+msgstr ""
+"%1 şaxsiyati topilmadi, standart şaxsiyat işlatildi. “%3” jildida “%2” xati "
+"yaratildi (element id: %4). Uni KMail dasturida mail_edit yordamida "
+"tahrirlaş mumkin"
+
+#: src/tools/createmailtool/createmailtooljob.cpp:155
+#, kde-format
+msgid ""
+"Mail “%1” created in folder “%2” (item id: %3). It can be edited in KMail "
+"with mail_edit"
+msgstr ""
+"“%2” jildida “%1” xati yaratildi (element id: %3). Uni KMail dasturida "
+"mail_edit yordamida tahrirlaş mumkin"
+
+#: src/tools/createtodotool/createtodotool.cpp:30
+#, kde-format
+msgid "Create To-do"
+msgstr "Vazifa yaratiş"
+
+#: src/tools/createtodotool/createtodotool.cpp:63
+#: src/tools/updateincidencetool/updateincidencetool.cpp:129
+#, kde-format
+msgid "Argument due must be an ISO 8601 date or date-time"
+msgstr "due argumenti ISO 8601 sanasi yoki sana-vaqti bölişi kerak"
+
+#: src/tools/createtodotool/createtodotool.cpp:73
+#: src/tools/updateincidencetool/updateincidencetool.cpp:143
+#, kde-format
+msgid "Argument priority must be an integer between %1 and %2"
+msgstr "priority argumenti %1 va %2 orasidagi butun son bölişi kerak"
+
+#: src/tools/createtodotool/createtodotool.cpp:78
+#, kde-format
+msgid "Argument priority must be an integer"
+msgstr "priority argumenti butun son bölişi kerak"
+
+#: src/tools/createtransporttool/createtransporttool.cpp:60
+#, kde-format
+msgid "Create Mail Transport"
+msgstr "Poçta transportini yaratiş"
+
+#: src/tools/createtransporttool/createtransporttool.cpp:85
+#, kde-format
+msgid "Argument host must be a non-empty string"
+msgstr "host argumenti böş bölmagan satr bölişi kerak"
+
+#: src/tools/createtransporttool/createtransporttool.cpp:96
+#, kde-format
+msgid "Invalid encryption “%1”, expected none, ssl or starttls"
+msgstr "Yaroqsiz şifrlaş “%1”, none, ssl yoki starttls kutilgan edi"
+
+#: src/tools/createtransporttool/createtransporttool.cpp:109
+#, kde-format
+msgid "Argument port must be between 1 and 65535"
+msgstr "port argumenti 1 va 65535 orasida bölişi kerak"
+
+#: src/tools/createtransporttool/createtransporttool.cpp:114
+#, kde-format
+msgid "Argument port must be an integer"
+msgstr "port argumenti butun son bölişi kerak"
+
+#: src/tools/createtransporttool/createtransporttool.cpp:125
+#, kde-format
+msgid "Invalid authentication_type “%1”, expected one of: %2"
+msgstr ""
+"Yaroqsiz authentication_type “%1”, quyidagilardan biri kutilgan edi: %2"
+
+#: src/tools/createtransporttool/createtransporttool.cpp:171
+#, kde-format
+msgid "Transport “%1” created (id %2)"
+msgstr "“%1” transporti yaratildi (id %2)"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:25
+#, kde-format
+msgid "Delete Contact Group"
+msgstr "Kontaktlar guruhini öçiriş"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptool.cpp:43
+#: src/tools/deletecontacttool/deletecontacttool.cpp:42
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:43
+#: src/tools/editmailtool/editmailtool.cpp:41
+#: src/tools/forwardmailtool/forwardmailtool.cpp:49
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:58
+#: src/tools/markmailtool/markmailtool.cpp:62
+#: src/tools/movemailtool/movemailtooljob.cpp:37
+#: src/tools/openmailtool/openmailtool.cpp:40
+#: src/tools/readmailtool/readmailtool.cpp:51
+#: src/tools/replymailtool/replymailtool.cpp:64
+#: src/tools/tagmailtool/tagmailtool.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:56
+#: src/tools/updatecontacttool/updatecontacttool.cpp:56
+#: src/tools/updateincidencetool/updateincidencetool.cpp:65
+#, kde-format
+msgid "Argument id must be an integer"
+msgstr "id argumenti butun son bölişi kerak"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:33
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:82
+#, kde-format
+msgid "Contact group id must be a positive integer"
+msgstr "Kontaktlar guruhi identifikatori musbat butun son bölişi kerak"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:47
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:145
+#, kde-format
+msgid "Contact group fetch failed: %1"
+msgstr "Kontaktlar guruhini olişda xatolik: %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:52
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:150
+#, kde-format
+msgid "Contact group %1 not found"
+msgstr "%1 kontaktlar guruhi topilmadi"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:57
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:155
+#, kde-format
+msgid "Item %1 is not a contact group"
+msgstr "%1 elementi kontaktlar guruhi emas"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:69
+#, kde-format
+msgid "Contact group deletion failed: %1"
+msgstr "Kontaktlar guruhini öçirişda xatolik: %1"
+
+#: src/tools/deletecontactgrouptool/deletecontactgrouptooljob.cpp:72
+#, kde-format
+msgid "Contact group “%1” deleted (item id: %2)"
+msgstr "“%1” kontaktlar guruhi öçirildi (element id: %2)"
+
+#: src/tools/deletecontacttool/deletecontacttool.cpp:25
+#, kde-format
+msgid "Delete Contact"
+msgstr "Kontaktni öçiriş"
+
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:33
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:44
+#, kde-format
+msgid "Contact id must be a positive integer"
+msgstr "Kontakt identifikatori musbat butun son bölişi kerak"
+
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:69
+#, kde-format
+msgid "Contact deletion failed: %1"
+msgstr "Kontaktni öçirişda xatolik: %1"
+
+#: src/tools/deletecontacttool/deletecontacttooljob.cpp:72
+#, kde-format
+msgid "Contact “%1” deleted (item id: %2)"
+msgstr "“%1” kontakti öçirildi (element id: %2)"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:25
+#, kde-format
+msgid "Delete Identity"
+msgstr "Şaxsiyatni öçiriş"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:44
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:91
+#, kde-format
+msgid "Argument identity_id must be a non-negative integer"
+msgstr "identity_id argumenti manfiy bölmagan butun son bölişi kerak"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:51
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:98
+#, kde-format
+msgid "No identity found with id %1"
+msgstr "id %1 bilan şaxsiyat topilmadi"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:57
+#, kde-format
+msgid "Identity “%1” cannot be deleted: it is the last identity"
+msgstr "“%1” şaxsiyatini öçirib bölmaydi: u oxirgi şaxsiyat"
+
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
+#, kde-format
+msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
+msgstr "“%1” şaxsiyati öçirildi (uoid %2). Standart şaxsiyat: “%3”"
+
+#: src/tools/deleteincidencetool/deleteincidencetool.cpp:25
+#, kde-format
+msgid "Delete Incidence"
+msgstr "Hodisani öçiriş"
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:34
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:51
+#, kde-format
+msgid "Incidence id must be a positive integer"
+msgstr "Hodisa identifikatori musbat butun son bölişi kerak"
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:48
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:66
+#, kde-format
+msgid "Incidence fetch failed: %1"
+msgstr "Hodisani olişda xatolik: %1"
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:53
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:71
+#, kde-format
+msgid "Incidence %1 not found"
+msgstr "%1 hodisasi topilmadi"
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:59
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:77
+#, kde-format
+msgid "Item %1 is not an event, a to-do or a journal entry"
+msgstr "%1 elementi tadbir, vazifa yoki jurnal yozuvi emas"
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:72
+#, kde-format
+msgid "Incidence deletion failed: %1"
+msgstr "Hodisani öçirişda xatolik: %1"
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:79
+#, kde-format
+msgid "Event “%1” deleted (item id: %2)"
+msgstr "“%1” tadbiri öçirildi (element id: %2)"
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:82
+#, kde-format
+msgid "To-do “%1” deleted (item id: %2)"
+msgstr "“%1” vazifasi öçirildi (element id: %2)"
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:85
+#, kde-format
+msgid "Journal entry “%1” deleted (item id: %2)"
+msgstr "“%1” jurnal yozuvi öçirildi (element id: %2)"
+
+#: src/tools/deleteincidencetool/deleteincidencetooljob.cpp:88
+#, kde-format
+msgid "“%1” deleted (item id: %2)"
+msgstr "“%1” öçirildi (element id: %2)"
+
+#: src/tools/editmailtool/editmailtool.cpp:24
+#, kde-format
+msgid "Edit Mail"
+msgstr "Xatni tahrirlaş"
+
+#: src/tools/editmailtool/editmailtooljob.cpp:39
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:37
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:134
+#: src/tools/markmailtool/markmailtooljob.cpp:58
+#: src/tools/movemailtool/movemailtooljob.cpp:108
+#: src/tools/openmailtool/openmailtooljob.cpp:32
+#: src/tools/readmailtool/readmailtooljob.cpp:93
+#, kde-format
+msgid "Mail id must be a positive integer"
+msgstr "Xat identifikatori musbat butun son bölişi kerak"
+
+#: src/tools/editmailtool/editmailtooljob.cpp:53
+#: src/tools/listmails/listmailstooljob.cpp:125
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:165
+#: src/tools/markmailtool/markmailtooljob.cpp:71
+#: src/tools/movemailtool/movemailtooljob.cpp:123
+#: src/tools/readmailtool/readmailtooljob.cpp:137
+#: src/tools/tagmailtool/tagmailtooljob.cpp:56
+#, kde-format
+msgid "Mail fetch failed: %1"
+msgstr "Xatni olişda xatolik: %1"
+
+#: src/tools/editmailtool/editmailtooljob.cpp:58
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:170
+#: src/tools/markmailtool/markmailtooljob.cpp:76
+#: src/tools/movemailtool/movemailtooljob.cpp:128
+#: src/tools/readmailtool/readmailtooljob.cpp:142
+#: src/tools/tagmailtool/tagmailtooljob.cpp:61
+#, kde-format
+msgid "Mail %1 not found"
+msgstr "%1 xati topilmadi"
+
+#: src/tools/editmailtool/editmailtooljob.cpp:86
+#, kde-format
+msgid ""
+"Mail %1 is not stored in a Drafts folder, it can't be edited. Use mail_open "
+"or mail_reply instead"
+msgstr ""
+"%1 xati Qoralamalar jildida saqlanmagan, uni tahrirlab bölmaydi. Buning "
+"örniga mail_open yoki mail_reply dan foydalaning"
+
+#: src/tools/editmailtool/editmailtooljob.cpp:101
+#, kde-format
+msgid "Unable to edit mail %1: %2"
+msgstr "%1 xatini tahrirlab bölmadi: %2"
+
+#: src/tools/editmailtool/editmailtooljob.cpp:108
+#, kde-format
+msgid "Unable to edit mail %1: KMail main window is not available"
+msgstr "%1 xatini tahrirlab bölmadi: KMail asosiy oynasi mavjud emas"
+
+#: src/tools/editmailtool/editmailtooljob.cpp:111
+#, kde-format
+msgid "Draft mail %1 opened in a KMail composer"
+msgstr "%1 qoralama xati KMail muharririda oçildi"
+
+#: src/tools/forwardmailtool/forwardmailtool.cpp:30
+#, kde-format
+msgid "Forward Mail"
+msgstr "Xatni yönaltiriş"
+
+#: src/tools/forwardmailtool/forwardmailtool.cpp:64
+#, kde-format
+msgid "Argument mode must be one of: inline, attachment"
+msgstr "mode argumenti quyidagilardan biri bölişi kerak: inline, attachment"
+
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:49
+#, kde-format
+msgid "Unable to forward mail %1: %2"
+msgstr "%1 xatini yönaltirib bölmadi: %2"
+
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:56
+#, kde-format
+msgid "Unable to forward mail %1: KMail main window is not available"
+msgstr "%1 xatini yönaltirib bölmadi: KMail asosiy oynasi mavjud emas"
+
+#: src/tools/forwardmailtool/forwardmailtooljob.cpp:59
+#, kde-format
+msgid "Forward composer opened in KMail for mail %1"
+msgstr "%1 xati uçun KMail da yönaltiriş muharriri oçildi"
+
+#: src/tools/freebusytool/freebusytool.cpp:27
+#, kde-format
+msgid "Free/Busy"
+msgstr "Böş/Band"
+
+#: src/tools/freebusytool/freebusytooljob.cpp:73
+#, kde-format
+msgid "Free for the whole period from %1 to %2"
+msgstr "%1 dan %2 gaça bölgan butun davr mobaynida böş"
+
+#: src/tools/listaddressbooks/listaddressbookstool.cpp:21
+#, kde-format
+msgid "List Address Books"
+msgstr "Manzillar kitoblari röyxati"
+
+#: src/tools/listaddressbooks/listaddressbookstooljob.cpp:54
+#, kde-format
+msgid "No address book found"
+msgstr "Manzillar kitobi topilmadi"
+
+#: src/tools/listcalendars/listcalendarstool.cpp:21
+#, kde-format
+msgid "List Calendars"
+msgstr "Taqvimlar röyxati"
+
+#: src/tools/listcalendars/listcalendarstooljob.cpp:82
+#, kde-format
+msgid "No calendar found"
+msgstr "Taqvim topilmadi"
+
+#: src/tools/listidentities/listidentitiestool.cpp:22
+#, kde-format
+msgid "List Identities"
+msgstr "Şaxsiyatlar röyxati"
+
+#: src/tools/listidentities/listidentitiestool.cpp:42
+#, kde-format
+msgid "No Identity found"
+msgstr "Şaxsiyat topilmadi"
+
+#: src/tools/listmailfolders/listmailfolderstool.cpp:21
+#, kde-format
+msgid "List Mail Folders"
+msgstr "Poçta jildlari röyxati"
+
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:36
+#: src/tools/listmails/listmailstooljob.cpp:77
+#: src/tools/movemailtool/movemailtooljob.cpp:146
+#, kde-format
+msgid "Mail folder fetch failed: %1"
+msgstr "Poçta jildini olişda xatolik: %1"
+
+#: src/tools/listmailfolders/listmailfolderstooljob.cpp:64
+#, kde-format
+msgid "No mail folder found"
+msgstr "Poçta jildi topilmadi"
+
+#: src/tools/listmails/listmailstool.cpp:28
+#, kde-format
+msgid "List Mails"
+msgstr "Xatlar röyxati"
+
+#: src/tools/listmails/listmailstool.cpp:48
+#: src/tools/movemailtool/movemailtooljob.cpp:61
+#, kde-format
+msgid "Argument folder_id must be a positive integer"
+msgstr "folder_id argumenti musbat butun son bölişi kerak"
+
+#: src/tools/listmails/listmailstool.cpp:65
+#: src/tools/mailsearch/searchmailtool.cpp:86
+#, kde-format
+msgid "Argument limit must be an integer between 1 and %1"
+msgstr "limit argumenti 1 va %1 orasidagi butun son bölişi kerak"
+
+#: src/tools/listmails/listmailstool.cpp:70
+#: src/tools/mailsearch/searchmailtool.cpp:91
+#, kde-format
+msgid "Argument limit must be an integer"
+msgstr "limit argumenti butun son bölişi kerak"
+
+#: src/tools/listmails/listmailstool.cpp:79
+#, kde-format
+msgid "Argument since must be an ISO 8601 date or date-time"
+msgstr "since argumenti ISO 8601 sanasi yoki sana-vaqti bölişi kerak"
+
+#: src/tools/listmails/listmailstooljob.cpp:58
+#, kde-format
+msgid "Folder id must be a positive integer"
+msgstr "Jild identifikatori musbat butun son bölişi kerak"
+
+#: src/tools/listmails/listmailstooljob.cpp:63
+#, kde-format
+msgid "No matching mail in folder %1 (%2 mails, %3 unread)"
+msgstr "%1 jildida mos keluvçi xat yöq (%2 ta xat, %3 ta öqilmagan)"
+
+#: src/tools/listmails/listmailstooljob.cpp:149
+#, kde-format
+msgid "Folder %1: %2 mails, %3 unread, %4 matching, %5 shown"
+msgstr ""
+"%1 jildi: %2 ta xat, %3 ta öqilmagan, %4 ta mos keluvçi, %5 tasi körsatildi"
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:22
+#, kde-format
+msgid "List Mail Transports"
+msgstr "Poçta transportlari röyxati"
+
+#: src/tools/listmailtransporttool/listmailtransporttool.cpp:45
+#, kde-format
+msgid "No Mail Transport found"
+msgstr "Poçta transporti topilmadi"
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:33
+#, kde-format
+msgid "Mail Attachments"
+msgstr "Xat biriktirmalari"
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:72
+#, kde-format
+msgid "Argument index must be an integer greater than or equal to 1"
+msgstr "index argumenti 1 dan katta yoki unga teng butun son bölişi kerak"
+
+#: src/tools/mailattachmentstool/mailattachmentstool.cpp:83
+#: src/tools/readmailtool/readmailtool.cpp:64
+#, kde-format
+msgid "Argument max_length must be an integer between %1 and %2"
+msgstr "max_length argumenti %1 va %2 orasidagi butun son bölişi kerak"
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:186
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:210
+#, kde-format
+msgid "Mail %1 has no attachment"
+msgstr "%1 xatda biriktirma yöq"
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:212
+#, kde-format
+msgid "Mail %2 has only one attachment"
+msgid_plural "Mail %2 has only %1 attachments"
+msgstr[0] "%2 xatda faqat bitta biriktirma bor"
+msgstr[1] "%2 xatda faqat %1 ta biriktirma bor"
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:218
+#, kde-format
+msgid ""
+"Attachment %1 (%2) is not a text attachment, its text can't be extracted"
+msgstr ""
+"%1 (%2) biriktirmasi matnli biriktirma emas, uning matnini ajratib olib "
+"bölmaydi"
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:225
+#, kde-format
+msgid "(Empty attachment)"
+msgstr "(Böş biriktirma)"
+
+#: src/tools/mailattachmentstool/mailattachmentstooljob.cpp:228
+#, kde-format
+msgid "[Text truncated, %1 of %2 characters shown]"
+msgstr "[Matn qisqartirildi, %2 ta belgidan %1 tasi körsatildi]"
+
+#: src/tools/mailcommon/mailtoolutils.cpp:26
+#: src/tools/readmailtool/readmailtooljob.cpp:179
+#, kde-format
+msgid "(No subject)"
+msgstr "(Mavzusiz)"
+
+#: src/tools/mailcommon/mailtoolutils.cpp:89
+#, kde-format
+msgid "(Unnamed)"
+msgstr "(Nomsiz)"
+
+#: src/tools/mailsearch/searchmailtool.cpp:27
+#, kde-format
+msgid "Search Mail"
+msgstr "Xatni qidiriş"
+
+#: src/tools/mailsearch/searchmailtool.cpp:74
+#, kde-format
+msgid "Unknown mail field: %1"
+msgstr "Nomaʼlum xat maydoni: %1"
+
+#: src/tools/mailsearch/searchmailtool.cpp:78
+#, kde-format
+msgid "Argument field must be a string"
+msgstr "field argumenti satr bölişi kerak"
+
+#: src/tools/mailsearch/searchmailtool.cpp:97
+#, kde-format
+msgid "Argument folder_ids must be an array of positive integers"
+msgstr "folder_ids argumenti musbat butun sonlar massivi bölişi kerak"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:119
+#, kde-format
+msgid "Mail search failed: %1"
+msgstr "Xatni qidirişda xatolik: %1"
+
+#: src/tools/mailsearch/searchmailtooljob.cpp:131
+#, kde-format
+msgid "No mail found for “%1”"
+msgstr "“%1” uçun xat topilmadi"
+
+#: src/tools/markmailtool/markmailtool.cpp:39
+#, kde-format
+msgid "Mark Mail"
+msgstr "Xatni belgilaş"
+
+#: src/tools/markmailtool/markmailtool.cpp:73
+#, kde-format
+msgid "Argument read must be a boolean"
+msgstr "read argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/markmailtool/markmailtool.cpp:79
+#, kde-format
+msgid "Argument important must be a boolean"
+msgstr "important argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/markmailtool/markmailtool.cpp:85
+#, kde-format
+msgid "Argument ignored must be a boolean"
+msgstr "ignored argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/markmailtool/markmailtool.cpp:91
+#, kde-format
+msgid "Argument spam must be a boolean"
+msgstr "spam argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/markmailtool/markmailtool.cpp:97
+#, kde-format
+msgid "Argument toact must be a boolean"
+msgstr "toact argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/markmailtool/markmailtool.cpp:101
+#, kde-format
+msgid "At least one of read, important, ignored, spam or toact must be given"
+msgstr ""
+"read, important, ignored, spam yoki toact dan kamida bittasi berilişi kerak"
+
+#: src/tools/markmailtool/markmailtooljob.cpp:97
+#, kde-format
+msgid "Mail modification failed: %1"
+msgstr "Xatni özgartirişda xatolik: %1"
+
+#: src/tools/markmailtool/markmailtooljob.cpp:100
+#, kde-format
+msgid "Mail %1 modified"
+msgstr "%1 xati özgartirildi"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:28
+#, kde-format
+msgid "Modify Identity"
+msgstr "Şaxsiyatni özgartiriş"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:72
+#, kde-format
+msgid "Argument %1 must be an array of strings"
+msgstr "%1 argumenti satrlar massivi bölişi kerak"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:120
+#, kde-format
+msgid "Argument %1 must be a string"
+msgstr "%1 argumenti satr bölişi kerak"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:130
+#, kde-format
+msgid "Argument identity_name must be a non-empty string"
+msgstr "identity_name argumenti böş bölmagan satr bölişi kerak"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:134
+#, kde-format
+msgid "An identity named “%1” already exists"
+msgstr "“%1” nomli şaxsiyat allaqaçon mavjud"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:151
+#, kde-format
+msgid ""
+"Argument email_aliases cannot be combined with add_email_aliases or "
+"remove_email_aliases"
+msgstr ""
+"email_aliases argumentini add_email_aliases yoki remove_email_aliases bilan "
+"birga işlatib bölmaydi"
+
+#: src/tools/modifyidentitytool/modifyidentitytool.cpp:229
+#, kde-format
+msgid "Identity “%1” modified (uoid %2)"
+msgstr "“%1” şaxsiyati özgartirildi (uoid %2)"
+
+#: src/tools/movemailtool/movemailtool.cpp:23
+#, kde-format
+msgid "Move Mail"
+msgstr "Xatni köçiriş"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:48
+#, kde-format
+msgid "Argument folder must be a string"
+msgstr "folder argumenti satr bölişi kerak"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:52
+#, kde-format
+msgid "Argument folder must not be empty"
+msgstr "folder argumenti böş bölmasligi kerak"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:68
+#: src/tools/movemailtool/movemailtooljob.cpp:110
+#, kde-format
+msgid "Exactly one of folder or folder_id must be given"
+msgstr "folder yoki folder_id dan aynan bittasi berilişi kerak"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:133
+#, kde-format
+msgid "Item %1 is not a mail"
+msgstr "%1 elementi xat emas"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:163
+#, kde-format
+msgid "Mail folder %1 not found"
+msgstr "%1 poçta jildi topilmadi"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:186
+#, kde-format
+msgid "Mail folder “%1” not found"
+msgstr "“%1” poçta jildi topilmadi"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:195
+#, kde-format
+msgid ""
+"Several mail folders match “%1”, use the full path or folder_id:\n"
+"%2"
+msgstr ""
+"“%1” ga bir neçta poçta jildi mos keladi, töliq yöl yoki folder_id dan "
+"foydalaning:\n"
+"%2"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:205
+#, kde-format
+msgid "Mail %1 is already in folder “%2”"
+msgstr "%1 xati allaqaçon “%2” jildida"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:209
+#, kde-format
+msgid "Mail folder “%1” is read-only"
+msgstr "“%1” poçta jildi faqat öqiş uçun"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:227
+#, kde-format
+msgid "Mail copy failed: %1"
+msgstr "Xatdan nusxa olişda xatolik: %1"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:230
+#, kde-format
+msgid "Mail %1 copied to folder “%2”"
+msgstr "%1 xati “%2” jildiga nusxalandi"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:233
+#, kde-format
+msgid "Mail move failed: %1"
+msgstr "Xatni köçirişda xatolik: %1"
+
+#: src/tools/movemailtool/movemailtooljob.cpp:236
+#, kde-format
+msgid "Mail %1 moved to folder “%2”"
+msgstr "%1 xati “%2” jildiga köçirildi"
+
+#: src/tools/openmailtool/openmailtool.cpp:24
+#, kde-format
+msgid "Open Mail"
+msgstr "Xatni oçiş"
+
+#: src/tools/openmailtool/openmailtooljob.cpp:44
+#, kde-format
+msgid "Unable to open mail %1: %2"
+msgstr "%1 xatini oçib bölmadi: %2"
+
+#: src/tools/openmailtool/openmailtooljob.cpp:51
+#, kde-format
+msgid "Mail %1 not found or KMail main window is not available"
+msgstr "%1 xati topilmadi yoki KMail asosiy oynasi mavjud emas"
+
+#: src/tools/openmailtool/openmailtooljob.cpp:54
+#, kde-format
+msgid ""
+"Mail %1 displayed in a read-only KMail viewer, it can't be modified there"
+msgstr ""
+"%1 xati faqat öqiş uçun bölgan KMail körsatgiçida körsatilmoqda, uni u yerda "
+"özgartirib bölmaydi"
+
+#: src/tools/readmailtool/readmailtool.cpp:31
+#, kde-format
+msgid "Read Mail"
+msgstr "Xatni öqiş"
+
+#: src/tools/readmailtool/readmailtooljob.cpp:225
+#, kde-format
+msgid "(No text body)"
+msgstr "(Matn tanasi yöq)"
+
+#: src/tools/readmailtool/readmailtooljob.cpp:228
+#, kde-format
+msgid "[Body truncated, %1 of %2 characters shown]"
+msgstr "[Matn qisqartirildi, %2 ta belgidan %1 tasi körsatildi]"
+
+#: src/tools/replymailtool/replymailtool.cpp:44
+#, kde-format
+msgid "Reply to Mail"
+msgstr "Xatga javob beriş"
+
+#: src/tools/replymailtool/replymailtool.cpp:81
+#, kde-format
+msgid "Argument strategy must be one of: smart, author, list, all"
+msgstr ""
+"strategy argumenti quyidagilardan biri bölişi kerak: smart, author, list, all"
+
+#: src/tools/replymailtool/replymailtooljob.cpp:38
+#, kde-format
+msgid ""
+"Mail id must be a positive integer and reply strategy must be smart, author, "
+"list or all"
+msgstr ""
+"Xat identifikatori musbat butun son va javob strategiyasi smart, author, "
+"list yoki all bölişi kerak"
+
+#: src/tools/replymailtool/replymailtooljob.cpp:50
+#, kde-format
+msgid "Unable to reply to mail %1: %2"
+msgstr "%1 xatiga javob berib bölmadi: %2"
+
+#: src/tools/replymailtool/replymailtooljob.cpp:57
+#, kde-format
+msgid "Unable to reply to mail %1: KMail main window is not available"
+msgstr "%1 xatiga javob berib bölmadi: KMail asosiy oynasi mavjud emas"
+
+#: src/tools/replymailtool/replymailtooljob.cpp:60
+#, kde-format
+msgid "Reply composer opened in KMail for mail %1"
+msgstr "%1 xati uçun KMail da javob muharriri oçildi"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:24
+#, kde-format
+msgid "Tag Mail"
+msgstr "Xatga teg qöyiş"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:58
+#, kde-format
+msgid "Argument add_tag_ids must be an array of positive integers"
+msgstr "add_tag_ids argumenti musbat butun sonlar massivi bölişi kerak"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:64
+#, kde-format
+msgid "Argument remove_tag_ids must be an array of positive integers"
+msgstr "remove_tag_ids argumenti musbat butun sonlar massivi bölişi kerak"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:69
+#, kde-format
+msgid "At least one of add_tag_ids or remove_tag_ids must be given"
+msgstr "add_tag_ids yoki remove_tag_ids dan kamida bittasi berilişi kerak"
+
+#: src/tools/tagmailtool/tagmailtool.cpp:75
+#, kde-format
+msgid "Tag %1 cannot be both added and removed"
+msgstr "%1 tegini bir vaqtning özida ham qöşib, ham olib taşlab bölmaydi"
+
+#: src/tools/tagmailtool/tagmailtooljob.cpp:42
+#, kde-format
+msgid "Mail id must be a positive integer and at least one tag must be given"
+msgstr "Xat identifikatori musbat butun son va kamida bitta teg berilişi kerak"
+
+#: src/tools/tagmailtool/tagmailtooljob.cpp:79
+#, kde-format
+msgid "Mail tag modification failed: %1"
+msgstr "Xat tegini özgartirişda xatolik: %1"
+
+#: src/tools/tagmailtool/tagmailtooljob.cpp:82
+#, kde-format
+msgid "Tags of mail %1 modified"
+msgstr "%1 xatining teglari özgartirildi"
+
+#: src/tools/todolisttool/todolisttool.cpp:27
+#, kde-format
+msgid "To-do List"
+msgstr "Vazifalar röyxati"
+
+#: src/tools/todolisttool/todolisttool.cpp:48
+#, kde-format
+msgid "Argument include_completed must be a boolean"
+msgstr "include_completed argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/todolisttool/todolisttool.cpp:56
+#, kde-format
+msgid "Argument due_within_days must be an integer between 1 and %1"
+msgstr "due_within_days argumenti 1 va %1 orasidagi butun son bölişi kerak"
+
+#: src/tools/todolisttool/todolisttool.cpp:61
+#, kde-format
+msgid "Argument due_within_days must be an integer"
+msgstr "due_within_days argumenti butun son bölişi kerak"
+
+#: src/tools/todolisttool/todolisttooljob.cpp:96
+#, kde-format
+msgid "No to-do found"
+msgstr "Vazifa topilmadi"
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:28
+#, kde-format
+msgid "Upcoming Birthdays"
+msgstr "Yaqinlaşib kelayotgan tuğilgan kunlar"
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:45
+#, kde-format
+msgid "Argument days must be an integer between 1 and %1"
+msgstr "days argumenti 1 va %1 orasidagi butun son bölişi kerak"
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystool.cpp:50
+#, kde-format
+msgid "Argument days must be an integer"
+msgstr "days argumenti butun son bölişi kerak"
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:54
+#, kde-format
+msgid "Number of days must be a positive integer"
+msgstr "Kunlar soni musbat butun son bölişi kerak"
+
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
+#, kde-format
+msgid "No birthday in the next day"
+msgid_plural "No birthday in the next %1 days"
+msgstr[0] "Keyingi kunda tuğilgan kun yöq"
+msgstr[1] "Keyingi %1 kun içida tuğilgan kun yöq"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:25
+#, kde-format
+msgid "Update Contact Group"
+msgstr "Kontaktlar guruhini yangilaş"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:77
+#, kde-format
+msgid "Argument add_contact_ids must be an array of positive integers"
+msgstr "add_contact_ids argumenti musbat butun sonlar massivi bölişi kerak"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:81
+#, kde-format
+msgid "Argument remove_contact_ids must be an array of positive integers"
+msgstr "remove_contact_ids argumenti musbat butun sonlar massivi bölişi kerak"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:85
+#, kde-format
+msgid "Argument add_emails must be an array of strings"
+msgstr "add_emails argumenti satrlar massivi bölişi kerak"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:89
+#, kde-format
+msgid "Argument remove_emails must be an array of strings"
+msgstr "remove_emails argumenti satrlar massivi bölişi kerak"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:94
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
+#: src/tools/updatecontacttool/updatecontacttool.cpp:122
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
+#: src/tools/updateincidencetool/updateincidencetool.cpp:160
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
+#, kde-format
+msgid "No field to update"
+msgstr "Yangilaş uçun maydon yöq"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:173
+#, kde-format
+msgid "Contact group modification failed: %1"
+msgstr "Kontaktlar guruhini özgartirişda xatolik: %1"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:176
+#, kde-format
+msgid "Contact group “%2” with %1 member updated (item id: %3)"
+msgid_plural "Contact group “%2” with %1 members updated (item id: %3)"
+msgstr[0] "%1 ta aʼzoga ega “%2” kontaktlar guruhi yangilandi (element id: %3)"
+msgstr[1] "%1 ta aʼzoga ega “%2” kontaktlar guruhi yangilandi (element id: %3)"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:192
+#, kde-format
+msgid "Contact %1 is not a member of the contact group"
+msgstr "%1 kontakti kontaktlar guruhi aʼzosi emas"
+
+#: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:200
+#, kde-format
+msgid "Email address “%1” is not a member of the contact group"
+msgstr "“%1” elektron poçta manzili kontaktlar guruhi aʼzosi emas"
+
+#: src/tools/updatecontacttool/updatecontacttool.cpp:26
+#, kde-format
+msgid "Update Contact"
+msgstr "Kontaktni yangilaş"
+
+#: src/tools/updatecontacttool/updatecontacttool.cpp:97
+#, kde-format
+msgid "Argument organization must be a string"
+msgstr "organization argumenti satr bölişi kerak"
+
+#: src/tools/updatecontacttool/updatecontacttool.cpp:102
+#, kde-format
+msgid "Argument note must be a string"
+msgstr "note argumenti satr bölişi kerak"
+
+#: src/tools/updatecontacttool/updatecontacttool.cpp:108
+#, kde-format
+msgid "Argument birthday must be a string"
+msgstr "birthday argumenti satr bölişi kerak"
+
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:84
+#, kde-format
+msgid "Contact modification failed: %1"
+msgstr "Kontaktni özgartirişda xatolik: %1"
+
+#: src/tools/updatecontacttool/updatecontacttooljob.cpp:87
+#, kde-format
+msgid "Contact “%1” updated (item id: %2)"
+msgstr "“%1” kontakti yangilandi (element id: %2)"
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:31
+#, kde-format
+msgid "Update Incidence"
+msgstr "Hodisani yangilaş"
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:87
+#, kde-format
+msgid "Argument description must be a string"
+msgstr "description argumenti satr bölişi kerak"
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:92
+#, kde-format
+msgid "Argument location must be a string"
+msgstr "location argumenti satr bölişi kerak"
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:119
+#, kde-format
+msgid "Argument due must be a string"
+msgstr "due argumenti satr bölişi kerak"
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:133
+#, kde-format
+msgid "Arguments start and due must both be dates or both be date-times"
+msgstr ""
+"start va due argumentlarining ikkalasi ham sana yoki ikkalasi ham sana-vaqt "
+"bölişi kerak"
+
+#: src/tools/updateincidencetool/updateincidencetool.cpp:153
+#, kde-format
+msgid "Argument completed must be a boolean"
+msgstr "completed argumenti mantiqiy qiymat bölişi kerak"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:95
+#, kde-format
+msgid "Incidence modification failed: %1"
+msgstr "Hodisani özgartirişda xatolik: %1"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:102
+#, kde-format
+msgid "Event “%1” updated (item id: %2)"
+msgstr "“%1” tadbiri yangilandi (element id: %2)"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:105
+#, kde-format
+msgid "To-do “%1” updated (item id: %2)"
+msgstr "“%1” vazifasi yangilandi (element id: %2)"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:108
+#, kde-format
+msgid "Journal entry “%1” updated (item id: %2)"
+msgstr "“%1” jurnal yozuvi yangilandi (element id: %2)"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:111
+#, kde-format
+msgid "“%1” updated (item id: %2)"
+msgstr "“%1” yangilandi (element id: %2)"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:120
+#, kde-format
+msgid "Argument end is only valid for events"
+msgstr "end argumenti faqat tadbirlar uçun amal qiladi"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:123
+#, kde-format
+msgid "Arguments due, priority and completed are only valid for to-dos"
+msgstr ""
+"due, priority va completed argumentlari faqat vazifalar uçun amal qiladi"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
+#, kde-format
+msgid "Argument end must be a date for an all-day event"
+msgstr "end argumenti butun kunlik tadbir uçun sana bölişi kerak"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:159
+#, kde-format
+msgid "Argument end must be a date-time for a timed event"
+msgstr "end argumenti vaqtli tadbir uçun sana-vaqt bölişi kerak"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:201
+#, kde-format
+msgid "Start and due dates of a to-do must both be dates or both be date-times"
+msgstr ""
+"Vazifaning boşlaniş va tugallaniş sanalari ikkalasi ham sana yoki ikkalasi "
+"ham sana-vaqt bölişi kerak"
+
+#: src/tools/updateincidencetool/updateincidencetooljob.cpp:204
+#, kde-format
+msgid "Due date must not be before start"
+msgstr "Tugallaniş sanasi boşlaniş sanasidan oldin bölmasligi kerak"
