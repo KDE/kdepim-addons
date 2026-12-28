@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 add_executable(akonadimcpprotocol)
+ecm_mark_nongui_executable(akonadimcpprotocol)
 if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
     set_target_properties(
         akonadimcpprotocol
