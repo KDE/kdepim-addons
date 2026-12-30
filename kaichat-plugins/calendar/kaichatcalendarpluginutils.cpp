@@ -15,8 +15,7 @@ QString KAIChatCalendarPluginUtils::convertCalendarEnumToString(CalendarEnum typ
     case Unknown:
         break;
     }
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 KAIChatCalendarPluginUtils::CalendarEnum KAIChatCalendarPluginUtils::convertStringToCalendarEnum(const QString &str)

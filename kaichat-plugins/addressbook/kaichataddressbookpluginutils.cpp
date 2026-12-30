@@ -19,8 +19,7 @@ QString KAIChatAddressBookPluginUtils::convertAddressBookEnumToString(AddressBoo
     case Unknown:
         break;
     }
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 KAIChatAddressBookPluginUtils::AddressBookInformationTypeEnum KAIChatAddressBookPluginUtils::convertStringToAddressBookEnum(const QString &str)
@@ -46,8 +45,7 @@ QString KAIChatAddressBookPluginUtils::convertAddressBookPropertyNameEnumToStrin
     case AddressBookInfo:
         return u"addressbookinfo"_s;
     }
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 KAIChatAddressBookPluginUtils::AddressBookPropertyNameEnum KAIChatAddressBookPluginUtils::convertStringToAddressBookPropertyNameEnum(const QString &str)

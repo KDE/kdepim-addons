@@ -25,8 +25,7 @@ QString ToolUtils::groupTitleFromType(TitleType type)
     case Akonadi:
         return i18n("Akonadi");
     }
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 QString ToolUtils::groupFromType(TitleType type)
@@ -41,8 +40,7 @@ QString ToolUtils::groupFromType(TitleType type)
     case Akonadi:
         return u"akonadi"_s;
     }
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 void ToolUtils::addToolMeta(TextAutoGenerateTextMcpProtocolCore::McpProtocolMeta &meta, TitleType type)
