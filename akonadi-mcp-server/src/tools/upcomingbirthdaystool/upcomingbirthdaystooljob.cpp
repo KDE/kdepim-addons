@@ -92,8 +92,11 @@ void UpcomingBirthdaysToolJob::slotResult(KJob *job)
         if (name.isEmpty()) {
             name = contact.preferredEmail();
         }
-        const int age = nextBirthday.year() - birthday.year();
-        birthdays.append({nextBirthday, u"%1: %2 (turns %3)"_s.arg(nextBirthday.toString(Qt::ISODate), name, QString::number(age))});
+        QString entry = u"%1: %2"_s.arg(nextBirthday.toString(Qt::ISODate), name);
+        if (birthday.year() > 0) {
+            entry += u" (turns %1)"_s.arg(nextBirthday.year() - birthday.year());
+        }
+        birthdays.append({nextBirthday, entry});
     }
     if (birthdays.isEmpty()) {
         finish(i18np("No birthday in the next day", "No birthday in the next %1 days", mDays));
