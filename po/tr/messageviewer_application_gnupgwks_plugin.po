@@ -34,9 +34,9 @@ msgid "No valid key data in file."
 msgstr "Dosyada geçerli anahtar verisi yok."
 
 #: pgpkeymemento.cpp:69
-#, kde-format
+#, fuzzy, kde-format
 msgid "Could not start the OpenPGP key lookup."
-msgstr ""
+msgstr "OpenPGP anahtar araması başlatılamadı."
 
 #: pgpkeyurlhandler.cpp:48
 #, kde-format
