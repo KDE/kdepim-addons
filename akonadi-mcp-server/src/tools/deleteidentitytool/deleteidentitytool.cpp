@@ -48,7 +48,7 @@ void DeleteIdentityTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocol
     auto manager = KIdentityManagementCore::IdentityManager::self();
     const KIdentityManagementCore::Identity &identity = manager->identityForUoid(uoid);
     if (identity.isNull()) {
-        call->finishWithText(i18n("No identity found with id %1", uoid), true);
+        call->finishWithText(i18n("No identity found with id %1", QString::number(uoid)), true);
         return;
     }
     const QString identityName = identity.identityName();
@@ -59,5 +59,6 @@ void DeleteIdentityTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocol
     }
     manager->commit();
 
-    call->finishWithText(i18n("Identity “%1” deleted (uoid %2). Default identity: “%3”", identityName, uoid, manager->defaultIdentity().identityName()));
+    call->finishWithText(
+        i18n("Identity “%1” deleted (uoid %2). Default identity: “%3”", identityName, QString::number(uoid), manager->defaultIdentity().identityName()));
 }

@@ -95,7 +95,7 @@ void ModifyIdentityTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocol
     auto manager = KIdentityManagementCore::IdentityManager::self();
     // Check before modifyIdentityForUoid(), which creates a new identity when the uoid is unknown
     if (manager->identityForUoid(uoid).isNull()) {
-        call->finishWithText(i18n("No identity found with id %1", uoid), true);
+        call->finishWithText(i18n("No identity found with id %1", QString::number(uoid)), true);
         return;
     }
 
@@ -156,7 +156,7 @@ void ModifyIdentityTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocol
     const QJsonValue transportValue = arguments.value(u"transport_id"_s);
     if (const std::optional<qint64> transportInteger = TextAutoGenerateTextMcpProtocolCore::McpProtocolServerToolArguments::integer(transportValue)) {
         if (!MailTransport::TransportManager::self()->transportById(static_cast<int>(*transportInteger), false)) {
-            call->finishWithText(i18n("No mail transport found with id %1", *transportInteger), true);
+            call->finishWithText(i18n("No mail transport found with id %1", QString::number(*transportInteger)), true);
             return;
         }
         transportId = QString::number(*transportInteger);
@@ -226,5 +226,5 @@ void ModifyIdentityTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocol
     }
     manager->commit();
 
-    call->finishWithText(i18n("Identity “%1” modified (uoid %2)", finalName, uoid));
+    call->finishWithText(i18n("Identity “%1” modified (uoid %2)", finalName, QString::number(uoid)));
 }

@@ -133,5 +133,5 @@ void CreateIdentityTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocol
     }
     manager->commit();
 
-    call->finishWithText(i18n("Identity “%1” created (uoid %2)", finalName, uoid));
+    call->finishWithText(i18n("Identity “%1” created (uoid %2)", finalName, QString::number(uoid)));
 }

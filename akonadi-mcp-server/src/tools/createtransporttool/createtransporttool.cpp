@@ -168,5 +168,5 @@ void CreateTransportTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtoco
         manager->setDefaultTransport(transport->id());
     }
 
-    call->finishWithText(i18n("Transport “%1” created (id %2)", transport->name(), transport->id()));
+    call->finishWithText(i18n("Transport “%1” created (id %2)", transport->name(), QString::number(transport->id())));
 }
