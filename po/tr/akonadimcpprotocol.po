@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:03+0000\n"
-"PO-Revision-Date: 2026-12-19 17:30+0300\n"
+"PO-Revision-Date: 2026-12-30 00:48+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -422,17 +422,17 @@ msgstr "%1 künyesi adı, “%2” iken “%3” olarak değiştirildi"
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:39
 #, kde-format
 msgid "Akonadi Resources Status"
-msgstr "Akonadi Özkaynakları Durumu"
+msgstr "Akonadi Kaynakları Durumu"
 
 #: src/tools/akonadiresourcesstatus/akonadiresourcesstatustool.cpp:65
 #, kde-format
 msgid "No Akonadi resource found"
-msgstr "Bulunan Akonadi özkaynağı yok"
+msgstr "Bulunan Akonadi kaynağı yok"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:23
 #, kde-format
 msgid "Akonadi Set Resource Online"
-msgstr "Akonadi Çevrim İçi Özkaynak Ayarla"
+msgstr "Akonadi Çevrim İçi Kaynak Ayarla"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:43
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:40
@@ -449,27 +449,27 @@ msgstr "online argümanı, bir Boole olmalıdır"
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:46
 #, kde-format
 msgid "No Akonadi resource %1 found"
-msgstr "Bulunan Akonadi özkaynağı %1 yok"
+msgstr "Bulunan Akonadi kaynağı %1 yok"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
 #, kde-format
 msgid "Akonadi resource %1 is already online"
-msgstr "Akonadi özkaynağı %1, hâlihazırda çevrim içi"
+msgstr "Akonadi kaynağı %1, hâlihazırda çevrim içi"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:58
 #, kde-format
 msgid "Akonadi resource %1 is already offline"
-msgstr "Akonadi özkaynağı %1, hâlihazırda çevrim dışı"
+msgstr "Akonadi kaynağı %1, hâlihazırda çevrim dışı"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
 #, kde-format
 msgid "Akonadi resource %1 switched online"
-msgstr "Akonadi özkaynağı %1, çevrim içi oldu"
+msgstr "Akonadi kaynağı %1, çevrim içi oldu"
 
 #: src/tools/akonadisetresourceonline/akonadisetresourceonlinetool.cpp:62
 #, kde-format
 msgid "Akonadi resource %1 switched offline"
-msgstr "Akonadi özkaynağı %1, çevrim dışı oldu"
+msgstr "Akonadi kaynağı %1, çevrim dışı oldu"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontool.cpp:21
 #, kde-format
@@ -489,7 +489,7 @@ msgstr "%1 koleksiyonu eşzamanlanamadı"
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:65
 #, kde-format
 msgid "Akonadi resource %1 of collection %2 is offline"
-msgstr "%2 koleksiyonunun %1 Akonadi özkaynağı çevrim dışı"
+msgstr "%2 koleksiyonunun %1 Akonadi kaynağı çevrim dışı"
 
 #: src/tools/akonadisynccollection/akonadisynccollectiontooljob.cpp:69
 #, kde-format
@@ -499,17 +499,17 @@ msgstr "%1 koleksiyonunun eşzamanlanması başlatıldı"
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:22
 #, kde-format
 msgid "Akonadi Sync Resource"
-msgstr "Akonadi Özkaynakları Eşzamanla"
+msgstr "Akonadi Kaynaklarını Eşzamanla"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:50
 #, kde-format
 msgid "Akonadi resource %1 is offline"
-msgstr "Akonadi özkaynağı %1 çevrim dışı"
+msgstr "Akonadi kaynağı %1 çevrim dışı"
 
 #: src/tools/akonadisyncresource/akonadisyncresourcetool.cpp:54
 #, kde-format
 msgid "Synchronization of Akonadi resource %1 started"
-msgstr "%1 Akonadi özkaynağının eşzamanlanması başlatıldı"
+msgstr "%1 Akonadi kaynağının eşzamanlanması başlatıldı"
 
 #: src/tools/calendarcommon/calendartooljobbase.cpp:34
 #: src/tools/calendarcommon/createincidencetooljob.cpp:57

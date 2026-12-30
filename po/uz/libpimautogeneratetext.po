@@ -20,12 +20,12 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Ask AI"
-msgstr "«SI’dan söraş»ni sozlaş"
+msgstr "«SIdan söraş»ni sozlaş"
 
 #: src/autogenerateconfigureaskmenu.cpp:20
 #, kde-format
 msgid "Ask AI…"
-msgstr "SI’dan söraş…"
+msgstr "SIdan söraş…"
 
 #: src/autogenerateconfigureaskmenu.cpp:41
 #, kde-format
@@ -42,7 +42,7 @@ msgstr "Qöşiş…"
 #: src/autogenerateconfigurelistview.cpp:57
 #, kde-format
 msgid "Ask to AI"
-msgstr "SI’dan söraş"
+msgstr "SIdan söraş"
 
 #: src/autogenerateconfigurelistview.cpp:63
 #, kde-format

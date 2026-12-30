@@ -26,7 +26,7 @@ msgstr "Markdown plaginini sozlaş"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable embedded LaTeX"
-msgstr "Içki LaTeX’ni yoqiş"
+msgstr "Içki LaTeXni yoqiş"
 
 #: markdown/markdownlib/markdownconfigurewidget.cpp:21
 #, kde-format

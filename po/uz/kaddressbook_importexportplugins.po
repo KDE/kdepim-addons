@@ -684,9 +684,9 @@ msgid ""
 "vCard's full name field.  This may be required to get the name shown "
 "correctly in GMail or Android."
 msgstr ""
-"Agar kontaktning körsatiladigan nomini vCard'ning töliq ism maydoniga "
-"eksport qilişni xohlasangiz, uşbu katakçani belgilang. Bu nom GMail yoki "
-"Android'da töğri körsatilişi uçun talab qilinişi mumkin."
+"Agar kontaktning körsatiladigan nomini vCardning töliq ism maydoniga eksport "
+"qilişni xohlasangiz, uşbu katakçani belgilang. Bu nom GMail yoki Androidda "
+"töğri körsatilişi uçun talab qilinişi mumkin."
 
 #: vcards/engine/vcardviewerdialog.cpp:32
 #, kde-format
@@ -747,7 +747,7 @@ msgstr "vCard import qiliş muvaffaqiyatsiz tugadi"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "<para>Unable to access vCard:</para><para>%1</para>"
-msgstr "<para>vCard'ga kirib bölmadi:</para><para>%1</para>"
+msgstr "<para>vCardga kirib bölmadi:</para><para>%1</para>"
 
 #: vcards/vcardimportexportplugininterface.cpp:401
 #, kde-format

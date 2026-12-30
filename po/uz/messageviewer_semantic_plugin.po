@@ -35,7 +35,7 @@ msgstr "Band qilişni taqvimingizga qöşiş."
 #: itineraryurlhandler.cpp:130
 #, kde-format
 msgid "Import reservation into KDE Itinerary."
-msgstr "Band qilişni KDE Itineraryʼga import qiliş."
+msgstr "Band qilişni KDE Itineraryga import qiliş."
 
 #: itineraryurlhandler.cpp:133
 #, kde-format
@@ -131,7 +131,7 @@ msgstr "Taqvimga qöşiş"
 
 #: templates/itinerary.html:72
 msgid "Add to KDE Itinerary"
-msgstr "KDE Itineraryʼga qöşiş"
+msgstr "KDE Itineraryga qöşiş"
 
 #: templates/itinerary.html:78
 msgid "Send to Device…"

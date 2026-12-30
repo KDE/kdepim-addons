@@ -79,7 +79,7 @@ msgstr "Taşrif qoğozini saqlaş"
 #: updatecontactjob.cpp:38
 #, kde-format
 msgid "The vCard's primary email address is not in addressbook."
-msgstr "vCardʼning asosiy e-poçta manzili manzillar daftarida yöq."
+msgstr "vCardning asosiy e-poçta manzili manzillar daftarida yöq."
 
 #: updatecontactjob.cpp:44
 #, kde-format

@@ -168,7 +168,7 @@ msgstr "Kalit tafsilotlarini yaşiriş"
 
 #: templates/pgpkeymessagepart.html:49
 msgid "Open in Kleopatra"
-msgstr "Kleopatraʼda oçiş"
+msgstr "Kleopatrada oçiş"
 
 #: templates/pgpkeymessagepart.html:52
 msgid "Show key details …"

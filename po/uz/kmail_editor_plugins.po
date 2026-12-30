@@ -73,7 +73,7 @@ msgstr "Tezkor javob"
 #, kde-format
 msgctxt "@action"
 msgid "Configure AI"
-msgstr "SI’ni sozlaş"
+msgstr "SIni sozlaş"
 
 #: autogenerateanswers/autogenerateanswerseditorinterface.cpp:96
 #, kde-format

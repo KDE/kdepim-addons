@@ -19,7 +19,7 @@ msgstr ""
 #: checkgravatar/checkgravatarplugininterface.cpp:37
 #, kde-format
 msgid "Check Gravatar…"
-msgstr "Gravatar’ni tekşiriş…"
+msgstr "Gravatarni tekşiriş…"
 
 #: checkgravatar/checkgravatarplugininterface.cpp:61
 #: sendmail/sendmailplugininterface.cpp:62
@@ -58,7 +58,7 @@ msgstr "Rasm manzilini saqlaş"
 #, kde-format
 msgctxt "@title:window"
 msgid "Check and update Gravatar"
-msgstr "Gravatar’ni tekşiriş va yangilaş"
+msgstr "Gravatarni tekşiriş va yangilaş"
 
 #: checkgravatar/gravatar/widgets/gravatarupdatewidget.cpp:24
 #, kde-format

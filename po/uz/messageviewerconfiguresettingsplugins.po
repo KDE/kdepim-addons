@@ -22,7 +22,7 @@ msgstr ""
 msgctxt "@option:check"
 msgid "Still verify the signature, if a domain is only testing DKIM"
 msgstr ""
-"Agar domen faqat DKIMʼni sinab körayotgan bölsa ham, imzoni baribir tekşiriş"
+"Agar domen faqat DKIMni sinab körayotgan bölsa ham, imzoni baribir tekşiriş"
 
 #: dkim-verify/dkimadvancedwidget.cpp:27
 #, kde-format
@@ -103,7 +103,7 @@ msgstr "Tanlangan server(lar) nomini öçirişni istaysizmi?"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure DKIM"
-msgstr "DKIMʼni sozlaş"
+msgstr "DKIMni sozlaş"
 
 #: dkim-verify/dkimconfiguretab.cpp:30
 #: foldersettings/folderconfiguresettingspagewidget.cpp:36
@@ -172,8 +172,7 @@ msgstr "Elektron xat imzolanişi kerakligini tekşiriş"
 msgctxt "@option:check"
 msgid "Use DMARC to heuristically determine if an e-mail should be signed"
 msgstr ""
-"Elektron xat imzolanişi kerakligini evristik aniqlaş uçun DMARCʼdan "
-"foydalaniş"
+"Elektron xat imzolanişi kerakligini evristik aniqlaş uçun DMARCdan foydalaniş"
 
 #: dkim-verify/dkimpolicywidget.cpp:31
 #, kde-format
@@ -197,7 +196,7 @@ msgstr "Qoidani avtomatik yaratiş"
 #, kde-format
 msgctxt "@option:check"
 msgid "Autogenerate when Sender in SDID"
-msgstr "Jönatuvçi SDIDʼda bölganda avtomatik yaratiş"
+msgstr "Jönatuvçi SDIDda bölganda avtomatik yaratiş"
 
 #: dkim-verify/dkimpolicywidget.cpp:60
 #, kde-format
@@ -268,7 +267,7 @@ msgstr "Tanlovni bekor qiliş"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Gravatar"
-msgstr "Gravatarʼni sozlaş"
+msgstr "Gravatarni sozlaş"
 
 #: gravatar/gravatarconfiguresettingspluginwidget.cpp:24
 #, kde-format
@@ -328,7 +327,7 @@ msgstr "Bajariluvçi fayl:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Open Url With Plugin"
-msgstr "URLʼni oçiş plaginini sozlaş"
+msgstr "URLni oçiş plaginini sozlaş"
 
 #: openurlwith/openurlwithconfigurewidget.cpp:62
 #, kde-format

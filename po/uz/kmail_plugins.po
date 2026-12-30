@@ -325,7 +325,7 @@ msgid ""
 "and setup KMail to work with them."
 msgstr ""
 "Usta spamni aniqlovçi har qanday vositalarni qidiradi\n"
-"va KMail’ni ular bilan işlaşga sozlaydi."
+"va KMailni ular bilan işlaşga sozlaydi."
 
 #: common/antispamwizard.cpp:984
 #, kde-format
