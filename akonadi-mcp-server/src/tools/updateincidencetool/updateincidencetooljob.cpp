@@ -216,7 +216,13 @@ QString UpdateIncidenceToolJob::applyTodoChanges(const KCalendarCore::Incidence:
         todo->setPriority(*mChanges.priority);
     }
     if (mChanges.completed) {
-        todo->setCompleted(*mChanges.completed);
+        if (!*mChanges.completed) {
+            todo->setCompleted(false);
+        } else if (!todo->isCompleted()) {
+            // The QDateTime overload doesn't change StatusNone
+            todo->setCompleted(true);
+            todo->setCompleted(QDateTime::currentDateTimeUtc());
+        }
     }
     return {};
 }

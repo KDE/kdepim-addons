@@ -47,7 +47,10 @@ TextAutoGenerateTextMcpProtocolCore::McpProtocolTool UpdateIncidenceTool::defini
                  u"Events only: end of the event, same format as start. For an all-day event, the date is the last day of the event"_s)},
             {u"due"_s, McpProtocolServerTool::schemaProperty(u"string"_s, u"To-dos only: due date, same format as start, an empty string removes it"_s)},
             {u"priority"_s, McpProtocolServerTool::schemaProperty(u"integer"_s, u"To-dos only: priority from 1 (highest) to 9 (lowest), 0 for undefined"_s)},
-            {u"completed"_s, McpProtocolServerTool::schemaProperty(u"boolean"_s, u"To-dos only: mark the to-do as completed or not completed"_s)}},
+            {u"completed"_s,
+             McpProtocolServerTool::schemaProperty(
+                 u"boolean"_s,
+                 u"To-dos only: mark the to-do as completed or not completed. For a recurring to-do, true completes the current occurrence and moves to the next one"_s)}},
         {u"id"_s});
     TextAutoGenerateTextMcpProtocolCore::McpProtocolToolAnnotations annotation = tool.annotations().value();
     annotation.setIdempotentHint(true);
