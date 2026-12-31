@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 01:03+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-12-19 07:40-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -252,7 +252,7 @@ msgstr "Excluir coleção no Akonadi"
 #: src/tools/tagmailtool/tagmailtool.cpp:52
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:61
 #: src/tools/updatecontacttool/updatecontacttool.cpp:61
-#: src/tools/updateincidencetool/updateincidencetool.cpp:70
+#: src/tools/updateincidencetool/updateincidencetool.cpp:73
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "O argumento “id“ deve ser um número inteiro positivo"
@@ -567,7 +567,7 @@ msgstr "Eventos do calendário"
 #: src/tools/calendareventstool/calendareventstool.cpp:52
 #: src/tools/createeventtool/createeventtool.cpp:63
 #: src/tools/freebusytool/freebusytool.cpp:49
-#: src/tools/updateincidencetool/updateincidencetool.cpp:100
+#: src/tools/updateincidencetool/updateincidencetool.cpp:103
 #, kde-format
 msgid "Argument start must be an ISO 8601 date or date-time"
 msgstr "O argumento 'start' deve ser uma data ou data-hora no formato ISO 8601"
@@ -575,7 +575,7 @@ msgstr "O argumento 'start' deve ser uma data ou data-hora no formato ISO 8601"
 #: src/tools/calendareventstool/calendareventstool.cpp:62
 #: src/tools/createeventtool/createeventtool.cpp:71
 #: src/tools/freebusytool/freebusytool.cpp:54
-#: src/tools/updateincidencetool/updateincidencetool.cpp:108
+#: src/tools/updateincidencetool/updateincidencetool.cpp:111
 #, kde-format
 msgid "Argument end must be an ISO 8601 date or date-time"
 msgstr "O argumento 'end' deve ser uma data ou data-hora no formato ISO 8601"
@@ -663,7 +663,7 @@ msgstr "Calendário"
 msgid "Akonadi"
 msgstr "Akonadi"
 
-#: src/tools/common/toolutils.cpp:100
+#: src/tools/common/toolutils.cpp:98
 #, kde-format
 msgid "Argument %1 must be a boolean"
 msgstr "O argumento “%1“ deve ser um booleano"
@@ -890,13 +890,13 @@ msgstr "Criar evento"
 #: src/tools/createeventtool/createeventtool.cpp:57
 #: src/tools/createjournaltool/createjournaltool.cpp:50
 #: src/tools/createtodotool/createtodotool.cpp:53
-#: src/tools/updateincidencetool/updateincidencetool.cpp:80
+#: src/tools/updateincidencetool/updateincidencetool.cpp:83
 #, kde-format
 msgid "Argument summary must be a non-empty string"
 msgstr "O argumento do resumo deve ser uma string não vazia"
 
 #: src/tools/createeventtool/createeventtool.cpp:75
-#: src/tools/updateincidencetool/updateincidencetool.cpp:112
+#: src/tools/updateincidencetool/updateincidencetool.cpp:115
 #, kde-format
 msgid "Arguments start and end must both be dates or both be date-times"
 msgstr ""
@@ -1063,13 +1063,13 @@ msgid "Create To-do"
 msgstr "Criar tarefa"
 
 #: src/tools/createtodotool/createtodotool.cpp:63
-#: src/tools/updateincidencetool/updateincidencetool.cpp:129
+#: src/tools/updateincidencetool/updateincidencetool.cpp:132
 #, kde-format
 msgid "Argument due must be an ISO 8601 date or date-time"
 msgstr "O argumento “due“ deve ser uma data ou data-hora no formato ISO 8601"
 
 #: src/tools/createtodotool/createtodotool.cpp:73
-#: src/tools/updateincidencetool/updateincidencetool.cpp:143
+#: src/tools/updateincidencetool/updateincidencetool.cpp:146
 #, kde-format
 msgid "Argument priority must be an integer between %1 and %2"
 msgstr "O argumento “priority“ deve ser um número inteiro entre %1 e %2"
@@ -1133,7 +1133,7 @@ msgstr "Excluir grupo de contatos"
 #: src/tools/tagmailtool/tagmailtool.cpp:47
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:56
 #: src/tools/updatecontacttool/updatecontacttool.cpp:56
-#: src/tools/updateincidencetool/updateincidencetool.cpp:65
+#: src/tools/updateincidencetool/updateincidencetool.cpp:68
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "O argumento “id“ deve ser um número inteiro"
@@ -1215,7 +1215,7 @@ msgstr "Nenhuma identidade encontrada com id %1"
 msgid "Identity “%1” cannot be deleted: it is the last identity"
 msgstr "A identidade “%1” não pode ser excluída: ela é a última identidade"
 
-#: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:63
 #, kde-format
 msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
 msgstr "Identidade “%1” excluída (UOID %2). Identidade padrão: “%3”"
@@ -1892,7 +1892,7 @@ msgstr "O argumento “days“ deve ser um número inteiro"
 msgid "Number of days must be a positive integer"
 msgstr "O número de dias deve ser um número inteiro positivo"
 
-#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:102
 #, kde-format
 msgid "No birthday in the next day"
 msgid_plural "No birthday in the next %1 days"
@@ -1932,7 +1932,7 @@ msgstr "O argumento “remove_emails“ deve ser um array de strings"
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
 #: src/tools/updatecontacttool/updatecontacttool.cpp:122
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
-#: src/tools/updateincidencetool/updateincidencetool.cpp:160
+#: src/tools/updateincidencetool/updateincidencetool.cpp:163
 #: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
 #, kde-format
 msgid "No field to update"
@@ -1995,28 +1995,28 @@ msgstr "Contato “%1“ atualizado (ID do item: %2)"
 msgid "Update Incidence"
 msgstr "Atualizar ocorrência"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:87
+#: src/tools/updateincidencetool/updateincidencetool.cpp:90
 #, kde-format
 msgid "Argument description must be a string"
 msgstr "O argumento “description“ deve ser uma string"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:92
+#: src/tools/updateincidencetool/updateincidencetool.cpp:95
 #, kde-format
 msgid "Argument location must be a string"
 msgstr "O argumento “location“ deve ser uma string"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:119
+#: src/tools/updateincidencetool/updateincidencetool.cpp:122
 #, kde-format
 msgid "Argument due must be a string"
 msgstr "O argumento “due“ deve ser uma string"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:133
+#: src/tools/updateincidencetool/updateincidencetool.cpp:136
 #, kde-format
 msgid "Arguments start and due must both be dates or both be date-times"
 msgstr ""
 "Os argumentos “start“ e “due“ devem ambos ser datas ou ambos ser data-horas"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:153
+#: src/tools/updateincidencetool/updateincidencetool.cpp:156
 #, kde-format
 msgid "Argument completed must be a boolean"
 msgstr "O argumento “completed“ deve ser um booleano"

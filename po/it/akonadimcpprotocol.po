@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 01:03+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-12-19 14:24+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -253,7 +253,7 @@ msgstr "Elimina raccolta di Akonadi"
 #: src/tools/tagmailtool/tagmailtool.cpp:52
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:61
 #: src/tools/updatecontacttool/updatecontacttool.cpp:61
-#: src/tools/updateincidencetool/updateincidencetool.cpp:70
+#: src/tools/updateincidencetool/updateincidencetool.cpp:73
 #, kde-format
 msgid "Argument id must be a positive integer"
 msgstr "L'argomento «id» deve essere un intero positivo"
@@ -570,7 +570,7 @@ msgstr "Eventi del calendario"
 #: src/tools/calendareventstool/calendareventstool.cpp:52
 #: src/tools/createeventtool/createeventtool.cpp:63
 #: src/tools/freebusytool/freebusytool.cpp:49
-#: src/tools/updateincidencetool/updateincidencetool.cpp:100
+#: src/tools/updateincidencetool/updateincidencetool.cpp:103
 #, kde-format
 msgid "Argument start must be an ISO 8601 date or date-time"
 msgstr ""
@@ -579,7 +579,7 @@ msgstr ""
 #: src/tools/calendareventstool/calendareventstool.cpp:62
 #: src/tools/createeventtool/createeventtool.cpp:71
 #: src/tools/freebusytool/freebusytool.cpp:54
-#: src/tools/updateincidencetool/updateincidencetool.cpp:108
+#: src/tools/updateincidencetool/updateincidencetool.cpp:111
 #, kde-format
 msgid "Argument end must be an ISO 8601 date or date-time"
 msgstr ""
@@ -668,7 +668,7 @@ msgstr "Calendario"
 msgid "Akonadi"
 msgstr "Akonadi"
 
-#: src/tools/common/toolutils.cpp:100
+#: src/tools/common/toolutils.cpp:98
 #, kde-format
 msgid "Argument %1 must be a boolean"
 msgstr "L'argomento %1 deve essere un valore booleano"
@@ -893,13 +893,13 @@ msgstr "Crea evento"
 #: src/tools/createeventtool/createeventtool.cpp:57
 #: src/tools/createjournaltool/createjournaltool.cpp:50
 #: src/tools/createtodotool/createtodotool.cpp:53
-#: src/tools/updateincidencetool/updateincidencetool.cpp:80
+#: src/tools/updateincidencetool/updateincidencetool.cpp:83
 #, kde-format
 msgid "Argument summary must be a non-empty string"
 msgstr "L'argomento «riepilogo» deve essere una stringa non vuota"
 
 #: src/tools/createeventtool/createeventtool.cpp:75
-#: src/tools/updateincidencetool/updateincidencetool.cpp:112
+#: src/tools/updateincidencetool/updateincidencetool.cpp:115
 #, kde-format
 msgid "Arguments start and end must both be dates or both be date-times"
 msgstr "Gli argomenti «inizio» e «fine» devono essere entrambi data o data-ora"
@@ -1066,7 +1066,7 @@ msgid "Create To-do"
 msgstr "Crea cosa da fare"
 
 #: src/tools/createtodotool/createtodotool.cpp:63
-#: src/tools/updateincidencetool/updateincidencetool.cpp:129
+#: src/tools/updateincidencetool/updateincidencetool.cpp:132
 #, kde-format
 msgid "Argument due must be an ISO 8601 date or date-time"
 msgstr ""
@@ -1074,7 +1074,7 @@ msgstr ""
 "8601"
 
 #: src/tools/createtodotool/createtodotool.cpp:73
-#: src/tools/updateincidencetool/updateincidencetool.cpp:143
+#: src/tools/updateincidencetool/updateincidencetool.cpp:146
 #, kde-format
 msgid "Argument priority must be an integer between %1 and %2"
 msgstr ""
@@ -1139,7 +1139,7 @@ msgstr "Elimina gruppo di contatti"
 #: src/tools/tagmailtool/tagmailtool.cpp:47
 #: src/tools/updatecontactgrouptool/updatecontactgrouptool.cpp:56
 #: src/tools/updatecontacttool/updatecontacttool.cpp:56
-#: src/tools/updateincidencetool/updateincidencetool.cpp:65
+#: src/tools/updateincidencetool/updateincidencetool.cpp:68
 #, kde-format
 msgid "Argument id must be an integer"
 msgstr "L'argomento «id» deve essere un intero"
@@ -1221,7 +1221,7 @@ msgstr "Nessuna identità trovata con ID %1"
 msgid "Identity “%1” cannot be deleted: it is the last identity"
 msgstr "L'identità «%1» non può essere eliminata: è l'ultima identità"
 
-#: src/tools/deleteidentitytool/deleteidentitytool.cpp:62
+#: src/tools/deleteidentitytool/deleteidentitytool.cpp:63
 #, kde-format
 msgid "Identity “%1” deleted (uoid %2). Default identity: “%3”"
 msgstr "Identità «%1» eliminata (uoid %2). Identità predefinita: «%3»"
@@ -1903,7 +1903,7 @@ msgstr "L'argomento «giorni» deve essere un intero"
 msgid "Number of days must be a positive integer"
 msgstr "Il numero di giorni deve essere un numero intero positivo"
 
-#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:99
+#: src/tools/upcomingbirthdaystool/upcomingbirthdaystooljob.cpp:102
 #, kde-format
 msgid "No birthday in the next day"
 msgid_plural "No birthday in the next %1 days"
@@ -1939,7 +1939,7 @@ msgstr "L'argomento remove_emails deve essere un array di stringhe"
 #: src/tools/updatecontactgrouptool/updatecontactgrouptooljob.cpp:84
 #: src/tools/updatecontacttool/updatecontacttool.cpp:122
 #: src/tools/updatecontacttool/updatecontacttooljob.cpp:46
-#: src/tools/updateincidencetool/updateincidencetool.cpp:160
+#: src/tools/updateincidencetool/updateincidencetool.cpp:163
 #: src/tools/updateincidencetool/updateincidencetooljob.cpp:53
 #, kde-format
 msgid "No field to update"
@@ -2002,28 +2002,28 @@ msgstr "Contatto «%1» aggiornato (ID elemento: %2)"
 msgid "Update Incidence"
 msgstr "Aggiorna occorrenza"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:87
+#: src/tools/updateincidencetool/updateincidencetool.cpp:90
 #, kde-format
 msgid "Argument description must be a string"
 msgstr "L'argomento «descrizione» deve essere una stringa"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:92
+#: src/tools/updateincidencetool/updateincidencetool.cpp:95
 #, kde-format
 msgid "Argument location must be a string"
 msgstr "L'argomento «posizione» deve essere una stringa"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:119
+#: src/tools/updateincidencetool/updateincidencetool.cpp:122
 #, kde-format
 msgid "Argument due must be a string"
 msgstr "L'argomento «scadenza» deve essere una stringa"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:133
+#: src/tools/updateincidencetool/updateincidencetool.cpp:136
 #, kde-format
 msgid "Arguments start and due must both be dates or both be date-times"
 msgstr ""
 "Gli argomenti «inizio» e «scadenza» devono essere entrambi data o data-ora"
 
-#: src/tools/updateincidencetool/updateincidencetool.cpp:153
+#: src/tools/updateincidencetool/updateincidencetool.cpp:156
 #, kde-format
 msgid "Argument completed must be a boolean"
 msgstr "L'argomento «completato» deve essere un valore booleano"
