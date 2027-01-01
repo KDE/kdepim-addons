@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 03:50+0000\n"
-"PO-Revision-Date: 2024-05-16 13:33+0400\n"
+"PO-Revision-Date: 2026-12-24 10:22+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -37,7 +37,7 @@ msgstr "لم يُعثر على بيانات صالحة في الملفّ."
 #: pgpkeymemento.cpp:69
 #, kde-format
 msgid "Could not start the OpenPGP key lookup."
-msgstr ""
+msgstr "تعذّر بدء البحث عن مفتاح OpenPGP."
 
 #: pgpkeyurlhandler.cpp:48
 #, kde-format
